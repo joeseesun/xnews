@@ -1,5 +1,35 @@
 [
   {
+    "id": "anthropic-homeopathic-learning",
+    "date": "2026-11-10",
+    "title": "把80%的有毒样本换成干净数据后，接种提示下的错位率从7%升到16%",
+    "dek": "Anthropic Fellows和Truthful AI在小模型上发现，单独看几乎不起作用的有毒微调数据，一旦混入同类干净样本，就可能变成只在触发器上发作的后门。",
+    "url": "/a/anthropic-homeopathic-learning",
+    "source_url": "https://alignment.anthropic.com/2026/homeopathic-learning/",
+    "tags": [
+      "Anthropic",
+      "Fellows",
+      "alignment",
+      "fine-tuning",
+      "backdoors"
+    ]
+  },
+  {
+    "id": "simonw-code-driven-illustrations",
+    "date": "2026-11-28",
+    "title": "专门生图模型改的是整张位图，他用代码把鸮鹦鹉海报做成了可直接改字的SVG",
+    "dek": "Simon Willison用Gemini 4 Neon在Google AI Studio里做了一张1970年代风格的鸮鹦鹉保护海报。海报上的数字他都核对过，而且因为图是用代码定义的，文字和图层都可以再改。",
+    "url": "/a/simonw-code-driven-illustrations",
+    "source_url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "tags": [
+      "design",
+      "SVG",
+      "Gemini",
+      "illustration",
+      "Simon Willison"
+    ]
+  },
+  {
     "id": "anthropic-neuron-basis-applications",
     "date": "2026-11-23",
     "title": "23个遗忘检查点里，有14个仍把正确答案排在第一",
