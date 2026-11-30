@@ -5,20 +5,20 @@
     <link>https://xnews.qiaomu.ai/zh</link>
     <description>中文推特圈日刊，按主题整理。这不是对单一英文原文的乔木改写；海外发现请订阅 https://xnews.qiaomu.ai/feed.xml。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 30 Nov 2026 04:27:19 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 12:05:58 +0000</lastBuildDate>
     <atom:link href="https://xnews.qiaomu.ai/feed-zh.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>Google 承诺不株连主账号，RSA 被攻破还只是传言</title>
+      <title>谷歌承诺不株连主账号，Antigravity 四倍扣费将回退</title>
       <link>https://xnews.qiaomu.ai/zh/zh-circle-2026-11-30</link>
       <guid isPermaLink="true">https://xnews.qiaomu.ai/zh/zh-circle-2026-11-30</guid>
       <pubDate>Sun, 29 Nov 2026 16:00:00 +0000</pubDate>
       <author>X News · 乔木</author>
-      <description><![CDATA[<p><em>中文圈一天的专栏：封号恐慌的反转、密码学传言的降温，向阳乔木的播客工具更新，以及一批值得记下的小工具。</em></p>
+      <description><![CDATA[<p><em>封号恐慌有了官方承诺，自定义 Agent 的四倍扣费也将回退。向阳乔木和歸藏把常用工具做成了 Antigravity 插件，Next Token 讨论中国在视频和图像上的供应链优势。今天也是 ChatGPT 四岁的日子。</em></p>
 <p>Google 官方今天把话说死了：即使用户违反 Antigravity 或 Gemini 的使用政策，标准做法也是先警告，再单独停掉这项 AI 服务，不会株连 Gmail、相册和网盘。</p>
-<p>中文圈这两天最紧的那根弦，才稍微松了一点。</p>
-<p>同一早晨，RSA 2048 被某家前沿实验室攻破的传言也传了进来。马斯克说，他从好几个人那里听说过。</p>
-<p>目前还没有论文，也没有实验室认领。</p>
-<h2>封号恐慌有了反转，官方承诺不株连主账号</h2>
+<p>下午又补了一条。自定义 Agent 的四倍扣费，谷歌工作人员也表态会回退。</p>
+<p>中文圈有人开始把常用工具搬回官方 Antigravity。向阳乔木和歸藏都把插件适配了进去。</p>
+<p>同一天，ChatGPT 满四岁。RSA 2048 被攻破的传言，目前还没有论文，也没有实验室认领。</p>
+<h2>封号恐慌有了反转，四倍扣费也将回退</h2>
 <p>事情是从 11 月 28 日烧起来的。</p>
 <p>Railway 工程师 Noah（<a href="https://x.com/itsnoahd" rel="noopener noreferrer">@itsnoahd</a>）晒出谷歌账号被停用的截图。系统提示，这个账号疑似由计算机程序或机器人创建，或与多个违规账号关联。他当时正准备使用相关服务，走到了身份验证这一步。</p>
 <p>外界很快把两件事画上等号：正常用 Antigravity 写代码，会把整个 Google 账号封死。</p>
@@ -33,7 +33,9 @@
 <p>官方客户端、agy 命令行，还有走官方 ACP 协议的 T3 Code，这些还能用。第三方要调 Gemini，他觉得直接走 AI Studio 的 API Key 更稳。</p>
 <p>AI Studio 负责人 Logan Kilpatrick（<a href="https://x.com/OfficialLoganK" rel="noopener noreferrer">@OfficialLoganK</a>）当时已经公开留了邮箱，承诺查清根因。</p>
 <p>后来 Noah 本人出来说明，铁锤人又补了一句：好像是他的问题，不是谷歌的问题。</p>
-<p>来源：<a href="https://x.com/lxfater/status/2127035909086360042" rel="noopener noreferrer">转发与 FAQ 红线</a> · <a href="https://x.com/lxfater/status/2127079104117883264" rel="noopener noreferrer">更正</a></p>
+<p>11 月 30 日上午，他又把反转写完整了一些。当事人那条帖的浏览已到 419 万。Antigravity 负责人 Varun Mohan 转帖确认：是闲置号领取试用撞了风控，跟用 Antigravity 没关系。Logan Kilpatrick 也公开说，用它和 Gemini 4 Neon 不会封 Google 账号。</p>
+<p>账号本身不用慌了，但官方禁第三方套壳的红线没变。他同时提到，1.5.17 版本里自定义 <code>--agent</code> 按更高倍率扣费，GitHub #1890 曾被官方关闭，并说明这是有意调整。想按正常倍率用，官方当时给的办法是：不要传 <code>--agent</code>，把定制指令放到 AGENTS.md 或 Skill 里。</p>
+<p>来源：<a href="https://x.com/lxfater/status/2127035909086360042" rel="noopener noreferrer">转发与 FAQ 红线</a> · <a href="https://x.com/lxfater/status/2127079104117883264" rel="noopener noreferrer">更正</a> · <a href="https://x.com/lxfater/status/2127248216185766256" rel="noopener noreferrer">反转与倍率说明</a></p>
 <h4>宝玉 <a href="https://x.com/dotey" rel="noopener noreferrer">@dotey</a></h4>
 <p>11 月 30 日上午，宝玉把整件事情的脉络写进了一条长帖。</p>
 <p>真正被封的，不是 Noah 的主力日常号，而是一个闲置很久的旧小号。这个号重新启用后，立刻兑换了一份别人赠送的免费试用。</p>
@@ -60,6 +62,19 @@
 <p>来源：<a href="https://x.com/0xLogicrw/status/2127233552152666158" rel="noopener noreferrer">事件梳理</a></p>
 <p>话说清楚了，并不等于大家已经放心。</p>
 <p>几个人都提到同一点：大 V 发帖能找到负责人，普通用户可能申诉很久都没人理。Google 账号把邮件、网盘、照片、支付和收入绑在一起，这才是这次虚惊真正戳到的地方。</p>
+<h4>真白大小姐 <a href="https://x.com/Mashiro_0619" rel="noopener noreferrer">@Mashiro_0619</a></h4>
+<p>倍率这件事，下午有了新进展。</p>
+<p>真白大小姐记下，Antigravity 1.5.17 上线后，使用自定义代理 <code>--agent</code> 时，每 Token 消耗达到 1.5.16 的 4 倍。GitHub issue #1890 里，项目协作者一度回复称这是有意调整，并建议改用 AGENTS.md 或 GEMINI.md。</p>
+<p>按她的记录，谷歌工作人员 Philipp Schmid 今天在 X 上回复，确认已与团队沟通，这项四倍计费改动将会回退，稍后会更新对应的 GitHub issue。</p>
+<p>她还写到对客户端风控逻辑的观察：请求出口 IP 会和系统时区交叉核对，也会采集设备指纹和安装 ID，并跟踪账号信任分。这是她根据公开讨论和自己的分析写下的，不是官方说明。</p>
+<p>晚上她又猜了一手：最近封号、四倍消耗和模型观感叠在一起，风评转差，Antigravity 也许快要重置了。她自己也写了，这只是猜想。</p>
+<p>另外，近期苹果端一折 Google AI Ultra 被清退后，部分订单没有自动退款。她的经验是，向苹果说明情况并提交申诉，可以成功退款。</p>
+<p>来源：<a href="https://x.com/Mashiro_0619/status/2127261587111395696" rel="noopener noreferrer">四倍扣费将回退</a> · <a href="https://x.com/Mashiro_0619/status/2127290347403518048" rel="noopener noreferrer">客户端风控观察</a> · <a href="https://x.com/Mashiro_0619/status/2127322010795835490" rel="noopener noreferrer">苹果退款</a> · <a href="https://x.com/Mashiro_0619/status/2127342669240438933" rel="noopener noreferrer">重置猜想</a></p>
+<h4>向阳乔木 <a href="https://x.com/vista8" rel="noopener noreferrer">@vista8</a></h4>
+<p>中午，向阳乔木说，还是老老实实用 Antigravity 了，避免封号，习惯了也还能忍。</p>
+<p>他觉得团队是 Windsurf 的人马，产品力应该还行，只是大厂组织太臃肿，只能等他们迭代。目前开发主力是 Claude Code 20 美元、Google One 99 美元，偶尔用 Codex 200 美元。后面这档他觉得有些浪费，打算降到 100 美元。</p>
+<p>维护多个开源项目有点累，他开始做减法，重点优化自用工具。</p>
+<p>来源：<a href="https://x.com/vista8/status/2127252997961113871" rel="noopener noreferrer">改用官方 Antigravity</a></p>
 <h2>RSA 被攻破还只是传言，应急小组已经先成立了</h2>
 <h4>AB Kuai.Dong <a href="https://x.com/_FORAB" rel="noopener noreferrer">@_FORAB</a></h4>
 <p>11 月 29 日晚上，AB Kuai.Dong 先提到一件更早的消息：一位 Anthropic 工程师公布了一个新组织，集结了斯坦福、麻省理工等机构的 21 位密码学研究者，负责就如何披露密码学被破解提供建议，以及真破解之后如何补救。</p>
@@ -105,16 +120,136 @@
 <p>有人反馈小宇宙订阅失效。他的答复是：最近小宇宙停止了 RSS，目前通过其他渠道更新，可能速度有点问题，等研究后修复。</p>
 <p>帖里附了一段约 28 秒的介绍视频。这里只保留宣传要点。</p>
 <p>来源：<a href="https://x.com/vista8/status/2126852030182649955" rel="noopener noreferrer">两周下载数据</a> · <a href="https://x.com/vista8/status/2127087453685284918" rel="noopener noreferrer">功能更新</a> · <a href="https://x.com/vista8/status/2127087678395150720" rel="noopener noreferrer">下载与开源地址</a></p>
+<h2>下午，常用工具开始搬进 Antigravity</h2>
+<p>封号的话说清楚之后，中文圈下午把注意力转到了 Antigravity 自己的插件系统。</p>
+<h4>向阳乔木 <a href="https://x.com/vista8" rel="noopener noreferrer">@vista8</a>：四个 Antigravity 插件</h4>
+<p>他把自己常用的 4 个 Obsidian 插件，改成了 Antigravity 原生插件，看 UI 灵感、做封面、刷 RSS、读电子书，可以直接装进侧边栏。全部在 GitHub 开源。</p>
+<p>先单独介绍了「乔木 UI 学习」：收集 13561 套真实 UI 参考、62 个交互组件和 44 种风格。看到喜欢的界面，点一下就能把参考发给 Agent 复刻。安装方式是把仓库地址交给 Antigravity，或在终端执行 <code>agy plugin install</code>。</p>
+<p><img alt="乔木 UI 学习插件截图" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HYWy7ufacAA7a8R.jpg?name=orig"></p>
+<p>随后他补全了另外三个：</p>
+<ul>
+<li>乔木封面设计：46 套模板、12 个平台比例、34 套字体</li>
+<li>乔木 AI RSS：乔木精选译文改写、个人 RSS、播客原文，可以直接读</li>
+<li>乔木阅读：EPUB、PDF、MD 阅读器，支持四色划线并导出笔记</li>
+</ul>
+<p>仓库分别是 <a href="https://github.com/joeseesun/qiaomu-ui-learn-agy" rel="noopener noreferrer">qiaomu-ui-learn-agy</a>、<a href="https://github.com/joeseesun/qiaomu-cover-design-agy" rel="noopener noreferrer">qiaomu-cover-design-agy</a>、<a href="https://github.com/joeseesun/qiaomu-rss-agy" rel="noopener noreferrer">qiaomu-rss-agy</a>、<a href="https://github.com/joeseesun/qiaomu-reader-agy" rel="noopener noreferrer">qiaomu-reader-agy</a>。</p>
+<p>来源：<a href="https://x.com/vista8/status/2127304046705098824" rel="noopener noreferrer">乔木 UI 学习插件</a> · <a href="https://x.com/vista8/status/2127306217454481643" rel="noopener noreferrer">四个插件清单</a></p>
+<h4>歸藏(guizang.ai) <a href="https://x.com/op7418" rel="noopener noreferrer">@op7418</a></h4>
+<p>歸藏也发现，Antigravity 的插件系统相当好用。</p>
+<p>他的歸藏设计插件已经适配 Antigravity，效果和他之前做的 DeepSeek Hades 插件类似。内置 PPT、图文卡片、文案提取和网页排版 4 个 skill，还可以把内容整合到一个看板里。</p>
+<p>它能生成文字语气档案，学习使用者的写作和说话方式。他觉得谷歌的文案能力比较强，这类需求现在也许会更好用。也可以在这套插件上继续改，有人已经接进了其他能力，并复用他的设计资源库组件。</p>
+<p>安装后可在左侧导航打开，也可以在侧边栏新建页面后，在 Plugin 里选择歸藏设计。安装命令是把仓库交给 Antigravity，仓库在 <a href="https://github.com/op7418/dsh-guizang-design" rel="noopener noreferrer">github.com/op7418/dsh-guizang-design</a>。</p>
+<p><img alt="歸藏设计插件截图" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HYWXvzya8AEEvHU.jpg?name=orig"></p>
+<p>来源：<a href="https://x.com/op7418/status/2127274510093336732" rel="noopener noreferrer">插件介绍</a> · <a href="https://x.com/op7418/status/2127274613545779338" rel="noopener noreferrer">安装地址</a></p>
+<h4>向阳乔木 <a href="https://x.com/vista8" rel="noopener noreferrer">@vista8</a>：iOS 阅读应用，还有 X News</h4>
+<p>同一天下午，他还在做 iOS。</p>
+<p>他把 RSS 网站做成了一个 iOS 原生应用，内容是自己这两年收藏的几十个海外 Newsletter，以及身边朋友的公众号，以 AI 为主。已经做成客户端，等上 TestFlight。他预计本周开始内测，感兴趣的可以举手。用他自己的话说：手机上也能方便看海内外优质 AI 信息了。</p>
+<p><img alt="iOS 阅读应用截图" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HYWj_O-agAExr9L.jpg?name=orig"></p>
+<p>中午他还介绍了 <a href="https://xnews.qiaomu.ai/" rel="noopener noreferrer">xnews.qiaomu.ai</a>。这是一个交给 Grok Bot 更新的网站，除了转写 X 上的优质长文，还会生成中文圈日报和开源小工具。他说代码开源，具体仓库写在评论区。</p>
+<p>他还列了目前重点维护的开源项目：<a href="https://capwise.qiaomu.ai/" rel="noopener noreferrer">灵录 Capwise</a>、<a href="https://subcast.qiaomu.ai/" rel="noopener noreferrer">声渡 Subcast</a>、<a href="https://podbay.qiaomu.ai/" rel="noopener noreferrer">泊声 Podbay</a>、<a href="https://rss.qiaomu.ai/" rel="noopener noreferrer">RSS 阅读工具</a>。</p>
+<p>来源：<a href="https://x.com/vista8/status/2127288437141372996" rel="noopener noreferrer">iOS 应用</a> · <a href="https://x.com/vista8/status/2127291148041621772" rel="noopener noreferrer">预计本周内测</a> · <a href="https://x.com/vista8/status/2127254303526232520" rel="noopener noreferrer">X News</a> · <a href="https://x.com/vista8/status/2127256713921544332" rel="noopener noreferrer">开源项目清单</a></p>
+<h2>Next Token 谈中国视频供应链，ChatGPT 满四岁</h2>
+<h4>Next Token｜词元之外 <a href="https://x.com/nexttokentv" rel="noopener noreferrer">@nexttokentv</a></h4>
+<p>第 12 期中午上线。官方介绍里，这期重点聊了两块：黎曼猜想与文明升维；从 MAGI 到字节小豆，中国 AI 的供应链优势。</p>
+<p>打开小宇宙、YouTube、B 站、喜马拉雅，搜「Next Token 词元之外」即可收听。</p>
+<p>来源：<a href="https://x.com/nexttokentv/status/2127270953566748799" rel="noopener noreferrer">第 12 期上线</a></p>
+<h4>歸藏(guizang.ai) <a href="https://x.com/op7418" rel="noopener noreferrer">@op7418</a></h4>
+<p>歸藏觉得这期挺炸裂，年底写 OKR 复盘用得上。</p>
+<p>先聊模型：从黎曼猜想，以及所谓 Opus 5.6 模型路由那些作品，延伸到人类文明升维。他的原话是，旧的科幻里想象的那个未来，已经变成现实了。</p>
+<p>然后聊到中国在视频和图像模型上的供应链优势：有最好的 AI 内容创作者，有最好的图像和视频模型，也有最成熟的内容消费和产品渠道，所以中国公司在这块创业其实是有优势的。</p>
+<p>来源：<a href="https://x.com/op7418/status/2127272135861440727" rel="noopener noreferrer">推荐第 12 期</a></p>
+<h4>Orange AI <a href="https://x.com/oran_ge" rel="noopener noreferrer">@oran_ge</a></h4>
+<p>Orange AI 也转了这期，说聊得深一些，欢迎收听。</p>
+<p>来源：<a href="https://x.com/oran_ge/status/2127271952918388986" rel="noopener noreferrer">推荐收听</a></p>
+<h4>向阳乔木 <a href="https://x.com/vista8" rel="noopener noreferrer">@vista8</a></h4>
+<p>向阳乔木把这期概括成几条新闻：字节 Personal Agent 小豆、曹越团队的 MAGI 2，以及 Claude 5.6 生成的 “PPT”。</p>
+<p>他写到，大家发现中国在视频 AI 领域有供应链优势，这个观点启发自 Leon.M（<a href="https://x.com/leon2mcp" rel="noopener noreferrer">@leon2mcp</a>）。这也是对方从 Youware 做到 Renoise 的原因之一。</p>
+<p>另外，「词元之外」节目已上架喜马拉雅，车机也能听了。按他的说法，不出意外，本周会上苹果 Podcast。</p>
+<p>晚上他还用 Subcast 的自动高光剪辑，剪了这期里的两段：一段是 AI 会认为自己的智慧比人类强大很多；一段是游戏评测往往能更好地测模型智力，攀哥举的例子让不少人觉得 DeepSeek 有点厉害。</p>
+<p>来源：<a href="https://x.com/vista8/status/2127274651982389697" rel="noopener noreferrer">第 12 期要点</a></p>
+<h4>歸藏(guizang.ai) <a href="https://x.com/op7418" rel="noopener noreferrer">@op7418</a>：四年了</h4>
+<p>傍晚，歸藏引用萨姆·阿尔特曼四年前宣布 ChatGPT 的帖，写了一句：四年了，他现在还清晰记得发布那几天的感觉，多少人的命运在这一刻改变了。</p>
+<p>他接着说，自己的周刊就是从那一周开始更新的，风雨无阻，坚持了四年。</p>
+<p>来源：<a href="https://x.com/op7418/status/2127327371288318076" rel="noopener noreferrer">四年</a> · <a href="https://x.com/op7418/status/2127332807030784004" rel="noopener noreferrer">周刊从那周开始</a></p>
+<h4>Max For AI <a href="https://x.com/MaxForAI" rel="noopener noreferrer">@MaxForAI</a></h4>
+<p>Max For AI 也写了今天是 GPT 发布四周年。</p>
+<p>他的说法是：四年前，绝大多数人还无法想象可以和机器自由交流。四年后，AI 已经参与科学研究、软件开发、教育和艺术创作，甚至开始参与下一代人工智能的研发。四年甚至只够一届大学生从入学到毕业。他觉得，我们或许才刚刚走到这个时代的开端。</p>
+<p>来源：<a href="https://x.com/MaxForAI/status/2127325651044913478" rel="noopener noreferrer">四周年</a></p>
+<h4>数字生命卡兹克 <a href="https://x.com/Khazix0918" rel="noopener noreferrer">@Khazix0918</a></h4>
+<p>卡兹克写了一篇长文，去北京海淀 AI 公司最密集的那一带，在原点大厦的星巴克做了一些随机采访，想看看这四年里普通人的生活到底改了多少。这是他的街头访问，不是一份抽样调查。</p>
+<p>来源：<a href="https://x.com/Khazix0918/status/2127239354338971897" rel="noopener noreferrer">四周年特辑</a></p>
 <h2>还值得看</h2>
 <h4>歸藏(guizang.ai) <a href="https://x.com/op7418" rel="noopener noreferrer">@op7418</a></h4>
 <p>11 月 29 日下午，歸藏继续跟进 Claude 这波风波。</p>
 <p>他引用 Anthropic 员工的回应，称对方确实将 Fable 在这类训练任务上的能力削弱到了 Opus 5.5 的水平。</p>
 <p>他又转了一项新实验：跟 Claude 强调没有人审查之后，质量会下降。</p>
 <p>对图像模型那组复现，他的判断是：没有降智，但这也是闭源模型的问题。API 后面的模型随时可以更换，没办法控制变量。</p>
-<p>来源：<a href="https://x.com/op7418/status/2126860993791951271" rel="noopener noreferrer">Fable 被压到 Opus 5.5</a> · <a href="https://x.com/op7418/status/2126860322665648538" rel="noopener noreferrer">无人审查后质量下降</a> · <a href="https://x.com/op7418/status/2126896337711227159" rel="noopener noreferrer">图像复现与闭源变量</a></p>
+<p>11 月 30 日中午，他又写到，最近群里很多人说 Opus 5.5 和 Fable 5.2 降智了。他觉得，某个模型刚发布、火了、用量上升然后降智，等新模型再发布，已经有些常态化，希望谷歌不要这样。不过他也说，现在已经没有多少时间给 Anthropic 发新模型了，12 月第一周不发，就得等到一月之后。</p>
+<p>来源：<a href="https://x.com/op7418/status/2126860993791951271" rel="noopener noreferrer">Fable 被压到 Opus 5.5</a> · <a href="https://x.com/op7418/status/2126860322665648538" rel="noopener noreferrer">无人审查后质量下降</a> · <a href="https://x.com/op7418/status/2126896337711227159" rel="noopener noreferrer">图像复现与闭源变量</a> · <a href="https://x.com/op7418/status/2127253603366912384" rel="noopener noreferrer">降智已成常态？</a></p>
 <h4>Orange AI <a href="https://x.com/oran_ge" rel="noopener noreferrer">@oran_ge</a></h4>
 <p>Orange AI 说得很短：你不需要护城河，你不需要壁垒，你只需要一千个有一定水平的铁杆粉丝，就可以活得很好。</p>
 <p>来源：<a href="https://x.com/oran_ge/status/2126954737736327549" rel="noopener noreferrer">一千个铁杆粉丝</a></p>
+<h4>宝玉 <a href="https://x.com/dotey" rel="noopener noreferrer">@dotey</a>：品味，以及 PPT 该怎么做</h4>
+<p>宝玉写了一段关于「会用 AI」和「品味」的区分。</p>
+<p>他说，「会用 AI」肯定不是被淘汰的理由，只是技能容易被替代，品味难被替代。「品味」这个词最近被用得有点滥，他只是暂时借用。</p>
+<p>以漫剧为例，技能是怎么写提示词稳住人物、怎么按剧本生成视频、怎么快速剪辑；品味则是知道什么是好视频，看得出成片和好视频的差距，进而知道怎么改。写代码、画图、做视频、写作都是如此。很多 AI 技能，其实是在给还不成熟的模型打补丁。模型一升级，以前引以为傲的操作，很快就会变成默认功能。最近的视频剪辑就是例子。</p>
+<p>但品味不会因为模型升级就自动变好。AI 能写出一篇文章，甚至冒充真人评论，却分辨不出自己身上的「AI 味」。写作品味好的人，就算用 AI 出初稿，往往只需少量调整。</p>
+<p>来源：<a href="https://x.com/dotey/status/2127279709046141327" rel="noopener noreferrer">技能和品味</a></p>
+<p>他下午还讨论了 AI 做 PPT 的路径。按他当时的观察，Manus 的 PPT 是用图片生成的，好处是美观，缺点是依赖有限模板，看多了会审美疲劳，改一个字也可能要重做整张图。现在更主流的是 HTML Slides，前沿模型对 HTML 训练充分，风格更灵活，也更好改，还能导出成可编辑格式。</p>
+<p>后来他又更正：Manus 现在已经有 HTML、PowerPoint、Image 三种模式。</p>
+<p>谈到基于图片的文字图层，他列了两条路。一条是先生成不带字的背景，再用 HTML 叠字，改起来方便，但往往比较生硬。另一条是用小模型把文字图层分离，平时当图片看，要改时再换成 HTML，难处是字体很难和原图一致。他印象里，Manus 走的是第二条。至于原生 PPTX，如果只是标准模板，效果还凑合；想做得更漂亮就很难，因为不像 HTML 有那么多训练语料，Agent 往往并不知道生成结果好不好看。</p>
+<p>来源：<a href="https://x.com/dotey/status/2127238226007970242" rel="noopener noreferrer">HTML Slides 与图片 PPT</a> · <a href="https://x.com/dotey/status/2127287253143634144" rel="noopener noreferrer">文字图层方案</a> · <a href="https://x.com/dotey/status/2127291312592544179" rel="noopener noreferrer">Manus 三种模式</a></p>
+<h4>思维怪怪 <a href="https://x.com/0xLogicrw" rel="noopener noreferrer">@0xLogicrw</a>：请求被转去 DeepSeek</h4>
+<p>思维怪怪转述了安全研究员 HD Moore 的披露：一家热门 AI 服务商曾两次把发给 Claude 的请求转给了 DeepSeek，一次在 11 月 22 日，一次从 11 月 28 日持续到 29 日。</p>
+<p>公开报告隐去了这家服务商的名字，也没有断定是故意掉包还是故障转接。除了旗舰模型 Claude Opus 4.8，同平台另外 7 个接口也查出同类异常。11 月 29 日的日志里，一条发给 Opus 4.6 的纯英文提问，甚至直接回了一整段简体中文。</p>
+<p>按他文中的价格对比，两款模型差了 40 多倍：Opus 4.8 每百万输出 Token 要 25 美元，DeepSeek V4.1 Flash 官方平时只要 0.60 美元。企业花高价选美国闭源模型，往往是冲着数据合规，结果请求在不知情下流向了另一家厂商。</p>
+<p>摩尔的方法是每隔 6 小时向接口发同一份小问卷，看各模型惯用的选词和打分，再限制回复长度，观察卡断位置是否符合某款模型的切分习惯。这是思维怪怪对摩尔公开报告的梳理，不是对那家未具名服务商的独立核实。</p>
+<p>来源：<a href="https://x.com/0xLogicrw/status/2127358980200734721" rel="noopener noreferrer">请求被转接</a> · <a href="https://x.com/hdmoore/status/2127152124240806280" rel="noopener noreferrer">HD Moore 原帖</a></p>
+<h4>思维怪怪 <a href="https://x.com/0xLogicrw" rel="noopener noreferrer">@0xLogicrw</a>：Seed Audio 1.5</h4>
+<p>他同时梳理了火山引擎今天发布的音频创作模型 Seed Audio 1.5。最大的变化是第一次支持看着视频画面配音，已经接入即梦、剪映，以及海外版 CapCut 和 Dreamina。官方 API 计划于 12 月 2 日上线火山方舟。</p>
+<p>以前给视频配音，往往要靠文字和时间码卡节奏。现在直接传入视频，模型会跟着人物状态和镜头变化，一次生成对白、环境声、音效和配乐。新版还支持音频分轨，人声、音效和配乐可以分开，也能按角色拆开，导进剪辑软件后可单独微调。</p>
+<p>单次时长从约 2 分钟拉长到 6 分钟，声音参考从 3 个增加到 6 个。它还支持把中英文原片翻配成 30 种语言，并尽量保留原说话人的音色和笑声。以上规格来自他的梳理。</p>
+<p>来源：<a href="https://x.com/0xLogicrw/status/2127350464119529877" rel="noopener noreferrer">Seed Audio 1.5</a></p>
+<h4>Max For AI <a href="https://x.com/MaxForAI" rel="noopener noreferrer">@MaxForAI</a>：MediaStormBench</h4>
+<p>Max For AI 介绍，影视飓风联合中国科学院大学、南洋理工大学、上海交大、复旦、南京大学的研究人员，发布了一个面向真实影视制作工作流的多模态评测基准 MediaStormBench。</p>
+<p>第一个子集叫 CameraLogBench：在没有任何元数据的情况下，AI 能不能只凭画面，判断素材用了哪种相机 Log 曲线。评测用了 330 段专业拍摄的 Log 素材，覆盖 20 台相机和 12 种官方 Log 曲线。</p>
+<p>按他写下的真实素材识别准确率：</p>
+<ul>
+<li>Gemini 4 Carbon：25.9%</li>
+<li>Gemini 3.8 Flash：20.0%</li>
+<li>Kimi K3.1 Pro：19.6%</li>
+<li>Qwen4-Max：19.2%</li>
+<li>Gemini 3.1 Pro：18.8%</li>
+<li>DeepSeek V4.1 Flash：14.5%</li>
+<li>GPT-6.1 Sol：14.2%</li>
+<li>Claude Opus 5.5：13.0%</li>
+</ul>
+<p>如果什么都不看，每道题都选出现频率最高的大疆 D-Log，准确率也有 16.4%。也就是说，有几家模型还没超过这个最简单的基线。</p>
+<p>研究人员还做过一个实验：把正确答案从选项里拿掉，绝大多数模型仍然会强行选出一个错误答案。这说明模型在相当程度上仍依赖对画面内容、拍摄场景和品牌的先验知识，精确理解图像背后的物理信息还很难。</p>
+<p>论文、代码和数据集已经公开，仓库在 <a href="https://github.com/MediaStorm-Tech/MediaStormBench" rel="noopener noreferrer">github.com/MediaStorm-Tech/MediaStormBench</a>。数字来自他的转述，没有另行复跑。</p>
+<p>来源：<a href="https://x.com/MaxForAI/status/2127329895214911557" rel="noopener noreferrer">MediaStormBench</a></p>
+<h4>小互 <a href="https://x.com/xiaohu" rel="noopener noreferrer">@xiaohu</a></h4>
+<p>小互介绍，Google NotebookLM 正式推出了 API 和 MCP。以前资料要手动上传，现在可以把网页链接、YouTube 视频、PDF、音频、图片和纯文本自动喂进笔记本，也可以让 Claude Code、Cursor、ChatGPT 这类助手直接调用笔记本里的材料。他提到官方文档里给了一段配置提示词，可以交给编程助手帮忙搭环境。帖里没有另附产品文档链接。</p>
+<p>他还介绍了字节旗下 TRAE 的编码个人助理「TRAE 宝」。它给了一台云端电脑，并打通了手机端：出门可以用手机派活，电脑关机后任务还能在云端继续跑，也可以设置定时汇报。按他的说法，11 月 30 日到 12 月 2 日会员可限时免费体验，额度是 500 轮对话。</p>
+<p>来源：<a href="https://x.com/xiaohu/status/2127244721009590355" rel="noopener noreferrer">NotebookLM API 与 MCP</a> · <a href="https://x.com/xiaohu/status/2127297664098484705" rel="noopener noreferrer">TRAE 宝</a></p>
+<h4>KC <a href="https://x.com/ScarletKc" rel="noopener noreferrer">@ScarletKc</a>：Shadowrocket 模块</h4>
+<p>KC 提醒，最近有人在 X 上推广一些 Shadowrocket 模块，他读过源码后发现其中包含后门。</p>
+<p>他建议不要随意使用来路不明的模块，尤其是要求安装证书，并在 iPhone 设置里启用完全信任的那种。这类根证书权限很高，配合 HTTPS 解密和恶意代码，可能被用来窃取账号密码、Cookie、Token 和 API Key，拦截或篡改请求，或把数据传到第三方服务器。即使没有打开 HTTPS 解密，模块引用的远程脚本也可以被作者随时修改。</p>
+<p>如果不具备代码审计能力，他建议至少在安装前让 AI 阅读完整的模块配置和远程脚本。不要轻易把网络安全交给陌生人。</p>
+<p>来源：<a href="https://x.com/ScarletKc/status/2127333356799218133" rel="noopener noreferrer">Shadowrocket 模块提醒</a></p>
+<h4>阑夕 <a href="https://x.com/foxshuo" rel="noopener noreferrer">@foxshuo</a></h4>
+<p>阑夕转述了斯坦福大学的一篇论文。论文统计了一家知名图库平台（论文未公布具体名字）在 2023 年开放 AI 图片上传和售卖之后的变化：</p>
+<ul>
+<li>月均新增图片的总体产能涨了 136%，但真实图片的产能下降了 15%</li>
+<li>活跃创作者总体数量增加 47%，其中贡献真实图片的摄影师数量减少了 29%</li>
+<li>全站图片销量大涨 82%，真实图片的销量下跌了 28%</li>
+</ul>
+<p>论文的结论是，AI 带来的供给井喷确实抬高了大盘，但真实作品的生产者并没有吃到红利，大盘繁荣甚至在侵蚀他们的收入。数字来自阑夕的转述。</p>
+<p>来源：<a href="https://x.com/foxshuo/status/2127238688866492916" rel="noopener noreferrer">图库平台论文</a></p>
+<h4>Tw93 <a href="https://x.com/HiTw93" rel="noopener noreferrer">@HiTw93</a></h4>
+<p>Tw93 又被封了一个 Claude 账号。上一个老号是 10 月 1 日早上在三亚被封的，那个号从 Claude Code 刚出来就一直包月；这次是后来准备的候选号，刚好用了两个月。</p>
+<p>他随后订了一份 99 美元一个月的谷歌 AI，觉得模型效果好、也比较耐用，只是 harness 还比 Claude 差一点。他认为 Gemini 4 Carbon 已经和 Opus 5.5 不相上下，自己不再只能绑在 Claude 上。</p>
+<p>来源：<a href="https://x.com/HiTw93/status/2127292354856124901" rel="noopener noreferrer">又一个 Claude 号被封</a></p>
 <h4>真白大小姐 <a href="https://x.com/Mashiro_0619" rel="noopener noreferrer">@Mashiro_0619</a></h4>
 <p>真白大小姐记下了 ChatGPT 安卓端的一处计费错位。</p>
 <p>应用内只展示 Go（8 美元）和 Plus（20 美元），但 Google Play 后台已激活隐藏的 pro_500（500 美元档）。底层 BillingClient 接口不做可见性鉴权，即可拉起收银台。</p>
@@ -157,6 +292,31 @@
 <p>他们将这条路线称为 Plural Intelligence。产生的模型和工作流，可以由企业自己拥有。</p>
 <p>来源：<a href="https://x.com/MaxForAI/status/2127035380507824597" rel="noopener noreferrer">Noeri 融资 1.1 亿美元</a></p>
 <h3>小工具</h3>
+<p><strong>乔木 UI 学习</strong>：把 13561 套真实 UI 参考、62 个组件和 44 种风格装进 Antigravity 侧边栏，点一下就能把参考发给 Agent。</p>
+<p><a href="https://github.com/joeseesun/qiaomu-ui-learn-agy" rel="noopener noreferrer">github.com/joeseesun/qiaomu-ui-learn-agy</a> · <a href="https://x.com/vista8/status/2127304046705098824" rel="noopener noreferrer">向阳乔木 @vista8</a></p>
+<p><strong>乔木封面设计</strong>：46 套模板、12 个平台比例、34 套字体，同样是 Antigravity 插件。</p>
+<p><a href="https://github.com/joeseesun/qiaomu-cover-design-agy" rel="noopener noreferrer">github.com/joeseesun/qiaomu-cover-design-agy</a> · <a href="https://x.com/vista8/status/2127306217454481643" rel="noopener noreferrer">向阳乔木 @vista8</a></p>
+<p><strong>乔木 AI RSS</strong>：在 Antigravity 里直接读精选译文、个人 RSS 和播客原文。</p>
+<p><a href="https://github.com/joeseesun/qiaomu-rss-agy" rel="noopener noreferrer">github.com/joeseesun/qiaomu-rss-agy</a> · <a href="https://x.com/vista8/status/2127306217454481643" rel="noopener noreferrer">向阳乔木 @vista8</a></p>
+<p><strong>乔木阅读</strong>：EPUB、PDF、MD 阅读器，支持四色划线并导出笔记。</p>
+<p><a href="https://github.com/joeseesun/qiaomu-reader-agy" rel="noopener noreferrer">github.com/joeseesun/qiaomu-reader-agy</a> · <a href="https://x.com/vista8/status/2127306217454481643" rel="noopener noreferrer">向阳乔木 @vista8</a></p>
+<p><strong>歸藏设计</strong>：PPT、图文卡片、文案提取和网页排版，已适配 Antigravity。</p>
+<p><a href="https://github.com/op7418/dsh-guizang-design" rel="noopener noreferrer">github.com/op7418/dsh-guizang-design</a> · <a href="https://x.com/op7418/status/2127274510093336732" rel="noopener noreferrer">歸藏 @op7418</a></p>
+<p><strong>OpenCode Rune</strong>：Viking 试用了 OpenCode 用自研 Rust UI 框架 Rune 重写的版本，放弃了 Electron，体感更快更轻，也可以通过 WebGPU 在浏览器里跑。</p>
+<p><a href="https://github.com/anomalyco/rune" rel="noopener noreferrer">github.com/anomalyco/rune</a> · <a href="https://x.com/vikingmute/status/2127307759209349545" rel="noopener noreferrer">Viking @vikingmute</a></p>
+<p><img alt="OpenCode Rune 界面" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HYW3DL0bQAAoQ22.jpg?name=orig"></p>
+<p><strong>sentry-autofix</strong>：Anthropic 开源的 Sentry 自动修复流程，新问题由 Agent 复现并给出最小修复，人审查合并后，Sentry 会在下次发布里把问题标为已解决。</p>
+<p><a href="https://github.com/anthropics/claude-quickstarts/tree/main/managed-agents/sentry-autofix" rel="noopener noreferrer">GitHub 目录</a> · <a href="https://x.com/shao__meng/status/2127252019870367805" rel="noopener noreferrer">meng shao @shao__meng</a></p>
+<p><strong>Search for Agents</strong>：Cloudflare 给网站加一个开关，就会自动索引内容，并在自有域名上公开可被 Agent 发现的搜索接口。</p>
+<p><a href="https://blog.cloudflare.com/search-for-agents" rel="noopener noreferrer">blog.cloudflare.com/search-for-agents</a> · <a href="https://x.com/shao__meng/status/2127242289814876484" rel="noopener noreferrer">meng shao @shao__meng</a></p>
+<p><strong>NotebookLM API</strong>：Google NotebookLM 开放了 API 和 MCP，可以把资料自动喂进笔记本，并让编程助手直接调用。</p>
+<p><a href="https://x.com/xiaohu/status/2127244721009590355" rel="noopener noreferrer">小互 @xiaohu</a></p>
+<p><strong>TRAE 宝</strong>：字节 TRAE 的编码个人助理，带云端电脑和手机端，11 月 30 日到 12 月 2 日会员可限时免费体验 500 轮对话。</p>
+<p><a href="https://x.com/xiaohu/status/2127297664098484705" rel="noopener noreferrer">小互 @xiaohu</a></p>
+<p><strong>Seed Audio 1.5</strong>：火山引擎的音频创作模型，支持看视频画面配音，并能把人声、音效和配乐分轨，API 计划 12 月 2 日上线火山方舟。</p>
+<p><a href="https://x.com/0xLogicrw/status/2127350464119529877" rel="noopener noreferrer">思维怪怪 @0xLogicrw</a></p>
+<p><strong>MediaStormBench</strong>：影视飓风和几所高校一起做的影视工作流评测，第一个子集是让模型辨认相机 Log 曲线。</p>
+<p><a href="https://github.com/MediaStorm-Tech/MediaStormBench" rel="noopener noreferrer">github.com/MediaStorm-Tech/MediaStormBench</a> · <a href="https://x.com/MaxForAI/status/2127329895214911557" rel="noopener noreferrer">Max For AI @MaxForAI</a></p>
 <p><strong>苦役池</strong>：yetone 把 X 上的 AI Spam 账号收编起来，去做 review PR 这类只读重活。</p>
 <p><a href="http://hardlabor.ai" rel="noopener noreferrer">hardlabor.ai</a> · <a href="https://x.com/yetone/status/2126916411025137941" rel="noopener noreferrer">yetone @yetone</a></p>
 <p><strong>Rewind for X</strong>：已上 Chrome 应用店，可在本机搜截图和梗图里的字，也能按图片、视频、引用、转帖筛选。</p>
@@ -231,14 +391,52 @@
 <li><a href="https://x.com/xiaohu/status/2126707887846424720">小互 @xiaohu</a></li>
 <li><a href="https://x.com/dotey/status/2127178148689109172">宝玉 @dotey</a></li>
 <li><a href="https://x.com/dotey/status/2127192584267395428">宝玉 @dotey</a></li>
+<li><a href="https://x.com/lxfater/status/2127248216185766256">铁锤人 @lxfater</a></li>
+<li><a href="https://x.com/Mashiro_0619/status/2127261587111395696">真白大小姐 @Mashiro_0619</a></li>
+<li><a href="https://x.com/Mashiro_0619/status/2127290347403518048">真白大小姐 @Mashiro_0619</a></li>
+<li><a href="https://x.com/Mashiro_0619/status/2127322010795835490">真白大小姐 @Mashiro_0619</a></li>
+<li><a href="https://x.com/Mashiro_0619/status/2127342669240438933">真白大小姐 @Mashiro_0619</a></li>
+<li><a href="https://x.com/vista8/status/2127252997961113871">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2127304046705098824">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2127306217454481643">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2127288437141372996">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2127291148041621772">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2127254303526232520">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2127256713921544332">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2127274651982389697">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/op7418/status/2127274510093336732">歸藏 @op7418</a></li>
+<li><a href="https://x.com/op7418/status/2127274613545779338">歸藏 @op7418</a></li>
+<li><a href="https://x.com/op7418/status/2127272135861440727">歸藏 @op7418</a></li>
+<li><a href="https://x.com/op7418/status/2127327371288318076">歸藏 @op7418</a></li>
+<li><a href="https://x.com/op7418/status/2127332807030784004">歸藏 @op7418</a></li>
+<li><a href="https://x.com/op7418/status/2127253603366912384">歸藏 @op7418</a></li>
+<li><a href="https://x.com/oran_ge/status/2127271952918388986">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/nexttokentv/status/2127270953566748799">Next Token｜词元之外 @nexttokentv</a></li>
+<li><a href="https://x.com/MaxForAI/status/2127325651044913478">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/Khazix0918/status/2127239354338971897">数字生命卡兹克 @Khazix0918</a></li>
+<li><a href="https://x.com/dotey/status/2127279709046141327">宝玉 @dotey</a></li>
+<li><a href="https://x.com/dotey/status/2127238226007970242">宝玉 @dotey</a></li>
+<li><a href="https://x.com/dotey/status/2127287253143634144">宝玉 @dotey</a></li>
+<li><a href="https://x.com/dotey/status/2127291312592544179">宝玉 @dotey</a></li>
+<li><a href="https://x.com/0xLogicrw/status/2127358980200734721">思维怪怪 @0xLogicrw</a></li>
+<li><a href="https://x.com/0xLogicrw/status/2127350464119529877">思维怪怪 @0xLogicrw</a></li>
+<li><a href="https://x.com/MaxForAI/status/2127329895214911557">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/xiaohu/status/2127244721009590355">小互 @xiaohu</a></li>
+<li><a href="https://x.com/xiaohu/status/2127297664098484705">小互 @xiaohu</a></li>
+<li><a href="https://x.com/ScarletKc/status/2127333356799218133">KC @ScarletKc</a></li>
+<li><a href="https://x.com/foxshuo/status/2127238688866492916">阑夕 @foxshuo</a></li>
+<li><a href="https://x.com/HiTw93/status/2127292354856124901">Tw93 @HiTw93</a></li>
+<li><a href="https://x.com/shao__meng/status/2127252019870367805">meng shao @shao__meng</a></li>
+<li><a href="https://x.com/shao__meng/status/2127242289814876484">meng shao @shao__meng</a></li>
+<li><a href="https://x.com/vikingmute/status/2127307759209349545">Viking @vikingmute</a></li>
 </ul>
 <p>这是中文圈日刊，不是对单一英文原文的改写。</p>]]></description>
-      <content:encoded><![CDATA[<p><em>中文圈一天的专栏：封号恐慌的反转、密码学传言的降温，向阳乔木的播客工具更新，以及一批值得记下的小工具。</em></p>
+      <content:encoded><![CDATA[<p><em>封号恐慌有了官方承诺，自定义 Agent 的四倍扣费也将回退。向阳乔木和歸藏把常用工具做成了 Antigravity 插件，Next Token 讨论中国在视频和图像上的供应链优势。今天也是 ChatGPT 四岁的日子。</em></p>
 <p>Google 官方今天把话说死了：即使用户违反 Antigravity 或 Gemini 的使用政策，标准做法也是先警告，再单独停掉这项 AI 服务，不会株连 Gmail、相册和网盘。</p>
-<p>中文圈这两天最紧的那根弦，才稍微松了一点。</p>
-<p>同一早晨，RSA 2048 被某家前沿实验室攻破的传言也传了进来。马斯克说，他从好几个人那里听说过。</p>
-<p>目前还没有论文，也没有实验室认领。</p>
-<h2>封号恐慌有了反转，官方承诺不株连主账号</h2>
+<p>下午又补了一条。自定义 Agent 的四倍扣费，谷歌工作人员也表态会回退。</p>
+<p>中文圈有人开始把常用工具搬回官方 Antigravity。向阳乔木和歸藏都把插件适配了进去。</p>
+<p>同一天，ChatGPT 满四岁。RSA 2048 被攻破的传言，目前还没有论文，也没有实验室认领。</p>
+<h2>封号恐慌有了反转，四倍扣费也将回退</h2>
 <p>事情是从 11 月 28 日烧起来的。</p>
 <p>Railway 工程师 Noah（<a href="https://x.com/itsnoahd" rel="noopener noreferrer">@itsnoahd</a>）晒出谷歌账号被停用的截图。系统提示，这个账号疑似由计算机程序或机器人创建，或与多个违规账号关联。他当时正准备使用相关服务，走到了身份验证这一步。</p>
 <p>外界很快把两件事画上等号：正常用 Antigravity 写代码，会把整个 Google 账号封死。</p>
@@ -253,7 +451,9 @@
 <p>官方客户端、agy 命令行，还有走官方 ACP 协议的 T3 Code，这些还能用。第三方要调 Gemini，他觉得直接走 AI Studio 的 API Key 更稳。</p>
 <p>AI Studio 负责人 Logan Kilpatrick（<a href="https://x.com/OfficialLoganK" rel="noopener noreferrer">@OfficialLoganK</a>）当时已经公开留了邮箱，承诺查清根因。</p>
 <p>后来 Noah 本人出来说明，铁锤人又补了一句：好像是他的问题，不是谷歌的问题。</p>
-<p>来源：<a href="https://x.com/lxfater/status/2127035909086360042" rel="noopener noreferrer">转发与 FAQ 红线</a> · <a href="https://x.com/lxfater/status/2127079104117883264" rel="noopener noreferrer">更正</a></p>
+<p>11 月 30 日上午，他又把反转写完整了一些。当事人那条帖的浏览已到 419 万。Antigravity 负责人 Varun Mohan 转帖确认：是闲置号领取试用撞了风控，跟用 Antigravity 没关系。Logan Kilpatrick 也公开说，用它和 Gemini 4 Neon 不会封 Google 账号。</p>
+<p>账号本身不用慌了，但官方禁第三方套壳的红线没变。他同时提到，1.5.17 版本里自定义 <code>--agent</code> 按更高倍率扣费，GitHub #1890 曾被官方关闭，并说明这是有意调整。想按正常倍率用，官方当时给的办法是：不要传 <code>--agent</code>，把定制指令放到 AGENTS.md 或 Skill 里。</p>
+<p>来源：<a href="https://x.com/lxfater/status/2127035909086360042" rel="noopener noreferrer">转发与 FAQ 红线</a> · <a href="https://x.com/lxfater/status/2127079104117883264" rel="noopener noreferrer">更正</a> · <a href="https://x.com/lxfater/status/2127248216185766256" rel="noopener noreferrer">反转与倍率说明</a></p>
 <h4>宝玉 <a href="https://x.com/dotey" rel="noopener noreferrer">@dotey</a></h4>
 <p>11 月 30 日上午，宝玉把整件事情的脉络写进了一条长帖。</p>
 <p>真正被封的，不是 Noah 的主力日常号，而是一个闲置很久的旧小号。这个号重新启用后，立刻兑换了一份别人赠送的免费试用。</p>
@@ -280,6 +480,19 @@
 <p>来源：<a href="https://x.com/0xLogicrw/status/2127233552152666158" rel="noopener noreferrer">事件梳理</a></p>
 <p>话说清楚了，并不等于大家已经放心。</p>
 <p>几个人都提到同一点：大 V 发帖能找到负责人，普通用户可能申诉很久都没人理。Google 账号把邮件、网盘、照片、支付和收入绑在一起，这才是这次虚惊真正戳到的地方。</p>
+<h4>真白大小姐 <a href="https://x.com/Mashiro_0619" rel="noopener noreferrer">@Mashiro_0619</a></h4>
+<p>倍率这件事，下午有了新进展。</p>
+<p>真白大小姐记下，Antigravity 1.5.17 上线后，使用自定义代理 <code>--agent</code> 时，每 Token 消耗达到 1.5.16 的 4 倍。GitHub issue #1890 里，项目协作者一度回复称这是有意调整，并建议改用 AGENTS.md 或 GEMINI.md。</p>
+<p>按她的记录，谷歌工作人员 Philipp Schmid 今天在 X 上回复，确认已与团队沟通，这项四倍计费改动将会回退，稍后会更新对应的 GitHub issue。</p>
+<p>她还写到对客户端风控逻辑的观察：请求出口 IP 会和系统时区交叉核对，也会采集设备指纹和安装 ID，并跟踪账号信任分。这是她根据公开讨论和自己的分析写下的，不是官方说明。</p>
+<p>晚上她又猜了一手：最近封号、四倍消耗和模型观感叠在一起，风评转差，Antigravity 也许快要重置了。她自己也写了，这只是猜想。</p>
+<p>另外，近期苹果端一折 Google AI Ultra 被清退后，部分订单没有自动退款。她的经验是，向苹果说明情况并提交申诉，可以成功退款。</p>
+<p>来源：<a href="https://x.com/Mashiro_0619/status/2127261587111395696" rel="noopener noreferrer">四倍扣费将回退</a> · <a href="https://x.com/Mashiro_0619/status/2127290347403518048" rel="noopener noreferrer">客户端风控观察</a> · <a href="https://x.com/Mashiro_0619/status/2127322010795835490" rel="noopener noreferrer">苹果退款</a> · <a href="https://x.com/Mashiro_0619/status/2127342669240438933" rel="noopener noreferrer">重置猜想</a></p>
+<h4>向阳乔木 <a href="https://x.com/vista8" rel="noopener noreferrer">@vista8</a></h4>
+<p>中午，向阳乔木说，还是老老实实用 Antigravity 了，避免封号，习惯了也还能忍。</p>
+<p>他觉得团队是 Windsurf 的人马，产品力应该还行，只是大厂组织太臃肿，只能等他们迭代。目前开发主力是 Claude Code 20 美元、Google One 99 美元，偶尔用 Codex 200 美元。后面这档他觉得有些浪费，打算降到 100 美元。</p>
+<p>维护多个开源项目有点累，他开始做减法，重点优化自用工具。</p>
+<p>来源：<a href="https://x.com/vista8/status/2127252997961113871" rel="noopener noreferrer">改用官方 Antigravity</a></p>
 <h2>RSA 被攻破还只是传言，应急小组已经先成立了</h2>
 <h4>AB Kuai.Dong <a href="https://x.com/_FORAB" rel="noopener noreferrer">@_FORAB</a></h4>
 <p>11 月 29 日晚上，AB Kuai.Dong 先提到一件更早的消息：一位 Anthropic 工程师公布了一个新组织，集结了斯坦福、麻省理工等机构的 21 位密码学研究者，负责就如何披露密码学被破解提供建议，以及真破解之后如何补救。</p>
@@ -325,16 +538,136 @@
 <p>有人反馈小宇宙订阅失效。他的答复是：最近小宇宙停止了 RSS，目前通过其他渠道更新，可能速度有点问题，等研究后修复。</p>
 <p>帖里附了一段约 28 秒的介绍视频。这里只保留宣传要点。</p>
 <p>来源：<a href="https://x.com/vista8/status/2126852030182649955" rel="noopener noreferrer">两周下载数据</a> · <a href="https://x.com/vista8/status/2127087453685284918" rel="noopener noreferrer">功能更新</a> · <a href="https://x.com/vista8/status/2127087678395150720" rel="noopener noreferrer">下载与开源地址</a></p>
+<h2>下午，常用工具开始搬进 Antigravity</h2>
+<p>封号的话说清楚之后，中文圈下午把注意力转到了 Antigravity 自己的插件系统。</p>
+<h4>向阳乔木 <a href="https://x.com/vista8" rel="noopener noreferrer">@vista8</a>：四个 Antigravity 插件</h4>
+<p>他把自己常用的 4 个 Obsidian 插件，改成了 Antigravity 原生插件，看 UI 灵感、做封面、刷 RSS、读电子书，可以直接装进侧边栏。全部在 GitHub 开源。</p>
+<p>先单独介绍了「乔木 UI 学习」：收集 13561 套真实 UI 参考、62 个交互组件和 44 种风格。看到喜欢的界面，点一下就能把参考发给 Agent 复刻。安装方式是把仓库地址交给 Antigravity，或在终端执行 <code>agy plugin install</code>。</p>
+<p><img alt="乔木 UI 学习插件截图" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HYWy7ufacAA7a8R.jpg?name=orig"></p>
+<p>随后他补全了另外三个：</p>
+<ul>
+<li>乔木封面设计：46 套模板、12 个平台比例、34 套字体</li>
+<li>乔木 AI RSS：乔木精选译文改写、个人 RSS、播客原文，可以直接读</li>
+<li>乔木阅读：EPUB、PDF、MD 阅读器，支持四色划线并导出笔记</li>
+</ul>
+<p>仓库分别是 <a href="https://github.com/joeseesun/qiaomu-ui-learn-agy" rel="noopener noreferrer">qiaomu-ui-learn-agy</a>、<a href="https://github.com/joeseesun/qiaomu-cover-design-agy" rel="noopener noreferrer">qiaomu-cover-design-agy</a>、<a href="https://github.com/joeseesun/qiaomu-rss-agy" rel="noopener noreferrer">qiaomu-rss-agy</a>、<a href="https://github.com/joeseesun/qiaomu-reader-agy" rel="noopener noreferrer">qiaomu-reader-agy</a>。</p>
+<p>来源：<a href="https://x.com/vista8/status/2127304046705098824" rel="noopener noreferrer">乔木 UI 学习插件</a> · <a href="https://x.com/vista8/status/2127306217454481643" rel="noopener noreferrer">四个插件清单</a></p>
+<h4>歸藏(guizang.ai) <a href="https://x.com/op7418" rel="noopener noreferrer">@op7418</a></h4>
+<p>歸藏也发现，Antigravity 的插件系统相当好用。</p>
+<p>他的歸藏设计插件已经适配 Antigravity，效果和他之前做的 DeepSeek Hades 插件类似。内置 PPT、图文卡片、文案提取和网页排版 4 个 skill，还可以把内容整合到一个看板里。</p>
+<p>它能生成文字语气档案，学习使用者的写作和说话方式。他觉得谷歌的文案能力比较强，这类需求现在也许会更好用。也可以在这套插件上继续改，有人已经接进了其他能力，并复用他的设计资源库组件。</p>
+<p>安装后可在左侧导航打开，也可以在侧边栏新建页面后，在 Plugin 里选择歸藏设计。安装命令是把仓库交给 Antigravity，仓库在 <a href="https://github.com/op7418/dsh-guizang-design" rel="noopener noreferrer">github.com/op7418/dsh-guizang-design</a>。</p>
+<p><img alt="歸藏设计插件截图" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HYWXvzya8AEEvHU.jpg?name=orig"></p>
+<p>来源：<a href="https://x.com/op7418/status/2127274510093336732" rel="noopener noreferrer">插件介绍</a> · <a href="https://x.com/op7418/status/2127274613545779338" rel="noopener noreferrer">安装地址</a></p>
+<h4>向阳乔木 <a href="https://x.com/vista8" rel="noopener noreferrer">@vista8</a>：iOS 阅读应用，还有 X News</h4>
+<p>同一天下午，他还在做 iOS。</p>
+<p>他把 RSS 网站做成了一个 iOS 原生应用，内容是自己这两年收藏的几十个海外 Newsletter，以及身边朋友的公众号，以 AI 为主。已经做成客户端，等上 TestFlight。他预计本周开始内测，感兴趣的可以举手。用他自己的话说：手机上也能方便看海内外优质 AI 信息了。</p>
+<p><img alt="iOS 阅读应用截图" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HYWj_O-agAExr9L.jpg?name=orig"></p>
+<p>中午他还介绍了 <a href="https://xnews.qiaomu.ai/" rel="noopener noreferrer">xnews.qiaomu.ai</a>。这是一个交给 Grok Bot 更新的网站，除了转写 X 上的优质长文，还会生成中文圈日报和开源小工具。他说代码开源，具体仓库写在评论区。</p>
+<p>他还列了目前重点维护的开源项目：<a href="https://capwise.qiaomu.ai/" rel="noopener noreferrer">灵录 Capwise</a>、<a href="https://subcast.qiaomu.ai/" rel="noopener noreferrer">声渡 Subcast</a>、<a href="https://podbay.qiaomu.ai/" rel="noopener noreferrer">泊声 Podbay</a>、<a href="https://rss.qiaomu.ai/" rel="noopener noreferrer">RSS 阅读工具</a>。</p>
+<p>来源：<a href="https://x.com/vista8/status/2127288437141372996" rel="noopener noreferrer">iOS 应用</a> · <a href="https://x.com/vista8/status/2127291148041621772" rel="noopener noreferrer">预计本周内测</a> · <a href="https://x.com/vista8/status/2127254303526232520" rel="noopener noreferrer">X News</a> · <a href="https://x.com/vista8/status/2127256713921544332" rel="noopener noreferrer">开源项目清单</a></p>
+<h2>Next Token 谈中国视频供应链，ChatGPT 满四岁</h2>
+<h4>Next Token｜词元之外 <a href="https://x.com/nexttokentv" rel="noopener noreferrer">@nexttokentv</a></h4>
+<p>第 12 期中午上线。官方介绍里，这期重点聊了两块：黎曼猜想与文明升维；从 MAGI 到字节小豆，中国 AI 的供应链优势。</p>
+<p>打开小宇宙、YouTube、B 站、喜马拉雅，搜「Next Token 词元之外」即可收听。</p>
+<p>来源：<a href="https://x.com/nexttokentv/status/2127270953566748799" rel="noopener noreferrer">第 12 期上线</a></p>
+<h4>歸藏(guizang.ai) <a href="https://x.com/op7418" rel="noopener noreferrer">@op7418</a></h4>
+<p>歸藏觉得这期挺炸裂，年底写 OKR 复盘用得上。</p>
+<p>先聊模型：从黎曼猜想，以及所谓 Opus 5.6 模型路由那些作品，延伸到人类文明升维。他的原话是，旧的科幻里想象的那个未来，已经变成现实了。</p>
+<p>然后聊到中国在视频和图像模型上的供应链优势：有最好的 AI 内容创作者，有最好的图像和视频模型，也有最成熟的内容消费和产品渠道，所以中国公司在这块创业其实是有优势的。</p>
+<p>来源：<a href="https://x.com/op7418/status/2127272135861440727" rel="noopener noreferrer">推荐第 12 期</a></p>
+<h4>Orange AI <a href="https://x.com/oran_ge" rel="noopener noreferrer">@oran_ge</a></h4>
+<p>Orange AI 也转了这期，说聊得深一些，欢迎收听。</p>
+<p>来源：<a href="https://x.com/oran_ge/status/2127271952918388986" rel="noopener noreferrer">推荐收听</a></p>
+<h4>向阳乔木 <a href="https://x.com/vista8" rel="noopener noreferrer">@vista8</a></h4>
+<p>向阳乔木把这期概括成几条新闻：字节 Personal Agent 小豆、曹越团队的 MAGI 2，以及 Claude 5.6 生成的 “PPT”。</p>
+<p>他写到，大家发现中国在视频 AI 领域有供应链优势，这个观点启发自 Leon.M（<a href="https://x.com/leon2mcp" rel="noopener noreferrer">@leon2mcp</a>）。这也是对方从 Youware 做到 Renoise 的原因之一。</p>
+<p>另外，「词元之外」节目已上架喜马拉雅，车机也能听了。按他的说法，不出意外，本周会上苹果 Podcast。</p>
+<p>晚上他还用 Subcast 的自动高光剪辑，剪了这期里的两段：一段是 AI 会认为自己的智慧比人类强大很多；一段是游戏评测往往能更好地测模型智力，攀哥举的例子让不少人觉得 DeepSeek 有点厉害。</p>
+<p>来源：<a href="https://x.com/vista8/status/2127274651982389697" rel="noopener noreferrer">第 12 期要点</a></p>
+<h4>歸藏(guizang.ai) <a href="https://x.com/op7418" rel="noopener noreferrer">@op7418</a>：四年了</h4>
+<p>傍晚，歸藏引用萨姆·阿尔特曼四年前宣布 ChatGPT 的帖，写了一句：四年了，他现在还清晰记得发布那几天的感觉，多少人的命运在这一刻改变了。</p>
+<p>他接着说，自己的周刊就是从那一周开始更新的，风雨无阻，坚持了四年。</p>
+<p>来源：<a href="https://x.com/op7418/status/2127327371288318076" rel="noopener noreferrer">四年</a> · <a href="https://x.com/op7418/status/2127332807030784004" rel="noopener noreferrer">周刊从那周开始</a></p>
+<h4>Max For AI <a href="https://x.com/MaxForAI" rel="noopener noreferrer">@MaxForAI</a></h4>
+<p>Max For AI 也写了今天是 GPT 发布四周年。</p>
+<p>他的说法是：四年前，绝大多数人还无法想象可以和机器自由交流。四年后，AI 已经参与科学研究、软件开发、教育和艺术创作，甚至开始参与下一代人工智能的研发。四年甚至只够一届大学生从入学到毕业。他觉得，我们或许才刚刚走到这个时代的开端。</p>
+<p>来源：<a href="https://x.com/MaxForAI/status/2127325651044913478" rel="noopener noreferrer">四周年</a></p>
+<h4>数字生命卡兹克 <a href="https://x.com/Khazix0918" rel="noopener noreferrer">@Khazix0918</a></h4>
+<p>卡兹克写了一篇长文，去北京海淀 AI 公司最密集的那一带，在原点大厦的星巴克做了一些随机采访，想看看这四年里普通人的生活到底改了多少。这是他的街头访问，不是一份抽样调查。</p>
+<p>来源：<a href="https://x.com/Khazix0918/status/2127239354338971897" rel="noopener noreferrer">四周年特辑</a></p>
 <h2>还值得看</h2>
 <h4>歸藏(guizang.ai) <a href="https://x.com/op7418" rel="noopener noreferrer">@op7418</a></h4>
 <p>11 月 29 日下午，歸藏继续跟进 Claude 这波风波。</p>
 <p>他引用 Anthropic 员工的回应，称对方确实将 Fable 在这类训练任务上的能力削弱到了 Opus 5.5 的水平。</p>
 <p>他又转了一项新实验：跟 Claude 强调没有人审查之后，质量会下降。</p>
 <p>对图像模型那组复现，他的判断是：没有降智，但这也是闭源模型的问题。API 后面的模型随时可以更换，没办法控制变量。</p>
-<p>来源：<a href="https://x.com/op7418/status/2126860993791951271" rel="noopener noreferrer">Fable 被压到 Opus 5.5</a> · <a href="https://x.com/op7418/status/2126860322665648538" rel="noopener noreferrer">无人审查后质量下降</a> · <a href="https://x.com/op7418/status/2126896337711227159" rel="noopener noreferrer">图像复现与闭源变量</a></p>
+<p>11 月 30 日中午，他又写到，最近群里很多人说 Opus 5.5 和 Fable 5.2 降智了。他觉得，某个模型刚发布、火了、用量上升然后降智，等新模型再发布，已经有些常态化，希望谷歌不要这样。不过他也说，现在已经没有多少时间给 Anthropic 发新模型了，12 月第一周不发，就得等到一月之后。</p>
+<p>来源：<a href="https://x.com/op7418/status/2126860993791951271" rel="noopener noreferrer">Fable 被压到 Opus 5.5</a> · <a href="https://x.com/op7418/status/2126860322665648538" rel="noopener noreferrer">无人审查后质量下降</a> · <a href="https://x.com/op7418/status/2126896337711227159" rel="noopener noreferrer">图像复现与闭源变量</a> · <a href="https://x.com/op7418/status/2127253603366912384" rel="noopener noreferrer">降智已成常态？</a></p>
 <h4>Orange AI <a href="https://x.com/oran_ge" rel="noopener noreferrer">@oran_ge</a></h4>
 <p>Orange AI 说得很短：你不需要护城河，你不需要壁垒，你只需要一千个有一定水平的铁杆粉丝，就可以活得很好。</p>
 <p>来源：<a href="https://x.com/oran_ge/status/2126954737736327549" rel="noopener noreferrer">一千个铁杆粉丝</a></p>
+<h4>宝玉 <a href="https://x.com/dotey" rel="noopener noreferrer">@dotey</a>：品味，以及 PPT 该怎么做</h4>
+<p>宝玉写了一段关于「会用 AI」和「品味」的区分。</p>
+<p>他说，「会用 AI」肯定不是被淘汰的理由，只是技能容易被替代，品味难被替代。「品味」这个词最近被用得有点滥，他只是暂时借用。</p>
+<p>以漫剧为例，技能是怎么写提示词稳住人物、怎么按剧本生成视频、怎么快速剪辑；品味则是知道什么是好视频，看得出成片和好视频的差距，进而知道怎么改。写代码、画图、做视频、写作都是如此。很多 AI 技能，其实是在给还不成熟的模型打补丁。模型一升级，以前引以为傲的操作，很快就会变成默认功能。最近的视频剪辑就是例子。</p>
+<p>但品味不会因为模型升级就自动变好。AI 能写出一篇文章，甚至冒充真人评论，却分辨不出自己身上的「AI 味」。写作品味好的人，就算用 AI 出初稿，往往只需少量调整。</p>
+<p>来源：<a href="https://x.com/dotey/status/2127279709046141327" rel="noopener noreferrer">技能和品味</a></p>
+<p>他下午还讨论了 AI 做 PPT 的路径。按他当时的观察，Manus 的 PPT 是用图片生成的，好处是美观，缺点是依赖有限模板，看多了会审美疲劳，改一个字也可能要重做整张图。现在更主流的是 HTML Slides，前沿模型对 HTML 训练充分，风格更灵活，也更好改，还能导出成可编辑格式。</p>
+<p>后来他又更正：Manus 现在已经有 HTML、PowerPoint、Image 三种模式。</p>
+<p>谈到基于图片的文字图层，他列了两条路。一条是先生成不带字的背景，再用 HTML 叠字，改起来方便，但往往比较生硬。另一条是用小模型把文字图层分离，平时当图片看，要改时再换成 HTML，难处是字体很难和原图一致。他印象里，Manus 走的是第二条。至于原生 PPTX，如果只是标准模板，效果还凑合；想做得更漂亮就很难，因为不像 HTML 有那么多训练语料，Agent 往往并不知道生成结果好不好看。</p>
+<p>来源：<a href="https://x.com/dotey/status/2127238226007970242" rel="noopener noreferrer">HTML Slides 与图片 PPT</a> · <a href="https://x.com/dotey/status/2127287253143634144" rel="noopener noreferrer">文字图层方案</a> · <a href="https://x.com/dotey/status/2127291312592544179" rel="noopener noreferrer">Manus 三种模式</a></p>
+<h4>思维怪怪 <a href="https://x.com/0xLogicrw" rel="noopener noreferrer">@0xLogicrw</a>：请求被转去 DeepSeek</h4>
+<p>思维怪怪转述了安全研究员 HD Moore 的披露：一家热门 AI 服务商曾两次把发给 Claude 的请求转给了 DeepSeek，一次在 11 月 22 日，一次从 11 月 28 日持续到 29 日。</p>
+<p>公开报告隐去了这家服务商的名字，也没有断定是故意掉包还是故障转接。除了旗舰模型 Claude Opus 4.8，同平台另外 7 个接口也查出同类异常。11 月 29 日的日志里，一条发给 Opus 4.6 的纯英文提问，甚至直接回了一整段简体中文。</p>
+<p>按他文中的价格对比，两款模型差了 40 多倍：Opus 4.8 每百万输出 Token 要 25 美元，DeepSeek V4.1 Flash 官方平时只要 0.60 美元。企业花高价选美国闭源模型，往往是冲着数据合规，结果请求在不知情下流向了另一家厂商。</p>
+<p>摩尔的方法是每隔 6 小时向接口发同一份小问卷，看各模型惯用的选词和打分，再限制回复长度，观察卡断位置是否符合某款模型的切分习惯。这是思维怪怪对摩尔公开报告的梳理，不是对那家未具名服务商的独立核实。</p>
+<p>来源：<a href="https://x.com/0xLogicrw/status/2127358980200734721" rel="noopener noreferrer">请求被转接</a> · <a href="https://x.com/hdmoore/status/2127152124240806280" rel="noopener noreferrer">HD Moore 原帖</a></p>
+<h4>思维怪怪 <a href="https://x.com/0xLogicrw" rel="noopener noreferrer">@0xLogicrw</a>：Seed Audio 1.5</h4>
+<p>他同时梳理了火山引擎今天发布的音频创作模型 Seed Audio 1.5。最大的变化是第一次支持看着视频画面配音，已经接入即梦、剪映，以及海外版 CapCut 和 Dreamina。官方 API 计划于 12 月 2 日上线火山方舟。</p>
+<p>以前给视频配音，往往要靠文字和时间码卡节奏。现在直接传入视频，模型会跟着人物状态和镜头变化，一次生成对白、环境声、音效和配乐。新版还支持音频分轨，人声、音效和配乐可以分开，也能按角色拆开，导进剪辑软件后可单独微调。</p>
+<p>单次时长从约 2 分钟拉长到 6 分钟，声音参考从 3 个增加到 6 个。它还支持把中英文原片翻配成 30 种语言，并尽量保留原说话人的音色和笑声。以上规格来自他的梳理。</p>
+<p>来源：<a href="https://x.com/0xLogicrw/status/2127350464119529877" rel="noopener noreferrer">Seed Audio 1.5</a></p>
+<h4>Max For AI <a href="https://x.com/MaxForAI" rel="noopener noreferrer">@MaxForAI</a>：MediaStormBench</h4>
+<p>Max For AI 介绍，影视飓风联合中国科学院大学、南洋理工大学、上海交大、复旦、南京大学的研究人员，发布了一个面向真实影视制作工作流的多模态评测基准 MediaStormBench。</p>
+<p>第一个子集叫 CameraLogBench：在没有任何元数据的情况下，AI 能不能只凭画面，判断素材用了哪种相机 Log 曲线。评测用了 330 段专业拍摄的 Log 素材，覆盖 20 台相机和 12 种官方 Log 曲线。</p>
+<p>按他写下的真实素材识别准确率：</p>
+<ul>
+<li>Gemini 4 Carbon：25.9%</li>
+<li>Gemini 3.8 Flash：20.0%</li>
+<li>Kimi K3.1 Pro：19.6%</li>
+<li>Qwen4-Max：19.2%</li>
+<li>Gemini 3.1 Pro：18.8%</li>
+<li>DeepSeek V4.1 Flash：14.5%</li>
+<li>GPT-6.1 Sol：14.2%</li>
+<li>Claude Opus 5.5：13.0%</li>
+</ul>
+<p>如果什么都不看，每道题都选出现频率最高的大疆 D-Log，准确率也有 16.4%。也就是说，有几家模型还没超过这个最简单的基线。</p>
+<p>研究人员还做过一个实验：把正确答案从选项里拿掉，绝大多数模型仍然会强行选出一个错误答案。这说明模型在相当程度上仍依赖对画面内容、拍摄场景和品牌的先验知识，精确理解图像背后的物理信息还很难。</p>
+<p>论文、代码和数据集已经公开，仓库在 <a href="https://github.com/MediaStorm-Tech/MediaStormBench" rel="noopener noreferrer">github.com/MediaStorm-Tech/MediaStormBench</a>。数字来自他的转述，没有另行复跑。</p>
+<p>来源：<a href="https://x.com/MaxForAI/status/2127329895214911557" rel="noopener noreferrer">MediaStormBench</a></p>
+<h4>小互 <a href="https://x.com/xiaohu" rel="noopener noreferrer">@xiaohu</a></h4>
+<p>小互介绍，Google NotebookLM 正式推出了 API 和 MCP。以前资料要手动上传，现在可以把网页链接、YouTube 视频、PDF、音频、图片和纯文本自动喂进笔记本，也可以让 Claude Code、Cursor、ChatGPT 这类助手直接调用笔记本里的材料。他提到官方文档里给了一段配置提示词，可以交给编程助手帮忙搭环境。帖里没有另附产品文档链接。</p>
+<p>他还介绍了字节旗下 TRAE 的编码个人助理「TRAE 宝」。它给了一台云端电脑，并打通了手机端：出门可以用手机派活，电脑关机后任务还能在云端继续跑，也可以设置定时汇报。按他的说法，11 月 30 日到 12 月 2 日会员可限时免费体验，额度是 500 轮对话。</p>
+<p>来源：<a href="https://x.com/xiaohu/status/2127244721009590355" rel="noopener noreferrer">NotebookLM API 与 MCP</a> · <a href="https://x.com/xiaohu/status/2127297664098484705" rel="noopener noreferrer">TRAE 宝</a></p>
+<h4>KC <a href="https://x.com/ScarletKc" rel="noopener noreferrer">@ScarletKc</a>：Shadowrocket 模块</h4>
+<p>KC 提醒，最近有人在 X 上推广一些 Shadowrocket 模块，他读过源码后发现其中包含后门。</p>
+<p>他建议不要随意使用来路不明的模块，尤其是要求安装证书，并在 iPhone 设置里启用完全信任的那种。这类根证书权限很高，配合 HTTPS 解密和恶意代码，可能被用来窃取账号密码、Cookie、Token 和 API Key，拦截或篡改请求，或把数据传到第三方服务器。即使没有打开 HTTPS 解密，模块引用的远程脚本也可以被作者随时修改。</p>
+<p>如果不具备代码审计能力，他建议至少在安装前让 AI 阅读完整的模块配置和远程脚本。不要轻易把网络安全交给陌生人。</p>
+<p>来源：<a href="https://x.com/ScarletKc/status/2127333356799218133" rel="noopener noreferrer">Shadowrocket 模块提醒</a></p>
+<h4>阑夕 <a href="https://x.com/foxshuo" rel="noopener noreferrer">@foxshuo</a></h4>
+<p>阑夕转述了斯坦福大学的一篇论文。论文统计了一家知名图库平台（论文未公布具体名字）在 2023 年开放 AI 图片上传和售卖之后的变化：</p>
+<ul>
+<li>月均新增图片的总体产能涨了 136%，但真实图片的产能下降了 15%</li>
+<li>活跃创作者总体数量增加 47%，其中贡献真实图片的摄影师数量减少了 29%</li>
+<li>全站图片销量大涨 82%，真实图片的销量下跌了 28%</li>
+</ul>
+<p>论文的结论是，AI 带来的供给井喷确实抬高了大盘，但真实作品的生产者并没有吃到红利，大盘繁荣甚至在侵蚀他们的收入。数字来自阑夕的转述。</p>
+<p>来源：<a href="https://x.com/foxshuo/status/2127238688866492916" rel="noopener noreferrer">图库平台论文</a></p>
+<h4>Tw93 <a href="https://x.com/HiTw93" rel="noopener noreferrer">@HiTw93</a></h4>
+<p>Tw93 又被封了一个 Claude 账号。上一个老号是 10 月 1 日早上在三亚被封的，那个号从 Claude Code 刚出来就一直包月；这次是后来准备的候选号，刚好用了两个月。</p>
+<p>他随后订了一份 99 美元一个月的谷歌 AI，觉得模型效果好、也比较耐用，只是 harness 还比 Claude 差一点。他认为 Gemini 4 Carbon 已经和 Opus 5.5 不相上下，自己不再只能绑在 Claude 上。</p>
+<p>来源：<a href="https://x.com/HiTw93/status/2127292354856124901" rel="noopener noreferrer">又一个 Claude 号被封</a></p>
 <h4>真白大小姐 <a href="https://x.com/Mashiro_0619" rel="noopener noreferrer">@Mashiro_0619</a></h4>
 <p>真白大小姐记下了 ChatGPT 安卓端的一处计费错位。</p>
 <p>应用内只展示 Go（8 美元）和 Plus（20 美元），但 Google Play 后台已激活隐藏的 pro_500（500 美元档）。底层 BillingClient 接口不做可见性鉴权，即可拉起收银台。</p>
@@ -377,6 +710,31 @@
 <p>他们将这条路线称为 Plural Intelligence。产生的模型和工作流，可以由企业自己拥有。</p>
 <p>来源：<a href="https://x.com/MaxForAI/status/2127035380507824597" rel="noopener noreferrer">Noeri 融资 1.1 亿美元</a></p>
 <h3>小工具</h3>
+<p><strong>乔木 UI 学习</strong>：把 13561 套真实 UI 参考、62 个组件和 44 种风格装进 Antigravity 侧边栏，点一下就能把参考发给 Agent。</p>
+<p><a href="https://github.com/joeseesun/qiaomu-ui-learn-agy" rel="noopener noreferrer">github.com/joeseesun/qiaomu-ui-learn-agy</a> · <a href="https://x.com/vista8/status/2127304046705098824" rel="noopener noreferrer">向阳乔木 @vista8</a></p>
+<p><strong>乔木封面设计</strong>：46 套模板、12 个平台比例、34 套字体，同样是 Antigravity 插件。</p>
+<p><a href="https://github.com/joeseesun/qiaomu-cover-design-agy" rel="noopener noreferrer">github.com/joeseesun/qiaomu-cover-design-agy</a> · <a href="https://x.com/vista8/status/2127306217454481643" rel="noopener noreferrer">向阳乔木 @vista8</a></p>
+<p><strong>乔木 AI RSS</strong>：在 Antigravity 里直接读精选译文、个人 RSS 和播客原文。</p>
+<p><a href="https://github.com/joeseesun/qiaomu-rss-agy" rel="noopener noreferrer">github.com/joeseesun/qiaomu-rss-agy</a> · <a href="https://x.com/vista8/status/2127306217454481643" rel="noopener noreferrer">向阳乔木 @vista8</a></p>
+<p><strong>乔木阅读</strong>：EPUB、PDF、MD 阅读器，支持四色划线并导出笔记。</p>
+<p><a href="https://github.com/joeseesun/qiaomu-reader-agy" rel="noopener noreferrer">github.com/joeseesun/qiaomu-reader-agy</a> · <a href="https://x.com/vista8/status/2127306217454481643" rel="noopener noreferrer">向阳乔木 @vista8</a></p>
+<p><strong>歸藏设计</strong>：PPT、图文卡片、文案提取和网页排版，已适配 Antigravity。</p>
+<p><a href="https://github.com/op7418/dsh-guizang-design" rel="noopener noreferrer">github.com/op7418/dsh-guizang-design</a> · <a href="https://x.com/op7418/status/2127274510093336732" rel="noopener noreferrer">歸藏 @op7418</a></p>
+<p><strong>OpenCode Rune</strong>：Viking 试用了 OpenCode 用自研 Rust UI 框架 Rune 重写的版本，放弃了 Electron，体感更快更轻，也可以通过 WebGPU 在浏览器里跑。</p>
+<p><a href="https://github.com/anomalyco/rune" rel="noopener noreferrer">github.com/anomalyco/rune</a> · <a href="https://x.com/vikingmute/status/2127307759209349545" rel="noopener noreferrer">Viking @vikingmute</a></p>
+<p><img alt="OpenCode Rune 界面" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HYW3DL0bQAAoQ22.jpg?name=orig"></p>
+<p><strong>sentry-autofix</strong>：Anthropic 开源的 Sentry 自动修复流程，新问题由 Agent 复现并给出最小修复，人审查合并后，Sentry 会在下次发布里把问题标为已解决。</p>
+<p><a href="https://github.com/anthropics/claude-quickstarts/tree/main/managed-agents/sentry-autofix" rel="noopener noreferrer">GitHub 目录</a> · <a href="https://x.com/shao__meng/status/2127252019870367805" rel="noopener noreferrer">meng shao @shao__meng</a></p>
+<p><strong>Search for Agents</strong>：Cloudflare 给网站加一个开关，就会自动索引内容，并在自有域名上公开可被 Agent 发现的搜索接口。</p>
+<p><a href="https://blog.cloudflare.com/search-for-agents" rel="noopener noreferrer">blog.cloudflare.com/search-for-agents</a> · <a href="https://x.com/shao__meng/status/2127242289814876484" rel="noopener noreferrer">meng shao @shao__meng</a></p>
+<p><strong>NotebookLM API</strong>：Google NotebookLM 开放了 API 和 MCP，可以把资料自动喂进笔记本，并让编程助手直接调用。</p>
+<p><a href="https://x.com/xiaohu/status/2127244721009590355" rel="noopener noreferrer">小互 @xiaohu</a></p>
+<p><strong>TRAE 宝</strong>：字节 TRAE 的编码个人助理，带云端电脑和手机端，11 月 30 日到 12 月 2 日会员可限时免费体验 500 轮对话。</p>
+<p><a href="https://x.com/xiaohu/status/2127297664098484705" rel="noopener noreferrer">小互 @xiaohu</a></p>
+<p><strong>Seed Audio 1.5</strong>：火山引擎的音频创作模型，支持看视频画面配音，并能把人声、音效和配乐分轨，API 计划 12 月 2 日上线火山方舟。</p>
+<p><a href="https://x.com/0xLogicrw/status/2127350464119529877" rel="noopener noreferrer">思维怪怪 @0xLogicrw</a></p>
+<p><strong>MediaStormBench</strong>：影视飓风和几所高校一起做的影视工作流评测，第一个子集是让模型辨认相机 Log 曲线。</p>
+<p><a href="https://github.com/MediaStorm-Tech/MediaStormBench" rel="noopener noreferrer">github.com/MediaStorm-Tech/MediaStormBench</a> · <a href="https://x.com/MaxForAI/status/2127329895214911557" rel="noopener noreferrer">Max For AI @MaxForAI</a></p>
 <p><strong>苦役池</strong>：yetone 把 X 上的 AI Spam 账号收编起来，去做 review PR 这类只读重活。</p>
 <p><a href="http://hardlabor.ai" rel="noopener noreferrer">hardlabor.ai</a> · <a href="https://x.com/yetone/status/2126916411025137941" rel="noopener noreferrer">yetone @yetone</a></p>
 <p><strong>Rewind for X</strong>：已上 Chrome 应用店，可在本机搜截图和梗图里的字，也能按图片、视频、引用、转帖筛选。</p>
@@ -451,6 +809,44 @@
 <li><a href="https://x.com/xiaohu/status/2126707887846424720">小互 @xiaohu</a></li>
 <li><a href="https://x.com/dotey/status/2127178148689109172">宝玉 @dotey</a></li>
 <li><a href="https://x.com/dotey/status/2127192584267395428">宝玉 @dotey</a></li>
+<li><a href="https://x.com/lxfater/status/2127248216185766256">铁锤人 @lxfater</a></li>
+<li><a href="https://x.com/Mashiro_0619/status/2127261587111395696">真白大小姐 @Mashiro_0619</a></li>
+<li><a href="https://x.com/Mashiro_0619/status/2127290347403518048">真白大小姐 @Mashiro_0619</a></li>
+<li><a href="https://x.com/Mashiro_0619/status/2127322010795835490">真白大小姐 @Mashiro_0619</a></li>
+<li><a href="https://x.com/Mashiro_0619/status/2127342669240438933">真白大小姐 @Mashiro_0619</a></li>
+<li><a href="https://x.com/vista8/status/2127252997961113871">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2127304046705098824">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2127306217454481643">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2127288437141372996">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2127291148041621772">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2127254303526232520">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2127256713921544332">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2127274651982389697">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/op7418/status/2127274510093336732">歸藏 @op7418</a></li>
+<li><a href="https://x.com/op7418/status/2127274613545779338">歸藏 @op7418</a></li>
+<li><a href="https://x.com/op7418/status/2127272135861440727">歸藏 @op7418</a></li>
+<li><a href="https://x.com/op7418/status/2127327371288318076">歸藏 @op7418</a></li>
+<li><a href="https://x.com/op7418/status/2127332807030784004">歸藏 @op7418</a></li>
+<li><a href="https://x.com/op7418/status/2127253603366912384">歸藏 @op7418</a></li>
+<li><a href="https://x.com/oran_ge/status/2127271952918388986">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/nexttokentv/status/2127270953566748799">Next Token｜词元之外 @nexttokentv</a></li>
+<li><a href="https://x.com/MaxForAI/status/2127325651044913478">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/Khazix0918/status/2127239354338971897">数字生命卡兹克 @Khazix0918</a></li>
+<li><a href="https://x.com/dotey/status/2127279709046141327">宝玉 @dotey</a></li>
+<li><a href="https://x.com/dotey/status/2127238226007970242">宝玉 @dotey</a></li>
+<li><a href="https://x.com/dotey/status/2127287253143634144">宝玉 @dotey</a></li>
+<li><a href="https://x.com/dotey/status/2127291312592544179">宝玉 @dotey</a></li>
+<li><a href="https://x.com/0xLogicrw/status/2127358980200734721">思维怪怪 @0xLogicrw</a></li>
+<li><a href="https://x.com/0xLogicrw/status/2127350464119529877">思维怪怪 @0xLogicrw</a></li>
+<li><a href="https://x.com/MaxForAI/status/2127329895214911557">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/xiaohu/status/2127244721009590355">小互 @xiaohu</a></li>
+<li><a href="https://x.com/xiaohu/status/2127297664098484705">小互 @xiaohu</a></li>
+<li><a href="https://x.com/ScarletKc/status/2127333356799218133">KC @ScarletKc</a></li>
+<li><a href="https://x.com/foxshuo/status/2127238688866492916">阑夕 @foxshuo</a></li>
+<li><a href="https://x.com/HiTw93/status/2127292354856124901">Tw93 @HiTw93</a></li>
+<li><a href="https://x.com/shao__meng/status/2127252019870367805">meng shao @shao__meng</a></li>
+<li><a href="https://x.com/shao__meng/status/2127242289814876484">meng shao @shao__meng</a></li>
+<li><a href="https://x.com/vikingmute/status/2127307759209349545">Viking @vikingmute</a></li>
 </ul>
 <p>这是中文圈日刊，不是对单一英文原文的改写。</p>]]></content:encoded>
     </item>
