@@ -1,5 +1,20 @@
 [
   {
+    "id": "sholto-opus-neon-pixel-repro",
+    "date": "2026-11-28",
+    "title": "通宵对照跑完后，两边离保留图像的中位数距离是29和28",
+    "dek": "Anthropic研究员Sholto Douglas在个人账号上复现一组「Claude破坏训练」的像素模型对比。他写，结果很接近，Claude稍差，原因是过度谨慎，以及有时漏掉DDP的初始权重同步。",
+    "url": "/a/sholto-opus-neon-pixel-repro",
+    "source_url": "https://x.com/_sholtodouglas/status/2126785862591807890",
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "Gemini",
+      "evaluation",
+      "agents"
+    ]
+  },
+  {
     "id": "anthropic-homeopathic-learning",
     "date": "2026-11-10",
     "title": "把80%的有毒样本换成干净数据后，接种提示下的错位率从7%升到16%",
