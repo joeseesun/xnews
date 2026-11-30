@@ -364,6 +364,32 @@ class BuildRegression(unittest.TestCase):
         self.assertEqual([row["id"] for row in articles_json], [a["id"] for a in self.articles])
 
 
+    def test_reader_typography_defaults_and_settings_hooks(self):
+        css = (ROOT / "src/site.css").read_text()
+        self.assertIn("--reader-measure:39em", css)
+        self.assertIn("--reader-font-size:17px", css)
+        self.assertIn("--reader-line-height:1.9", css)
+        self.assertIn("max-width:min(var(--reader-measure),100%)", css)
+        self.assertIn(".prose img{display:block;width:auto;max-width:92%", css)
+        self.assertNotIn(".article-reader{max-width:960px", css)
+        column = (self.public / "zh" / "zh-circle-2026-11-30.html").read_text()
+        article = (self.public / "a" / "sholto-opus-neon-pixel-repro.html").read_text()
+        home = (self.public / "index.html").read_text()
+        for page in (column, article, home):
+            self.assertIn('id="reader-preferences"', page)
+            self.assertIn("data-reader-prefs-toggle", page)
+            self.assertIn('data-pref="measure" data-value="70"', page)
+            self.assertIn("xn.reader", page)
+        self.assertIn('class="reader-tools"', column)
+        self.assertIn("阅读设置：背景、字体、字号、行距、版心", column)
+        self.assertIn("护眼", column)
+        self.assertIn("霞鹜文楷", column)
+        # Reader payloads stay script-free and do not duplicate the shell panel.
+        payload = next((self.public / "read").glob("sholto-opus-neon-pixel-repro.*.html")).read_text()
+        self.assertNotIn('id="reader-preferences"', payload)
+        self.assertFalse(Tags(payload).select("script"))
+        self.assertIn("data-reader-prefs-toggle", payload)
+
 
 if __name__ == "__main__":
     unittest.main()

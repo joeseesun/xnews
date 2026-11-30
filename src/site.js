@@ -7,27 +7,214 @@
   const mediaBound = new WeakSet();
   const nextFrame = callback => requestAnimationFrame(callback);
   const safeFocus = element => { if (element?.isConnected) element.focus({preventScroll: true}); };
+  const THEME_COLORS = { light: '#fffefa', sepia: '#f6efe0', dark: '#20241e' };
+  const READER_PREF_DEFAULTS = { fontSize: 17, lineHeight: 1.9, measure: 70, font: 'default', paper: 'light' };
+  const READER_FONTS = { default: '系统默认', sans: '思源黑体', serif: '思源宋体', kai: '霞鹜文楷' };
+  const READER_FONT_HREF = {
+    sans: 'https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&display=swap',
+    serif: 'https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&display=swap',
+    kai: 'https://fontsapi.zeoseven.com/292/main/result.css',
+  };
+  const READER_LINE_HEIGHTS = [1.7, 1.9, 2.1];
+  const READER_MEASURES = { 60: '36em', 70: '39em', 80: '42em' };
   function currentTheme() { return document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light'; }
+  function currentPaper() {
+    if (currentTheme() === 'dark') return 'dark';
+    return document.documentElement.dataset.paper === 'sepia' ? 'sepia' : 'light';
+  }
   function paintTheme() {
-    const dark = currentTheme() === 'dark';
+    const paper = currentPaper();
+    const dark = paper === 'dark';
     const button = $('#theme-btn');
     if (button) {
       button.setAttribute('aria-pressed', String(dark));
       button.setAttribute('aria-label', dark ? '切换为亮色主题' : '切换为暗色主题');
     }
-    $('meta[name="theme-color"]')?.setAttribute('content', dark ? '#20241e' : '#fffefa');
+    $('meta[name="theme-color"]')?.setAttribute('content', THEME_COLORS[paper] || THEME_COLORS.light);
   }
-  paintTheme();
-  $('#theme-btn')?.addEventListener('click', () => {
+  function paintPaper(paper) {
+    const next = ['light', 'sepia', 'dark'].includes(paper) ? paper : 'light';
+    document.documentElement.dataset.theme = next === 'dark' ? 'dark' : 'light';
+    if (next === 'sepia') document.documentElement.dataset.paper = 'sepia';
+    else delete document.documentElement.dataset.paper;
+    try { localStorage.setItem('xn.theme', document.documentElement.dataset.theme); } catch {}
+    paintTheme();
+    return next;
+  }
+  function applyPaper(paper, { persist = true } = {}) {
     const style = document.createElement('style');
     style.textContent = '*,*::before,*::after{transition:none!important}';
     document.head.append(style);
-    const next = currentTheme() === 'dark' ? 'light' : 'dark';
-    document.documentElement.dataset.theme = next;
-    try { localStorage.setItem('xn.theme', next); } catch {}
-    paintTheme();
+    const next = paintPaper(paper);
+    if (persist) {
+      readerPrefs = { ...readerPrefs, paper: next };
+      persistReaderPrefs();
+    }
+    renderReaderPrefs();
     void document.documentElement.offsetHeight;
     nextFrame(() => nextFrame(() => style.remove()));
+  }
+  function readJSON(key, fallback) {
+    try {
+      const raw = localStorage.getItem(key);
+      if (!raw) return fallback;
+      const parsed = JSON.parse(raw);
+      return parsed && typeof parsed === 'object' ? parsed : fallback;
+    } catch { return fallback; }
+  }
+  function nearestStep(value, steps) {
+    return steps.reduce((best, step) => (Math.abs(step - value) < Math.abs(best - value) ? step : best), steps[0]);
+  }
+  function clampNumber(value, min, max, fallback) {
+    const n = Number(value);
+    return Number.isFinite(n) ? Math.min(max, Math.max(min, n)) : fallback;
+  }
+  function normalizeReaderPrefs(raw = {}) {
+    const source = raw && typeof raw === 'object' ? raw : {};
+    return {
+      fontSize: clampNumber(source.fontSize, 14, 24, READER_PREF_DEFAULTS.fontSize),
+      lineHeight: nearestStep(clampNumber(source.lineHeight, 1.6, 2.2, READER_PREF_DEFAULTS.lineHeight), READER_LINE_HEIGHTS),
+      measure: nearestStep(clampNumber(source.measure, 56, 84, READER_PREF_DEFAULTS.measure), Object.keys(READER_MEASURES).map(Number)),
+      font: READER_FONTS[source.font] ? source.font : READER_PREF_DEFAULTS.font,
+      paper: ['light', 'sepia', 'dark'].includes(source.paper) ? source.paper : READER_PREF_DEFAULTS.paper,
+    };
+  }
+  const savedReader = readJSON('xn.reader', null);
+  let readerPrefs = normalizeReaderPrefs(savedReader || {});
+  if (!savedReader) readerPrefs.paper = currentTheme() === 'dark' ? 'dark' : 'light';
+  function persistReaderPrefs() {
+    try { localStorage.setItem('xn.reader', JSON.stringify(readerPrefs)); } catch {}
+  }
+  function loadReaderFont(font) {
+    const href = READER_FONT_HREF[font];
+    if (!href || document.getElementById('xn-reader-font-' + font)) return;
+    const already = [...document.querySelectorAll('link[rel="stylesheet"]')].some(link => (link.getAttribute('href') || '') === href);
+    if (already) return;
+    const el = document.createElement('link');
+    el.rel = 'stylesheet';
+    el.href = href;
+    el.id = 'xn-reader-font-' + font;
+    document.head.append(el);
+  }
+  function applyReaderPrefs() {
+    readerPrefs = normalizeReaderPrefs(readerPrefs);
+    const root = document.documentElement;
+    root.style.setProperty('--reader-font-size', readerPrefs.fontSize + 'px');
+    root.style.setProperty('--reader-line-height', readerPrefs.lineHeight.toFixed(1));
+    root.style.setProperty('--reader-measure', READER_MEASURES[readerPrefs.measure] || READER_MEASURES[70]);
+    root.style.setProperty('--reader-paragraph-gap', '1.18em');
+    if (readerPrefs.font === 'default') delete root.dataset.readerFont;
+    else root.dataset.readerFont = readerPrefs.font;
+    loadReaderFont(readerPrefs.font);
+    paintPaper(readerPrefs.paper);
+    renderReaderPrefs();
+  }
+  function renderReaderPrefs() {
+    const panel = $('#reader-preferences');
+    if (!panel) return;
+    const size = $('#reader-font-size-value');
+    if (size) size.textContent = String(readerPrefs.fontSize);
+    const current = { ...readerPrefs, paper: currentPaper() };
+    $$('#reader-preferences [data-pref]').forEach(btn => {
+      const name = btn.dataset.pref;
+      const value = name === 'font' || name === 'paper' ? btn.dataset.value : Number(btn.dataset.value);
+      btn.setAttribute('aria-pressed', String(current[name] === value));
+    });
+    $$('[data-reader-prefs-toggle]').forEach(btn => {
+      btn.setAttribute('aria-expanded', String(!panel.hidden));
+    });
+  }
+  function positionReaderPrefs(toggle) {
+    const panel = $('#reader-preferences');
+    if (!panel || !toggle) return;
+    const rect = toggle.getBoundingClientRect();
+    const width = Math.min(panel.offsetWidth || 360, window.innerWidth - 24);
+    let left = rect.right - width;
+    if (left < 12) left = 12;
+    if (left + width > window.innerWidth - 12) left = Math.max(12, window.innerWidth - width - 12);
+    let top = rect.bottom + 8;
+    panel.style.left = left + 'px';
+    panel.style.top = top + 'px';
+    const height = panel.getBoundingClientRect().height;
+    if (top + height > window.innerHeight - 12) {
+      panel.style.top = Math.max(12, rect.top - height - 8) + 'px';
+    }
+  }
+  function prefsHost() {
+    const sheet = $('#reader-sheet');
+    return sheet?.open ? sheet : document.body;
+  }
+  function setReaderPrefsOpen(open, toggle) {
+    const panel = $('#reader-preferences');
+    if (!panel) return;
+    if (open) prefsHost().append(panel);
+    panel.hidden = !open;
+    if (open) {
+      if (panel.parentElement !== prefsHost()) prefsHost().append(panel);
+      positionReaderPrefs(toggle || $('[data-reader-prefs-toggle][aria-expanded="true"]') || $('[data-reader-prefs-toggle]'));
+    }
+    renderReaderPrefs();
+  }
+  function setReaderPref(name, value) {
+    if (name === 'paper') {
+      readerPrefs = { ...readerPrefs, paper: value };
+      persistReaderPrefs();
+      applyPaper(value, { persist: false });
+      renderReaderPrefs();
+      return;
+    }
+    readerPrefs = normalizeReaderPrefs({ ...readerPrefs, [name]: value });
+    persistReaderPrefs();
+    applyReaderPrefs();
+    renderReaderPrefs();
+  }
+  paintTheme();
+  applyReaderPrefs();
+  $('#theme-btn')?.addEventListener('click', () => {
+    setReaderPref('paper', currentTheme() === 'dark' ? 'light' : 'dark');
+  });
+  document.addEventListener('click', event => {
+    const toggle = event.target.closest('[data-reader-prefs-toggle]');
+    if (toggle) {
+      const panel = $('#reader-preferences');
+      const opening = Boolean(panel?.hidden);
+      setReaderPrefsOpen(opening, toggle);
+      event.preventDefault();
+      return;
+    }
+    const step = event.target.closest('[data-reader-font-step]');
+    if (step) {
+      setReaderPref('fontSize', readerPrefs.fontSize + Number(step.dataset.readerFontStep));
+      return;
+    }
+    const reset = event.target.closest('[data-reader-reset]');
+    if (reset) {
+      readerPrefs = { ...READER_PREF_DEFAULTS };
+      persistReaderPrefs();
+      applyReaderPrefs();
+      renderReaderPrefs();
+      return;
+    }
+    const pref = event.target.closest('#reader-preferences [data-pref]');
+    if (pref) {
+      const name = pref.dataset.pref;
+      setReaderPref(name, name === 'font' || name === 'paper' ? pref.dataset.value : Number(pref.dataset.value));
+      return;
+    }
+    const panel = $('#reader-preferences');
+    if (panel && !panel.hidden && !event.target.closest('#reader-preferences')) setReaderPrefsOpen(false);
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key !== 'Escape') return;
+    const panel = $('#reader-preferences');
+    if (!panel || panel.hidden) return;
+    event.preventDefault();
+    event.stopPropagation();
+    setReaderPrefsOpen(false);
+  }, true);
+  window.addEventListener('resize', () => {
+    const panel = $('#reader-preferences');
+    if (panel && !panel.hidden) positionReaderPrefs($('[data-reader-prefs-toggle][aria-expanded="true"]'));
   });
 
   // Filter the existing static cards; content and native links work without JS.

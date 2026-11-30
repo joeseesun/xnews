@@ -15,7 +15,7 @@ async function until(predicate, message) {
   while (!predicate()) { if (Date.now() > end) throw new Error('Timed out: ' + message); await pause(10); }
 }
 async function frames() { await pause(45); }
-function setup({page = 'index.html', url = 'https://xnews.qiaomu.ai/', fetcher, blockedStorage = false, nativeDialog = true} = {}) {
+function setup({page = 'index.html', url = 'https://xnews.qiaomu.ai/', fetcher, blockedStorage = false, nativeDialog = true, storage = null} = {}) {
   const errors = [], requests = [], pauses = [];
   const virtualConsole = new VirtualConsole();
   virtualConsole.on('jsdomError', error => errors.push(error.message));
@@ -27,6 +27,7 @@ function setup({page = 'index.html', url = 'https://xnews.qiaomu.ai/', fetcher, 
   w.HTMLDialogElement.prototype.showModal = nativeDialog ? function () { this.setAttribute('open', ''); } : undefined;
   w.HTMLDialogElement.prototype.close = function () { this.removeAttribute('open'); };
   if (blockedStorage) Object.defineProperty(w, 'localStorage', {get() { throw new Error('Storage blocked'); }});
+  if (storage) Object.entries(storage).forEach(([key, value]) => w.localStorage.setItem(key, value));
   w.fetch = async (url, options) => {
     requests.push({url, options});
     if (fetcher) return fetcher(url, options, requests.length);
@@ -349,4 +350,44 @@ test('click escapes a stalled low-priority prefetch and requests the reader at h
   assert.equal(s.requests[1].options.priority, 'high');
   assert.match(s.requests[1].url, /^\/read\/cursor-live-apps\.[a-f0-9]{12}\.html$/);
   assert.equal(s.w.location.pathname, '/a/cursor-live-apps');
+});
+
+
+test('reading typography prefs apply, persist, and restore after reload', t => {
+  const page = 'zh/zh-circle-2026-11-30.html';
+  const url = 'https://xnews.qiaomu.ai/zh/zh-circle-2026-11-30';
+  const first = setup({page, url});
+  t.after(() => first.dom.window.close());
+  assert.equal(first.d.documentElement.style.getPropertyValue('--reader-measure').trim(), '39em');
+  first.click(first.$('[data-reader-prefs-toggle]'));
+  assert.equal(first.$('#reader-preferences').hidden, false);
+  first.click(first.$('[data-pref="measure"][data-value="60"]'));
+  first.click(first.$('[data-pref="lineHeight"][data-value="2.1"]'));
+  first.click(first.$('[data-pref="font"][data-value="serif"]'));
+  first.click(first.$('[data-pref="paper"][data-value="sepia"]'));
+  first.click(first.$('[data-reader-font-step="1"]'));
+  assert.equal(first.d.documentElement.style.getPropertyValue('--reader-measure').trim(), '36em');
+  assert.equal(first.d.documentElement.style.getPropertyValue('--reader-line-height').trim(), '2.1');
+  assert.equal(first.d.documentElement.style.getPropertyValue('--reader-font-size').trim(), '18px');
+  assert.equal(first.d.documentElement.dataset.readerFont, 'serif');
+  assert.equal(first.d.documentElement.dataset.paper, 'sepia');
+  assert.equal(first.d.documentElement.dataset.theme, 'light');
+  const saved = JSON.parse(first.w.localStorage.getItem('xn.reader'));
+  assert.equal(saved.measure, 60);
+  assert.equal(saved.lineHeight, 2.1);
+  assert.equal(saved.fontSize, 18);
+  assert.equal(saved.font, 'serif');
+  assert.equal(saved.paper, 'sepia');
+  first.click(first.$('[data-reader-reset]'));
+  assert.equal(first.d.documentElement.style.getPropertyValue('--reader-measure').trim(), '39em');
+  assert.equal(first.d.documentElement.dataset.readerFont, undefined);
+  assert.equal(first.d.documentElement.dataset.paper, undefined);
+  const restored = setup({page, url, storage: { 'xn.reader': JSON.stringify(saved) }});
+  t.after(() => restored.dom.window.close());
+  assert.equal(restored.d.documentElement.style.getPropertyValue('--reader-measure').trim(), '36em');
+  assert.equal(restored.d.documentElement.style.getPropertyValue('--reader-font-size').trim(), '18px');
+  assert.equal(restored.d.documentElement.dataset.readerFont, 'serif');
+  assert.equal(restored.d.documentElement.dataset.paper, 'sepia');
+  assert.deepEqual(first.errors, []);
+  assert.deepEqual(restored.errors, []);
 });
