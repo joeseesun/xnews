@@ -329,6 +329,41 @@ class BuildRegression(unittest.TestCase):
         self.assertIn('href="https://example.com/"', page)
         self.assertIn("还没有文章", build.build_feed_items([]))
 
+    def test_chinese_column_is_a_separate_river(self):
+        columns = build.load_columns()
+        self.assertTrue(columns)
+        issue = next(c for c in columns if c["id"] == "zh-circle-2026-11-30")
+        self.assertEqual(issue["type"], "curated_column")
+        self.assertNotIn("source", issue)
+        self.assertNotIn("original", issue)
+        self.assertGreaterEqual(len(issue["sources"]), 10)
+        home = (self.public / "index.html").read_text()
+        self.assertIn("中文圈专栏", home)
+        self.assertIn("/zh/zh-circle-2026-11-30", home)
+        self.assertIn("/feed-zh.xml", home)
+        # Overseas discovery cards and covers stay exclusive to load_articles().
+        doc = Tags(home)
+        cards = [attrs for t, attrs in doc.tags if t == "a" and "data-open-reader" in attrs]
+        self.assertEqual([a["href"] for a in cards], ["/a/" + a["id"] for a in self.articles])
+        page = (self.public / "zh" / "zh-circle-2026-11-30.html").read_text()
+        self.assertIn(issue["title"], page)
+        self.assertIn("本期相关原帖", page)
+        self.assertIn("不是对单一英文原文的改写", page)
+        self.assertFalse(Tags(page).select("a", href="#rewrite"))
+        self.assertFalse(Tags(page).select("a", href="#original"))
+        self.assertNotIn("中文改写：", page)
+        assert_body_in_order(self, issue, page)
+        self.assertTrue(Tags(page).select("link", rel="canonical", href=build.SITE_URL + "/zh/zh-circle-2026-11-30"))
+        for src in issue["sources"]:
+            self.assertIn(src["url"], page)
+        # Existing overseas feed is untouched.
+        feed_ids = [item.findtext("guid") for item in self.feed.findall("./channel/item")]
+        self.assertEqual(feed_ids, [build.SITE_URL + "/a/" + a["id"] for a in self.articles])
+        self.assertTrue(all("/zh/" not in guid for guid in feed_ids))
+        articles_json = json.loads((self.public / "articles.json").read_text())
+        self.assertEqual([row["id"] for row in articles_json], [a["id"] for a in self.articles])
+
+
 
 if __name__ == "__main__":
     unittest.main()

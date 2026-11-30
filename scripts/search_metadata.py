@@ -18,7 +18,20 @@ def metadata(title, description, canonical, article=None, image=''):
         tags += [f'<meta property="og:image" content="{html.escape(image, quote=True)}">', f'<meta name="twitter:image" content="{html.escape(image, quote=True)}">']
     graph = [PUBLISHER, {'@type': 'WebSite', '@id': SITE + '/#website', 'name': 'X News', 'url': SITE + '/', 'inLanguage': 'zh-CN', 'publisher': {'@id': SITE + '/#publisher'}}]
     page = {'@type': 'WebPage', '@id': url + '#page', 'url': url, 'name': title, 'description': description, 'inLanguage': 'zh-CN', 'isPartOf': {'@id': SITE + '/#website'}}
-    if article:
+    if article and article.get('type') == 'curated_column':
+        site_published = article['date']
+        ingested = article.get('ingested_at')
+        if isinstance(ingested, str) and ingested.strip():
+            site_published = ingested
+        node = {'@type': 'Article', '@id': url + '#article', 'url': url, 'mainEntityOfPage': {'@id': url + '#page'}, 'headline': article['title'], 'description': description, 'inLanguage': 'zh-CN', 'datePublished': site_published, 'author': {'@id': SITE + '/#publisher'}, 'publisher': {'@id': SITE + '/#publisher'}, 'keywords': article.get('tags', []), 'articleSection': '中文圈专栏'}
+        if article.get('updated_at'):
+            node['dateModified'] = article['updated_at']
+        if image:
+            node['image'] = [image]
+        page['mainEntity'] = {'@id': url + '#article'}
+        graph.append(node)
+        tags.append(f'<meta property="article:published_time" content="{html.escape(site_published, quote=True)}">')
+    elif article:
         source = article['source']
         original = {'@type': 'CreativeWork', 'url': source['url'], 'name': source.get('title_en') or source.get('author') or article['title']}
         if article.get('published_at'):
@@ -41,8 +54,11 @@ def metadata(title, description, canonical, article=None, image=''):
     return '\n'.join(tags)
 
 
-def discovery_files(public, articles):
+def discovery_files(public, articles, columns=None):
+    columns = list(columns or [])
     urls = ['/', '/archive', '/about'] + ['/a/' + a['id'] for a in articles]
+    if columns:
+        urls += ['/zh'] + ['/zh/' + c['id'] for c in columns]
     # No lastmod from build time: rebuilding does not mean article content changed.
     sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     sitemap += '\n'.join('<url><loc>' + escape(SITE + u) + '</loc></url>' for u in urls) + '\n</urlset>\n'
@@ -60,11 +76,17 @@ def discovery_files(public, articles):
   Cache-Control: public, max-age=31536000, immutable
 /a/*
   Cache-Control: public, max-age=300, stale-while-revalidate=3600
+/zh/*
+  Cache-Control: public, max-age=300, stale-while-revalidate=3600
 /
   Cache-Control: public, max-age=60, stale-while-revalidate=300
 /archive
   Cache-Control: public, max-age=60, stale-while-revalidate=300
+/zh
+  Cache-Control: public, max-age=60, stale-while-revalidate=300
 /feed.xml
+  Cache-Control: public, max-age=300, stale-while-revalidate=600
+/feed-zh.xml
   Cache-Control: public, max-age=300, stale-while-revalidate=600
 /sitemap.xml
   Cache-Control: public, max-age=300

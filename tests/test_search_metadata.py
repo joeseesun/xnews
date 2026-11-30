@@ -14,6 +14,10 @@ class SearchMetadata(unittest.TestCase):
         urls = [u.text for u in tree.findall('.//{*}loc')]
         expected = {'https://xnews.qiaomu.ai' + route for route in ['/', '/archive', '/about']}
         expected.update('https://xnews.qiaomu.ai/a/' + p.stem for p in articles)
+        columns = list((ROOT / 'content/columns').glob('*.json'))
+        if columns:
+            expected.add('https://xnews.qiaomu.ai/zh')
+            expected.update('https://xnews.qiaomu.ai/zh/' + p.stem for p in columns)
         self.assertEqual(set(urls), expected)
         self.assertEqual(len(urls), len(expected))
         self.assertIn('Sitemap: https://xnews.qiaomu.ai/sitemap.xml', (ROOT / 'public/robots.txt').read_text())

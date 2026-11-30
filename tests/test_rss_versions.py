@@ -4,7 +4,10 @@ import json
 import unittest
 from xml.etree import ElementTree as ET
 
+from pathlib import Path
 from test_build import Tags, build, assert_body_in_order
+
+ROOT = Path(__file__).resolve().parents[1]
 
 VERSIONS = "{https://qiaomu.ai/ns/rss/1.0}versions"
 CONTENT = "{http://purl.org/rss/1.0/modules/content/}encoded"
@@ -149,6 +152,31 @@ class RssVersions(unittest.TestCase):
         a["original"]["media"] = [{"id": "img", "type": "image", "url": "https://example.com/a.jpg"}]
         with self.assertRaisesRegex(ValueError, "missing from rewrite_media"):
             payload(a)
+
+    def test_chinese_column_feed_is_separate_and_has_no_rewrite_versions(self):
+        overseas = ET.parse(ROOT / "public" / "feed.xml")
+        for item in overseas.findall("./channel/item"):
+            self.assertTrue(item.findtext("guid").startswith(build.SITE_URL + "/a/"))
+            self.assertIsNotNone(item.find(VERSIONS))
+        feed = ET.parse(ROOT / "public" / "feed-zh.xml")
+        self.assertIn("中文圈专栏", feed.findtext("./channel/title"))
+        self.assertEqual(feed.find("./channel/{http://www.w3.org/2005/Atom}link").get("href"), build.SITE_URL + "/feed-zh.xml")
+        items = feed.findall("./channel/item")
+        columns = build.load_columns()
+        self.assertEqual(len(items), len(columns))
+        for c, item in zip(columns, items):
+            self.assertEqual(item.findtext("guid"), build.SITE_URL + "/zh/" + c["id"])
+            self.assertEqual(item.findtext("title"), c["title"])
+            self.assertIsNone(item.find(VERSIONS))
+            full = item.findtext(CONTENT)
+            self.assertEqual(item.findtext("description"), full)
+            self.assertIn("不是对单一英文原文的改写", full)
+            assert_body_in_order(self, c, full)
+            for src in c["sources"]:
+                self.assertIn(src["url"], full)
+        # Issue date 2026-11-30 00:00 +08 is 29 Nov 2026 16:00 UTC; not a single post time.
+        self.assertIn("29 Nov 2026 16:00:00 +0000", items[0].findtext("pubDate"))
+
 
 
 if __name__ == "__main__":

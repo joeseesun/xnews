@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build X News static site from content/articles/*.json → public/."""
+"""Build X News static site from content/articles/*.json and content/columns/*.json → public."""
 from __future__ import annotations
 
 import html
@@ -15,6 +15,7 @@ from xml.sax.saxutils import escape as xml_escape
 
 ROOT = Path(__file__).resolve().parents[1]
 CONTENT = ROOT / "content" / "articles"
+COLUMNS = ROOT / "content" / "columns"
 PUBLIC = ROOT / "public"
 sys.path.insert(0, str(ROOT / 'scripts'))
 from search_metadata import metadata, discovery_files
@@ -151,7 +152,7 @@ def shell(title: str, body_main: str, *, description: str = "", active: str = "h
 <meta name="description" content="{desc}">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#fffefa">
-<meta property="og:type" content="{'article' if canonical.startswith('/a/') else 'website'}">
+<meta property="og:type" content="{'article' if canonical.startswith('/a/') or (article and article.get('type') == 'curated_column') else 'website'}">
 <meta property="og:site_name" content="{SITE_NAME}">
 <meta property="og:title" content="{html.escape(title)}">
 <meta property="og:description" content="{desc}">
@@ -159,6 +160,7 @@ def shell(title: str, body_main: str, *, description: str = "", active: str = "h
 {canonical_tag}
 {search_meta}
 <link rel="alternate" type="application/rss+xml" title="{SITE_NAME}" href="/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="{SITE_NAME} · 中文圈专栏" href="/feed-zh.xml">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-7 -7 58 58'%3E%3Crect x='-7' y='-7' width='58' height='58' rx='5' fill='%231b1d18'/%3E%3Cpath fill='%23fffefa' d='M2 0h11l29 44H31zM32 0h10L26 18l-5-7zM17 26l5 7-10 11H2z'/%3E%3C/svg%3E">
 <script>try{{var t=localStorage.getItem('xn.theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}}catch(e){{}}</script>
 <style data-source="{CSS_FILE}">{CSS}</style>
@@ -168,12 +170,12 @@ def shell(title: str, body_main: str, *, description: str = "", active: str = "h
 <a class="skip" href="#main">跳到正文</a>
 <header class="site-header">
   <a class="brand" href="/" aria-label="X News 海外发现首页"><span class="brand-wordmark" aria-hidden="true"><svg class="brand-mark" viewBox="0 0 44 44" fill="currentColor"><path d="M2 0h11l29 44H31zM32 0h10L26 18l-5-7zM17 26l5 7-10 11H2z"/></svg><span class="brand-name">News<span class="brand-period">.</span></span></span><span class="brand-sub">海外发现<span>英文原作 · 中文视角</span></span></a>
-  <div class="header-side"><nav class="site-nav" aria-label="主导航"><a href="/"{current('home')}>精选</a><a class="archive-nav" href="/archive"{current('archive')}>往期</a><a href="/feed.xml" aria-label="订阅全文 RSS">订阅 RSS <span aria-hidden="true">↗</span></a></nav><button type="button" class="icon-button" id="theme-btn" aria-label="切换为暗色主题" aria-pressed="false"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16Z" fill="currentColor" stroke="none"/></svg></button></div>
+  <div class="header-side"><nav class="site-nav" aria-label="主导航"><a href="/"{current('home')}>精选</a><a class="archive-nav" href="/archive"{current('archive')}>往期</a><a href="/zh"{current('zh')}>中文圈</a><a href="/feed.xml" aria-label="订阅全文 RSS">订阅 RSS <span aria-hidden="true">↗</span></a></nav><button type="button" class="icon-button" id="theme-btn" aria-label="切换为暗色主题" aria-pressed="false"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16Z" fill="currentColor" stroke="none"/></svg></button></div>
 </header>
 <main class="site-main" id="main">
 {body_main}
 </main>
-<footer class="site-footer"><span>海外创始人长文 · 乔木中文改写<br>每日 08:00 更新 · 中国标准时间（UTC+8）</span><nav class="footer-links" aria-label="页尾导航"><a href="/feed.xml">全文 RSS ↗</a><a href="/archive">全部文章</a><a href="/about">关于</a></nav></footer>
+<footer class="site-footer"><span>海外创始人长文 · 乔木中文改写<br>中文圈专栏单独更新 · 中国标准时间（UTC+8）</span><nav class="footer-links" aria-label="页尾导航"><a href="/feed.xml">全文 RSS ↗</a><a href="/feed-zh.xml">中文圈 RSS ↗</a><a href="/archive">全部文章</a><a href="/about">关于</a></nav></footer>
 {dialog}
 <script data-source="{JS_FILE}">{JS}</script>
 </body>
@@ -652,6 +654,181 @@ def build_rss(articles: list[dict]) -> str:
 """
 
 
+
+def load_columns() -> list[dict]:
+    """Daily 中文圈 issues; sorted like articles, never mixed into load_articles()."""
+    items = []
+    if not COLUMNS.is_dir():
+        return items
+    for path in sorted(COLUMNS.glob("*.json")):
+        data = json.loads(path.read_text(encoding="utf-8"))
+        if data.get("type") != "curated_column":
+            raise SystemExit(f"{path.name} must have type curated_column")
+        if "source" in data or "original" in data:
+            raise SystemExit(f"{path.name} must not use the single-source original/rewrite fields")
+        data["_file"] = path.name
+        items.append(data)
+    items.sort(key=ingested_sort_key)
+    return items
+
+
+def column_url(c: dict) -> str:
+    return f"/zh/{c['id']}"
+
+
+def fmt_source_time(raw: str) -> str:
+    try:
+        dt = datetime.fromisoformat(raw.replace("Z", "+00:00"))
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=TZ_SH)
+        local = dt.astimezone(TZ_SH)
+        return f"{local.month}月{local.day}日 {local.hour:02d}:{local.minute:02d}"
+    except ValueError:
+        return raw
+
+
+def render_column_sources(c: dict) -> str:
+    rows = []
+    for src in c.get("sources") or []:
+        author = html.escape(src.get("author") or "")
+        handle = html.escape(src.get("handle") or "")
+        url = html.escape(src.get("url") or "", quote=True)
+        label = f"{author} @{handle}".strip()
+        time_html = ""
+        if src.get("published_at"):
+            time_html = f' · <time datetime="{html.escape(src["published_at"], quote=True)}">{html.escape(fmt_source_time(src["published_at"]))}</time>'
+        rows.append(f'<li><a href="{url}" target="_blank" rel="noopener noreferrer">{label}</a>{time_html}</li>')
+    listing = "\n".join(rows)
+    return (
+        '<section class="column-sources" aria-label="本期相关原帖">\n'
+        '<h2 class="section-heading">本期相关原帖</h2>\n'
+        '<ul>\n'
+        f'{listing}\n'
+        '</ul>\n'
+        '<p>这是中文圈日刊，不是对单一英文原文的改写。点开作者账号或原帖，可以读到他们自己的话。</p>\n'
+        '</section>'
+    )
+
+
+def render_column(c: dict) -> str:
+    tags = " · ".join(html.escape(t) for t in c.get("tags") or [])
+    return (
+        f'<article class="article-reader column-reader" data-column-id="{html.escape(c["id"], quote=True)}">\n'
+        '<a class="article-back" href="/">← 返回选刊</a>\n'
+        '<header class="article-header">'
+        '<p class="article-kicker">中文圈专栏</p>'
+        f'<h1>{html.escape(c["title"])}</h1>'
+        f'<p class="article-dek">{html.escape(c.get("dek") or "")}</p>'
+        '<div class="article-meta">'
+        f'<time datetime="{html.escape(c["date"], quote=True)}">刊期 {fmt_date(c["date"])}</time>'
+        f'<span>本站收录 {fmt_date(ingested_date(c))}</span>'
+        '<span>整理：<a href="/about">X News · 乔木</a></span>'
+        f'<span>{tags}</span>'
+        '</div></header>\n'
+        f'<section class="prose" aria-label="专栏正文">{md_to_html(c.get("body_md") or "")}</section>\n'
+        f'{render_column_sources(c)}\n'
+        '</article>'
+    )
+
+
+def render_column_band(columns: list[dict]) -> str:
+    if not columns:
+        return ""
+    latest = columns[0]
+    href = html.escape(column_url(latest), quote=True)
+    return (
+        '<section class="column-band" aria-label="中文圈专栏">\n'
+        '<p class="column-kicker">中文圈专栏 <span aria-hidden="true">/</span> 每日一刊</p>\n'
+        f'<a class="column-issue" href="{href}">\n'
+        f'<span class="column-badge">中文圈</span><time datetime="{html.escape(latest["date"], quote=True)}">{html.escape(latest["date"].replace("-", "."))}</time>\n'
+        f'<h2>{html.escape(latest["title"])}</h2>\n'
+        f'<p>{html.escape(latest.get("dek") or "")}</p>\n'
+        '<span class="column-read">阅读本期 <span aria-hidden="true">→</span></span>\n'
+        '</a>\n'
+        '<p class="column-subscribe"><a href="/feed-zh.xml">订阅中文圈 RSS ↗</a> · <a href="/zh">往期专栏</a></p>\n'
+        '</section>'
+    )
+
+
+def render_column_index(columns: list[dict]) -> str:
+    if not columns:
+        rows = "<p>还没有中文圈专栏。</p>"
+    else:
+        items = []
+        for c in columns:
+            items.append(
+                f'<a href="{html.escape(column_url(c), quote=True)}">'
+                f'<span class="column-badge">中文圈</span>'
+                f'<time datetime="{html.escape(c["date"], quote=True)}">{html.escape(fmt_date(c["date"]))}</time>'
+                f'<h2>{html.escape(c["title"])}</h2>'
+                f'<p>{html.escape(c.get("dek") or "")}</p>'
+                '</a>'
+            )
+        rows = "\n".join(items)
+    return (
+        '<section class="edition-line"><div>'
+        '<p class="edition-kicker">中文圈专栏</p>'
+        '<h1 tabindex="-1">中文推特圈日刊</h1>'
+        '<p>按主题整理的一日专栏，不是对单一英文原文的改写。海外发现仍在精选和全文 RSS 里。</p>'
+        f'</div><p class="edition-meta">共 {len(columns)} 期</p></section>\n'
+        f'<section class="column-index" aria-label="中文圈往期">{rows}</section>\n'
+        '<p class="column-subscribe"><a href="/feed-zh.xml">订阅中文圈 RSS ↗</a></p>'
+    )
+
+
+def column_rss_html(c: dict) -> str:
+    parts = []
+    dek = (c.get("dek") or "").strip()
+    if dek:
+        parts.append(f"<p><em>{html.escape(dek)}</em></p>")
+    parts.append(md_to_html(c.get("body_md") or ""))
+    parts.append("<h2>本期相关原帖</h2>")
+    parts.append("<ul>")
+    for src in c.get("sources") or []:
+        url = html.escape(src.get("url") or "", quote=True)
+        label = html.escape(f"{src.get('author') or ''} @{src.get('handle') or ''}".strip())
+        parts.append(f'<li><a href="{url}">{label}</a></li>')
+    parts.append("</ul>")
+    parts.append("<p>这是中文圈日刊，不是对单一英文原文的改写。</p>")
+    return "\n".join(parts)
+
+
+def build_column_rss(columns: list[dict]) -> str:
+    items = []
+    for c in columns:
+        link = f"{SITE_URL}{column_url(c)}"
+        dt = parse_dt(c)
+        full = column_rss_html(c)
+        cdata = full.replace("]]>", "]]]]><![CDATA[>")
+        items.append(
+            "    <item>\n"
+            f"      <title>{xml_escape(c['title'])}</title>\n"
+            f"      <link>{xml_escape(link)}</link>\n"
+            f"      <guid isPermaLink=\"true\">{xml_escape(link)}</guid>\n"
+            f"      <pubDate>{format_datetime(dt.astimezone(timezone.utc))}</pubDate>\n"
+            "      <author>X News · 乔木</author>\n"
+            f"      <description><![CDATA[{cdata}]]></description>\n"
+            f"      <content:encoded><![CDATA[{cdata}]]></content:encoded>\n"
+            "    </item>"
+        )
+    now = datetime.now(timezone.utc)
+    joined = "\n".join(items)
+    return (
+        "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n"
+        "<rss version=\"2.0\" xmlns:atom=\"http://www.w3.org/2005/Atom\" xmlns:content=\"http://purl.org/rss/1.0/modules/content/\">\n"
+        "  <channel>\n"
+        f"    <title>{xml_escape(SITE_NAME)} · 中文圈专栏</title>\n"
+        f"    <link>{SITE_URL}/zh</link>\n"
+        f"    <description>中文推特圈日刊，按主题整理。这不是对单一英文原文的乔木改写；海外发现请订阅 {SITE_URL}/feed.xml。</description>\n"
+        "    <language>zh-CN</language>\n"
+        f"    <lastBuildDate>{format_datetime(now)}</lastBuildDate>\n"
+        f"    <atom:link href=\"{SITE_URL}/feed-zh.xml\" rel=\"self\" type=\"application/rss+xml\"/>\n"
+        f"{joined}\n"
+        "  </channel>\n"
+        "</rss>\n"
+    )
+
+
 def build() -> None:
     articles = load_articles()
     if not articles:
@@ -663,10 +840,12 @@ def build() -> None:
     (PUBLIC / "static").mkdir(exist_ok=True)
     (PUBLIC / CSS_FILE.lstrip("/")).write_text(CSS, encoding="utf-8")
     (PUBLIC / JS_FILE.lstrip("/")).write_text(JS, encoding="utf-8")
-    discovery_files(PUBLIC, articles)
+    columns = load_columns()
+    discovery_files(PUBLIC, articles, columns)
     (PUBLIC / "app.css").write_text(CSS, encoding="utf-8")
     (PUBLIC / "app.js").write_text(JS, encoding="utf-8")
     (PUBLIC / "feed.xml").write_text(build_rss(articles), encoding="utf-8")
+    (PUBLIC / "feed-zh.xml").write_text(build_column_rss(columns), encoding="utf-8")
     (PUBLIC / "articles.json").write_text(
         json.dumps(
             [
@@ -689,7 +868,7 @@ def build() -> None:
 
     latest = ingested_date(articles[0])
     heading = f'''<section class="edition-line"><div><p class="edition-kicker">THE EDIT <span aria-hidden="true">/</span> 近期精选</p><h1 tabindex="-1">看见世界的新想法。</h1><p class="edition-description">创始人的思考，正在发生的 AI。长帖、文章与影像，一起读。</p></div><div class="edition-meta"><span class="edition-label">最新收录</span><time datetime="{html.escape(latest, quote=True)}">{html.escape(latest.replace('-', '.'))}</time><span class="edition-note">乔木选编 · 保留原文与媒体</span></div></section>'''
-    home = heading + discovery_tools(articles) + f'<section class="news-grid" id="news-grid" data-news-grid aria-label="海外发现选刊">{build_feed_items(articles)}</section>' + discovery_empty()
+    home = heading + render_column_band(columns) + discovery_tools(articles) + f'<section class="news-grid" id="news-grid" data-news-grid aria-label="海外发现选刊">{build_feed_items(articles)}</section>' + discovery_empty()
     (PUBLIC / "index.html").write_text(
         shell(f"{SITE_NAME} · 海外发现", home, description=SITE_SUB, active="home", canonical="/"), encoding="utf-8",
     )
@@ -697,7 +876,7 @@ def build() -> None:
     (PUBLIC / "archive.html").write_text(
         shell(f"全部文章 · {SITE_NAME}", archive, active="archive", canonical="/archive"), encoding="utf-8",
     )
-    about = f'''<article class="about-copy prose"><h1>关于 {SITE_NAME}</h1><p>从英文世界的创始人长帖、X Articles 与 AI 视频中，挑出值得读的内容，改写成乔木风格的中文。</p><p>每篇都保留已有原文、图片或视频，以及可直接打开的来源链接。中文是改写，不是逐字翻译；视频摘录不等于完整逐字稿，原作以来源页面为准。</p><p>中文选刊由 X News · 乔木整理，保留原作者署名和原始链接；首页与往期按本站首次收录时间排序；页面会同时标明本站收录日与原文发布日。RSS 的 pubDate 仍对应已记录的原作发布时间，不因补录而改写。发现遗漏或需要更正，可通过<a href="https://github.com/joeseesun/xnews/issues" target="_blank" rel="noopener noreferrer">项目问题页</a>反馈。</p><p>每日 08:00（中国标准时间，UTC+8）更新。你可以在网页阅读，也可以<a href="/feed.xml">订阅全文 RSS</a>；RSS 包含中文改写、已保存的原文和媒体，不只提供摘要。</p><p><a href="/archive">全部文章</a> · <a href="https://github.com/joeseesun/xnews" target="_blank" rel="noopener noreferrer">项目源码 ↗</a></p></article>'''
+    about = f'''<article class="about-copy prose"><h1>关于 {SITE_NAME}</h1><p>从英文世界的创始人长帖、X Articles 与 AI 视频中，挑出值得读的内容，改写成乔木风格的中文。</p><p>每篇都保留已有原文、图片或视频，以及可直接打开的来源链接。中文是改写，不是逐字翻译；视频摘录不等于完整逐字稿，原作以来源页面为准。</p><p>中文选刊由 X News · 乔木整理，保留原作者署名和原始链接；首页与往期按本站首次收录时间排序；页面会同时标明本站收录日与原文发布日。RSS 的 pubDate 仍对应已记录的原作发布时间，不因补录而改写。发现遗漏或需要更正，可通过<a href="https://github.com/joeseesun/xnews/issues" target="_blank" rel="noopener noreferrer">项目问题页</a>反馈。</p><p>每日 08:00（中国标准时间，UTC+8）更新。你可以在网页阅读，也可以<a href="/feed.xml">订阅全文 RSS</a>；RSS 包含中文改写、已保存的原文和媒体，不只提供摘要。</p><p>另有独立的<a href="/zh">中文圈专栏</a>，一天一篇主题日刊，整理中文圈里值得读的帖子。它不进入海外发现的文章流，也不出现在全文 RSS 里。要订阅这一栏，请使用<a href="/feed-zh.xml">中文圈 RSS</a>。该订阅是专栏正文和相关原帖列表，不是「一份英文原文 + 一份中文改写」。</p><p><a href="/archive">全部文章</a> · <a href="https://github.com/joeseesun/xnews" target="_blank" rel="noopener noreferrer">项目源码 ↗</a></p></article>'''
     (PUBLIC / "about.html").write_text(shell(f"关于 · {SITE_NAME}", about, active="about", canonical="/about"), encoding="utf-8")
     (PUBLIC / "404.html").write_text(
         shell(f"未找到 · {SITE_NAME}", '<section class="empty-state"><p>404 / 未找到</p><h1>这篇内容不在这里。</h1><p>链接可能不完整，或内容已经移动。<a href="/">返回选刊</a>，或去<a href="/archive">全部文章</a>找找。</p></section>', active="", canonical="/404"), encoding="utf-8",
@@ -708,7 +887,18 @@ def build() -> None:
             shell(f"{a['title']} · {SITE_NAME}", render_article(a), description=a.get("dek") or a["title"], active="article", canonical=f"/a/{a['id']}", article=a), encoding="utf-8",
         )
 
-    print(f"Built {len(articles)} articles → {PUBLIC}")
+    (PUBLIC / "zh").mkdir(exist_ok=True)
+    (PUBLIC / "zh.html").write_text(
+        shell(f"中文圈专栏 · {SITE_NAME}", render_column_index(columns), description="中文推特圈日刊，按主题整理，不是对单一英文原文的改写。", active="zh", canonical="/zh"),
+        encoding="utf-8",
+    )
+    for c in columns:
+        (PUBLIC / "zh" / f"{c['id']}.html").write_text(
+            shell(f"{c['title']} · {SITE_NAME}", render_column(c), description=c.get("dek") or c["title"], active="zh", canonical=column_url(c), article=c),
+            encoding="utf-8",
+        )
+
+    print(f"Built {len(articles)} articles and {len(columns)} columns → {PUBLIC}")
 
 
 if __name__ == "__main__":

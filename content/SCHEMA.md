@@ -90,11 +90,41 @@ git push origin main
 npm run deploy
 ```
 
-Outputs: `public/index.html`, `public/a/<id>.html`, fingerprinted `public/read/` payloads, `public/feed.xml`, `public/articles.json`. Deployment and rollback: [`DEPLOYMENT.md`](../DEPLOYMENT.md).
+Outputs: `public/index.html`, `public/a/<id>.html`, fingerprinted `public/read/` payloads, `public/feed.xml`, `public/articles.json`. Curated columns also write `public/zh/<id>.html`, `public/zh.html`, and `public/feed-zh.xml`. Deployment and rollback: [`DEPLOYMENT.md`](../DEPLOYMENT.md).
 
 ## Style
 
 Read [`EDITORIAL_PROMPT.md`](./EDITORIAL_PROMPT.md) and its stable reviewed addon [`EDITORIAL_ADDON.md`](./EDITORIAL_ADDON.md) first. Its fidelity/natural-Chinese rules override generic style templates. The writing-style/tropes references may help expression, but do not require questions, analogies, short-line emphasis or grand endings. Show the Chinese body **with its source-media references**, then **原文** (unaltered original text + media), then 原文链接. The same reference plan renders the Chinese RSS section. Do not ship Chinese KOL digests here.
+
+The overseas rewrite stream in `content/articles/` remains one source, one article, with an English (or other source-language) original and a Qiaomu Chinese rewrite. That stream must not be used for Chinese-circle roundups.
+
+## Curated Chinese-circle column (separate river)
+
+A daily 中文圈专栏 is a different content type. It lives in `content/columns/<id>.json`, not `content/articles/`. Public routes are `/zh/<id>` and the index `/zh`. It has its own RSS at `/feed-zh.xml`. It must not appear as an item in `/feed.xml` or `articles.json`, and must not be formatted as a single-author overseas rewrite.
+
+```json
+{
+  "id": "zh-circle-2026-11-30",
+  "type": "curated_column",
+  "column": "zh-circle",
+  "date": "2026-11-30",
+  "published_at": "2026-11-30T00:00:00+08:00",
+  "ingested_at": "2026-11-30T12:10:00+08:00",
+  "title": "中文标题",
+  "dek": "一句话导读",
+  "tags": ["中文圈", "专栏"],
+  "sources": [
+    {"author": "显示名", "handle": "username", "url": "https://x.com/username/status/…", "published_at": "2026-11-29T13:44:00+00:00"}
+  ],
+  "body_md": "完整中文正文（Markdown）。图片用正文里的 Markdown 图片，不要假装成单一 original.media。"
+}
+```
+
+- `date` / `published_at`: the **issue date** in Asia/Shanghai, not a single cited post's timestamp. Each cited post keeps its own time in `sources[].published_at` when known.
+- `ingested_at`: first time this issue was published on X News (`+08:00`). Set once; ordinary copy edits must not change it.
+- `type` must be `curated_column`. There is no single `source.url` / `source.author` / `original.text_md`. The on-page and `/feed-zh.xml` "来源" area is a list of related posts. Do not emit `qiaomu:versions` for this type: that contract assumes one original plus one Chinese rewrite.
+- Homepage and archive present this as a labeled 中文圈栏目, separate from the overseas discovery grid. Existing `/feed.xml` item order, `pubDate`, and rewrite/original isolation stay unchanged.
+
 
 ## Markdown rendering contract
 

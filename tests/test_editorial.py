@@ -66,3 +66,12 @@ class EditorialRegression(unittest.TestCase):
             text = article(slug)["body_md"]
             for old in ("我读完更在意", "如果你只记住一句", "终于有了一个很具体的对手方", "产品形态会跟着变", "足以改一条产品假设"):
                 self.assertNotIn(old, text, slug)
+
+    def test_schema_keeps_overseas_ban_and_documents_the_column_river(self):
+        schema = (ROOT / "content/SCHEMA.md").read_text()
+        prompt = (ROOT / "content/EDITORIAL_PROMPT.md").read_text()
+        self.assertIn("Do not ship Chinese KOL digests here", schema)
+        self.assertIn("curated_column", schema)
+        self.assertIn("content/columns/", schema)
+        self.assertIn("/feed-zh.xml", schema)
+        self.assertIn("中文圈专栏不走本提示词的单源改写流", prompt)
