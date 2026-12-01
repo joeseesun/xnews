@@ -1,5 +1,20 @@
 [
   {
+    "id": "anthropic-server-firmware-vulnerability",
+    "date": "2026-11-30",
+    "title": "漏洞在EDK II里待了18年，TianoCore把远程代码执行标到了9.5分",
+    "dek": "Anthropic用未公开的内部研究模型，在服务器固件项目EDK II的网络启动代码里发现了CVE-2026-97631。问题出在操作系统和Secure Boot生效之前。参考代码已在10月15日合入补丁，作者根据以往披露估计，更新到设备可能还要6到12个月以上。",
+    "url": "/a/anthropic-server-firmware-vulnerability",
+    "source_url": "https://www.anthropic.com/research/server-firmware-vulnerability",
+    "tags": [
+      "Anthropic",
+      "security",
+      "firmware",
+      "CVE",
+      "AI research"
+    ]
+  },
+  {
     "id": "sholto-opus-neon-pixel-repro",
     "date": "2026-11-28",
     "title": "通宵对照跑完后，两边离保留图像的中位数距离是29和28",
