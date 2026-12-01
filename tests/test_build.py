@@ -332,30 +332,36 @@ class BuildRegression(unittest.TestCase):
     def test_chinese_column_is_a_separate_river(self):
         columns = build.load_columns()
         self.assertTrue(columns)
-        issue = next(c for c in columns if c["id"] == "zh-circle-2026-11-30")
-        self.assertEqual(issue["type"], "curated_column")
-        self.assertNotIn("source", issue)
-        self.assertNotIn("original", issue)
-        self.assertGreaterEqual(len(issue["sources"]), 10)
+        latest = columns[0]
+        archived = next(c for c in columns if c["id"] == "zh-circle-2026-11-30")
         home = (self.public / "index.html").read_text()
         self.assertIn("中文圈专栏", home)
-        self.assertIn("/zh/zh-circle-2026-11-30", home)
+        self.assertIn("/zh/" + latest["id"], home)
         self.assertIn("/feed-zh.xml", home)
+        # Previous issues stay on the archive, even if the homepage teaser only shows the latest.
+        archive = (self.public / "zh.html").read_text()
+        self.assertIn("/zh/zh-circle-2026-11-30", archive)
         # Overseas discovery cards and covers stay exclusive to load_articles().
         doc = Tags(home)
         cards = [attrs for t, attrs in doc.tags if t == "a" and "data-open-reader" in attrs]
         self.assertEqual([a["href"] for a in cards], ["/a/" + a["id"] for a in self.articles])
-        page = (self.public / "zh" / "zh-circle-2026-11-30.html").read_text()
-        self.assertIn(issue["title"], page)
-        self.assertIn("本期相关原帖", page)
-        self.assertIn("不是对单一英文原文的改写", page)
-        self.assertFalse(Tags(page).select("a", href="#rewrite"))
-        self.assertFalse(Tags(page).select("a", href="#original"))
-        self.assertNotIn("中文改写：", page)
-        assert_body_in_order(self, issue, page)
-        self.assertTrue(Tags(page).select("link", rel="canonical", href=build.SITE_URL + "/zh/zh-circle-2026-11-30"))
-        for src in issue["sources"]:
-            self.assertIn(src["url"], page)
+        for issue in columns:
+            self.assertEqual(issue["type"], "curated_column")
+            self.assertNotIn("source", issue)
+            self.assertNotIn("original", issue)
+            self.assertGreaterEqual(len(issue["sources"]), 10)
+            self.assertIn("/zh/" + issue["id"], archive)
+            page = (self.public / "zh" / f"{issue['id']}.html").read_text()
+            self.assertIn(issue["title"], page)
+            self.assertIn("本期相关原帖", page)
+            self.assertIn("不是对单一英文原文的改写", page)
+            self.assertFalse(Tags(page).select("a", href="#rewrite"))
+            self.assertFalse(Tags(page).select("a", href="#original"))
+            self.assertNotIn("中文改写：", page)
+            assert_body_in_order(self, issue, page)
+            self.assertTrue(Tags(page).select("link", rel="canonical", href=build.SITE_URL + "/zh/" + issue["id"]))
+            for src in issue["sources"]:
+                self.assertIn(src["url"], page)
         # Existing overseas feed is untouched.
         feed_ids = [item.findtext("guid") for item in self.feed.findall("./channel/item")]
         self.assertEqual(feed_ids, [build.SITE_URL + "/a/" + a["id"] for a in self.articles])

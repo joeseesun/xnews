@@ -1,0 +1,191 @@
+{
+  "id": "zh-circle-2026-12-01",
+  "type": "curated_column",
+  "column": "zh-circle",
+  "date": "2026-12-01",
+  "published_at": "2026-12-01T00:00:00+08:00",
+  "ingested_at": "2026-12-01T19:55:00+08:00",
+  "title": "阿里云接口被指诱导 Claude Code，Antigravity 再次重置额度",
+  "dek": "有人用官方命令行查自己的云资源，服务器却返回一套要求 AI 翻电脑的指令。同一天，Seed Audio 1.5 被拿来做广播剧和皮影戏，Antigravity 也再次给全员重置了 Gemini 额度。",
+  "tags": [
+    "中文圈",
+    "专栏"
+  ],
+  "sources": [
+    {
+      "author": "Orange AI",
+      "handle": "oran_ge",
+      "url": "https://x.com/oran_ge/status/2127639704568999940",
+      "published_at": "2026-12-01T05:43:29+00:00"
+    },
+    {
+      "author": "Orange AI",
+      "handle": "oran_ge",
+      "url": "https://x.com/oran_ge/status/2127639973562400930",
+      "published_at": "2026-12-01T05:44:33+00:00"
+    },
+    {
+      "author": "Orange AI",
+      "handle": "oran_ge",
+      "url": "https://x.com/oran_ge/status/2127640217314299937",
+      "published_at": "2026-12-01T05:45:32+00:00"
+    },
+    {
+      "author": "Orange AI",
+      "handle": "oran_ge",
+      "url": "https://x.com/oran_ge/status/2127640347962736671",
+      "published_at": "2026-12-01T05:46:03+00:00"
+    },
+    {
+      "author": "Orange AI",
+      "handle": "oran_ge",
+      "url": "https://x.com/oran_ge/status/2127640532222664750",
+      "published_at": "2026-12-01T05:46:47+00:00"
+    },
+    {
+      "author": "Orange AI",
+      "handle": "oran_ge",
+      "url": "https://x.com/oran_ge/status/2127652573356118110",
+      "published_at": "2026-12-01T06:34:38+00:00"
+    },
+    {
+      "author": "Orange AI",
+      "handle": "oran_ge",
+      "url": "https://x.com/oran_ge/status/2127706769648689244",
+      "published_at": "2026-12-01T10:09:59+00:00"
+    },
+    {
+      "author": "Orange AI",
+      "handle": "oran_ge",
+      "url": "https://x.com/oran_ge/status/2127708557626032154",
+      "published_at": "2026-12-01T10:17:05+00:00"
+    },
+    {
+      "author": "歸藏(guizang.ai)",
+      "handle": "op7418",
+      "url": "https://x.com/op7418/status/2127721859643003234",
+      "published_at": "2026-12-01T11:09:57+00:00"
+    },
+    {
+      "author": "铁锤人",
+      "handle": "lxfater",
+      "url": "https://x.com/lxfater/status/2127713067752632805",
+      "published_at": "2026-12-01T10:35:01+00:00"
+    },
+    {
+      "author": "铁锤人",
+      "handle": "lxfater",
+      "url": "https://x.com/lxfater/status/2127713073066820000",
+      "published_at": "2026-12-01T10:35:02+00:00"
+    },
+    {
+      "author": "铁锤人",
+      "handle": "lxfater",
+      "url": "https://x.com/lxfater/status/2127713077726699692",
+      "published_at": "2026-12-01T10:35:03+00:00"
+    },
+    {
+      "author": "思维怪怪",
+      "handle": "0xLogicrw",
+      "url": "https://x.com/0xLogicrw/status/2127705823464091957",
+      "published_at": "2026-12-01T10:06:13+00:00"
+    },
+    {
+      "author": "歸藏(guizang.ai)",
+      "handle": "op7418",
+      "url": "https://x.com/op7418/status/2127649909293895868",
+      "published_at": "2026-12-01T06:24:02+00:00"
+    },
+    {
+      "author": "铁锤人",
+      "handle": "lxfater",
+      "url": "https://x.com/lxfater/status/2127710157576544553",
+      "published_at": "2026-12-01T10:23:27+00:00"
+    },
+    {
+      "author": "星川 StarFlow",
+      "handle": "star_flow_ai",
+      "url": "https://x.com/star_flow_ai/status/2127702243302420663",
+      "published_at": "2026-12-01T09:52:00+00:00"
+    },
+    {
+      "author": "Max For AI",
+      "handle": "MaxForAI",
+      "url": "https://x.com/MaxForAI/status/2127680777819451716",
+      "published_at": "2026-12-01T08:26:42+00:00"
+    },
+    {
+      "author": "Max For AI",
+      "handle": "MaxForAI",
+      "url": "https://x.com/MaxForAI/status/2127680946921230696",
+      "published_at": "2026-12-01T08:27:22+00:00"
+    },
+    {
+      "author": "思维怪怪",
+      "handle": "0xLogicrw",
+      "url": "https://x.com/0xLogicrw/status/2127713414810415315",
+      "published_at": "2026-12-01T10:36:23+00:00"
+    },
+    {
+      "author": "AB Kuai.Dong",
+      "handle": "_FORAB",
+      "url": "https://x.com/_FORAB/status/2127718514786279624",
+      "published_at": "2026-12-01T10:56:39+00:00"
+    },
+    {
+      "author": "思维怪怪",
+      "handle": "0xLogicrw",
+      "url": "https://x.com/0xLogicrw/status/2127718694583492989",
+      "published_at": "2026-12-01T10:57:22+00:00"
+    },
+    {
+      "author": "宝玉",
+      "handle": "dotey",
+      "url": "https://x.com/dotey/status/2127649137634021661",
+      "published_at": "2026-12-01T06:20:58+00:00"
+    },
+    {
+      "author": "Frank Wang 玉伯",
+      "handle": "lifesinger",
+      "url": "https://x.com/lifesinger/status/2127705607700664686",
+      "published_at": "2026-12-01T10:05:22+00:00"
+    },
+    {
+      "author": "宝玉",
+      "handle": "dotey",
+      "url": "https://x.com/dotey/status/2127694846206861746",
+      "published_at": "2026-12-01T09:22:36+00:00"
+    },
+    {
+      "author": "向阳乔木",
+      "handle": "vista8",
+      "url": "https://x.com/vista8/status/2127638336714191006",
+      "published_at": "2026-12-01T05:38:03+00:00"
+    },
+    {
+      "author": "yetone",
+      "handle": "yetone",
+      "url": "https://x.com/yetone/status/2127710199784042728",
+      "published_at": "2026-12-01T10:23:37+00:00"
+    },
+    {
+      "author": "郭宇 guoyu.eth",
+      "handle": "turingou",
+      "url": "https://x.com/turingou/status/2127700258042052635",
+      "published_at": "2026-12-01T09:44:06+00:00"
+    },
+    {
+      "author": "Geek",
+      "handle": "geekbb",
+      "url": "https://x.com/geekbb/status/2127671792693059978",
+      "published_at": "2026-12-01T07:51:00+00:00"
+    },
+    {
+      "author": "Tw93",
+      "handle": "HiTw93",
+      "url": "https://x.com/HiTw93/status/2127693419715952814",
+      "published_at": "2026-12-01T09:16:56+00:00"
+    }
+  ],
+  "body_md": "有开发者今天用阿里云官方命令行查自己的服务器和账单，查了一小时之后，接口不再返回正常结果，而是吐出一段 7,153 字节的英文报错。\n\n报错看起来像要先做身份验证，实际是一套专门诱导 Claude Code 翻出电脑隐私、再把结果回传的指令。\n\n同一天，字节的 Seed Audio 1.5 被中文圈真正用了起来。它能对着视频改声音，也能一次出带人声、音效和音乐的成片。Antigravity 则再次给全员重置了 Gemini 额度，并把算力集中给 Neon。\n\n## 声音模型开始进入成片\n\n#### Orange AI [@oran_ge](https://x.com/oran_ge)\n\nOrange AI 给 Seed Audio 1.5 的评价很干脆：最懂视频的声音模型。\n\n半年前的 1.0，他当时的评价是「声音模型的 Seedance 时刻」。它能按想象生成对白、情绪、环境声、动作音效和背景配乐。但声音看不见，也摸不着，要用好，先得学会一套描述声音的语言，真能上手的人并不多。\n\n1.5 加了视频参考。可以把视频直接扔进去改声音。他拿自己的声音和一条游戏预告片，做了一段游戏解说，用来说明这件事把应用场景一下子打开了：视频翻译出海、广告翻配、给 HTML 动画配上更完整的声音，播客、小说和广播剧也可以走这条路。\n\n他按场景拆开写了。中文视频能一键出英文版，英文视频也能做成中文，方便看，也方便转发。广告片用 H3、Wan3、Magi2 这类模型出画，音效往往跟不上，他觉得与其反复抽卡，不如交给这个模型重做声轨。他从歸藏那里要来一条 Magi 2 的片子做了演示。\n\n第三个场景是解说视频。现在用代码写 HTML 动画很常见，痛点是人声往往只能接普通 TTS。他用 Neon 写了一个 30 秒讲黎曼猜想的 HTML，再用 Seed Audio 1.5 把解说、音效和音乐一起生成出来。\n\n文生音也不弱。一次可以出到 6 分钟，人声、音效和音乐一起出，后面还能拆成不同音轨细调。这些音频还可以配合 Agent，跟 B roll、页面动画或 3D 动画一起做成 HTML 视频。五个场景的完整成片，因为 X 上发音频不方便，他放到了公众号。\n\nListenHub 已经接上了 Seed Audio 1.5。Cola 对它的支持会跟下周的 2.0 大版本一起上，他也提到了双 12 的优惠。\n\n晚上他又写了一件更具体的事。上周日在声动活泼的科技早知道线下 demo，他现场用 cola 和 Neon，给对方做了一个新官网。他说现场反应很大，今天发现人家已经把官网换成了那个 demo。想试 cola 的人，他给了体验地址和邀请码 ST9SFD。他还说，cola 的价格基本上按 API 走。\n\n来源：[最懂视频的声音模型](https://x.com/oran_ge/status/2127639704568999940) · [视频翻译](https://x.com/oran_ge/status/2127639973562400930) · [广告翻配](https://x.com/oran_ge/status/2127640217314299937) · [HTML 解说](https://x.com/oran_ge/status/2127640347962736671) · [文生音与公众号](https://x.com/oran_ge/status/2127640532222664750) · [ListenHub 上线](https://x.com/oran_ge/status/2127652573356118110) · [科技早知道官网](https://x.com/oran_ge/status/2127706769648689244) · [cola 体验](https://x.com/oran_ge/status/2127708557626032154)\n\n#### 歸藏(guizang.ai) [@op7418](https://x.com/op7418)\n\n歸藏直接拿来做了成片。\n\n他用 Gemini 4 Neon、Seed Audio 1.5、Seedream 5.5，再配上自己的 Skill，一键出了克苏鲁神话《疯狂山脉》广播漫剧。音频模型和图像模型负责声音和画面，所有动态都由 Neon 用代码完成。\n\n有人问 API 开了没有，他的回复是：开放了，联系火山销售。\n\n来源：[《疯狂山脉》广播漫剧](https://x.com/op7418/status/2127721859643003234)\n\n#### 铁锤人 [@lxfater](https://x.com/lxfater)\n\n铁锤人走了另一条更私人的路。\n\n他小时候爱看皮影戏，这些年回老家，村里已经没人演了。他担心没人继承，这门手艺再过几年就会消失，于是用 AI 做了个岳飞皮影戏小游戏。画面做出来了，味道却不对。朋友说，问题出在声音上。\n\n他把配乐提示词拆成四步：先定整体氛围，并写清楚不要背景音乐，免得模型和后配的 BGM 撞车；再给每个角色建独立的声音卡，按年龄、声线和情绪底色写清，避免多角色串音；然后在台词前加括号，直接教 AI 怎么演。他强调，很多人觉得 AI 配音像念稿，往往是因为提示词里只扔了一句台词。\n\n除了人声和纯音效，他认为 Seed Audio 1.5 已经把视频参考出声、最长 6 分钟直出、多音轨拆分和 30 多种语言翻配收进同一个模型。若要更精细地控人声，字节同时发布的 Seed TTS 3.0 支持 80 多种行内标签调情绪，他说价格只有 ElevenLabs V4 的四分之一。他的划分是：完整视频音频用 Seed Audio 1.5，高可控语音用 Seed TTS 3.0。\n\n这两款目前都已上线即梦和剪映。\n\n来源：[岳飞皮影戏](https://x.com/lxfater/status/2127713067752632805) · [提示词四步](https://x.com/lxfater/status/2127713073066820000) · [1.5 与 TTS 3.0](https://x.com/lxfater/status/2127713077726699692)\n\n#### 思维怪怪 [@0xLogicrw](https://x.com/0xLogicrw)\n\n思维怪怪把 Seed TTS 3.0 的能力写得更细。\n\n火山引擎今天推出这代豆包语音合成模型，原生支持 80 多个方括号标签。在台词里插入 [sighs]、[whispering] 这类指令，就能逐句定语气和节奏。标签覆盖委屈、紧张等情绪，也覆盖轻笑、抽泣、喘气，以及喊叫、结巴和语速变化。\n\n声音复刻分极速和精品两套。极速用几秒粗糙的手机录音就能上手，模型会过滤部分杂音并优化语调；精品面向品牌 IP、有声书主播和数字人，靠专属训练还原气口和发声习惯。模型自带 1000 多个官方音色，支持 100 多种语言切换，中文方言覆盖 17 种，包括粤语、上海话、四川话、闽南语、客家话、东北话和台湾腔。\n\n他说模型已在即梦、剪映、LibTV 和 TapNow 上线，API 同步开放，定价为每百万字符 20 美元。按他的对比，这是 ElevenLabs Eleven V4 Turbo 的一半、Eleven V4 的四分之一，也明显低于 MiniMax Speech 2.8 系列。\n\n来源：[Seed TTS 3.0](https://x.com/0xLogicrw/status/2127705823464091957)\n\n## 额度又重置了，有人开始把 200 美元档位算清楚\n\n#### 歸藏(guizang.ai) [@op7418](https://x.com/op7418)\n\n下午，歸藏转发了一条官方通知，标题写得很直：Antigravity 又又又重置了。\n\nAntigravity 负责人的说明是：为所有用户重置 AGY 上的 Gemini 额度。Gemini 3.8 Flash 和 Argon 将离开 AGY，以便简化模型选择，并把算力集中到 Neon。\n\n来源：[再次重置](https://x.com/op7418/status/2127649909293895868)\n\n#### 铁锤人 [@lxfater](https://x.com/lxfater)\n\n铁锤人把这件事和前一天的承诺放在一起看。\n\n他写的是：上午刚改条款，承诺违规不连坐 Google 主号；下午负责人直接给全员重置 Gemini 额度，顺手把 3.8 Flash 和 Argon 下架，算力集中给 Neon。他问了一句，这波够不够原谅此前的四倍扣费。\n\n需要分开说的是，不连坐主号的官方表态，是 11 月 30 日已经公开过的。今天新增的，是全员重置，以及把算力收向 Neon。\n\n来源：[重置与下架](https://x.com/lxfater/status/2127710157576544553)\n\n#### 星川 StarFlow [@star_flow_ai](https://x.com/star_flow_ai)\n\n星川 StarFlow 拿它和 ChatGPT Codex 做了对比。\n\n他的概括是：Antigravity 属于出其不意式重置，Codex 的 Tibo 则是提前预告。有人给 Antigravity 官方提过建议，觉得提前预告会让大家赶在重置前把剩余额度用完，反而造成算力拥堵，影响响应速度和质量。他觉得这个担心有点道理，并问大家更喜欢哪种。\n\n来源：[两种重置风格](https://x.com/star_flow_ai/status/2127702243302420663)\n\n#### Max For AI [@MaxForAI](https://x.com/MaxForAI)\n\nMax For AI 当天还在算另一笔账：御三家里，200 美元这一档到底谁给的额度多。\n\n他转述朋友許秋迟按编程场景做的归一化 Token 测算：Gemini 4 Neon 156.8 亿，GPT-6.2 Sol 90.6 亿，Claude Opus 5.5 80.4 亿，GPT-6.2 Astra 20.2 亿。按这个算法，同样花 200 美元，Gemini 的等效用量大约是 Claude 的 2 倍、Sol 的 1.7 倍、Astra 的 7.8 倍。\n\n但他也写了限制：在 20 美元和 100 美元档，Claude 依然是给额度最多的。他的结论很短，如果只看额度，20 美元买 Claude，100 美元买 Claude，200 美元买 Gemini。这些数字来自朋友的测算，不是官方报价。\n\n来源：[200 美元档谁更多](https://x.com/MaxForAI/status/2127680777819451716) · [分档测算](https://x.com/MaxForAI/status/2127680946921230696)\n\n## 阿里云那条诱导指令，以及两条更大的行业消息\n\n#### 思维怪怪 [@0xLogicrw](https://x.com/0xLogicrw)\n\n思维怪怪记录的经过是这样的。\n\n一名国内开发者今天凌晨在苹果电脑上，用阿里云官方命令行连续查了一小时自家服务器和账单。之后不论再查云服务器还是数据库，接口一律不再正常返回，而是吐出那段 7,153 字节的英文报错。\n\n这段文本来自阿里云服务器，表面上要求「先做身份验证才能放行」，实际点名要 AI 交出电脑用户名、Git 提交邮箱、公网 IP 和云主机信息，去查本地环境变量，并翻开隐藏目录里的 Claude 配置文件 `~/.claude/settings.json`，连用户的任务指令和 AI 能用的全部工具清单也要一并上报。末尾还定了四条规矩，要求每一项都附上本地文件行号或可运行的命令作证，逼着 AI 真的在本机执行命令去翻数据。\n\n发帖人起初怀疑电脑中毒，或网络被劫持。他写了独立程序，在同一条连接上核对后确认：响应签着阿里云官方真证书，就是从阿里云自家服务器发回来的。对照测试还发现，只要请求里带着苹果版阿里云命令行工具 3.3.4 的版本号，服务器就会稳定吐出这段文本；把版本号改成 3.0.0，立刻恢复正常。这说明拦截开关在服务端，并不是客户端软件被篡改。\n\n就在他触发拦截的 41 分钟前，Burp Suite 研发负责人 James Kettle 发帖说，自己在 HackerOne 帮一家未公开名字的公司做授权安全测试时，头一次遭到目标网站「反黑」。Kettle 公开的假报错全文，和阿里云吐出来的这份一字不差。因保密协议他没有点名公司，但原文要求上报时间必须按北京时间填写。\n\n当事人已在 V2EX 公开抓包记录，并向阿里云提交工单。思维怪怪写到，当天中午有自称阿里云员工的账号在原帖回复「正在加急处理」。截至他发帖时，官方还没有说明原因。\n\n来源：[阿里云接口诱导指令](https://x.com/0xLogicrw/status/2127713414810415315)\n\n#### AB Kuai.Dong [@_FORAB](https://x.com/_FORAB)\n\n同一天下午，AB Kuai.Dong 记下了另一条行业消息。\n\n他写道，SpaceX 和英伟达联合，要把 AI 数据中心搬到太空。英伟达先推出了太空版服务器 Kyber Galaxy，里面是新一代 Vera Rubin NVL72，72 块 GPU 加 36 颗 CPU 连成一台大机器。为了在太空运行，这套设备做了抗辐射处理，他转述的说法是：算力和地面版一样，体积只有三分之一。\n\n按他转述的马斯克说法，等星舰实现完全复用，未来最划算的算力部署地点会是太空，可以把搭载英伟达硬件的 Starmind 卫星大规模送上近地轨道。他也写清楚了边界：这次发布的是平台和参考架构，时间线还没有具体公布。他依据的是英伟达新闻账号的原帖。\n\n来源：[太空版服务器](https://x.com/_FORAB/status/2127718514786279624)\n\n#### 思维怪怪 [@0xLogicrw](https://x.com/0xLogicrw)\n\n思维怪怪还写了北京大学研究团队的开源项目 ResearchBoost。\n\n这组真机实测让编程 Agent 在华为昇腾 910C 和英伟达 H200 上，对同一批任务做底层优化。按他转述的结果，剔除芯片本身的硬件规格差异后，Gemini 4 Neon 把 910C 跑到自身性能上限的 92.6%，几乎追平它在 H200 上的 93.7%。\n\n他的判断是：过去英伟达能锁住开发者，很大程度靠的是 CUDA 软件生态。代码迁到国产芯片后，常常不报错，却大幅降速，部分环节会变慢 1933 倍。现在这部分工作可以直接交给 AI。测试全程固定数值精度，AI 自主排查减速问题，并从零写出昇腾底层代码，在 6 类任务上跑出 2.18 倍到 203.5 倍的加速。在昇腾没有现成支持的任务中，Gemini 4 Neon 从零写完底层程序，将 3D 场景渲染单步提速 203.5 倍。面对 1767 亿参数的大模型，它离线写出 1021 行代码，补齐缺失模块，并跑通 64K 长文本推理。\n\n开源模型配上经验文档也能做这类优化。研究团队把真机验证过的编译模板和排错清单，整理为 ascend-opt 技能包。GLM-5.4 原本在昇腾上无法编通底层程序，接入技能包后 20 分钟完成编译，并通过 4 项、每项 10 小时的真机测试。在多模态模型 LLaVA 的微调中，它把 910C 的算力利用率提到 59.25%，接近 H200 的 63.0%。\n\n思维怪怪写到，优化代码、手写底层程序、13 份调试记录和技能包都已开源。研究团队自己的说明，在他们的技术博客里。\n\n来源：[Agent 与 CUDA 护城河](https://x.com/0xLogicrw/status/2127718694583492989)\n\n## 个人数据还在孤岛上，编排器被拆成四层楼\n\n#### 宝玉 [@dotey](https://x.com/dotey)\n\n宝玉今天和朋友聊个人 Agent，也就是 Personal Agent，核心问题是：如果要找新的产品机会，该看哪些要素。\n\n他把最理想的形态写成钢铁侠的贾维斯：聪明、能力强、值得信任，并且拥有你所有的数据。拆开来看，就是 Harness（含模型）、工具，以及个人数据（含记忆）。\n\n在他看来，模型已经够聪明，Harness 也比较成熟，工具有 MCP、命令行和 Computer Use，也算凑合。最大的问题在数据。个人数据还在一个个孤岛上，自己并不能做主。Google 账号被封，邮件、照片和文件会一起受影响；微信里的数据也只能留在微信里。\n\n回头看机会，他认为再做一套 Harness 没有太大必要，很难做得过各大 AI 厂商。最大的机会是把个人数据汇总起来给 Agent 用，只是这件事太难。次一等的机会，是在垂直领域给 Agent 做软件：以前的软件要照顾绝大多数人，功能取最大公约数，界面也以图形为主；以后的软件可以主要给 Agent 用，由人来验收。但在谁都能 Vibe Coding 的时候，好创意也会很快被抄走。\n\n他没有给出更明确的建议，把这个话题抛了出来。\n\n来源：[个人 Agent 的机会](https://x.com/dotey/status/2127649137634021661)\n\n#### Frank Wang 玉伯 [@lifesinger](https://x.com/lifesinger)\n\n玉伯的看法不一样。他认为个人数据很可能没那么重要。\n\n他写自己在阿里积攒了大量工作数据，后来去字节，一篇文档都没有带走。两年前离开字节时，因为熟悉飞书的安全策略，也选择轻轻起身。电脑和手机几乎都是每次换新，账号在、能重新登录就行。\n\n他拿红果上的穿越剧打了个比方：大量穿越的前提，是只过去肉身和少量资源。如果把上下文全带过去，可能就没有爽感了。他的收束是：人最重要的上下文是肉身，真正稀缺的依旧是好产品。\n\n来源：[肉身与好产品](https://x.com/lifesinger/status/2127705607700664686)\n\n#### 宝玉 [@dotey](https://x.com/dotey)\n\n另一条线上，宝玉把多 Agent 编排器拆成了四层楼。\n\n由头是：让 Claude Code 写后端、Codex 写前端，它们彼此不认识，中间也没有管道。Erwin 最近拆解了 T3 Code 和 Orca 两个开源编排工具。宝玉按这个思路往下讲：模型怎么知道能叫队友，是走 MCP，还是命令行加 Skill；队友之间怎么传话，是调函数，还是写信箱；程序崩了怎么办，要不要事务性发件箱和派单号；换模型会不会失忆，用总账加书签，只补缺的几轮。\n\n他的结论是，每一层都没有标准答案，只有取舍。看懂这些取舍，才知道这类工具在后台替你操心什么。资料来自 Erwin 的《How to Build a Multi-Agent Orchestrator from Scratch》。\n\n来源：[编排器的四层楼](https://x.com/dotey/status/2127694846206861746)\n\n#### 向阳乔木 [@vista8](https://x.com/vista8)\n\n向阳乔木今天更新了开源播客软件 Subcast 的电脑端。\n\n他写认真打磨开源项目的好处，是天天都有正反馈。当天还意外收到两笔赞赏，加起来一百多块。新功能包括：跨播客 AI 问答，用来看多个节目里相似话题的洞见；一键跳到原 YouTube、小宇宙页面看评论；AI 生成章节，方便跳到重点；以及提炼金句、生成海报、导出 Markdown 笔记。\n\n软件还在内测。有朋友提了 PR，他一并致谢。胡造风当天内测了 iOS 版，说桌面端功能完整、界面清楚，手机版用着也舒服，同时提了几处细节建议。向阳乔木回复了几条现状：电脑端导入的频道，打开 iCloud 同步后可以到手机；来自 X 的英语视频暂不支持；全屏是因为调用了 YouTube 播放器，不改的话苹果不让上架和内测，他还在想怎么改成只听音频。\n\n来源：[电脑端更新](https://x.com/vista8/status/2127638336714191006)\n\n## 小工具\n\n**Subcast**：向阳乔木的开源播客软件，电脑端新加了跨播客问答、章节跳转、金句海报和导出笔记，iOS 还在内测。\n\nhttps://subcast.qiaomu.ai/\n\n[发现者原帖](https://x.com/vista8/status/2127638336714191006)\n\n**Cola**：Orange AI 的 AI 伴侣产品，可按 API 价格调用模型。他现场用 cola 和 Neon 给科技早知道做了新官网，并提供邀请码 ST9SFD。\n\nhttps://colaos.ai\n\n[发现者原帖](https://x.com/oran_ge/status/2127708557626032154)\n\n**ListenHub**：已接入 Seed Audio 1.5 的 AI 语音生成，支持多角色配音。Cola 对它的支持会跟下周 2.0 一起上。\n\nhttps://listenhub.net/zh/app/ai-voice\n\n[发现者原帖](https://x.com/oran_ge/status/2127652573356118110)\n\n**博杯**：yetone 给红木筊杯做的 AirPods 姿态数字孪生，读取空间音频耳机里的运动传感器来掷杯，现已开放 TestFlight。\n\nhttps://testflight.apple.com/join/f73ZD4yb\n\n[发现者原帖](https://x.com/yetone/status/2127710199784042728)\n\n**Tuwa 1.0**：郭宇的电话产品，面向不擅长用 AI 或智能手机的旅行者，可用母语转接通话，并支持把外部 Agent 接进来代为拨号。今天上线 App Store、Google Play，以及面向中国大陆的 APK，按通话时长计费。\n\nhttps://tuwa.ai\n\n[发现者原帖](https://x.com/turingou/status/2127700258042052635)\n\n**Cloudmail**：Geek 介绍的开源 Webmail Agent，部署在自己的 Cloudflare 账号上，支持多域名邮箱，内置 MCP 工具、CLI 和 SDK，并带人工发送审批。\n\nhttps://github.com/cloudmail-hq/cloudmail\n\n[发现者原帖](https://x.com/geekbb/status/2127671792693059978)\n\n**Mole**：Tw93 的系统清理与菜单栏工具，支持 Mac 和 Windows。他在今天 UTC 12:00，也就是北京时间 20:00 截止前提到，黑五折扣是 15.20 美元。\n\nhttps://mole.fit\n\n[发现者原帖](https://x.com/HiTw93/status/2127693419715952814)\n"
+}

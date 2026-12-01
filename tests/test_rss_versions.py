@@ -174,8 +174,16 @@ class RssVersions(unittest.TestCase):
             assert_body_in_order(self, c, full)
             for src in c["sources"]:
                 self.assertIn(src["url"], full)
-        # Issue date 2026-11-30 00:00 +08 is 29 Nov 2026 16:00 UTC; not a single post time.
-        self.assertIn("29 Nov 2026 16:00:00 +0000", items[0].findtext("pubDate"))
+        # pubDate is the issue date (Asia/Shanghai midnight) in UTC, not a cited post time.
+        from datetime import timezone
+        from email.utils import format_datetime
+        self.assertIn(
+            format_datetime(build.parse_dt(columns[0]).astimezone(timezone.utc)),
+            items[0].findtext("pubDate"),
+        )
+        nov30 = next(c for c in columns if c["id"] == "zh-circle-2026-11-30")
+        nov30_item = next(item for item in items if item.findtext("guid").endswith("/" + nov30["id"]))
+        self.assertIn("29 Nov 2026 16:00:00 +0000", nov30_item.findtext("pubDate"))
 
 
 
