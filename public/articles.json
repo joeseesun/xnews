@@ -1,5 +1,35 @@
 [
   {
+    "id": "deepmind-cellgemma",
+    "date": "2026-12-01",
+    "title": "单独用CAR T清不掉这些肿瘤细胞，按模型挑出的药预处理后就被清除了",
+    "dek": "Google DeepMind发布开源模型CellGemma，在甲状腺癌细胞系里做了概念验证：先提高GPNMB表达，人源CAR T随后清除了这些细胞。作者没有把它写成临床试验。",
+    "url": "/a/deepmind-cellgemma",
+    "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+    "tags": [
+      "DeepMind",
+      "biology",
+      "CellGemma",
+      "CAR T",
+      "open model"
+    ]
+  },
+  {
+    "id": "anthropic-lattice-cryptography",
+    "date": "2026-11-30",
+    "title": "对ML-KEM-512，有些采样实例的格秩超过2的10400次方",
+    "dek": "Anthropic发布四篇格密码学理论论文。量子算法在渐近意义上更快，但对现行后量子标准并不实用。作者仍把ML-KEM和ML-DSA视为目前最强的公钥算法之列，同时降低了对结构格的长期信心。",
+    "url": "/a/anthropic-lattice-cryptography",
+    "source_url": "https://x.com/AnthropicAI/status/2127538548119339339",
+    "tags": [
+      "Anthropic",
+      "cryptography",
+      "post-quantum",
+      "lattices",
+      "AI research"
+    ]
+  },
+  {
     "id": "anthropic-server-firmware-vulnerability",
     "date": "2026-11-30",
     "title": "漏洞在EDK II里待了18年，TianoCore把远程代码执行标到了9.5分",
