@@ -1,0 +1,293 @@
+{
+  "id": "zh-circle-2026-12-02",
+  "type": "curated_column",
+  "column": "zh-circle",
+  "date": "2026-12-02",
+  "published_at": "2026-12-02T00:00:00+08:00",
+  "ingested_at": "2026-12-02T20:00:00+08:00",
+  "title": "巴菲特去世，亚马逊 Ergo 和 DeepSeek 国产推理同一天入场",
+  "dek": "96 岁的巴菲特去世，苹果把官网首页换成了悼念页。同一天，亚马逊放出 1.1 万亿参数的开源编码模型 Ergo，DeepSeek 则开源了昇腾上的生产级推理代码。向阳乔木和 yetone 也各自交出了新做的工具。",
+  "tags": [
+    "中文圈",
+    "专栏"
+  ],
+  "sources": [
+    {
+      "author": "Orange AI",
+      "handle": "oran_ge",
+      "url": "https://x.com/oran_ge/status/2127922055115047108",
+      "published_at": "2026-12-02T00:25:27+00:00"
+    },
+    {
+      "author": "qinbafrank",
+      "handle": "qinbafrank",
+      "url": "https://x.com/qinbafrank/status/2127906291142340612",
+      "published_at": "2026-12-01T23:22:49+00:00"
+    },
+    {
+      "author": "AB Kuai.Dong",
+      "handle": "_FORAB",
+      "url": "https://x.com/_FORAB/status/2128041023826022539",
+      "published_at": "2026-12-02T08:18:11+00:00"
+    },
+    {
+      "author": "AB Kuai.Dong",
+      "handle": "_FORAB",
+      "url": "https://x.com/_FORAB/status/2128033402154876937",
+      "published_at": "2026-12-02T07:47:54+00:00"
+    },
+    {
+      "author": "AB Kuai.Dong",
+      "handle": "_FORAB",
+      "url": "https://x.com/_FORAB/status/2128080792211554612",
+      "published_at": "2026-12-02T10:56:13+00:00"
+    },
+    {
+      "author": "Orange AI",
+      "handle": "oran_ge",
+      "url": "https://x.com/oran_ge/status/2127898736504475959",
+      "published_at": "2026-12-01T22:52:47+00:00"
+    },
+    {
+      "author": "Orange AI",
+      "handle": "oran_ge",
+      "url": "https://x.com/oran_ge/status/2127897613576126682",
+      "published_at": "2026-12-01T22:48:20+00:00"
+    },
+    {
+      "author": "宝玉",
+      "handle": "dotey",
+      "url": "https://x.com/dotey/status/2127885185647579533",
+      "published_at": "2026-12-01T21:58:57+00:00"
+    },
+    {
+      "author": "qinbafrank",
+      "handle": "qinbafrank",
+      "url": "https://x.com/qinbafrank/status/2128011180891615254",
+      "published_at": "2026-12-02T06:19:36+00:00"
+    },
+    {
+      "author": "图拉鼎",
+      "handle": "tualatrix",
+      "url": "https://x.com/tualatrix/status/2127971922302624195",
+      "published_at": "2026-12-02T03:43:36+00:00"
+    },
+    {
+      "author": "图拉鼎",
+      "handle": "tualatrix",
+      "url": "https://x.com/tualatrix/status/2128032372448985322",
+      "published_at": "2026-12-02T07:43:49+00:00"
+    },
+    {
+      "author": "图拉鼎",
+      "handle": "tualatrix",
+      "url": "https://x.com/tualatrix/status/2128045457373020520",
+      "published_at": "2026-12-02T08:35:48+00:00"
+    },
+    {
+      "author": "Max For AI",
+      "handle": "MaxForAI",
+      "url": "https://x.com/MaxForAI/status/2127801523032019353",
+      "published_at": "2026-12-01T16:26:30+00:00"
+    },
+    {
+      "author": "铁锤人",
+      "handle": "lxfater",
+      "url": "https://x.com/lxfater/status/2127968668684308680",
+      "published_at": "2026-12-02T03:30:41+00:00"
+    },
+    {
+      "author": "铁锤人",
+      "handle": "lxfater",
+      "url": "https://x.com/lxfater/status/2128046925949657246",
+      "published_at": "2026-12-02T08:41:39+00:00"
+    },
+    {
+      "author": "AB Kuai.Dong",
+      "handle": "_FORAB",
+      "url": "https://x.com/_FORAB/status/2128089158107496620",
+      "published_at": "2026-12-02T11:29:27+00:00"
+    },
+    {
+      "author": "思维怪怪",
+      "handle": "0xLogicrw",
+      "url": "https://x.com/0xLogicrw/status/2128077452455141543",
+      "published_at": "2026-12-02T10:42:57+00:00"
+    },
+    {
+      "author": "向阳乔木",
+      "handle": "vista8",
+      "url": "https://x.com/vista8/status/2127799073914929505",
+      "published_at": "2026-12-01T16:16:46+00:00"
+    },
+    {
+      "author": "向阳乔木",
+      "handle": "vista8",
+      "url": "https://x.com/vista8/status/2127884888040944053",
+      "published_at": "2026-12-01T21:57:46+00:00"
+    },
+    {
+      "author": "向阳乔木",
+      "handle": "vista8",
+      "url": "https://x.com/vista8/status/2127993133325770885",
+      "published_at": "2026-12-02T05:07:53+00:00"
+    },
+    {
+      "author": "向阳乔木",
+      "handle": "vista8",
+      "url": "https://x.com/vista8/status/2128011369463325146",
+      "published_at": "2026-12-02T06:20:21+00:00"
+    },
+    {
+      "author": "向阳乔木",
+      "handle": "vista8",
+      "url": "https://x.com/vista8/status/2128019574188896613",
+      "published_at": "2026-12-02T06:52:57+00:00"
+    },
+    {
+      "author": "yetone",
+      "handle": "yetone",
+      "url": "https://x.com/yetone/status/2128037096032195069",
+      "published_at": "2026-12-02T08:02:35+00:00"
+    },
+    {
+      "author": "yetone",
+      "handle": "yetone",
+      "url": "https://x.com/yetone/status/2128038346945691898",
+      "published_at": "2026-12-02T08:07:33+00:00"
+    },
+    {
+      "author": "yetone",
+      "handle": "yetone",
+      "url": "https://x.com/yetone/status/2128043333184528681",
+      "published_at": "2026-12-02T08:27:22+00:00"
+    },
+    {
+      "author": "yetone",
+      "handle": "yetone",
+      "url": "https://x.com/yetone/status/2127867032502964477",
+      "published_at": "2026-12-01T20:46:49+00:00"
+    },
+    {
+      "author": "yetone",
+      "handle": "yetone",
+      "url": "https://x.com/yetone/status/2128010091291193613",
+      "published_at": "2026-12-02T06:15:16+00:00"
+    },
+    {
+      "author": "歸藏(guizang.ai)",
+      "handle": "op7418",
+      "url": "https://x.com/op7418/status/2127942293877608473",
+      "published_at": "2026-12-02T01:45:52+00:00"
+    },
+    {
+      "author": "歸藏(guizang.ai)",
+      "handle": "op7418",
+      "url": "https://x.com/op7418/status/2127947722334625998",
+      "published_at": "2026-12-02T02:07:27+00:00"
+    },
+    {
+      "author": "数字生命卡兹克",
+      "handle": "Khazix0918",
+      "url": "https://x.com/Khazix0918/status/2127977232861974939",
+      "published_at": "2026-12-02T04:04:42+00:00"
+    },
+    {
+      "author": "宝玉",
+      "handle": "dotey",
+      "url": "https://x.com/dotey/status/2127850035110912220",
+      "published_at": "2026-12-01T19:39:16+00:00"
+    },
+    {
+      "author": "宝玉",
+      "handle": "dotey",
+      "url": "https://x.com/dotey/status/2127943411755839738",
+      "published_at": "2026-12-02T01:50:19+00:00"
+    },
+    {
+      "author": "AB Kuai.Dong",
+      "handle": "_FORAB",
+      "url": "https://x.com/_FORAB/status/2128024880469901773",
+      "published_at": "2026-12-02T07:14:02+00:00"
+    },
+    {
+      "author": "宝玉",
+      "handle": "dotey",
+      "url": "https://x.com/dotey/status/2127989283994661287",
+      "published_at": "2026-12-02T04:52:36+00:00"
+    },
+    {
+      "author": "qinbafrank",
+      "handle": "qinbafrank",
+      "url": "https://x.com/qinbafrank/status/2128053689084698700",
+      "published_at": "2026-12-02T09:08:31+00:00"
+    },
+    {
+      "author": "思维怪怪",
+      "handle": "0xLogicrw",
+      "url": "https://x.com/0xLogicrw/status/2127972912162578661",
+      "published_at": "2026-12-02T03:47:32+00:00"
+    },
+    {
+      "author": "思维怪怪",
+      "handle": "0xLogicrw",
+      "url": "https://x.com/0xLogicrw/status/2127996580418703423",
+      "published_at": "2026-12-02T05:21:35+00:00"
+    },
+    {
+      "author": "思维怪怪",
+      "handle": "0xLogicrw",
+      "url": "https://x.com/0xLogicrw/status/2128067428332814433",
+      "published_at": "2026-12-02T10:03:07+00:00"
+    },
+    {
+      "author": "宝玉",
+      "handle": "dotey",
+      "url": "https://x.com/dotey/status/2127991876347375636",
+      "published_at": "2026-12-02T05:02:54+00:00"
+    },
+    {
+      "author": "宝玉",
+      "handle": "dotey",
+      "url": "https://x.com/dotey/status/2127991700505104446",
+      "published_at": "2026-12-02T05:02:12+00:00"
+    },
+    {
+      "author": "宝玉",
+      "handle": "dotey",
+      "url": "https://x.com/dotey/status/2127946475652968733",
+      "published_at": "2026-12-02T02:02:29+00:00"
+    },
+    {
+      "author": "Tw93",
+      "handle": "HiTw93",
+      "url": "https://x.com/HiTw93/status/2127962388964209023",
+      "published_at": "2026-12-02T03:05:43+00:00"
+    },
+    {
+      "author": "向阳乔木",
+      "handle": "vista8",
+      "url": "https://x.com/vista8/status/2127983445163053179",
+      "published_at": "2026-12-02T04:29:24+00:00"
+    },
+    {
+      "author": "Yihui",
+      "handle": "yihui_indie",
+      "url": "https://x.com/yihui_indie/status/2128062348292460843",
+      "published_at": "2026-12-02T09:42:55+00:00"
+    },
+    {
+      "author": "shentianjun1",
+      "handle": "shentianjun1",
+      "url": "https://x.com/shentianjun1/status/2127976051502612937",
+      "published_at": "2026-12-02T04:00:01+00:00"
+    },
+    {
+      "author": "宝玉",
+      "handle": "dotey",
+      "url": "https://x.com/dotey/status/2127818243327029532",
+      "published_at": "2026-12-01T17:32:56+00:00"
+    }
+  ],
+  "body_md": "96 岁的沃伦·巴菲特去世了。交班还不到一年。\n\n苹果把全球官网首页换成了悼念专页，引用他 2025 年感恩节致股东信里的一句：当你以任何方式帮助他人时，你就是在帮助世界。善举无需成本，却也无价。\n\n同一天，亚马逊放出了专攻写代码和跑 Agent 的开源模型 Ergo，DeepSeek 则把昇腾上的生产级推理代码开了源。向阳乔木也把刚做的新工具发出去了。\n\n## 巴菲特走了\n\n#### Orange AI [@oran_ge](https://x.com/oran_ge)\n\nOrange AI 写得很短：96 岁的股神巴菲特去世，他给世界留下了很多金玉良言。\n\n他列了十条。别人贪婪时恐惧，别人恐惧时贪婪。只有当潮水退去的时候，你才知道谁在裸泳。价格是你付出的，价值是你得到的。风险来自于你不知道自己在做什么。只买那些就算股市关闭十年，你也乐意持有的东西。建立一份好声誉需要二十年，毁掉它只需要五分钟。你永远无法和一个坏人做成一笔好交易。挑人看三条：正直、聪明、精力充沛，如果没有正直，后两条会毁了你。人生就像滚雪球，最重要的是找到足够湿的雪，和一条足够长的坡。这辈子你只需要把极少数几件事做对，前提是别把太多事情做错。\n\n来源：[十条金玉良言](https://x.com/oran_ge/status/2127922055115047108)\n\n#### qinbafrank [@qinbafrank](https://x.com/qinbafrank)\n\nqinbafrank 说，老爷子走了，交班还不到一年，看来他之前就预感大限将至。以后再也听不到他讲话了。他用了那句：神龟虽寿，犹有竟时。\n\n来源：[交班不到一年](https://x.com/qinbafrank/status/2127906291142340612)\n\n#### AB Kuai.Dong [@_FORAB](https://x.com/_FORAB)\n\nAB Kuai.Dong 注意到，苹果全球官网首页已变成悼念专页。\n\n他还转了一张伯克希尔的网站。没有手机适配，也没有绚丽的图片，只有简单的文字，把投资者需要的信息都放在上面。他说，这就是巴菲特执掌数十年间的伯克希尔。\n\n稍后他又补了一句背景。巴菲特曾被曝于今年 6 月摔倒，导致腿部骨折，此后身体明显慢了下来。7 月，他在 CNBC 节目中提到，自己几周前摔断了腿。\n\n来源：[苹果悼念专页](https://x.com/_FORAB/status/2128041023826022539) · [伯克希尔网站](https://x.com/_FORAB/status/2128033402154876937) · [今年摔倒骨折](https://x.com/_FORAB/status/2128080792211554612)\n\n## 开源模型进场，国产推理也进了生产环境\n\n#### Orange AI [@oran_ge](https://x.com/oran_ge)\n\n巴菲特的消息传开之前，Orange AI 先看见了另一件事：贝索斯加入战场，亚马逊推出 1.1 万亿参数的开源模型。\n\n有人问价格，他的判断是：个人版要的是你的数据，这价格基本是白送的。\n\n来源：[贝索斯加入战场](https://x.com/oran_ge/status/2127898736504475959) · [价格基本是白送](https://x.com/oran_ge/status/2127897613576126682)\n\n#### 宝玉 [@dotey](https://x.com/dotey)\n\n宝玉把 Amazon Ergo 写得很完整。\n\n亚马逊 12 月 1 日发布这个专攻写代码和跑 Agent 的推理模型，权重同步放上 Hugging Face，当天就能在 Bedrock 按量调用，自家编程工具 Kiro 的付费用户也在陆续开通。许可证免费，可以运行、微调、修改和再分发，也可以做进商业产品。不过如果做「模型即服务」，且公司连同关联公司 12 个月总收入超过 2000 万美元，要先和亚马逊另签协议。\n\nErgo 是混合专家结构，总共 1.1 万亿参数，每个 token 只用其中 550 亿，上下文 100 万 token。这一版只能处理文字，看不了截图。Bedrock 上每百万 token 输入 1 美元、输出 3 美元。按亚马逊自己的说法，输出单价大约是 Kimi K3.1 Pro 的三成、Claude Opus 5.5 的 15%。\n\n在它公布的 7 项编程测试里，Ergo 在美国公司的开放权重模型里全部第一。算上中国模型，4 项第一、3 项第二，三次压过它的都是月之暗面 10 月发布的 Kimi K3.1 Pro。公开榜单并不是一面倒。Terminal-Bench 4.0 上，Ergo 是 46.2%，Kimi 是 63.3%。Artificial Analysis 综合智能指数上，Ergo 38 分，Kimi K3.1 Pro 47 分，Opus 5.5 是 59 分。\n\n亚马逊还说，Ergo 在 Bedrock 上每秒输出 400 多个 token，另有限量预览的 Turbo 模式，速度到每秒 2200 个 token，价格还没公布。第三方 Artificial Analysis 给出的输出速度是每秒 164 个 token，不到官方说法的一半。上面的跑分大多是亚马逊自测，宝玉把这一点写清楚了。\n\n来源：[Amazon Ergo](https://x.com/dotey/status/2127885185647579533)\n\n#### qinbafrank [@qinbafrank](https://x.com/qinbafrank)\n\nqinbafrank 把它放进更大的背景里看。反蒸馏和限制算力远程访问，中国开源模型被压制，但还是有新玩家进场。\n\n在他看来，Ergo 在美国开源模型中基准排名第 1 或第 2，尤其擅长编码和 agentic 工作流；在 Trainium3 上输出可达每秒 2200 token。\n\n来源：[新玩家进场](https://x.com/qinbafrank/status/2128011180891615254)\n\n#### 图拉鼎 [@tualatrix](https://x.com/tualatrix)\n\n图拉鼎当天就把 Ergo 接进了自己的产品。\n\nPopAgent 1.0.10 开始支持 Amazon Ergo 1.0，另外还有一批完善和修复。他说自己每天至少发布一个版本，每个版本都会通过「What’s New」窗口把更新了什么讲清楚。\n\n晚上他又写了 Magpie 的最新版本已经支持 PopAgent。只要在 Magpie 勾上 PopAgent，先保持非运行状态，再打开 PopAgent，就能在模型选择里用上经它路由的模型。他点名感谢了 yetone。\n\n回头看开发历程，他说 PopAgent 经历了四任 AI：GPT 开了这个坑，写了绝大部分早期和中期代码；Grok 是临时接任，接替降智时期的 GPT；Claude 是中后期比较有能力的一任，最大的问题是「它原生家庭把它接回去了，不让它任职了」；最近一任是 Gemini，和他一起把产品搞上了线。\n\n来源：[PopAgent 支持 Ergo](https://x.com/tualatrix/status/2127971922302624195) · [Magpie 接入](https://x.com/tualatrix/status/2128032372448985322) · [四任 AI](https://x.com/tualatrix/status/2128045457373020520)\n\n#### Max For AI [@MaxForAI](https://x.com/MaxForAI)\n\nMax For AI 记录的是另一条开源线。\n\n12 月 1 日晚，DeepSeek 开源了自研推理引擎 DeepInfer 在华为昇腾平台上的生产级推理代码，涵盖核心算子、通信与内存管理、推理流程和任务调度。它同时还公布了 V4.1 Flash 在昇腾 950DT 超节点上的真实线上运行数据，并与某海外竞品做了对比。\n\n他对照 DeepSeek 此前公开的性能测试和硬件支持情况，判断这里的竞品很可能是英伟达 B200（GB200 NVL72），但暂未得到官方确认。按帖里的数字，Prefill 单卡吞吐是竞品的 33.5%，Decode 单卡吞吐是 41.5%，单流输出速度 137.9 tokens/s，达到竞品的 57.7%，首字延迟 P50 是 277 毫秒，竞品为 205 毫秒。这批请求的平均输入长度达到 98.44K tokens，缓存命中率为 97.2%。\n\n他写到，这些数据全部来自真实生产环境，DeepSeek 已经在用国产算力承接 V4.1 Flash 的大规模用户流量。单卡吞吐仍有差距，但 137.9 tokens/s 的输出速度和 277 毫秒的首字延迟，已经能提供不错的使用体验。考虑到采购价格、功耗和折旧，双方实际的商业竞争力还有待进一步计算。\n\n对他来说，更重要的是 DeepSeek 愿意拿自己的前沿模型和真实用户流量去打磨国产算力，再把工程成果开放给整个行业。\n\n来源：[DeepInfer 开源](https://x.com/MaxForAI/status/2127801523032019353)\n\n#### 铁锤人 [@lxfater](https://x.com/lxfater)\n\n铁锤人盯着还没正式发布的 Qwen4 开源全家桶。\n\n他说，型号已经被硬件厂商提前剧透光了。前脚 AMD 的 SGLang 仓库漏出 Qwen4-35B-A3B，后脚 Intel 的 OpenVINO 又暴露了 27B 和 4B。这些 PR 和提交很快都 404 了，但三档型号的信息已经泄露：4B 是往笔记本里塞的端侧模型，27B 定位单卡主力稠密模型，35B-A3B 是每次只激活 3B 的 MoE，还带稀疏注意力和 100 万上下文。按他的判断，24G 显卡或 32G Mac 已经能放下后两档的 INT4 权重。他估计开源已经很近了，因为 SGLang 和 OpenVINO 里已经挂着一堆 Qwen4 算子适配。\n\n下午他又介绍了百度文心团队开源的 Unlimited SVG。以前把图转矢量，靠描边全是碎路径，根本没法改。这个模型先认出文字、轮廓和图层，再输出带坐标的 SVG，每个元素都是独立的。它用 DeepSeek-OCR，2048 的大图只占 1024 Token，总参数 3.3B，只激活 0.5B，权重 6.7GB，MIT 协议，代码和权重全部开源。\n\n来源：[Qwen4 被剧透](https://x.com/lxfater/status/2127968668684308680) · [Unlimited SVG](https://x.com/lxfater/status/2128046925949657246)\n\n#### AB Kuai.Dong [@_FORAB](https://x.com/_FORAB)\n\n开源之外，芯片采购也在转向。\n\nAB Kuai.Dong 转述路透社援引知情人士的消息：受美国最新出口限制影响，腾讯、阿里和字节正将部分 2027 年英伟达芯片及算力租赁预算，转向国产替代方案。腾讯原计划明年在英伟达芯片上至少投入 300 亿元，现正考虑将最多一半的预算转给中国厂商。\n\n来源：[国产替代预算](https://x.com/_FORAB/status/2128089158107496620)\n\n#### 思维怪怪 [@0xLogicrw](https://x.com/0xLogicrw)\n\n思维怪怪把同一条报道写得更细。一旦彻底拿不到英伟达芯片，大部分预算都会转回国内。阿里原定的海外英伟达支出比腾讯还高。华为今年已是腾讯最大的国产芯片供应商，腾讯还可能把更多采购预算投向参股的燧原科技；阿里计划加大对平头哥的投入，字节则在加码自研的同时，继续向华为和寒武纪采购。他同时写到，国产芯片产能眼下还跟不上这波需求，知情人士预计中国云厂商的 AI 总投入将放缓。\n\n来源：[路透报道细节](https://x.com/0xLogicrw/status/2128077452455141543)\n\n## 新工具做出来了，也有人开始想怎么管 3000 个 Agent\n\n#### 向阳乔木 [@vista8](https://x.com/vista8)\n\n向阳乔木先转发了万维钢的一个用法：每天让 Claude 写一篇文章，告诉他可能不知道的事。他没想到，AI 写出来的内容把万维钢震惊了。\n\n他自己也在做东西。第一次用 Mygo，他做了一个新的 Mac App：选中任意文本，按快捷键就能生成海报。字体全用开源字体，海报交给 AI 设计，有些效果超出预期。他说再打磨一下，预计周末开源。\n\n海内外优质 AI 资讯阅读器的 iOS 版也开放测试了，他给了 TestFlight 链接。稍后他又写，感觉 Apple 开发者账号回本了，自娱自乐，又开发了两个 iOS 应用。有人问是什么，他的回答是：一个是文字生成图片，一个是 AI 资讯阅读器。\n\n他把最近开发 Mac 和 iOS 应用时常用的提示词，总结成一组图。用的就是前一天做的文字转图工具。他发现，AI 对话多了以后，人均都成了 PUA 大师。\n\n来源：[万维钢的用法](https://x.com/vista8/status/2127799073914929505) · [文字转海报](https://x.com/vista8/status/2127884888040944053) · [iOS 资讯阅读器](https://x.com/vista8/status/2127993133325770885) · [两个 iOS 应用](https://x.com/vista8/status/2128011369463325146) · [常用提示词](https://x.com/vista8/status/2128019574188896613)\n\n#### yetone [@yetone](https://x.com/yetone)\n\nyetone 把博杯又往前推了一步。\n\n他借助主动声学感知，实现了双耳同掷，并说已经完全拟真。技术路径是：用 IMU 加上主动声学感知，打破了 iOS 只给读单耳陀螺仪的限制。AirPods 左右耳分时发射 Chirp 扫频信号，iPhone 麦克风在本地做匹配滤波和声学遮挡频谱分析，听声辨出另一只耳机的正反面。测试名额已经增加到 1 万人。\n\n同一天，他还提醒 Magpie 的贡献者卡片带有防伪标识，并说浏览器插件已经可以在 Chrome 商店里安装。\n\n来源：[双耳同掷](https://x.com/yetone/status/2128037096032195069) · [声学感知](https://x.com/yetone/status/2128038346945691898) · [测试名额](https://x.com/yetone/status/2128043333184528681) · [贡献者卡片](https://x.com/yetone/status/2127867032502964477) · [浏览器插件](https://x.com/yetone/status/2128010091291193613)\n\n#### 歸藏(guizang.ai) [@op7418](https://x.com/op7418)\n\n歸藏转发了一条用 Claude 和虚幻 5 重建《银翼杀手》场景的视频。\n\n3D 素材用的是 Tripo 生成的。他只评了一句：这个牛逼，氛围太好了。稍后又补了原作者的场景创作过程和素材分解。原作者写明，场景是在 Unreal Engine 5.8 里，用 Claude 的 Fable 5.2 和 Opus 5.5 做出来的。\n\n来源：[重建《银翼杀手》](https://x.com/op7418/status/2127942293877608473) · [创作过程](https://x.com/op7418/status/2127947722334625998)\n\n#### 数字生命卡兹克 [@Khazix0918](https://x.com/Khazix0918)\n\n数字生命卡兹克发了一篇将近 7000 字的长文，标题是：Prompt 和 Skill 之后，我们可能都得学一点「AI 管理学」。\n\n他的起点是一个思想实验。现在指挥三五个 Agent 已经没问题，可如果突然有 3000 个 Agent 可以同时干活，以他现在的能力，他根本不知道该怎么驾驭。如果每个 Agent 干完活都要花一分钟验收，光验收一轮就需要 50 个小时；如果每个只有 1% 的概率需要人拍板，每一轮仍要做 30 个决策。3000 个 Agent 执行一个错误决定，可能只需要几分钟，快到人还没意识到自己错了，结果已经产生了。\n\n他的判断是，未来 AI 领域一个非常大的瓶颈，会出现在人身上。能力的供给可以指数级增长，但人类驾驭能力的水平增长得很慢。一个人能驾驭多少智能，跟他能同时打开多少个对话框关系不大，真正要看的，是他能不能在不增加自身注意力负担的情况下，让足够多的智能持续、正确地为一个目标创造价值。\n\n来源：[AI 管理学](https://x.com/Khazix0918/status/2127977232861974939)\n\n#### 宝玉 [@dotey](https://x.com/dotey)\n\n宝玉今天还写了两件更接近人的事。\n\n一件是他从工业聚的帖子里读到的洞见：AI 做简单小事经常犯蠢，但你越敢把复杂完整的大任务交给它，它反而越靠谱。他比喻成拼图。如果每次只抽几块碎片问它怎么拼，它看走眼了，除了你没人能发现；如果把整张原图和所有碎片一起交给它，哪怕某个角落拼错了，旁边拼不进去时，它自己就能拆下来重拼。前提是目标足够清晰，而且要有编译报错、测试用例这类外部反馈闭环。\n\n另一件不那么好受。他转述一位创业者的帖子：一名 2019 年就加入的元老，工作被 AI 一点点接管，每次推进下一步时她都很热情地配合，今天还尽职尽责地陪公司把自己的最后一项工作也交给了 AI。老板裁员邮件写了十几遍又删了十几遍，如果连这封信都让 AI 来写，又觉得太荒诞。发帖人后来补充，自己只有 50 多个粉丝，内部也找过转岗机会，但目前只缺对客户的岗位，因为跨时区没法匹配。宝玉写到，评论区有人建议在遣散费之外资助她做转行培训，他觉得这个建议有用，但也许只是让人裁员时心里好受一点。\n\n来源：[把完整任务交给它](https://x.com/dotey/status/2127850035110912220) · [最后一项工作](https://x.com/dotey/status/2127943411755839738)\n\n## 国会山上的「我不记得了」，额度也还在重置\n\n#### AB Kuai.Dong [@_FORAB](https://x.com/_FORAB)\n\n众议院外交委员会公布了黄仁勋这次闭门作证的要点。AB Kuai.Dong 把它列成了一串问答。\n\n英伟达卖了多少芯片给 Megaspeed？我不知道，我不记得。婚外情有没有按规定向政府报告？我不知道，我不记得。你现在还有没有安全许可，有没有接受过相关培训，许可是什么级别？同样是我不知道，我不记得。出口合规归谁管？他说不清楚，都是法务总顾问负责。\n\n来源：[闭门作证要点](https://x.com/_FORAB/status/2128024880469901773)\n\n#### 宝玉 [@dotey](https://x.com/dotey)\n\n宝玉翻译了众议院外交委员会首席民主党议员格雷戈里·米克斯会后发布的声明。\n\n按这份声明，黄仁勋在宣誓作证时承认，他现在认同部分英伟达芯片确实被转运到了中国，这与他此前矢口否认的表态不同。他还透露，本届政府曾向英伟达募捐，用于白宫宴会厅修缮，而就在英伟达捐款后不久，政府便放行了 H200 芯片对华销售。声明还写到，黄仁勋表示自己有定期删除短信的习惯，其中很可能包括他与总统之间的往来短信，他已承诺今后妥善保存与总统及政府高级官员的通讯记录。米克斯仍对出口管制合规流程，以及黄仁勋与政府沟通的时间点和内容存有疑问。\n\n这是米克斯单方面发布的会后声明，不是完整证词记录。\n\n来源：[米克斯声明](https://x.com/dotey/status/2127989283994661287)\n\n#### qinbafrank [@qinbafrank](https://x.com/qinbafrank)\n\nqinbafrank 的判断是，昨天众议院闭门听证会，黄仁勋的表现一般甚至偏弱，明晚参议院公开听证会估计更难。共和党议员、众议院外交委员会主席 Brian Mast，以及众议院中国问题委员会主席 John Moolenaar 会后公开表示不满意。他们说黄仁勋最常说的话就是「我不记得了」和「我不知道」，在国家安全和芯片出口的交叉点上表现出「蓄意无视」。\n\n来源：[参议院会更难](https://x.com/qinbafrank/status/2128053689084698700)\n\n#### 思维怪怪 [@0xLogicrw](https://x.com/0xLogicrw)\n\n思维怪怪补了现场和日程。美东 12 月 1 日上午 8 点半左右，黄仁勋乘一辆黑色迈巴赫抵达国会山，穿着深色西装，外罩毛领黑色大衣，面对记者追问一言不发。重返英伟达以来，他一直没再穿过标志性的黑皮衣。北京时间 12 月 3 日 23:00，他还要出席参议院银行委员会的公开听证会。\n\n额度这边也没停。原定今早 8 点的 Codex 全员额度重置，晚了近 5 个小时，中午才全部到账。OpenAI 核心产品负责人 Tibo 确认已经生效，并宣布明天还会再重置一次。下一次定在美西 12 月 2 日当天结束前，折合北京时间 12 月 3 日下午 4 点前。Tibo 没有给具体钟点。思维怪怪的建议是，刚回满的额度可以放开用，赶在下次重置前尽量用掉。\n\n他还把 Claude Code 的官方说明写得更细：从 v2.1.334 起，大多数原生百万上下文模型会在大约 36.7 万 Token 时提前自动压缩；如果希望跑满百万窗口，可以输入 /autocompact 1m，或在 /config 里改回去。\n\n来源：[抵达国会山](https://x.com/0xLogicrw/status/2127972912162578661) · [Codex 再次重置](https://x.com/0xLogicrw/status/2127996580418703423) · [自动压缩说明](https://x.com/0xLogicrw/status/2128067428332814433)\n\n#### 宝玉 [@dotey](https://x.com/dotey)\n\n宝玉也等到了这次 Codex 重置。他同时发愁的是另一件事：手头一个任务做不完了，还剩不到一天，用一整张 Claude 重置卡又肯定没办法一天内用完，不用就得再等一天。他希望重置卡能按百分比来用。\n\n他还提到，Claude Code 现在默认上下文自动压缩的上限是 400k，主动设置才是 1M。\n\n来源：[重置到账](https://x.com/dotey/status/2127991876347375636) · [重置卡按百分比](https://x.com/dotey/status/2127991700505104446) · [默认压缩 400k](https://x.com/dotey/status/2127946475652968733)\n\n#### Tw93 [@HiTw93](https://x.com/HiTw93)\n\nTw93 用 199 美元的 Ultra 订阅深度体验了几天 Gemini 4，觉得已经很不错，和 Opus 5.5 各有优势，正常写代码和工作没问题。\n\n他用元素周期表来记模型名字。旗舰重模型 Carbon 对标 Claude Fable，价格大约是它的一半；主力模型 Neon 对标 Opus 5.5，他现在主要用 Neon high 写代码，认为它在长上下文、协同和仓库级修复上更好，纯终端和极难算法题上还弱一点；最轻最快的是 Hydrogen，适合批量日常任务。\n\n性格上，他认为 Claude 有主见、废话少、敢反驳；Gemini 4 信息量大、爱打圆场，但还是很会夸人，不太会直接反驳错误。GPT 他不太想多聊，觉得最近有点自满，检查问题时容易添油加醋。\n\n来源：[Gemini 4 体验](https://x.com/HiTw93/status/2127962388964209023)\n\n#### 向阳乔木 [@vista8](https://x.com/vista8)\n\n向阳乔木转发时只评了一句：比喻贴切，笑死了。\n\n来源：[比喻贴切](https://x.com/vista8/status/2127983445163053179)\n\n## 小工具\n\n**文字转海报**：向阳乔木做的 Mac 应用，选中任意文本后按快捷键生成海报，字体均为开源字体，预计周末开源。\n\n[发现者原帖](https://x.com/vista8/status/2127884888040944053)\n\n**AI 资讯阅读器**：向阳乔木做的海内外 AI 资讯阅读器，iOS 版已开放 TestFlight。\n\nhttps://testflight.apple.com/join/GPa72WD1\n\n[发现者原帖](https://x.com/vista8/status/2127993133325770885)\n\n**Unlimited SVG**：百度文心开源的图像转可编辑 SVG 模型，能识别文字、轮廓和图层并输出带坐标的矢量图，MIT 协议。\n\nhttps://github.com/baidu/Unlimited-SVG\n\n[发现者原帖](https://x.com/lxfater/status/2128046925949657246)\n\n**PopAgent**：图拉鼎的桌面 Agent 产品，1.0.10 起支持 Amazon Ergo，并已与 Magpie 的模型路由打通。\n\nhttps://popagent.ai/cn/\n\n[发现者原帖](https://x.com/tualatrix/status/2127971922302624195)\n\n**Hard Labor**：yetone 发布的浏览器插件，已可在 Chrome 商店安装。\n\nhttps://chromewebstore.google.com/detail/hard-labor/kphbnjneilphhpokhbjcmbondblahlcp\n\n[发现者原帖](https://x.com/yetone/status/2128010091291193613)\n\n**Genfootage**：Yihui 介绍的 AI 生成 4K B-roll 素材库，可供 Agent 调用，宣传为无需担心版权。\n\nhttps://genfootage.com/\n\n[发现者原帖](https://x.com/yihui_indie/status/2128062348292460843)\n\n**咔嗒声粒**：复古磁带音乐播放器，无算法推荐、无广告和会员墙，支持 NAS、WebDAV、公开曲库和 Apple Music，全部功能免费、无需登录。已上架中国、港澳台、新加坡和马来西亚区。\n\nhttps://apps.apple.com/app/id6832487547\n\n[发现者原帖](https://x.com/shentianjun1/status/2127976051502612937)\n\n**BaoCut / Open Artifact**：宝玉介绍的 explainer 视频制作工具，配音用 Gemini TTS，模型可用 Gemini Neon 或 Opus 5.5。\n\nhttps://github.com/jimliu/baocut\n\nhttps://github.com/JimLiu/open-artifact/\n\n[发现者原帖](https://x.com/dotey/status/2127818243327029532)\n"
+}
