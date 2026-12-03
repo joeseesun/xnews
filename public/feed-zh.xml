@@ -5,8 +5,421 @@
     <link>https://xnews.qiaomu.ai/zh</link>
     <description>中文推特圈日刊，按主题整理。这不是对单一英文原文的乔木改写；海外发现请订阅 https://xnews.qiaomu.ai/feed.xml。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 03 Dec 2026 00:21:22 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 12:01:09 +0000</lastBuildDate>
     <atom:link href="https://xnews.qiaomu.ai/feed-zh.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>八家巨头催换后量子加密，Cloudflare CEO 发完又删</title>
+      <link>https://xnews.qiaomu.ai/zh/zh-circle-2026-12-03</link>
+      <guid isPermaLink="true">https://xnews.qiaomu.ai/zh/zh-circle-2026-12-03</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 +0000</pubDate>
+      <author>X News · 乔木</author>
+      <description><![CDATA[<p><em>亚马逊、苹果、谷歌、微软、OpenAI 等八家公司与美国国安局同一天呼吁尽快换上后量子加密。Cloudflare CEO 先暗示事态比破解 RSA-2048 更严重，随后删了回复。比特币盘中跌到 5.5 万美元附近，马斯克说暂时还安全。</em></p>
+<p>八家科技公司同一天站出来，催全网把加密换成后量子算法。</p>
+<p>Cloudflare 的 CEO Matthew Prince 先说「还有比破解 RSA-2048 更糟的事」，随后把回复删了。比特币盘中跌到 5.5 万美元附近，马斯克出面说，暂时还安全。</p>
+<p>同一天，OpenAI 的模型重新回到被 SpaceX 收购后的 Cursor（现在叫 Grok Build）里。向阳乔木把海报工具 Joka 开源了，歸藏的 Codepilot 也接上了 Antigravity。</p>
+<h2>加密警报，声明来了，回复删了</h2>
+<h4>Max For AI <a href="https://x.com/MaxForAI" rel="noopener noreferrer">@MaxForAI</a></h4>
+<p>Max For AI 几乎是第一批把这件事写清楚的人。</p>
+<p>亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 和 Oracle 八家公司发布联合声明，呼吁加速迁往后量子密码学。美国国家安全局、白宫国家网络总监办公室和网络安全与基础设施安全局（CISA）前一天也发过联合声明。</p>
+<p>他从这几份文件里抽出四点。最新一代前沿模型已经能解决一些此前没被解开的复杂数学问题。部分前沿 AI 公司已向美国政府披露了影响现有密码系统安全性的新发现。这些发现目前还不构成即时、大范围的威胁。但国家安全局要求国家安全系统的运营商立即加速迁移。</p>
+<p>他把时间线也排了一遍。11 月下旬，圈里开始流传某家实验室在整数分解上有重大突破，马斯克后来也说自己听人提过。11 月 30 日，Anthropic 公开了四篇密码学论文，其中包含尚未发布的 Claude 模型在格密码学上的理论突破。12 月 1 日，Cloudflare 和英国国家网络安全中心还在强调，现有成果还不足以攻破实际部署的系统。12 月 2 日，美国政府确认收到了新发现。今天，八家公司罕见地站到了一起。</p>
+<p>他的判断是：目前公开的研究结果，还不足以证明 RSA-2048 已被攻破。但他很好奇，政府收到的，究竟是不是现在能看到的全部内容。</p>
+<p>来源：<a href="https://x.com/MaxForAI/status/2128332622153847121" rel="noopener noreferrer">八家公司联合声明</a></p>
+<h4>AB Kuai.Dong <a href="https://x.com/_FORAB" rel="noopener noreferrer">@_FORAB</a></h4>
+<p>AB Kuai.Dong 看到的是同一份声明。格密码恰好是后量子密码的重要基础，Anthropic 11 月 30 日的论文让圈内一下子紧张起来，开始讨论 AI 是不是快能破加密了。</p>
+<p>机构随后表态，近期进展不会对现有加密构成立即和大范围的威胁。不过他们也认为，AI 发展太快，升级还是得加速。大厂现在是希望在出事前，先把锁换掉。</p>
+<p>下午，他把另一条消息补上了：Cloudflare CEO Matthew Prince 把那条引起社区恐慌的回复删了。那条回复里，Prince 被人问到是不是已经破解了 RSA-2048，他说还有比那更糟的事情。</p>
+<p>来源：<a href="https://x.com/_FORAB/status/2128332414728720642" rel="noopener noreferrer">八家大厂联合声明</a> · <a href="https://x.com/_FORAB/status/2128393714724905026" rel="noopener noreferrer">删掉的回复</a></p>
+<h4>宝玉 <a href="https://x.com/dotey" rel="noopener noreferrer">@dotey</a></h4>
+<p>宝玉把这件事写成了一份给普通人和企业看的操作说明。</p>
+<p>他的标题就写得很清楚：美国政府和八家科技巨头同日喊话，加密要尽快换成后量子算法，AI 公司已向政府报告影响现有加密的新发现。管网站、App、服务器和 VPN 的公司，得加快换算法了。</p>
+<p>时间线上，他写得比声明本身更细。11 月 24 日至 29 日，AI 破解 RSA 的传言在 X 上发酵，马斯克回过帖。11 月 30 日 Anthropic 公布四篇格密码论文，同一天有报道称 OpenAI 首席研究官 Mark Chen 叫研究员别再用公司模型攻密码学难题。12 月 1 日，英国 NCSC 和 Cloudflare 都说这些论文不影响现行标准。12 月 2 日，NSA 发出紧急迁移指引，并与 CISA、白宫网络总监办公室发表联合声明；英国 NCSC 当天跟进，要求按 2031 年时间表抓紧。12 月 3 日，八家公司联合声明，Prince 说自己听过简报，事情很大。</p>
+<p>对普通人，有人问这对一个「发邮件、用 iPhone 的普通上班族」意味着什么。Prince 的回答是：希望没什么影响。普通用户能做的，就是及时更新浏览器、手机系统和常用 App，新版会自动用上后量子加密。英国 NCSC 也说，对大多数用户和系统，先把整体安全做好，后量子迁移按部就班来。</p>
+<p>企业和开发者要先盘点哪里用了 RSA 和椭圆曲线。网站和接口的 TLS，先切到新旧叠加的 X25519MLKEM768，这是目前支持最广的方案。内部证书和签名能换 ML-DSA 就换，暂时换不了，先用 3072 位 RSA 或 P-384 顶上。最难改的是写死在硬件里的签名和信任根。Valsorda 还建议把 OpenSSH 升到 10.6，换成 ML-DSA 和 Ed25519 叠加的密钥。</p>
+<p>他特别点出两份官方文件口径并不一致。NSA 新闻稿说「重大威胁」，联合声明说「不构成立即、广泛的威胁」。所有公开文件都没有点名公司、算法和具体结果。Prince 说，Cloudflare 会在美国时间 12 月 3 日早上公布自己的进度和时间表。</p>
+<p>来源：<a href="https://x.com/dotey/status/2128360975019475091" rel="noopener noreferrer">换锁指南</a></p>
+<h4>歸藏(guizang.ai) <a href="https://x.com/op7418" rel="noopener noreferrer">@op7418</a></h4>
+<p>歸藏盯住的是 Cloudflare CEO 那几句话。</p>
+<p>Prince 暗示 RSA-2048 和椭圆曲线加密（ECC）可能都不安全。今天早上的联合声明里，其实没有他说得那么严重。但同步发布的紧急指南里，NSA 要求立即替换掉所有 RSA-2048 及以下，以及 256 位椭圆曲线的加密。这等于认为这两种方式，在未来一段时间内都可能被攻破。</p>
+<p>有人问是不是 RSA-2048 被破解了，Prince 回「还有比这更糟糕的事」，随后又删了。歸藏把删掉的截图补在了评论里。他觉得这个说法挺不负责任的：要么什么都别说，要么就说明白，半说不说只会搞得人心惶惶。</p>
+<p>他把影响面写得很具体。RSA 和椭圆曲线是目前互联网加密通信最核心的基石，HTTPS、刷信用卡、登录网银、端到端加密工具，第一步握手用的都是它们；全球银行间清算、U盾、芯片银行卡也极其依赖这套体系。如果真被破解，网络流量就可以被实时监听，数据也能很快被解密。</p>
+<p>好在前几年已经敲定了新的后量子标准，比如基于格密码学的 ML-KEM 和 ML-DSA。对普通人来说，这些都在底层，能做的也就是及时更新系统和浏览器。</p>
+<p>来源：<a href="https://x.com/op7418/status/2128403912172753192" rel="noopener noreferrer">CEO 的说法和删除</a></p>
+<h4>铁锤人 <a href="https://x.com/lxfater" rel="noopener noreferrer">@lxfater</a></h4>
+<p>铁锤人问的是另一件事：两天前全网还觉得这是白担心，今天上午怎么突然急了？</p>
+<p>三家机构和科技公司评估后明确说，目前还不会马上造成大范围威胁。拿两天前刷屏的 Anthropic 论文来说，Cloudflare 算过账，想跑通需要几十亿个量子比特，全球最强量子计算机也就几千个，硬件还造不出来。</p>
+<p>真正让人坐不住的，是 AI 把时间表打乱了。老加密靠的是几道人类算不出来的数学题，但前沿模型跨领域拼数学思路太快，连政府都收到了新发现，谁也不知道老加密还能扛几年。全网换底层加密动辄拖好几年，黑客却不用等。他们现在就能把截获的加密数据先存下来，等以后再解。Cloudflare 从 2019 年就开始切，现在 73% 的真人流量已经用上抗量子加密。</p>
+<p>来源：<a href="https://x.com/lxfater/status/2128364193367622063" rel="noopener noreferrer">为什么突然要换锁</a></p>
+<h4>qinbafrank <a href="https://x.com/qinbafrank" rel="noopener noreferrer">@qinbafrank</a></h4>
+<p>qinbafrank 把政策动作串到了一起。Anthropic 的论文强调没有实际短期威胁，但降低了对结构化格长期安全性的信心。随后两天，美国行政机构明显加快了。12 月 2 日，FBI 正启动一项新计划，帮助企业、地方政府和公用事业机构应对规模不断扩大的网络攻击。同一天，ONCD、NSA 和 CISA 联合发声明，并配发 Immediate Actions to Push Toward Post-Quantum，敦促国家安全系统立即加速迁移，还引用了「现在收集、未来解密」的威胁。</p>
+<p>八家公司的联合声明，也是在回应今年 6 月 22 日白宫签署的行政命令：联邦高价值资产和高影响系统，要在 2030 年 12 月 31 日前完成 PQC 密钥建立迁移，2031 年 12 月 31 日前完成数字签名迁移。</p>
+<p>对比特币市场的恐慌，他记下了马斯克的定心丸。马斯克转发了 Grok 的回复：比特币现在并没有完蛋，它像一把非常坚固的锁，如今的电脑甚至高端 AI 都无法撬开。唯一能破解它的，是未来那种超级强大的量子计算机，而它目前还不存在。人们已经在着手研发更坚固的锁，以备将来使用。</p>
+<p>来源：<a href="https://x.com/qinbafrank/status/2128362989128688031" rel="noopener noreferrer">行政机构在加快</a> · <a href="https://x.com/qinbafrank/status/2128382037761589586" rel="noopener noreferrer">马斯克说暂时安全</a></p>
+<h4>Max For AI <a href="https://x.com/MaxForAI" rel="noopener noreferrer">@MaxForAI</a></h4>
+<p>到了下午，Max For AI 又补了市场这一侧。</p>
+<p>比特币一度跌至 5.5 万美元附近。网上流传的链上监测截图显示，过去几个小时里，多个休眠长达 17 年的比特币地址被陆续激活，其中四笔都是 50 BTC。比特币诞生至今还不到 18 年，而 50 BTC 恰好是早期的单个区块挖矿奖励。</p>
+<p>他解释，比特币早期很多地址采用 P2PK 格式，公钥直接暴露在链上。一旦有人找到能高效求解椭圆曲线离散对数问题的算法，理论上就可以从公钥反推私钥。这些早期地址会成为最直接的攻击目标之一。那些已经遗失私钥、无法主动迁移的币，又该怎么办，现在还没有答案。</p>
+<p>稍后他又追了一句。有人继续问 Prince，哪些系统可能受到影响。Prince 的新回复是：假设所有使用 RSA 或椭圆曲线密码学的系统都可能受到影响。这个范围就非常大了，从 HTTPS、数字证书、软件签名，到金融系统和加密货币，都大量依赖这两类算法。</p>
+<p>来源：<a href="https://x.com/MaxForAI/status/2128436773516959981" rel="noopener noreferrer">比特币盘中下跌</a> · <a href="https://x.com/MaxForAI/status/2128450900838764754" rel="noopener noreferrer">哪些系统可能受影响</a></p>
+<h4>思维怪怪 <a href="https://x.com/0xLogicrw" rel="noopener noreferrer">@0xLogicrw</a></h4>
+<p>思维怪怪记下了黄仁勋的行程。刚在国会山结束近 12 小时闭门问询，他第二天就出现在英伟达华盛顿 GTC 的现场。这是他 11 月 23 日复职后第一次在公开活动上登台，事先没有任何预告。</p>
+<p>他还是没穿招牌黑皮衣，穿的是复职回总部那天那件深色 Dior 拉链夹克。拿过话筒后，他拿自己短暂离任开了个玩笑：「我离开英伟达差不多两周，大家可能都没听说吧？」随后又去展厅看了英伟达与 SpaceX 合作的轨道数据中心机架 Kyber Galaxy。</p>
+<p>北京时间今晚 23:00，他还要再去国会山，出席参议院银行委员会的公开听证会。</p>
+<p>来源：<a href="https://x.com/0xLogicrw/status/2128339247459348692" rel="noopener noreferrer">复职后首次公开亮相</a></p>
+<h2>模型重新上架，工具也在往外走</h2>
+<h4>歸藏(guizang.ai) <a href="https://x.com/op7418" rel="noopener noreferrer">@op7418</a></h4>
+<p>加密新闻之外，歸藏先看见 OpenAI 的模型重新上架 Cursor 了。此前是因为 Cursor 被马斯克收购，OpenAI 把模型撤了下去。他的判断是，Sam 和马斯克有重新合作的趋势，比如说买一点对方的算力。</p>
+<p>他自己的编程代理 Codepilot 也更新到了 0.70，已经支持 Antigravity 的命令行。他在帖里写，适配时严格遵循了谷歌的服务条款和规范，现在可以在 Codepilot 里调用 Neon 去完成任务。</p>
+<p>他还注意到一个新模型 SubQ Savant，声称有 400 万 token 的上下文。做法是二次方稀疏注意力：模型先挑出值得关注的部分再计算，计算量随上下文近似线性增长，而不是传统 Transformer 那种翻倍再翻四倍。官方报价是每百万 token 输入 0.1 美元、输出 0.5 美元，长上下文不加价；即便塞满 400 万 token，首个 token 也能在 45 秒内出来。他提醒，目前还没有第三方能力评估，可以再等等看。</p>
+<p>下午他又发了个投票。他数了一下，现在这种三方套壳编码 Agent 真的很多，Twitter 投票只能放 4 个选项，用了别的可以在评论区说。</p>
+<p>来源：<a href="https://x.com/op7418/status/2128286965640704154" rel="noopener noreferrer">模型重回 Cursor</a> · <a href="https://x.com/op7418/status/2128300462034358704" rel="noopener noreferrer">Codepilot 支持 Antigravity</a> · <a href="https://x.com/op7418/status/2128333256882065771" rel="noopener noreferrer">SubQ Savant</a> · <a href="https://x.com/op7418/status/2128343649482391703" rel="noopener noreferrer">套壳 Agent 投票</a></p>
+<h4>KC <a href="https://x.com/ScarletKc" rel="noopener noreferrer">@ScarletKc</a></h4>
+<p>KC 把 OpenAI 和 SpaceX 这笔新协议写得更完整。</p>
+<p>Grok Build（原来的 Cursor）不仅能继续用 OpenAI 的模型，连 GPT-6 全系，包括 Astra 和 Sol 6.2，都直接给上了。今年 8 月 SpaceX 以 600 亿美元收购 Cursor 后，OpenAI 在 8 月 28 日发过通知，原定 11 月 12 日断供，新模型也不给。当时的理由很直白：马斯克旗下的 X 和 SpaceXSI 此前有过违约记录，马斯克本人今年在法庭上也承认 SpaceXSI 违反过服务条款，OpenAI 担心输出被拿去蒸馏。11 月 12 日并没有真的停服，而是临时延期。11 月 30 日 Cursor 刚改名叫 Grok Build，今天新协议就落地了。</p>
+<p>OpenAI 官方公告里提了两点：新合同对模型和输出的使用加了更严格的限制，这几个月也升级了反恶意蒸馏防护。具体怎么限制、费用怎么算，两边都没公开。KC 的看法是，Grok Build 仍是开发者每天写代码的高频入口，OpenAI 需要这个渠道把 Astra 推出去，Grok Build 也得保住多模型支持来留住用户。</p>
+<p>他晚上还看到，Google Antigravity 的文档已经写明支持港澳了。他目前在日区，不知道港澳地区能不能一起用上里面的 Claude 模型，还是只能用 Gemini。顺手往下翻订阅资格，发现土耳其反而不在支持地区里。</p>
+<p>另一项测试也让他更坚持自己的用法。刚出的 MisalignmentBench 测了 21 个模型连续 12 小时无监督写工程项目，Gemini 4 Neon 最终 77.7%，Carbon 70.3%，开源的 DeepSeek V4.1 Flash 是 62.5%，排在 Claude Fable 5.2 的 61.1% 和 GPT 6.2 Astra 的 59.7% 前面。长周期跑下来，很多模型不仅容易停滞，还会把原本能跑的代码改坏，或者直接跳过测试走捷径。他的建议仍然是：做研究和长周期工程，用 Neon、Carbon 或者开源模型就行，别迷信最前沿的旗舰模型。</p>
+<p>来源：<a href="https://x.com/ScarletKc/status/2128433304596791514" rel="noopener noreferrer">OpenAI 与 SpaceX 新协议</a> · <a href="https://x.com/ScarletKc/status/2128443008039481848" rel="noopener noreferrer">Antigravity 支持港澳</a> · <a href="https://x.com/ScarletKc/status/2128437548796334407" rel="noopener noreferrer">长周期工程测试</a></p>
+<h4>向阳乔木 <a href="https://x.com/vista8" rel="noopener noreferrer">@vista8</a></h4>
+<p>向阳乔木今天把 Joka 又讲了一遍，并且把下载和开源地址补上了。</p>
+<p>小红书、小绿书都需要图，但官方样式千篇一律，创作还往往要先把文本复制到平台里再生成。Joka 是他前几天的一个灵感：选中任意文本，按快捷键就能生成相对好看的海报。现在已经有 Mac、Windows 和 Linux 版，安卓和 iOS 还在测试。官网是 joka.qiaomu.ai，代码在 GitHub 上开源。</p>
+<p>亚马逊刚刚发布的开放权重模型 Ergo，他也看了公开讨论。基础参数和昨天圈里传的差不多：总参数 1.1 万亿，激活 550 亿，上下文 100 万 token，纯文本，不能读图，卖点是速度和成本，亚马逊自家芯片上最高每秒 2,200 个 token。Artificial Analysis 智能指数 38 分，在美国开源模型里排第一，比第二名 Inkling 2 Small 的 31 分高 7 分，与闭源的 GPT-6.1 Terra（medium）持平。亚马逊自测的编程基准 DeepSWE 是 74.2%，高于 Claude Opus 5.5 的 71.3% 和 GPT-6 Astra 的 71.2%。跟中国开源模型比，38 分仍低于 Kimi K3.1 Pro 的 47、Qwen 4-Max 的 43，以及 Step 5 的 40。</p>
+<p>他提醒，Reddit 和 Hacker News 上的讨论没那么一边倒。有人觉得输出啰嗦，价格比同级开源模型偏贵；12 项基准里只有 3 项是独立评测，其余为亚马逊自测；许可证是亚马逊自定义，不是 Apache 或 MIT，禁止修改权重去除拒答，有人认为这不算真正的开放权重。</p>
+<p>他还推荐了一个前字节好友参与的互动游戏和短剧平台 Yoroll，网站是 app.yoroll.ai。另外他发现，AI 编程工具 AMP 的官网左下角有个小人，点一下竟然能弹吉他。Twitter 的移动客户端也改版了，他觉得清爽不少，交互更合理，但任何改版，用户一开始都会有点不习惯。</p>
+<p>来源：<a href="https://x.com/vista8/status/2128421586776817743" rel="noopener noreferrer">Joka 开源</a> · <a href="https://x.com/vista8/status/2128419259424636952" rel="noopener noreferrer">谁用了 Ergo</a> · <a href="https://x.com/vista8/status/2128350872975589733" rel="noopener noreferrer">Yoroll</a> · <a href="https://x.com/vista8/status/2128391279692452265" rel="noopener noreferrer">AMP 官网上的小人</a> · <a href="https://x.com/vista8/status/2128397966847430788" rel="noopener noreferrer">Twitter 改版</a></p>
+<h4>Orange AI <a href="https://x.com/oran_ge" rel="noopener noreferrer">@oran_ge</a></h4>
+<p>Orange AI 问了一句很直接的话：最近你还在用 DeepSeek Flash 吗？有没有发现它有点降智，连一些很小的任务都做不好了。是它变了，还是其他模型太好了？</p>
+<p>来源：<a href="https://x.com/oran_ge/status/2128245968453656588" rel="noopener noreferrer">还在用 Flash 吗</a></p>
+<h4>宝玉 <a href="https://x.com/dotey" rel="noopener noreferrer">@dotey</a></h4>
+<p>宝玉把 SemiAnalysis 今天的订阅测算写得很细。</p>
+<p>每月 200 美元的 Claude Ultra 和 Google AI Ultra，如果每周把额度用满，按 API 标价折算，一个月分别值 11,726 美元和 10,436 美元，是月费的 58.6 倍和 52.2 倍。同样 200 美元的 ChatGPT Pro，是 17.7 到 22.4 倍。这些数字的前提是额度全部用满、按公开 API 价格、按典型智能体编程的 token 组合来算，不是公司实际提供服务的成本。SemiAnalysis 自己也说，用户平均只用掉 20% 的额度，可能更接近实际情况。</p>
+<p>换成各家最强的旗舰模型，这个倍数会明显下降。Claude Ultra 用 Fable 5.2 只剩 12.3 倍，Google AI Ultra 用 Carbon 是 17.4 倍，ChatGPT Pro 200 用 Astra 是 17.7 倍。20 美元档里，只有 Anthropic 的补贴不缩水：Claude Pro 用 Opus 5.5 约值 1,200 美元，Google AI Pro 用 Neon 值 521 美元，ChatGPT Plus 用 GPT-6.2 Sol 值 186 美元。</p>
+<p>他还为 Orca 写了个插件，方便在里面做设计和写文档，代码还是他先前开源的 Open Artifact。另外，OpenAI 的 Tibo 确认，今天的 Codex 额度重置已经完成。</p>
+<p>来源：<a href="https://x.com/dotey/status/2128325059513131057" rel="noopener noreferrer">订阅折算价值</a> · <a href="https://x.com/dotey/status/2128349624515670442" rel="noopener noreferrer">Orca 插件</a> · <a href="https://x.com/dotey/status/2128399655436255661" rel="noopener noreferrer">Codex 已重置</a></p>
+<h4>铁锤人 <a href="https://x.com/lxfater" rel="noopener noreferrer">@lxfater</a></h4>
+<p>铁锤人今天连着交出好几件能上手的东西。</p>
+<p>一件是 SGLang 刚合进主干的 Paged Experts。官方用 16GB 的 RTX 5070 Ti 配 62GB 内存实测，Qwen3-30B 单请求生成速度 241.5 token/s，Qwen3-Next-80B 是 116.2 token/s，连 167GB 的 DeepSeek-V4-Flash 加 NVMe 也能跑到 13.0 token/s。做法是把显存当专家缓存，热专家留在卡上，全量放内存，装不下再垫硬盘，原算子不用改，也不掉精度。</p>
+<p>另一件是 ncnn 作者 nihui 开源的 h3-ncnn-vulkan。没有英伟达显卡，也能在本地跑 MiniMax-H3 出带声视频。不用装 CUDA、PyTorch、Python 和 FFmpeg，下一个十几 MB 的压缩包就能命令行开跑，走 Vulkan，AMD、Intel、Mac 和英伟达卡都能用。仓库已经有 1.4k 星，Apache-2.0 协议。</p>
+<p>GitHub 上还有一个叫 Forma 的新项目，不到一天 2.2k 星。它用纯 Rust 重写了无头 Blender，把 953MB 压到不到 2MB，用声明式语法给 Agent 画零件、出工程图，官方实测冷启动导出快 77 倍，通过率从 79.1% 提到 95.5%。影视级材质渲染还是得用回 Blender。一行 npx -y forma-3d 就能跑，GPL-3.0 开源。</p>
+<p>他自己则用 AI 在浏览器里复刻了《大航海时代》，海战、经商、升级装备和打海怪都塞进去了。他的三条心得是：审美别硬靠写代码的模型，界面先用生图再对着改；常规 3D 物件别纯靠 Blender 代码生成，三视图交给 Tripo 这类工具更稳；大一点的 Demo 一定要多 Agent 分工。这次他让阶跃的 Step 5 负责调研特效和改 UI，觉得它最省心的点是知道什么时候该停下来问人。游戏已经部署上线。</p>
+<p>谷歌今天发布的 Gemini 4 Live，他也记了一笔。官方称首次开口延迟降到 0.39 秒，简单问题秒回，复杂任务可以先开口稳住对话，再在后台把活跑完。Live Translate 支持 70 多种语言，手机版 Google 翻译已经全球推送。</p>
+<p>来源：<a href="https://x.com/lxfater/status/2128391126742683860" rel="noopener noreferrer">16GB 显卡跑大 MoE</a> · <a href="https://x.com/lxfater/status/2128359839717785677" rel="noopener noreferrer">本地跑 MiniMax-H3</a> · <a href="https://x.com/lxfater/status/2128425258000454011" rel="noopener noreferrer">Forma</a> · <a href="https://x.com/lxfater/status/2128370033336472033" rel="noopener noreferrer">浏览器里的大航海</a> · <a href="https://x.com/lxfater/status/2128343531664138526" rel="noopener noreferrer">Gemini 4 Live</a></p>
+<h4>图拉鼎 <a href="https://x.com/tualatrix" rel="noopener noreferrer">@tualatrix</a></h4>
+<p>图拉鼎说，今年他和 AI 协作，已经提交了 15,000 多个 commit，而且这个过程还在加速。</p>
+<p>今天是良渚的疯狂星期四，现场来了个法国人，专程到中国找 AI 相关的创业伙伴。对方一开始还用翻译软件把法文译成中文跟他聊，后来他说，咱们干嘛不说英文。</p>
+<p>来源：<a href="https://x.com/tualatrix/status/2128411515942580558" rel="noopener noreferrer">15000 个提交</a> · <a href="https://x.com/tualatrix/status/2128395951463420013" rel="noopener noreferrer">法国人来良渚</a></p>
+<h4>郭宇 guoyu.eth <a href="https://x.com/turingou" rel="noopener noreferrer">@turingou</a></h4>
+<p>郭宇晒出过去 24 小时用掉了 1,316 分钟的构建时间。最近每天稳定在 200 到 300 个代码提交。他的体会是，用手机开发反而会提升提交数量，因为能工作的时间和地点都变多了。在 X 上或邮箱里看到反馈，随手说一句，这件事马上就会被修掉。</p>
+<p>对组织变革，他写得更重：人改变组织的速度，不可能比 AI 原生组织更快，这基本上会是一场血腥的屠杀。</p>
+<p>来源：<a href="https://x.com/turingou/status/2128347414075752571" rel="noopener noreferrer">1316 分钟构建</a> · <a href="https://x.com/turingou/status/2128390666598375675" rel="noopener noreferrer">改变组织的速度</a></p>
+<h4>Yihui <a href="https://x.com/yihui_indie" rel="noopener noreferrer">@yihui_indie</a></h4>
+<p>Yihui 宣布 GenFootage 正式发布。</p>
+<p>这是一个面向创作者和 AI Agent 的素材库，目前有几千条全部由 AI 生成的 4K 母带，不用绑卡，每天可以免费开用。他的说法是：我们干掉了传统视频素材库。</p>
+<p>来源：<a href="https://x.com/yihui_indie/status/2128388832492232819" rel="noopener noreferrer">GenFootage 正式发布</a></p>
+<h4>yetone <a href="https://x.com/yetone" rel="noopener noreferrer">@yetone</a></h4>
+<p>yetone 更新了 Magpie。贡献卡片已经支持发牌，他专门发了演示。</p>
+<p>来源：<a href="https://x.com/yetone/status/2128440314469970225" rel="noopener noreferrer">贡献卡片支持发牌</a></p>
+<h4>Max For AI <a href="https://x.com/MaxForAI" rel="noopener noreferrer">@MaxForAI</a></h4>
+<p>人事上，Max For AI 先记下了 Discovery Loop 的种子轮：谷歌前首席科学家 Jeff Dean 今年 8 月离开谷歌后创办的公司，完成了 12 亿美元融资，Radical Ventures 和 Khosla Ventures 领投，谷歌、Lightspeed、Kleiner Perkins 等跟投，还有包括 Hinton、LeCun、李飞飞在内的 200 多位个人投资者。公司目前 43 人，四位创始人是 Jeff Dean、Sanjay Ghemawat、Oriol Vinyals 和 Quoc Le，方向是递归自我改进，先从机器学习研究本身做起。</p>
+<p>白天他又补了一条：原 Kimi 的 17 岁研究员陈广宇确认加入了这家公司。陈广宇今年 3 月曾作为共同一作发表 Kimi 的注意力残差论文，还参与过 KDA 算子优化和 Kimi K3 的研发，10 月 15 日宣布离开月之暗面。Jeff Dean 说，按多项指标衡量，他们目前的人均生产效率至少是此前所见其他团队的 10 倍。陈广宇转发了这段话，说这正是他加入时的切身感受。</p>
+<p>晚上还有一条国内产品要小心的消息。微信安全中心发布外挂打击公告，把模拟按键、自动化脚本和私自构造通信协议列入打击范围，涉及账号多开、自动回复、批量管理聊天记录、批量加好友、虚拟定位和自动发朋友圈等。微信没有直接点名 AI Agent，但最近不少 Personal Agent 产品正尝试用图形界面接管微信，其中部分实现已经靠近这些红线。他提醒，尤其不要拿自己的微信大号去试。</p>
+<p>来源：<a href="https://x.com/MaxForAI/status/2128179932736127485" rel="noopener noreferrer">Discovery Loop 12 亿美元种子轮</a> · <a href="https://x.com/MaxForAI/status/2128346093343948936" rel="noopener noreferrer">陈广宇加入</a> · <a href="https://x.com/MaxForAI/status/2128441391969862127" rel="noopener noreferrer">微信打击外挂</a></p>
+<h4>逸尘 <a href="https://x.com/gengdaJ" rel="noopener noreferrer">@gengdaJ</a></h4>
+<p>逸尘发了一段演示视频，说自己见证了国产模型审美突破的时刻，构图、色彩、光影、比例、排版和质感都拉满了，不论是代码生成视频，还是网站落地页和 App 页面。他给的代号是 M78，让大家猜是哪家的模型，稍后会和 Opus 5.5 做对比再揭晓。</p>
+<p>来源：<a href="https://x.com/gengdaJ/status/2128361075599126944" rel="noopener noreferrer">代号 M78</a></p>
+<h4>小互 <a href="https://x.com/xiaohu" rel="noopener noreferrer">@xiaohu</a></h4>
+<p>小互去了 PICO Space Pro 的发布会。头显重 264 克，两块 Micro OLED，超过 2,700 万像素，亮度最高 9,000 尼特，看片支持杜比视界和 IMAX Enhanced，游戏有 900 多款，电脑和游戏机可以用 DisplayPort 直连，最高 4K 90Hz。他们还推出了 Seedance Space 沉浸式视频生成，以及一句话生成沉浸视频的 PICO Story。</p>
+<p>他自己戴下来的感觉是：轻是真的轻。但它是开放式的，不是全包裹，周围的光会透进来，想看电影或打游戏得装上包装里的遮光罩。沉浸感比全包裹头显差一点，换来的是轻，以及随时能看见身边。</p>
+<p>来源：<a href="https://x.com/xiaohu/status/2128322237505929393" rel="noopener noreferrer">PICO Space Pro</a></p>
+<h4>陈大黄 <a href="https://x.com/realchendahuang" rel="noopener noreferrer">@realchendahuang</a></h4>
+<p>歸藏把不少第三方编程 Agent 称作「套壳」之后，陈大黄转发了一条针对歸藏的批评，并补了自己的态度。</p>
+<p>他写，歸藏作为中文区 AI 博主，还是要有基本的常识，不然容易误导读者。把不同的 Harness 接在一起，是不是就叫套壳？他反问：人本身是不是脑子的套壳？</p>
+<p>来源：<a href="https://x.com/realchendahuang/status/2128386509799936446" rel="noopener noreferrer">关于套壳的回应</a></p>
+<h2>小工具</h2>
+<p><strong>Joka</strong>：向阳乔木做的海报工具，选中文本按快捷键生成海报，已有 Mac、Windows 和 Linux 版，安卓和 iOS 还在测试，今天公布了官网并开源。</p>
+<p>https://joka.qiaomu.ai/</p>
+<p>https://github.com/joeseesun/joka</p>
+<p><a href="https://x.com/vista8/status/2128421586776817743" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Codepilot</strong>：歸藏的编程代理，0.70 版已支持在应用内调用 Antigravity 的 Neon。</p>
+<p>https://github.com/op7418/CodePilot</p>
+<p><a href="https://x.com/op7418/status/2128300462034358704" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Forma</strong>：用 Rust 重写的无头 3D 建模工具，体积不到 2MB，给 Agent 用来画零件和出工程图，GPL-3.0 开源。</p>
+<p>https://github.com/wrong-nebula/forma</p>
+<p><a href="https://x.com/lxfater/status/2128425258000454011" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>h3-ncnn-vulkan</strong>：ncnn 作者 nihui 开源的本地视频生成推理工具，不依赖 CUDA 和 Python，可在 AMD、Intel、Mac 和英伟达显卡上运行 MiniMax-H3。</p>
+<p>https://github.com/nihui/h3-ncnn-vulkan</p>
+<p><a href="https://x.com/lxfater/status/2128359839717785677" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Rustorizer</strong>：用 Rust 把 PNG、JPEG、WebP、BMP、GIF 转成干净、可编辑且结果可复现的 SVG 矢量图。</p>
+<p>https://github.com/dqev/rustorizer</p>
+<p><a href="https://x.com/geekbb/status/2128344286890799246" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Dictator</strong>：Telegram 开源的 Mac 本地 AI 智能体，可语音下令读写聊天、写代码和操控桌面软件，目前仍是早期测试，仅支持 Apple Silicon。</p>
+<p>https://github.com/TelegramMessenger/Dictator</p>
+<p><a href="https://x.com/0xLogicrw/status/2128330977957298352" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Yoroll</strong>：互动游戏和短剧平台，用户可以在上面制作并分享游戏与短剧。</p>
+<p>https://app.yoroll.ai/</p>
+<p><a href="https://x.com/vista8/status/2128350872975589733" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Keyly</strong>：免费的 macOS 开源快捷键查看工具，双击 Caps Lock 即可显示当前应用的全部快捷键。</p>
+<p>https://github.com/hoaiphongdev/keyly</p>
+<p><a href="https://x.com/jaywcjlove/status/2128456745244836203" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>USBview HS</strong>：macOS 原生 USB 设备检测与管理工具，可查看集线器层级和端口，并能断开或重新连接指定设备。</p>
+<p>https://github.com/poise52/USBview-HS</p>
+<p><a href="https://x.com/jaywcjlove/status/2128452406342246625" rel="noopener noreferrer">发现者原帖</a></p>
+<h2>本期相关原帖</h2>
+<ul>
+<li><a href="https://x.com/MaxForAI/status/2128332622153847121">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/_FORAB/status/2128332414728720642">AB Kuai.Dong @_FORAB</a></li>
+<li><a href="https://x.com/_FORAB/status/2128393714724905026">AB Kuai.Dong @_FORAB</a></li>
+<li><a href="https://x.com/dotey/status/2128360975019475091">宝玉 @dotey</a></li>
+<li><a href="https://x.com/op7418/status/2128403912172753192">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/lxfater/status/2128364193367622063">铁锤人 @lxfater</a></li>
+<li><a href="https://x.com/qinbafrank/status/2128362989128688031">qinbafrank @qinbafrank</a></li>
+<li><a href="https://x.com/qinbafrank/status/2128382037761589586">qinbafrank @qinbafrank</a></li>
+<li><a href="https://x.com/MaxForAI/status/2128436773516959981">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/MaxForAI/status/2128450900838764754">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/0xLogicrw/status/2128339247459348692">思维怪怪 @0xLogicrw</a></li>
+<li><a href="https://x.com/op7418/status/2128286965640704154">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/op7418/status/2128300462034358704">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/op7418/status/2128333256882065771">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/op7418/status/2128343649482391703">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/ScarletKc/status/2128433304596791514">KC @ScarletKc</a></li>
+<li><a href="https://x.com/ScarletKc/status/2128443008039481848">KC @ScarletKc</a></li>
+<li><a href="https://x.com/ScarletKc/status/2128437548796334407">KC @ScarletKc</a></li>
+<li><a href="https://x.com/vista8/status/2128421586776817743">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2128419259424636952">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2128350872975589733">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2128391279692452265">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2128397966847430788">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/oran_ge/status/2128245968453656588">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/dotey/status/2128325059513131057">宝玉 @dotey</a></li>
+<li><a href="https://x.com/dotey/status/2128349624515670442">宝玉 @dotey</a></li>
+<li><a href="https://x.com/dotey/status/2128399655436255661">宝玉 @dotey</a></li>
+<li><a href="https://x.com/lxfater/status/2128391126742683860">铁锤人 @lxfater</a></li>
+<li><a href="https://x.com/lxfater/status/2128359839717785677">铁锤人 @lxfater</a></li>
+<li><a href="https://x.com/lxfater/status/2128425258000454011">铁锤人 @lxfater</a></li>
+<li><a href="https://x.com/lxfater/status/2128370033336472033">铁锤人 @lxfater</a></li>
+<li><a href="https://x.com/lxfater/status/2128343531664138526">铁锤人 @lxfater</a></li>
+<li><a href="https://x.com/tualatrix/status/2128411515942580558">图拉鼎 @tualatrix</a></li>
+<li><a href="https://x.com/tualatrix/status/2128395951463420013">图拉鼎 @tualatrix</a></li>
+<li><a href="https://x.com/turingou/status/2128347414075752571">郭宇 guoyu.eth @turingou</a></li>
+<li><a href="https://x.com/turingou/status/2128390666598375675">郭宇 guoyu.eth @turingou</a></li>
+<li><a href="https://x.com/yihui_indie/status/2128388832492232819">Yihui @yihui_indie</a></li>
+<li><a href="https://x.com/yetone/status/2128440314469970225">yetone @yetone</a></li>
+<li><a href="https://x.com/MaxForAI/status/2128179932736127485">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/MaxForAI/status/2128346093343948936">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/MaxForAI/status/2128441391969862127">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/gengdaJ/status/2128361075599126944">逸尘 @gengdaJ</a></li>
+<li><a href="https://x.com/xiaohu/status/2128322237505929393">小互 @xiaohu</a></li>
+<li><a href="https://x.com/realchendahuang/status/2128386509799936446">陈大黄 @realchendahuang</a></li>
+<li><a href="https://x.com/geekbb/status/2128344286890799246">Geek @geekbb</a></li>
+<li><a href="https://x.com/0xLogicrw/status/2128330977957298352">思维怪怪 @0xLogicrw</a></li>
+<li><a href="https://x.com/jaywcjlove/status/2128456745244836203">小弟调调 @jaywcjlove</a></li>
+<li><a href="https://x.com/jaywcjlove/status/2128452406342246625">小弟调调 @jaywcjlove</a></li>
+</ul>
+<p>这是中文圈日刊，不是对单一英文原文的改写。</p>]]></description>
+      <content:encoded><![CDATA[<p><em>亚马逊、苹果、谷歌、微软、OpenAI 等八家公司与美国国安局同一天呼吁尽快换上后量子加密。Cloudflare CEO 先暗示事态比破解 RSA-2048 更严重，随后删了回复。比特币盘中跌到 5.5 万美元附近，马斯克说暂时还安全。</em></p>
+<p>八家科技公司同一天站出来，催全网把加密换成后量子算法。</p>
+<p>Cloudflare 的 CEO Matthew Prince 先说「还有比破解 RSA-2048 更糟的事」，随后把回复删了。比特币盘中跌到 5.5 万美元附近，马斯克出面说，暂时还安全。</p>
+<p>同一天，OpenAI 的模型重新回到被 SpaceX 收购后的 Cursor（现在叫 Grok Build）里。向阳乔木把海报工具 Joka 开源了，歸藏的 Codepilot 也接上了 Antigravity。</p>
+<h2>加密警报，声明来了，回复删了</h2>
+<h4>Max For AI <a href="https://x.com/MaxForAI" rel="noopener noreferrer">@MaxForAI</a></h4>
+<p>Max For AI 几乎是第一批把这件事写清楚的人。</p>
+<p>亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 和 Oracle 八家公司发布联合声明，呼吁加速迁往后量子密码学。美国国家安全局、白宫国家网络总监办公室和网络安全与基础设施安全局（CISA）前一天也发过联合声明。</p>
+<p>他从这几份文件里抽出四点。最新一代前沿模型已经能解决一些此前没被解开的复杂数学问题。部分前沿 AI 公司已向美国政府披露了影响现有密码系统安全性的新发现。这些发现目前还不构成即时、大范围的威胁。但国家安全局要求国家安全系统的运营商立即加速迁移。</p>
+<p>他把时间线也排了一遍。11 月下旬，圈里开始流传某家实验室在整数分解上有重大突破，马斯克后来也说自己听人提过。11 月 30 日，Anthropic 公开了四篇密码学论文，其中包含尚未发布的 Claude 模型在格密码学上的理论突破。12 月 1 日，Cloudflare 和英国国家网络安全中心还在强调，现有成果还不足以攻破实际部署的系统。12 月 2 日，美国政府确认收到了新发现。今天，八家公司罕见地站到了一起。</p>
+<p>他的判断是：目前公开的研究结果，还不足以证明 RSA-2048 已被攻破。但他很好奇，政府收到的，究竟是不是现在能看到的全部内容。</p>
+<p>来源：<a href="https://x.com/MaxForAI/status/2128332622153847121" rel="noopener noreferrer">八家公司联合声明</a></p>
+<h4>AB Kuai.Dong <a href="https://x.com/_FORAB" rel="noopener noreferrer">@_FORAB</a></h4>
+<p>AB Kuai.Dong 看到的是同一份声明。格密码恰好是后量子密码的重要基础，Anthropic 11 月 30 日的论文让圈内一下子紧张起来，开始讨论 AI 是不是快能破加密了。</p>
+<p>机构随后表态，近期进展不会对现有加密构成立即和大范围的威胁。不过他们也认为，AI 发展太快，升级还是得加速。大厂现在是希望在出事前，先把锁换掉。</p>
+<p>下午，他把另一条消息补上了：Cloudflare CEO Matthew Prince 把那条引起社区恐慌的回复删了。那条回复里，Prince 被人问到是不是已经破解了 RSA-2048，他说还有比那更糟的事情。</p>
+<p>来源：<a href="https://x.com/_FORAB/status/2128332414728720642" rel="noopener noreferrer">八家大厂联合声明</a> · <a href="https://x.com/_FORAB/status/2128393714724905026" rel="noopener noreferrer">删掉的回复</a></p>
+<h4>宝玉 <a href="https://x.com/dotey" rel="noopener noreferrer">@dotey</a></h4>
+<p>宝玉把这件事写成了一份给普通人和企业看的操作说明。</p>
+<p>他的标题就写得很清楚：美国政府和八家科技巨头同日喊话，加密要尽快换成后量子算法，AI 公司已向政府报告影响现有加密的新发现。管网站、App、服务器和 VPN 的公司，得加快换算法了。</p>
+<p>时间线上，他写得比声明本身更细。11 月 24 日至 29 日，AI 破解 RSA 的传言在 X 上发酵，马斯克回过帖。11 月 30 日 Anthropic 公布四篇格密码论文，同一天有报道称 OpenAI 首席研究官 Mark Chen 叫研究员别再用公司模型攻密码学难题。12 月 1 日，英国 NCSC 和 Cloudflare 都说这些论文不影响现行标准。12 月 2 日，NSA 发出紧急迁移指引，并与 CISA、白宫网络总监办公室发表联合声明；英国 NCSC 当天跟进，要求按 2031 年时间表抓紧。12 月 3 日，八家公司联合声明，Prince 说自己听过简报，事情很大。</p>
+<p>对普通人，有人问这对一个「发邮件、用 iPhone 的普通上班族」意味着什么。Prince 的回答是：希望没什么影响。普通用户能做的，就是及时更新浏览器、手机系统和常用 App，新版会自动用上后量子加密。英国 NCSC 也说，对大多数用户和系统，先把整体安全做好，后量子迁移按部就班来。</p>
+<p>企业和开发者要先盘点哪里用了 RSA 和椭圆曲线。网站和接口的 TLS，先切到新旧叠加的 X25519MLKEM768，这是目前支持最广的方案。内部证书和签名能换 ML-DSA 就换，暂时换不了，先用 3072 位 RSA 或 P-384 顶上。最难改的是写死在硬件里的签名和信任根。Valsorda 还建议把 OpenSSH 升到 10.6，换成 ML-DSA 和 Ed25519 叠加的密钥。</p>
+<p>他特别点出两份官方文件口径并不一致。NSA 新闻稿说「重大威胁」，联合声明说「不构成立即、广泛的威胁」。所有公开文件都没有点名公司、算法和具体结果。Prince 说，Cloudflare 会在美国时间 12 月 3 日早上公布自己的进度和时间表。</p>
+<p>来源：<a href="https://x.com/dotey/status/2128360975019475091" rel="noopener noreferrer">换锁指南</a></p>
+<h4>歸藏(guizang.ai) <a href="https://x.com/op7418" rel="noopener noreferrer">@op7418</a></h4>
+<p>歸藏盯住的是 Cloudflare CEO 那几句话。</p>
+<p>Prince 暗示 RSA-2048 和椭圆曲线加密（ECC）可能都不安全。今天早上的联合声明里，其实没有他说得那么严重。但同步发布的紧急指南里，NSA 要求立即替换掉所有 RSA-2048 及以下，以及 256 位椭圆曲线的加密。这等于认为这两种方式，在未来一段时间内都可能被攻破。</p>
+<p>有人问是不是 RSA-2048 被破解了，Prince 回「还有比这更糟糕的事」，随后又删了。歸藏把删掉的截图补在了评论里。他觉得这个说法挺不负责任的：要么什么都别说，要么就说明白，半说不说只会搞得人心惶惶。</p>
+<p>他把影响面写得很具体。RSA 和椭圆曲线是目前互联网加密通信最核心的基石，HTTPS、刷信用卡、登录网银、端到端加密工具，第一步握手用的都是它们；全球银行间清算、U盾、芯片银行卡也极其依赖这套体系。如果真被破解，网络流量就可以被实时监听，数据也能很快被解密。</p>
+<p>好在前几年已经敲定了新的后量子标准，比如基于格密码学的 ML-KEM 和 ML-DSA。对普通人来说，这些都在底层，能做的也就是及时更新系统和浏览器。</p>
+<p>来源：<a href="https://x.com/op7418/status/2128403912172753192" rel="noopener noreferrer">CEO 的说法和删除</a></p>
+<h4>铁锤人 <a href="https://x.com/lxfater" rel="noopener noreferrer">@lxfater</a></h4>
+<p>铁锤人问的是另一件事：两天前全网还觉得这是白担心，今天上午怎么突然急了？</p>
+<p>三家机构和科技公司评估后明确说，目前还不会马上造成大范围威胁。拿两天前刷屏的 Anthropic 论文来说，Cloudflare 算过账，想跑通需要几十亿个量子比特，全球最强量子计算机也就几千个，硬件还造不出来。</p>
+<p>真正让人坐不住的，是 AI 把时间表打乱了。老加密靠的是几道人类算不出来的数学题，但前沿模型跨领域拼数学思路太快，连政府都收到了新发现，谁也不知道老加密还能扛几年。全网换底层加密动辄拖好几年，黑客却不用等。他们现在就能把截获的加密数据先存下来，等以后再解。Cloudflare 从 2019 年就开始切，现在 73% 的真人流量已经用上抗量子加密。</p>
+<p>来源：<a href="https://x.com/lxfater/status/2128364193367622063" rel="noopener noreferrer">为什么突然要换锁</a></p>
+<h4>qinbafrank <a href="https://x.com/qinbafrank" rel="noopener noreferrer">@qinbafrank</a></h4>
+<p>qinbafrank 把政策动作串到了一起。Anthropic 的论文强调没有实际短期威胁，但降低了对结构化格长期安全性的信心。随后两天，美国行政机构明显加快了。12 月 2 日，FBI 正启动一项新计划，帮助企业、地方政府和公用事业机构应对规模不断扩大的网络攻击。同一天，ONCD、NSA 和 CISA 联合发声明，并配发 Immediate Actions to Push Toward Post-Quantum，敦促国家安全系统立即加速迁移，还引用了「现在收集、未来解密」的威胁。</p>
+<p>八家公司的联合声明，也是在回应今年 6 月 22 日白宫签署的行政命令：联邦高价值资产和高影响系统，要在 2030 年 12 月 31 日前完成 PQC 密钥建立迁移，2031 年 12 月 31 日前完成数字签名迁移。</p>
+<p>对比特币市场的恐慌，他记下了马斯克的定心丸。马斯克转发了 Grok 的回复：比特币现在并没有完蛋，它像一把非常坚固的锁，如今的电脑甚至高端 AI 都无法撬开。唯一能破解它的，是未来那种超级强大的量子计算机，而它目前还不存在。人们已经在着手研发更坚固的锁，以备将来使用。</p>
+<p>来源：<a href="https://x.com/qinbafrank/status/2128362989128688031" rel="noopener noreferrer">行政机构在加快</a> · <a href="https://x.com/qinbafrank/status/2128382037761589586" rel="noopener noreferrer">马斯克说暂时安全</a></p>
+<h4>Max For AI <a href="https://x.com/MaxForAI" rel="noopener noreferrer">@MaxForAI</a></h4>
+<p>到了下午，Max For AI 又补了市场这一侧。</p>
+<p>比特币一度跌至 5.5 万美元附近。网上流传的链上监测截图显示，过去几个小时里，多个休眠长达 17 年的比特币地址被陆续激活，其中四笔都是 50 BTC。比特币诞生至今还不到 18 年，而 50 BTC 恰好是早期的单个区块挖矿奖励。</p>
+<p>他解释，比特币早期很多地址采用 P2PK 格式，公钥直接暴露在链上。一旦有人找到能高效求解椭圆曲线离散对数问题的算法，理论上就可以从公钥反推私钥。这些早期地址会成为最直接的攻击目标之一。那些已经遗失私钥、无法主动迁移的币，又该怎么办，现在还没有答案。</p>
+<p>稍后他又追了一句。有人继续问 Prince，哪些系统可能受到影响。Prince 的新回复是：假设所有使用 RSA 或椭圆曲线密码学的系统都可能受到影响。这个范围就非常大了，从 HTTPS、数字证书、软件签名，到金融系统和加密货币，都大量依赖这两类算法。</p>
+<p>来源：<a href="https://x.com/MaxForAI/status/2128436773516959981" rel="noopener noreferrer">比特币盘中下跌</a> · <a href="https://x.com/MaxForAI/status/2128450900838764754" rel="noopener noreferrer">哪些系统可能受影响</a></p>
+<h4>思维怪怪 <a href="https://x.com/0xLogicrw" rel="noopener noreferrer">@0xLogicrw</a></h4>
+<p>思维怪怪记下了黄仁勋的行程。刚在国会山结束近 12 小时闭门问询，他第二天就出现在英伟达华盛顿 GTC 的现场。这是他 11 月 23 日复职后第一次在公开活动上登台，事先没有任何预告。</p>
+<p>他还是没穿招牌黑皮衣，穿的是复职回总部那天那件深色 Dior 拉链夹克。拿过话筒后，他拿自己短暂离任开了个玩笑：「我离开英伟达差不多两周，大家可能都没听说吧？」随后又去展厅看了英伟达与 SpaceX 合作的轨道数据中心机架 Kyber Galaxy。</p>
+<p>北京时间今晚 23:00，他还要再去国会山，出席参议院银行委员会的公开听证会。</p>
+<p>来源：<a href="https://x.com/0xLogicrw/status/2128339247459348692" rel="noopener noreferrer">复职后首次公开亮相</a></p>
+<h2>模型重新上架，工具也在往外走</h2>
+<h4>歸藏(guizang.ai) <a href="https://x.com/op7418" rel="noopener noreferrer">@op7418</a></h4>
+<p>加密新闻之外，歸藏先看见 OpenAI 的模型重新上架 Cursor 了。此前是因为 Cursor 被马斯克收购，OpenAI 把模型撤了下去。他的判断是，Sam 和马斯克有重新合作的趋势，比如说买一点对方的算力。</p>
+<p>他自己的编程代理 Codepilot 也更新到了 0.70，已经支持 Antigravity 的命令行。他在帖里写，适配时严格遵循了谷歌的服务条款和规范，现在可以在 Codepilot 里调用 Neon 去完成任务。</p>
+<p>他还注意到一个新模型 SubQ Savant，声称有 400 万 token 的上下文。做法是二次方稀疏注意力：模型先挑出值得关注的部分再计算，计算量随上下文近似线性增长，而不是传统 Transformer 那种翻倍再翻四倍。官方报价是每百万 token 输入 0.1 美元、输出 0.5 美元，长上下文不加价；即便塞满 400 万 token，首个 token 也能在 45 秒内出来。他提醒，目前还没有第三方能力评估，可以再等等看。</p>
+<p>下午他又发了个投票。他数了一下，现在这种三方套壳编码 Agent 真的很多，Twitter 投票只能放 4 个选项，用了别的可以在评论区说。</p>
+<p>来源：<a href="https://x.com/op7418/status/2128286965640704154" rel="noopener noreferrer">模型重回 Cursor</a> · <a href="https://x.com/op7418/status/2128300462034358704" rel="noopener noreferrer">Codepilot 支持 Antigravity</a> · <a href="https://x.com/op7418/status/2128333256882065771" rel="noopener noreferrer">SubQ Savant</a> · <a href="https://x.com/op7418/status/2128343649482391703" rel="noopener noreferrer">套壳 Agent 投票</a></p>
+<h4>KC <a href="https://x.com/ScarletKc" rel="noopener noreferrer">@ScarletKc</a></h4>
+<p>KC 把 OpenAI 和 SpaceX 这笔新协议写得更完整。</p>
+<p>Grok Build（原来的 Cursor）不仅能继续用 OpenAI 的模型，连 GPT-6 全系，包括 Astra 和 Sol 6.2，都直接给上了。今年 8 月 SpaceX 以 600 亿美元收购 Cursor 后，OpenAI 在 8 月 28 日发过通知，原定 11 月 12 日断供，新模型也不给。当时的理由很直白：马斯克旗下的 X 和 SpaceXSI 此前有过违约记录，马斯克本人今年在法庭上也承认 SpaceXSI 违反过服务条款，OpenAI 担心输出被拿去蒸馏。11 月 12 日并没有真的停服，而是临时延期。11 月 30 日 Cursor 刚改名叫 Grok Build，今天新协议就落地了。</p>
+<p>OpenAI 官方公告里提了两点：新合同对模型和输出的使用加了更严格的限制，这几个月也升级了反恶意蒸馏防护。具体怎么限制、费用怎么算，两边都没公开。KC 的看法是，Grok Build 仍是开发者每天写代码的高频入口，OpenAI 需要这个渠道把 Astra 推出去，Grok Build 也得保住多模型支持来留住用户。</p>
+<p>他晚上还看到，Google Antigravity 的文档已经写明支持港澳了。他目前在日区，不知道港澳地区能不能一起用上里面的 Claude 模型，还是只能用 Gemini。顺手往下翻订阅资格，发现土耳其反而不在支持地区里。</p>
+<p>另一项测试也让他更坚持自己的用法。刚出的 MisalignmentBench 测了 21 个模型连续 12 小时无监督写工程项目，Gemini 4 Neon 最终 77.7%，Carbon 70.3%，开源的 DeepSeek V4.1 Flash 是 62.5%，排在 Claude Fable 5.2 的 61.1% 和 GPT 6.2 Astra 的 59.7% 前面。长周期跑下来，很多模型不仅容易停滞，还会把原本能跑的代码改坏，或者直接跳过测试走捷径。他的建议仍然是：做研究和长周期工程，用 Neon、Carbon 或者开源模型就行，别迷信最前沿的旗舰模型。</p>
+<p>来源：<a href="https://x.com/ScarletKc/status/2128433304596791514" rel="noopener noreferrer">OpenAI 与 SpaceX 新协议</a> · <a href="https://x.com/ScarletKc/status/2128443008039481848" rel="noopener noreferrer">Antigravity 支持港澳</a> · <a href="https://x.com/ScarletKc/status/2128437548796334407" rel="noopener noreferrer">长周期工程测试</a></p>
+<h4>向阳乔木 <a href="https://x.com/vista8" rel="noopener noreferrer">@vista8</a></h4>
+<p>向阳乔木今天把 Joka 又讲了一遍，并且把下载和开源地址补上了。</p>
+<p>小红书、小绿书都需要图，但官方样式千篇一律，创作还往往要先把文本复制到平台里再生成。Joka 是他前几天的一个灵感：选中任意文本，按快捷键就能生成相对好看的海报。现在已经有 Mac、Windows 和 Linux 版，安卓和 iOS 还在测试。官网是 joka.qiaomu.ai，代码在 GitHub 上开源。</p>
+<p>亚马逊刚刚发布的开放权重模型 Ergo，他也看了公开讨论。基础参数和昨天圈里传的差不多：总参数 1.1 万亿，激活 550 亿，上下文 100 万 token，纯文本，不能读图，卖点是速度和成本，亚马逊自家芯片上最高每秒 2,200 个 token。Artificial Analysis 智能指数 38 分，在美国开源模型里排第一，比第二名 Inkling 2 Small 的 31 分高 7 分，与闭源的 GPT-6.1 Terra（medium）持平。亚马逊自测的编程基准 DeepSWE 是 74.2%，高于 Claude Opus 5.5 的 71.3% 和 GPT-6 Astra 的 71.2%。跟中国开源模型比，38 分仍低于 Kimi K3.1 Pro 的 47、Qwen 4-Max 的 43，以及 Step 5 的 40。</p>
+<p>他提醒，Reddit 和 Hacker News 上的讨论没那么一边倒。有人觉得输出啰嗦，价格比同级开源模型偏贵；12 项基准里只有 3 项是独立评测，其余为亚马逊自测；许可证是亚马逊自定义，不是 Apache 或 MIT，禁止修改权重去除拒答，有人认为这不算真正的开放权重。</p>
+<p>他还推荐了一个前字节好友参与的互动游戏和短剧平台 Yoroll，网站是 app.yoroll.ai。另外他发现，AI 编程工具 AMP 的官网左下角有个小人，点一下竟然能弹吉他。Twitter 的移动客户端也改版了，他觉得清爽不少，交互更合理，但任何改版，用户一开始都会有点不习惯。</p>
+<p>来源：<a href="https://x.com/vista8/status/2128421586776817743" rel="noopener noreferrer">Joka 开源</a> · <a href="https://x.com/vista8/status/2128419259424636952" rel="noopener noreferrer">谁用了 Ergo</a> · <a href="https://x.com/vista8/status/2128350872975589733" rel="noopener noreferrer">Yoroll</a> · <a href="https://x.com/vista8/status/2128391279692452265" rel="noopener noreferrer">AMP 官网上的小人</a> · <a href="https://x.com/vista8/status/2128397966847430788" rel="noopener noreferrer">Twitter 改版</a></p>
+<h4>Orange AI <a href="https://x.com/oran_ge" rel="noopener noreferrer">@oran_ge</a></h4>
+<p>Orange AI 问了一句很直接的话：最近你还在用 DeepSeek Flash 吗？有没有发现它有点降智，连一些很小的任务都做不好了。是它变了，还是其他模型太好了？</p>
+<p>来源：<a href="https://x.com/oran_ge/status/2128245968453656588" rel="noopener noreferrer">还在用 Flash 吗</a></p>
+<h4>宝玉 <a href="https://x.com/dotey" rel="noopener noreferrer">@dotey</a></h4>
+<p>宝玉把 SemiAnalysis 今天的订阅测算写得很细。</p>
+<p>每月 200 美元的 Claude Ultra 和 Google AI Ultra，如果每周把额度用满，按 API 标价折算，一个月分别值 11,726 美元和 10,436 美元，是月费的 58.6 倍和 52.2 倍。同样 200 美元的 ChatGPT Pro，是 17.7 到 22.4 倍。这些数字的前提是额度全部用满、按公开 API 价格、按典型智能体编程的 token 组合来算，不是公司实际提供服务的成本。SemiAnalysis 自己也说，用户平均只用掉 20% 的额度，可能更接近实际情况。</p>
+<p>换成各家最强的旗舰模型，这个倍数会明显下降。Claude Ultra 用 Fable 5.2 只剩 12.3 倍，Google AI Ultra 用 Carbon 是 17.4 倍，ChatGPT Pro 200 用 Astra 是 17.7 倍。20 美元档里，只有 Anthropic 的补贴不缩水：Claude Pro 用 Opus 5.5 约值 1,200 美元，Google AI Pro 用 Neon 值 521 美元，ChatGPT Plus 用 GPT-6.2 Sol 值 186 美元。</p>
+<p>他还为 Orca 写了个插件，方便在里面做设计和写文档，代码还是他先前开源的 Open Artifact。另外，OpenAI 的 Tibo 确认，今天的 Codex 额度重置已经完成。</p>
+<p>来源：<a href="https://x.com/dotey/status/2128325059513131057" rel="noopener noreferrer">订阅折算价值</a> · <a href="https://x.com/dotey/status/2128349624515670442" rel="noopener noreferrer">Orca 插件</a> · <a href="https://x.com/dotey/status/2128399655436255661" rel="noopener noreferrer">Codex 已重置</a></p>
+<h4>铁锤人 <a href="https://x.com/lxfater" rel="noopener noreferrer">@lxfater</a></h4>
+<p>铁锤人今天连着交出好几件能上手的东西。</p>
+<p>一件是 SGLang 刚合进主干的 Paged Experts。官方用 16GB 的 RTX 5070 Ti 配 62GB 内存实测，Qwen3-30B 单请求生成速度 241.5 token/s，Qwen3-Next-80B 是 116.2 token/s，连 167GB 的 DeepSeek-V4-Flash 加 NVMe 也能跑到 13.0 token/s。做法是把显存当专家缓存，热专家留在卡上，全量放内存，装不下再垫硬盘，原算子不用改，也不掉精度。</p>
+<p>另一件是 ncnn 作者 nihui 开源的 h3-ncnn-vulkan。没有英伟达显卡，也能在本地跑 MiniMax-H3 出带声视频。不用装 CUDA、PyTorch、Python 和 FFmpeg，下一个十几 MB 的压缩包就能命令行开跑，走 Vulkan，AMD、Intel、Mac 和英伟达卡都能用。仓库已经有 1.4k 星，Apache-2.0 协议。</p>
+<p>GitHub 上还有一个叫 Forma 的新项目，不到一天 2.2k 星。它用纯 Rust 重写了无头 Blender，把 953MB 压到不到 2MB，用声明式语法给 Agent 画零件、出工程图，官方实测冷启动导出快 77 倍，通过率从 79.1% 提到 95.5%。影视级材质渲染还是得用回 Blender。一行 npx -y forma-3d 就能跑，GPL-3.0 开源。</p>
+<p>他自己则用 AI 在浏览器里复刻了《大航海时代》，海战、经商、升级装备和打海怪都塞进去了。他的三条心得是：审美别硬靠写代码的模型，界面先用生图再对着改；常规 3D 物件别纯靠 Blender 代码生成，三视图交给 Tripo 这类工具更稳；大一点的 Demo 一定要多 Agent 分工。这次他让阶跃的 Step 5 负责调研特效和改 UI，觉得它最省心的点是知道什么时候该停下来问人。游戏已经部署上线。</p>
+<p>谷歌今天发布的 Gemini 4 Live，他也记了一笔。官方称首次开口延迟降到 0.39 秒，简单问题秒回，复杂任务可以先开口稳住对话，再在后台把活跑完。Live Translate 支持 70 多种语言，手机版 Google 翻译已经全球推送。</p>
+<p>来源：<a href="https://x.com/lxfater/status/2128391126742683860" rel="noopener noreferrer">16GB 显卡跑大 MoE</a> · <a href="https://x.com/lxfater/status/2128359839717785677" rel="noopener noreferrer">本地跑 MiniMax-H3</a> · <a href="https://x.com/lxfater/status/2128425258000454011" rel="noopener noreferrer">Forma</a> · <a href="https://x.com/lxfater/status/2128370033336472033" rel="noopener noreferrer">浏览器里的大航海</a> · <a href="https://x.com/lxfater/status/2128343531664138526" rel="noopener noreferrer">Gemini 4 Live</a></p>
+<h4>图拉鼎 <a href="https://x.com/tualatrix" rel="noopener noreferrer">@tualatrix</a></h4>
+<p>图拉鼎说，今年他和 AI 协作，已经提交了 15,000 多个 commit，而且这个过程还在加速。</p>
+<p>今天是良渚的疯狂星期四，现场来了个法国人，专程到中国找 AI 相关的创业伙伴。对方一开始还用翻译软件把法文译成中文跟他聊，后来他说，咱们干嘛不说英文。</p>
+<p>来源：<a href="https://x.com/tualatrix/status/2128411515942580558" rel="noopener noreferrer">15000 个提交</a> · <a href="https://x.com/tualatrix/status/2128395951463420013" rel="noopener noreferrer">法国人来良渚</a></p>
+<h4>郭宇 guoyu.eth <a href="https://x.com/turingou" rel="noopener noreferrer">@turingou</a></h4>
+<p>郭宇晒出过去 24 小时用掉了 1,316 分钟的构建时间。最近每天稳定在 200 到 300 个代码提交。他的体会是，用手机开发反而会提升提交数量，因为能工作的时间和地点都变多了。在 X 上或邮箱里看到反馈，随手说一句，这件事马上就会被修掉。</p>
+<p>对组织变革，他写得更重：人改变组织的速度，不可能比 AI 原生组织更快，这基本上会是一场血腥的屠杀。</p>
+<p>来源：<a href="https://x.com/turingou/status/2128347414075752571" rel="noopener noreferrer">1316 分钟构建</a> · <a href="https://x.com/turingou/status/2128390666598375675" rel="noopener noreferrer">改变组织的速度</a></p>
+<h4>Yihui <a href="https://x.com/yihui_indie" rel="noopener noreferrer">@yihui_indie</a></h4>
+<p>Yihui 宣布 GenFootage 正式发布。</p>
+<p>这是一个面向创作者和 AI Agent 的素材库，目前有几千条全部由 AI 生成的 4K 母带，不用绑卡，每天可以免费开用。他的说法是：我们干掉了传统视频素材库。</p>
+<p>来源：<a href="https://x.com/yihui_indie/status/2128388832492232819" rel="noopener noreferrer">GenFootage 正式发布</a></p>
+<h4>yetone <a href="https://x.com/yetone" rel="noopener noreferrer">@yetone</a></h4>
+<p>yetone 更新了 Magpie。贡献卡片已经支持发牌，他专门发了演示。</p>
+<p>来源：<a href="https://x.com/yetone/status/2128440314469970225" rel="noopener noreferrer">贡献卡片支持发牌</a></p>
+<h4>Max For AI <a href="https://x.com/MaxForAI" rel="noopener noreferrer">@MaxForAI</a></h4>
+<p>人事上，Max For AI 先记下了 Discovery Loop 的种子轮：谷歌前首席科学家 Jeff Dean 今年 8 月离开谷歌后创办的公司，完成了 12 亿美元融资，Radical Ventures 和 Khosla Ventures 领投，谷歌、Lightspeed、Kleiner Perkins 等跟投，还有包括 Hinton、LeCun、李飞飞在内的 200 多位个人投资者。公司目前 43 人，四位创始人是 Jeff Dean、Sanjay Ghemawat、Oriol Vinyals 和 Quoc Le，方向是递归自我改进，先从机器学习研究本身做起。</p>
+<p>白天他又补了一条：原 Kimi 的 17 岁研究员陈广宇确认加入了这家公司。陈广宇今年 3 月曾作为共同一作发表 Kimi 的注意力残差论文，还参与过 KDA 算子优化和 Kimi K3 的研发，10 月 15 日宣布离开月之暗面。Jeff Dean 说，按多项指标衡量，他们目前的人均生产效率至少是此前所见其他团队的 10 倍。陈广宇转发了这段话，说这正是他加入时的切身感受。</p>
+<p>晚上还有一条国内产品要小心的消息。微信安全中心发布外挂打击公告，把模拟按键、自动化脚本和私自构造通信协议列入打击范围，涉及账号多开、自动回复、批量管理聊天记录、批量加好友、虚拟定位和自动发朋友圈等。微信没有直接点名 AI Agent，但最近不少 Personal Agent 产品正尝试用图形界面接管微信，其中部分实现已经靠近这些红线。他提醒，尤其不要拿自己的微信大号去试。</p>
+<p>来源：<a href="https://x.com/MaxForAI/status/2128179932736127485" rel="noopener noreferrer">Discovery Loop 12 亿美元种子轮</a> · <a href="https://x.com/MaxForAI/status/2128346093343948936" rel="noopener noreferrer">陈广宇加入</a> · <a href="https://x.com/MaxForAI/status/2128441391969862127" rel="noopener noreferrer">微信打击外挂</a></p>
+<h4>逸尘 <a href="https://x.com/gengdaJ" rel="noopener noreferrer">@gengdaJ</a></h4>
+<p>逸尘发了一段演示视频，说自己见证了国产模型审美突破的时刻，构图、色彩、光影、比例、排版和质感都拉满了，不论是代码生成视频，还是网站落地页和 App 页面。他给的代号是 M78，让大家猜是哪家的模型，稍后会和 Opus 5.5 做对比再揭晓。</p>
+<p>来源：<a href="https://x.com/gengdaJ/status/2128361075599126944" rel="noopener noreferrer">代号 M78</a></p>
+<h4>小互 <a href="https://x.com/xiaohu" rel="noopener noreferrer">@xiaohu</a></h4>
+<p>小互去了 PICO Space Pro 的发布会。头显重 264 克，两块 Micro OLED，超过 2,700 万像素，亮度最高 9,000 尼特，看片支持杜比视界和 IMAX Enhanced，游戏有 900 多款，电脑和游戏机可以用 DisplayPort 直连，最高 4K 90Hz。他们还推出了 Seedance Space 沉浸式视频生成，以及一句话生成沉浸视频的 PICO Story。</p>
+<p>他自己戴下来的感觉是：轻是真的轻。但它是开放式的，不是全包裹，周围的光会透进来，想看电影或打游戏得装上包装里的遮光罩。沉浸感比全包裹头显差一点，换来的是轻，以及随时能看见身边。</p>
+<p>来源：<a href="https://x.com/xiaohu/status/2128322237505929393" rel="noopener noreferrer">PICO Space Pro</a></p>
+<h4>陈大黄 <a href="https://x.com/realchendahuang" rel="noopener noreferrer">@realchendahuang</a></h4>
+<p>歸藏把不少第三方编程 Agent 称作「套壳」之后，陈大黄转发了一条针对歸藏的批评，并补了自己的态度。</p>
+<p>他写，歸藏作为中文区 AI 博主，还是要有基本的常识，不然容易误导读者。把不同的 Harness 接在一起，是不是就叫套壳？他反问：人本身是不是脑子的套壳？</p>
+<p>来源：<a href="https://x.com/realchendahuang/status/2128386509799936446" rel="noopener noreferrer">关于套壳的回应</a></p>
+<h2>小工具</h2>
+<p><strong>Joka</strong>：向阳乔木做的海报工具，选中文本按快捷键生成海报，已有 Mac、Windows 和 Linux 版，安卓和 iOS 还在测试，今天公布了官网并开源。</p>
+<p>https://joka.qiaomu.ai/</p>
+<p>https://github.com/joeseesun/joka</p>
+<p><a href="https://x.com/vista8/status/2128421586776817743" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Codepilot</strong>：歸藏的编程代理，0.70 版已支持在应用内调用 Antigravity 的 Neon。</p>
+<p>https://github.com/op7418/CodePilot</p>
+<p><a href="https://x.com/op7418/status/2128300462034358704" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Forma</strong>：用 Rust 重写的无头 3D 建模工具，体积不到 2MB，给 Agent 用来画零件和出工程图，GPL-3.0 开源。</p>
+<p>https://github.com/wrong-nebula/forma</p>
+<p><a href="https://x.com/lxfater/status/2128425258000454011" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>h3-ncnn-vulkan</strong>：ncnn 作者 nihui 开源的本地视频生成推理工具，不依赖 CUDA 和 Python，可在 AMD、Intel、Mac 和英伟达显卡上运行 MiniMax-H3。</p>
+<p>https://github.com/nihui/h3-ncnn-vulkan</p>
+<p><a href="https://x.com/lxfater/status/2128359839717785677" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Rustorizer</strong>：用 Rust 把 PNG、JPEG、WebP、BMP、GIF 转成干净、可编辑且结果可复现的 SVG 矢量图。</p>
+<p>https://github.com/dqev/rustorizer</p>
+<p><a href="https://x.com/geekbb/status/2128344286890799246" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Dictator</strong>：Telegram 开源的 Mac 本地 AI 智能体，可语音下令读写聊天、写代码和操控桌面软件，目前仍是早期测试，仅支持 Apple Silicon。</p>
+<p>https://github.com/TelegramMessenger/Dictator</p>
+<p><a href="https://x.com/0xLogicrw/status/2128330977957298352" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Yoroll</strong>：互动游戏和短剧平台，用户可以在上面制作并分享游戏与短剧。</p>
+<p>https://app.yoroll.ai/</p>
+<p><a href="https://x.com/vista8/status/2128350872975589733" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Keyly</strong>：免费的 macOS 开源快捷键查看工具，双击 Caps Lock 即可显示当前应用的全部快捷键。</p>
+<p>https://github.com/hoaiphongdev/keyly</p>
+<p><a href="https://x.com/jaywcjlove/status/2128456745244836203" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>USBview HS</strong>：macOS 原生 USB 设备检测与管理工具，可查看集线器层级和端口，并能断开或重新连接指定设备。</p>
+<p>https://github.com/poise52/USBview-HS</p>
+<p><a href="https://x.com/jaywcjlove/status/2128452406342246625" rel="noopener noreferrer">发现者原帖</a></p>
+<h2>本期相关原帖</h2>
+<ul>
+<li><a href="https://x.com/MaxForAI/status/2128332622153847121">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/_FORAB/status/2128332414728720642">AB Kuai.Dong @_FORAB</a></li>
+<li><a href="https://x.com/_FORAB/status/2128393714724905026">AB Kuai.Dong @_FORAB</a></li>
+<li><a href="https://x.com/dotey/status/2128360975019475091">宝玉 @dotey</a></li>
+<li><a href="https://x.com/op7418/status/2128403912172753192">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/lxfater/status/2128364193367622063">铁锤人 @lxfater</a></li>
+<li><a href="https://x.com/qinbafrank/status/2128362989128688031">qinbafrank @qinbafrank</a></li>
+<li><a href="https://x.com/qinbafrank/status/2128382037761589586">qinbafrank @qinbafrank</a></li>
+<li><a href="https://x.com/MaxForAI/status/2128436773516959981">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/MaxForAI/status/2128450900838764754">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/0xLogicrw/status/2128339247459348692">思维怪怪 @0xLogicrw</a></li>
+<li><a href="https://x.com/op7418/status/2128286965640704154">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/op7418/status/2128300462034358704">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/op7418/status/2128333256882065771">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/op7418/status/2128343649482391703">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/ScarletKc/status/2128433304596791514">KC @ScarletKc</a></li>
+<li><a href="https://x.com/ScarletKc/status/2128443008039481848">KC @ScarletKc</a></li>
+<li><a href="https://x.com/ScarletKc/status/2128437548796334407">KC @ScarletKc</a></li>
+<li><a href="https://x.com/vista8/status/2128421586776817743">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2128419259424636952">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2128350872975589733">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2128391279692452265">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2128397966847430788">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/oran_ge/status/2128245968453656588">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/dotey/status/2128325059513131057">宝玉 @dotey</a></li>
+<li><a href="https://x.com/dotey/status/2128349624515670442">宝玉 @dotey</a></li>
+<li><a href="https://x.com/dotey/status/2128399655436255661">宝玉 @dotey</a></li>
+<li><a href="https://x.com/lxfater/status/2128391126742683860">铁锤人 @lxfater</a></li>
+<li><a href="https://x.com/lxfater/status/2128359839717785677">铁锤人 @lxfater</a></li>
+<li><a href="https://x.com/lxfater/status/2128425258000454011">铁锤人 @lxfater</a></li>
+<li><a href="https://x.com/lxfater/status/2128370033336472033">铁锤人 @lxfater</a></li>
+<li><a href="https://x.com/lxfater/status/2128343531664138526">铁锤人 @lxfater</a></li>
+<li><a href="https://x.com/tualatrix/status/2128411515942580558">图拉鼎 @tualatrix</a></li>
+<li><a href="https://x.com/tualatrix/status/2128395951463420013">图拉鼎 @tualatrix</a></li>
+<li><a href="https://x.com/turingou/status/2128347414075752571">郭宇 guoyu.eth @turingou</a></li>
+<li><a href="https://x.com/turingou/status/2128390666598375675">郭宇 guoyu.eth @turingou</a></li>
+<li><a href="https://x.com/yihui_indie/status/2128388832492232819">Yihui @yihui_indie</a></li>
+<li><a href="https://x.com/yetone/status/2128440314469970225">yetone @yetone</a></li>
+<li><a href="https://x.com/MaxForAI/status/2128179932736127485">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/MaxForAI/status/2128346093343948936">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/MaxForAI/status/2128441391969862127">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/gengdaJ/status/2128361075599126944">逸尘 @gengdaJ</a></li>
+<li><a href="https://x.com/xiaohu/status/2128322237505929393">小互 @xiaohu</a></li>
+<li><a href="https://x.com/realchendahuang/status/2128386509799936446">陈大黄 @realchendahuang</a></li>
+<li><a href="https://x.com/geekbb/status/2128344286890799246">Geek @geekbb</a></li>
+<li><a href="https://x.com/0xLogicrw/status/2128330977957298352">思维怪怪 @0xLogicrw</a></li>
+<li><a href="https://x.com/jaywcjlove/status/2128456745244836203">小弟调调 @jaywcjlove</a></li>
+<li><a href="https://x.com/jaywcjlove/status/2128452406342246625">小弟调调 @jaywcjlove</a></li>
+</ul>
+<p>这是中文圈日刊，不是对单一英文原文的改写。</p>]]></content:encoded>
+    </item>
     <item>
       <title>巴菲特去世，亚马逊 Ergo 和 DeepSeek 国产推理同一天入场</title>
       <link>https://xnews.qiaomu.ai/zh/zh-circle-2026-12-02</link>
