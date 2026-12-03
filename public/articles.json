@@ -1,5 +1,20 @@
 [
   {
+    "id": "anthropic-wellbeing-ai-use",
+    "date": "2026-12-02",
+    "title": "能力感从4.21降到4.12，Anthropic没在用量里找到解释",
+    "dek": "这项观察性研究跟踪了约2000名Claude用户，其中624人半年后再次作答。和幸福感一起变动的，主要是用得是否有意。用了多久，几乎看不出差别。作者明确说，这还推不出因果关系。",
+    "url": "/a/anthropic-wellbeing-ai-use",
+    "source_url": "https://www.anthropic.com/research/wellbeing-ai-use",
+    "tags": [
+      "Anthropic",
+      "wellbeing",
+      "Claude",
+      "research",
+      "survey"
+    ]
+  },
+  {
     "id": "deepmind-cellgemma",
     "date": "2026-12-01",
     "title": "单独用CAR T清不掉这些肿瘤细胞，按模型挑出的药预处理后就被清除了",
