@@ -5,8 +5,347 @@
     <link>https://xnews.qiaomu.ai/zh</link>
     <description>中文推特圈日刊，按主题整理。这不是对单一英文原文的乔木改写；海外发现请订阅 https://xnews.qiaomu.ai/feed.xml。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 00:18:33 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 11:57:15 +0000</lastBuildDate>
     <atom:link href="https://xnews.qiaomu.ai/feed-zh.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>抖音放出官方 CLI，MiniMax M4 同一天被夸也被打</title>
+      <link>https://xnews.qiaomu.ai/zh/zh-circle-2026-12-04</link>
+      <guid isPermaLink="true">https://xnews.qiaomu.ai/zh/zh-circle-2026-12-04</guid>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 +0000</pubDate>
+      <author>X News · 乔木</author>
+      <description><![CDATA[<p><em>抖音开放平台上线官方 CLI，Agent 可以投稿、回评论、读取浏览记录。MiniMax M4 有人拿它做出可交互的 3D 录音机，也有人测完觉得不如 DeepSeek v4.1 Flash。黄仁勋听证会和特斯拉 FSD 入华的消息也叠在同一天。</em></p>
+<p>抖音今天把官方 CLI 交给了第三方 Agent。装上之后，可以投稿、回评论、看作品数据，连浏览和搜索记录也能读。向阳乔木和歸藏都装上试了，Max For AI 说，这是国内头部内容平台里，第一个敢把自动发布和自动评论放到明面上的。</p>
+<p>同一天，MiniMax M4 在圈里两边挨打。Orange AI 觉得它在算力和蒸馏数据都紧的时候，还是学到了 Opus 5.5 的前端审美；Evan 用 AX333 测完，除了 SolidJS，其他前端框架都没超过 DeepSeek v4.1 Flash，价格还贵得多。向阳乔木看完评测，直接说：DeepSeek v4.1 Flash 牛逼。</p>
+<p>晚上再叠上两条硬新闻。qinbafrank 把黄仁勋的参议院听证会拆成了几条风险；AB Kuai.Dong 则写下，质问黄仁勋的 23 名议员里，有 19 人曾收到和 Anthropic 有关的捐款。特斯拉中国也开始推 FSD 入华的开通准备。</p>
+<h2>官方开了口，Agent 可以进抖音了</h2>
+<h4>向阳乔木 <a href="https://x.com/vista8" rel="noopener noreferrer">@vista8</a></h4>
+<p>向阳乔木刚装上就觉得不赖。扫码登录之后，可以上传视频、设封面、加话题、选可见范围，直接投稿；也能查作品和粉丝、提取作品文字、读评论和回评论，还能搜视频、图文、用户，甚至以图搜图。自己的观看、评论、搜索历史和收藏也可以查。</p>
+<p>他觉得最有意思的是 AI 分身：可以设定人设、克隆音色，在私聊和评论区里替你回复。输出全是 JSON，完全按 Agent 来设计。</p>
+<p>来源：<a href="https://x.com/vista8/status/2128710878996652508" rel="noopener noreferrer">抖音官方 CLI</a></p>
+<h4>歸藏(guizang.ai) <a href="https://x.com/op7418" rel="noopener noreferrer">@op7418</a></h4>
+<p>歸藏也没想到抖音会这么开放。Agent 可以直接帮你投稿、互动评论、做作品和账号分析，还能分析粉丝关系。他觉得接下来会涌上来很多 AI 评论和自动化机器人，但走官方工具管，反而比自己瞎接要好：规范内不用太担心封号，规范外也更容易被检测到。</p>
+<p>他自己给 Neon 装上试了。就算不发布、不评论，只做数据分析和给运营建议，也很有用，以后不必再每周从后台导数据。发内容他仍然谨慎，因为是实名的，走这条渠道的内容一定会被标记。CLI 里还能自建 AI 分身，上传自己的知识库，按自己的方式回答；也支持站内搜索，可以让 AI 每天去盯热门内容。</p>
+<p>来源：<a href="https://x.com/op7418/status/2128705222373769363" rel="noopener noreferrer">抖音居然开放 CLI</a> · <a href="https://x.com/op7418/status/2128709448449610115" rel="noopener noreferrer">给 Neon 装上</a></p>
+<h4>Max For AI <a href="https://x.com/MaxForAI" rel="noopener noreferrer">@MaxForAI</a></h4>
+<p>Max For AI 把官方口径写得更完整。12 月 4 日，抖音开放平台上线了抖音 CLI、AI 分身 CLI 和兴趣卡 CLI。用户把官方安装文档发给自己的 Agent，由 Agent 完成安装，再扫码授权即可，目前支持 macOS 和 Linux，单次扫码登录有效期一天。</p>
+<p>他更看重的是态度。过去二十年，国内平台总想把用户、内容和数据留在自己的 App 里，想让 AI 操作，往往只能走逆向接口或模拟点击。现在抖音主动开放数据和操作接口，连浏览和搜索历史都纳入了授权范围。对 Personal Agent 来说，一个人每天看什么、搜什么，可能比他口头告诉 AI 更接近真实兴趣。</p>
+<p>他判断，国内平台可能很快会跟进给自己做 CLI 和 Skill。过去每个平台要做一个给人用的 App，未来可能还要做一套给 Agent 用的接口。压力到了微信、小红书、B 站和微博这边。</p>
+<p>来源：<a href="https://x.com/MaxForAI/status/2128774735999943036" rel="noopener noreferrer">官方 CLI 和平台态度</a></p>
+<h2>M4 被做成了录音机，也被拿去跟 DeepSeek 对打</h2>
+<h4>Orange AI <a href="https://x.com/oran_ge" rel="noopener noreferrer">@oran_ge</a></h4>
+<p>Orange AI 给 MiniMax M4 总结了三点。眼下算力紧、蒸馏数据也紧，它还能学到 Opus 5.5 的前端审美，他觉得有点厉害。对国产卡的推理优化也很猛，能把 3T 量级的模型做到 Terra 级别的价格；他补了一句，如果 DeepSeek V5 Pro 也是 3T，估计也不能比这低太多，并说希望被打脸。在这个时间点，M4 有可能成为今年最好的开源模型。</p>
+<p>他当天就拿 M4 写了一个滑雪大冒险，自己的判断是肯定不如 Opus 5.5，大概能到 Sol 的水平。又给「科技早知道」做了一版官网，审美比 Neon 做的那版也不差。</p>
+<p>来源：<a href="https://x.com/oran_ge/status/2128652334557184258" rel="noopener noreferrer">M4 的三点神奇</a> · <a href="https://x.com/oran_ge/status/2128630456711323796" rel="noopener noreferrer">滑雪游戏</a></p>
+<h4>歸藏(guizang.ai) <a href="https://x.com/op7418" rel="noopener noreferrer">@op7418</a></h4>
+<p>歸藏用 M4 一次生成了一个纯 HTML 单文件的 3D 磁带录音机，不依赖外部图片、字体和模型资源，而且完全可交互。他还转发了一个用 M4 做的飞行小游戏，觉得效果挺好。</p>
+<p>来源：<a href="https://x.com/op7418/status/2128547768339996894" rel="noopener noreferrer">一次生成的 3D 录音机</a> · <a href="https://x.com/op7418/status/2128661953182913005" rel="noopener noreferrer">飞行小游戏</a></p>
+<h4>铁锤人 <a href="https://x.com/lxfater" rel="noopener noreferrer">@lxfater</a></h4>
+<p>铁锤人的观察是，M4 价格大概能打到闭源旗舰的十分之一，但权重还没放。前端和日常 Agent 切过去会很省钱，只看跑分却没什么感觉。他提到，黄总刚用 M4 做了一款 4.8 万行的 3D 射击手游，源码开源了。</p>
+<p>来源：<a href="https://x.com/lxfater/status/2128744189785501894" rel="noopener noreferrer">M4 和 3D 射击游戏</a></p>
+<h4>Evan (Yifeng) Wang <a href="https://x.com/ewind_dev" rel="noopener noreferrer">@ewind_dev</a></h4>
+<p>Evan 用 AX333 测完 M4，感觉很失望。除了 SolidJS，它对各种前端框架的使用能力都不超过 DeepSeek 4.1 Flash，更不要说 Neon。价格也贵，这一轮评测直接吃掉了他 55 美元订阅套餐 80% 的周额度；同样跑完这套 AX333，DeepSeek 不到 5 美元。</p>
+<p>来源：<a href="https://x.com/ewind_dev/status/2128726890043281725" rel="noopener noreferrer">AX333 测评</a></p>
+<h4>向阳乔木 <a href="https://x.com/vista8" rel="noopener noreferrer">@vista8</a></h4>
+<p>向阳乔木转发了这条评测，只写了一句：DeepSeek v4.1 Flash 牛逼。</p>
+<p>另一边，他把朱文佳谈「字节 Seed 为什么不蒸馏」的内容整理出来，并说明经过 AI 加工，原文放在了评论区。</p>
+<p>同一天他还比较了干活手感：Opus 5.5 还是比 Gemini 4 Neon 快很多，Neon 则经常会犯一些低级错误，需要不少微操。他借卡比的话说，一个是自动挡，一个是手动挡。</p>
+<p>来源：<a href="https://x.com/vista8/status/2128744123368873993" rel="noopener noreferrer">DeepSeek v4.1 Flash</a> · <a href="https://x.com/vista8/status/2128740736908849623" rel="noopener noreferrer">Seed 为什么不蒸馏</a> · <a href="https://x.com/vista8/status/2128525450951668142" rel="noopener noreferrer">自动挡和手动挡</a></p>
+<h4>歸藏(guizang.ai) <a href="https://x.com/op7418" rel="noopener noreferrer">@op7418</a></h4>
+<p>模型不只 M4。歸藏说，在可以本地跑的小模型上，阿里还是顶的。Qwen 4-35B-A3B 开源了，总参数 35B，激活 3B，原生支持 100 万上下文，而且还是多模态。Unsloth 做好的 GGUF 量化可以在 18G 内存的设备上运行，16G 以上的 Mac 就能试；另外也有 MLX 量化版。他觉得这种本地模型很适合做处理隐私内容的 Personal Agent。</p>
+<p>来源：<a href="https://x.com/op7418/status/2128703535592394812" rel="noopener noreferrer">Qwen 4-35B-A3B</a></p>
+<h4>Max For AI <a href="https://x.com/MaxForAI" rel="noopener noreferrer">@MaxForAI</a></h4>
+<p>端侧这边，面壁智能发布了 MiniCPM5-15B-A2.5B，总参数 150 亿，每次激活 25 亿，面向端侧 Agent。Max For AI 转述官方数据：Artificial Analysis v5.0.2 智能指数 11 分，排在 20B 以下第一；在 36 项基准、8 个能力维度的综合评测里平均分 64.4；在 IMO 和 CMO 2026 数学竞赛中达到金牌水平。它兼容 Codex、Claude Code、DeepSeek Harness、WorkBuddy 和 OpenCode。在 iPhone 18 Pro Max 上，最高解码速度 52 tokens/s，内存压到约 3GB 时仍有 30 tokens/s。</p>
+<p>他觉得真正值得看的是后两行。以前端侧模型多半在解决本地对话和多模态理解，现在已经开始尝试在消费级设备上跑带工具调用的 Agent。如果这条路走得通，不少日常任务也许就不必再打云端模型。</p>
+<p>来源：<a href="https://x.com/MaxForAI/status/2128772882297913676" rel="noopener noreferrer">MiniCPM5 端侧模型</a></p>
+<h4>思维怪怪 <a href="https://x.com/0xLogicrw" rel="noopener noreferrer">@0xLogicrw</a></h4>
+<p>思维怪怪把同一份模型写得更细。他记下模型支持 524K 上下文，并写了面壁自己的对比：在 10 款 9B 到 35B 开源模型的 36 项综合自测里，它以 64.4 分居首，超过总参数两倍多的 Qwen3.6-35B-A3B（59.9）和 Qwen3.6-27B（63.0）。CMO 2026 决赛它拿到 123 分，满分 126 分，按学生标准获官方金牌认定；IMO 2026 面壁自测 32 分，超过 29 分金牌线。4-bit 量化后仍有 8.49GB，常规手机装不下全量，面壁把专家预取写进了训练，预测准确率平均提高约 11 个百分点。权重按 Apache 2.0 在 Hugging Face 和魔搭开放。</p>
+<p>来源：<a href="https://x.com/0xLogicrw/status/2128795193499595014" rel="noopener noreferrer">MiniCPM5 的评测细节</a></p>
+<h2>听证会过了这一关，FSD 说要进中国</h2>
+<h4>qinbafrank <a href="https://x.com/qinbafrank" rel="noopener noreferrer">@qinbafrank</a></h4>
+<p>qinbafrank 看完黄仁勋在参议院的公开听证会，判断是：老黄暂时过了复任 CEO 之后的一道政治关口，但没有拿到国家安全或法律层面的免责。他的策略主要是防守，承认个人道德错误和管理判断不足，同时否认明知违规卖芯片、主动泄露敏感信息这类可能带来严重法律责任的行为。</p>
+<p>特朗普在听证期间继续公开支持他，也没有要求共和党议员停查，并承认如果出现新信息，政府可能改变判断。qinbafrank 认为，白宫眼下的立场仍是：在没有足以改变国家安全判断的新证据之前，支持老黄继续领导英伟达。</p>
+<p>他特别提醒看共和党内部的分化。Thom Tillis 给了老黄解释全球半导体供应链的机会，并提醒未来立法别过度损害美国企业竞争力；Pete Ricketts 则直接质疑个人可信度，还提出传唤英伟达董事会成员。听证结束当天，共和党籍委员会主席 Tim Scott 已正式发函，要求英伟达保全 2023 年 1 月以来的相关记录。这意味着调查并没有随着听证会结束而结束。</p>
+<p>他给未来两年的政策风险排了个序：加强出口管制与客户审查，先于强制性国家安全治理，再是财务和合规监管升级，全面反垄断分拆排在最后。对市场来说，要把政治噪音和真正可能改变盈利能力的出口管制、实质性违法证据分开看。</p>
+<p>来源：<a href="https://x.com/qinbafrank/status/2128752330128736660" rel="noopener noreferrer">听证会的几种情景</a></p>
+<h4>AB Kuai.Dong <a href="https://x.com/_FORAB" rel="noopener noreferrer">@_FORAB</a></h4>
+<p>AB Kuai.Dong 补上了另一层。英文区研究博主 Kevin Bass 发现，这次在国会质问黄仁勋的 23 名议员里，有 19 人曾收到和 Anthropic 有关的捐赠资金，主要是 Anthropic 员工的个人名义。全参议院里，收这类捐款最多的前 4 名中，有 3 人当天在场，最高的是 Ricketts，约 23.45 万美元。</p>
+<p>特斯拉这边，他先写到中国刚刚推送全自动智能辅助驾驶 FSD 的更新公告，预计 2 到 6 周完成开通准备。马斯克今早在股东会上表示，FSD 服务有望在 12 月获得中国批准。随后他又更新：部分中国车主已收到销售推送，官网也同步更新了支持 FSD 的中国车型，普遍为 2023 年 10 月后生产。</p>
+<p>比特币盘中再次跌近 5 万美元时，马斯克又站台了。AB Kuai.Dong 数了一下，如果算上最新转发，过去 24 小时里马斯克已经为比特币站台 3 次。</p>
+<p>他还记下《华尔街日报》的最新爆料：OpenAI 年化收入从 9 月底开始一直未见增长，11 月底仍在 500 亿美元附近。收入增长停了，烧钱却没停，公司到 2030 年的算力采购承诺大约有 7500 亿美元。</p>
+<p>来源：<a href="https://x.com/_FORAB/status/2128757457522667800" rel="noopener noreferrer">议员捐款</a> · <a href="https://x.com/_FORAB/status/2128791690601464208" rel="noopener noreferrer">FSD 入华公告</a> · <a href="https://x.com/_FORAB/status/2128794195804729591" rel="noopener noreferrer">车主已收到推送</a> · <a href="https://x.com/_FORAB/status/2128798348631265382" rel="noopener noreferrer">马斯克再为比特币站台</a> · <a href="https://x.com/_FORAB/status/2128744533659877606" rel="noopener noreferrer">OpenAI 收入停滞</a></p>
+<h4>qinbafrank <a href="https://x.com/qinbafrank" rel="noopener noreferrer">@qinbafrank</a></h4>
+<p>同一篇华尔街日报的报道，他也写了自己的判断。报道称 OpenAI 第四季度收入未达内部目标，11 月底年化收入为 500 亿美元，与 9 月底相比基本持平，实际收入较内部预测低近 20%，主要因为 GPT-6.2 表现欠佳，销售增长有限。他觉得市场本来就对 AI 的表外债和商业化没有清晰参考点，小作文一出就容易被砸下来。当晚还有 11 月非农数据，他更看重新增就业跟市场预期的偏离度。</p>
+<p>来源：<a href="https://x.com/qinbafrank/status/2128790818391740494" rel="noopener noreferrer">小作文和商业化</a></p>
+<h4>歸藏(guizang.ai) <a href="https://x.com/op7418" rel="noopener noreferrer">@op7418</a></h4>
+<p>歸藏没写听证内容，只丢出一张很眼熟的合影感：从扎克伯格到周受资再到老黄，每个人上听证会，都能有一张类似的照片。</p>
+<p>来源：<a href="https://x.com/op7418/status/2128668723372601612" rel="noopener noreferrer">听证会上的那张照片</a></p>
+<h4>向阳乔木 <a href="https://x.com/vista8" rel="noopener noreferrer">@vista8</a></h4>
+<p>向阳乔木说，比较期待马斯克的听证会。</p>
+<p>来源：<a href="https://x.com/vista8/status/2128712011668492604" rel="noopener noreferrer">期待马斯克听证会</a></p>
+<h2>注释该不该删，还有今天的新工具</h2>
+<h4>歸藏(guizang.ai) <a href="https://x.com/op7418" rel="noopener noreferrer">@op7418</a></h4>
+<p>poteto 的新建议是：删掉代码里所有非结构化文本。歸藏说，以前还跟人讨论过这件事，但模型越来越强之后，关于代码的解释文档和注释，确实不再必要。他前段时间已经清理过一批用来记录架构的文档。</p>
+<p>理由很具体。模型每次生成都可能有幻觉，代码还能靠自动化测试和检查兜住；文档和注释却很难检查，一旦有幻觉，就可能把后续的 Agent 带偏。</p>
+<p>来源：<a href="https://x.com/op7418/status/2128661464835854829" rel="noopener noreferrer">删掉非结构化文本</a></p>
+<h4>向阳乔木 <a href="https://x.com/vista8" rel="noopener noreferrer">@vista8</a></h4>
+<p>工具上，向阳乔木在网友呼声下，终于对 CleanShot X 下手了。截图和录视频生成 GIF 是他常用的能力。他觉得原软件已经很完美，费用也不贵，但在 AI 时代，做一个能按自己需求持续改的版本，仍是一种福利。调研后，他选了最像 CleanShot X 的开源项目 Snapzy 做底，计划再融合剪贴板应用 ClipMark，产品名打算叫 rockshot。</p>
+<p>来源：<a href="https://x.com/vista8/status/2128718219104195037" rel="noopener noreferrer">打算做 rockshot</a></p>
+<h4>Orange AI <a href="https://x.com/oran_ge" rel="noopener noreferrer">@oran_ge</a></h4>
+<p>今天也是火星电波成立两周年。Orange AI 写了一篇复盘《创业第二年，我们的 2026》。他写，今年 AI 技术蒸蒸日上，行业里的人却普遍觉得很难、很卷、很痛。他今年最重要的关键词是信任，并说财务目标很清楚，就是做到盈亏平衡，不只看 ARR，还要看真实利润。互联网时代的产品经验和增长经验，在他看来几乎已经失效；眼下还在上行的电梯是 AI，虽然这趟电梯不怎么喜欢载人。</p>
+<p>来源：<a href="https://x.com/oran_ge/status/2128622594282955050" rel="noopener noreferrer">创业第二年</a></p>
+<h4>陈大黄 <a href="https://x.com/realchendahuang" rel="noopener noreferrer">@realchendahuang</a></h4>
+<p>陈大黄今天把火开向了 @Da7_Tech。他写道，对方昨天断言中国实验室只会蒸馏、未来三年做不出领先模型；主页却挂着中国开源模型的 Ambassador 身份。更早之前，对方指控智谱 GLM-5.4 蒸馏，被网友戳穿后，当场拍出 1 万美元悬赏，谁按同级别复现推翻他就现场打钱。陈大黄说，有人真去要测试提示词和 GitHub 仓库，不到五个小时，对方以涉及客户隐私为由离开。</p>
+<p>他后来又翻了 Da7em Bench：网页底部写着，每个分数全凭评测者个人判断，这是一张主观观点图，不是测试集。源码里 11 个模型乘以 12 项打分，132 个格子都是 0 到 9 的手填整数。</p>
+<p>另一边，他推荐了最近一直在用的开源项目 Orbital，GitHub 快到 1.3k star。思路是把项目文件和长期记忆留在本地文件夹，底下的 Agent 随时可换。今天 Antigravity 也已经正式接进去，可以和 Claude Code、Codex、Pi 放在同一个工作台里调度。</p>
+<p>早上他还被 Google 风控卡住：扫码后给的是美国五位数短码 96831，国内卡发不出去。后来把电脑和手机都切到同一个干净的台湾节点，重新触发验证，短信收件人变成 +886 开头的台湾长号，按提示发一条国际短信才通过。他的判断是，Google 这套验证会按当前 IP 归属地分配接收号码。</p>
+<p>来源：<a href="https://x.com/realchendahuang/status/2128747657958994286" rel="noopener noreferrer">Da7_Tech 和悬赏</a> · <a href="https://x.com/realchendahuang/status/2128750420185227414" rel="noopener noreferrer">Da7em Bench</a> · <a href="https://x.com/realchendahuang/status/2128751307699957957" rel="noopener noreferrer">一万美金拍在桌上</a> · <a href="https://x.com/realchendahuang/status/2128732829253329107" rel="noopener noreferrer">Orbital</a> · <a href="https://x.com/realchendahuang/status/2128792970409529491" rel="noopener noreferrer">谷歌短码 96831</a></p>
+<h4>Max For AI <a href="https://x.com/MaxForAI" rel="noopener noreferrer">@MaxForAI</a></h4>
+<p>火山引擎今天发公告，严查 Seedance API 转售。起因是有群众因购买非官方 Seedance API 被诈骗 700 余万元，地方协查已经找到火山引擎。公告还点名了 5 家公司，并表示将视情况采取限流、封号、索赔和诉讼。过去半年，火山引擎已经发现并追责了 100 余起 API 转售。Max For AI 提醒，最近做 API 聚合、中转和视频生成应用的人，要注意上游供应链。</p>
+<p>来源：<a href="https://x.com/MaxForAI/status/2128774081311031363" rel="noopener noreferrer">严查 Seedance API 转售</a></p>
+<h4>思维怪怪 <a href="https://x.com/0xLogicrw" rel="noopener noreferrer">@0xLogicrw</a></h4>
+<p>谷歌正在 Antigravity 内测版里测试原生 Computer Use，可在后台直接操控 macOS 桌面软件，也能和此前的内置浏览器操控一起用，支持同时打开多个应用，交给不同子智能体并行处理。思维怪怪还判断，明天 Antigravity 应该会重置额度，Computer Use 也许会随着重置正式发布。</p>
+<p>来源：<a href="https://x.com/0xLogicrw/status/2128744373169144266" rel="noopener noreferrer">Antigravity Computer Use</a> · <a href="https://x.com/0xLogicrw/status/2128745146955276445" rel="noopener noreferrer">可能重置</a></p>
+<h4>Geek <a href="https://x.com/geekbb" rel="noopener noreferrer">@geekbb</a></h4>
+<p>Geek 看到的更新更具体：Antigravity 到了 V2.38.0，终于有了官方的上下文与配额指示器，要在外观界面、高级设置、对话布局里打开。</p>
+<p>来源：<a href="https://x.com/geekbb/status/2128670463949980150" rel="noopener noreferrer">官方配额指示器</a></p>
+<h4>Tw93 <a href="https://x.com/HiTw93" rel="noopener noreferrer">@HiTw93</a></h4>
+<p>Tw93 手打了两个小时，整理了一份 2026 年买到的值得买好物，从 MacBook Pro 16 英寸 M5 Pro、iPhone Air、大疆 Pocket 4P，写到漱口水、地漏芯和桂花红茶。他自己说，感觉大家喜欢看他分享买到的好东西。</p>
+<p>来源：<a href="https://x.com/HiTw93/status/2128776228471767417" rel="noopener noreferrer">2026 值得买</a></p>
+<h2>小工具</h2>
+<p><strong>Cursor 官方插件库</strong>：官方打包了 166 个免费插件，覆盖代码审查、项目记忆、可视化画布、云端多 Agent，以及 149 个常用工具连接。</p>
+<p><a href="https://x.com/lxfater/status/2128802757976981641" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>抖音开放 CLI</strong>：官方接口，让 Agent 投稿、回评论、看数据和创建 AI 分身，目前支持 macOS 和 Linux。</p>
+<p>https://lf-aihub.douyinpic.com/obj/developer/douyin-open-cli/douyin-open-cli-installation-guide.md</p>
+<p><a href="https://x.com/vista8/status/2128710878996652508" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Orbital</strong>：把项目文件和长期记忆留在本地，Claude Code、Codex、Pi 和 Antigravity 可以在同一个工作台里替换使用。</p>
+<p>https://github.com/zqiren/Orbital</p>
+<p><a href="https://x.com/realchendahuang/status/2128732829253329107" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Rex</strong>：Mitchell Hashimoto 的远程开发工具，让世界上任何一台机器用起来都像本机，今日正式公开，不再需要邀请。</p>
+<p>https://www.superlogical.com/rex</p>
+<p><a href="https://x.com/op7418/status/2128659015597252760" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>AMR</strong>：把 Mac 变成高品质音乐播放服务器，用 iPhone 或 iPad 远程控制。</p>
+<p>https://github.com/1orgar/amr</p>
+<p><a href="https://x.com/jaywcjlove/status/2128814814885822615" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Bento</strong>：面向开发者和编程学习者的 macOS 开源 AI 编程教学工具，把知识做成可以运行、交互和拆解的课程。</p>
+<p>https://github.com/lhz56/bento</p>
+<p><a href="https://x.com/jaywcjlove/status/2128807597654589682" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>EQ</strong>：macOS 全局系统级均衡器，可调整所有应用发出的声音。</p>
+<p>https://github.com/dylenq/macos-parametric-eq</p>
+<p><a href="https://x.com/jaywcjlove/status/2128803164942225841" rel="noopener noreferrer">发现者原帖</a></p>
+<h2>本期相关原帖</h2>
+<ul>
+<li><a href="https://x.com/vista8/status/2128710878996652508">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/op7418/status/2128705222373769363">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/op7418/status/2128709448449610115">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/MaxForAI/status/2128774735999943036">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/oran_ge/status/2128652334557184258">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/oran_ge/status/2128630456711323796">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/op7418/status/2128547768339996894">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/op7418/status/2128661953182913005">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/lxfater/status/2128744189785501894">铁锤人 @lxfater</a></li>
+<li><a href="https://x.com/ewind_dev/status/2128726890043281725">Evan (Yifeng) Wang @ewind_dev</a></li>
+<li><a href="https://x.com/vista8/status/2128744123368873993">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2128740736908849623">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2128525450951668142">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/op7418/status/2128703535592394812">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/MaxForAI/status/2128772882297913676">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/0xLogicrw/status/2128795193499595014">思维怪怪 @0xLogicrw</a></li>
+<li><a href="https://x.com/qinbafrank/status/2128752330128736660">qinbafrank @qinbafrank</a></li>
+<li><a href="https://x.com/_FORAB/status/2128757457522667800">AB Kuai.Dong @_FORAB</a></li>
+<li><a href="https://x.com/_FORAB/status/2128791690601464208">AB Kuai.Dong @_FORAB</a></li>
+<li><a href="https://x.com/_FORAB/status/2128794195804729591">AB Kuai.Dong @_FORAB</a></li>
+<li><a href="https://x.com/_FORAB/status/2128798348631265382">AB Kuai.Dong @_FORAB</a></li>
+<li><a href="https://x.com/_FORAB/status/2128744533659877606">AB Kuai.Dong @_FORAB</a></li>
+<li><a href="https://x.com/qinbafrank/status/2128790818391740494">qinbafrank @qinbafrank</a></li>
+<li><a href="https://x.com/op7418/status/2128668723372601612">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/vista8/status/2128712011668492604">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/op7418/status/2128661464835854829">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/vista8/status/2128718219104195037">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/oran_ge/status/2128622594282955050">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/realchendahuang/status/2128747657958994286">陈大黄 @realchendahuang</a></li>
+<li><a href="https://x.com/realchendahuang/status/2128750420185227414">陈大黄 @realchendahuang</a></li>
+<li><a href="https://x.com/realchendahuang/status/2128751307699957957">陈大黄 @realchendahuang</a></li>
+<li><a href="https://x.com/realchendahuang/status/2128732829253329107">陈大黄 @realchendahuang</a></li>
+<li><a href="https://x.com/realchendahuang/status/2128792970409529491">陈大黄 @realchendahuang</a></li>
+<li><a href="https://x.com/MaxForAI/status/2128774081311031363">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/0xLogicrw/status/2128744373169144266">思维怪怪 @0xLogicrw</a></li>
+<li><a href="https://x.com/0xLogicrw/status/2128745146955276445">思维怪怪 @0xLogicrw</a></li>
+<li><a href="https://x.com/geekbb/status/2128670463949980150">Geek @geekbb</a></li>
+<li><a href="https://x.com/HiTw93/status/2128776228471767417">Tw93 @HiTw93</a></li>
+<li><a href="https://x.com/lxfater/status/2128802757976981641">铁锤人 @lxfater</a></li>
+<li><a href="https://x.com/jaywcjlove/status/2128814814885822615">小弟调调 @jaywcjlove</a></li>
+<li><a href="https://x.com/jaywcjlove/status/2128807597654589682">小弟调调 @jaywcjlove</a></li>
+<li><a href="https://x.com/jaywcjlove/status/2128803164942225841">小弟调调 @jaywcjlove</a></li>
+<li><a href="https://x.com/op7418/status/2128659015597252760">歸藏(guizang.ai) @op7418</a></li>
+</ul>
+<p>这是中文圈日刊，不是对单一英文原文的改写。</p>]]></description>
+      <content:encoded><![CDATA[<p><em>抖音开放平台上线官方 CLI，Agent 可以投稿、回评论、读取浏览记录。MiniMax M4 有人拿它做出可交互的 3D 录音机，也有人测完觉得不如 DeepSeek v4.1 Flash。黄仁勋听证会和特斯拉 FSD 入华的消息也叠在同一天。</em></p>
+<p>抖音今天把官方 CLI 交给了第三方 Agent。装上之后，可以投稿、回评论、看作品数据，连浏览和搜索记录也能读。向阳乔木和歸藏都装上试了，Max For AI 说，这是国内头部内容平台里，第一个敢把自动发布和自动评论放到明面上的。</p>
+<p>同一天，MiniMax M4 在圈里两边挨打。Orange AI 觉得它在算力和蒸馏数据都紧的时候，还是学到了 Opus 5.5 的前端审美；Evan 用 AX333 测完，除了 SolidJS，其他前端框架都没超过 DeepSeek v4.1 Flash，价格还贵得多。向阳乔木看完评测，直接说：DeepSeek v4.1 Flash 牛逼。</p>
+<p>晚上再叠上两条硬新闻。qinbafrank 把黄仁勋的参议院听证会拆成了几条风险；AB Kuai.Dong 则写下，质问黄仁勋的 23 名议员里，有 19 人曾收到和 Anthropic 有关的捐款。特斯拉中国也开始推 FSD 入华的开通准备。</p>
+<h2>官方开了口，Agent 可以进抖音了</h2>
+<h4>向阳乔木 <a href="https://x.com/vista8" rel="noopener noreferrer">@vista8</a></h4>
+<p>向阳乔木刚装上就觉得不赖。扫码登录之后，可以上传视频、设封面、加话题、选可见范围，直接投稿；也能查作品和粉丝、提取作品文字、读评论和回评论，还能搜视频、图文、用户，甚至以图搜图。自己的观看、评论、搜索历史和收藏也可以查。</p>
+<p>他觉得最有意思的是 AI 分身：可以设定人设、克隆音色，在私聊和评论区里替你回复。输出全是 JSON，完全按 Agent 来设计。</p>
+<p>来源：<a href="https://x.com/vista8/status/2128710878996652508" rel="noopener noreferrer">抖音官方 CLI</a></p>
+<h4>歸藏(guizang.ai) <a href="https://x.com/op7418" rel="noopener noreferrer">@op7418</a></h4>
+<p>歸藏也没想到抖音会这么开放。Agent 可以直接帮你投稿、互动评论、做作品和账号分析，还能分析粉丝关系。他觉得接下来会涌上来很多 AI 评论和自动化机器人，但走官方工具管，反而比自己瞎接要好：规范内不用太担心封号，规范外也更容易被检测到。</p>
+<p>他自己给 Neon 装上试了。就算不发布、不评论，只做数据分析和给运营建议，也很有用，以后不必再每周从后台导数据。发内容他仍然谨慎，因为是实名的，走这条渠道的内容一定会被标记。CLI 里还能自建 AI 分身，上传自己的知识库，按自己的方式回答；也支持站内搜索，可以让 AI 每天去盯热门内容。</p>
+<p>来源：<a href="https://x.com/op7418/status/2128705222373769363" rel="noopener noreferrer">抖音居然开放 CLI</a> · <a href="https://x.com/op7418/status/2128709448449610115" rel="noopener noreferrer">给 Neon 装上</a></p>
+<h4>Max For AI <a href="https://x.com/MaxForAI" rel="noopener noreferrer">@MaxForAI</a></h4>
+<p>Max For AI 把官方口径写得更完整。12 月 4 日，抖音开放平台上线了抖音 CLI、AI 分身 CLI 和兴趣卡 CLI。用户把官方安装文档发给自己的 Agent，由 Agent 完成安装，再扫码授权即可，目前支持 macOS 和 Linux，单次扫码登录有效期一天。</p>
+<p>他更看重的是态度。过去二十年，国内平台总想把用户、内容和数据留在自己的 App 里，想让 AI 操作，往往只能走逆向接口或模拟点击。现在抖音主动开放数据和操作接口，连浏览和搜索历史都纳入了授权范围。对 Personal Agent 来说，一个人每天看什么、搜什么，可能比他口头告诉 AI 更接近真实兴趣。</p>
+<p>他判断，国内平台可能很快会跟进给自己做 CLI 和 Skill。过去每个平台要做一个给人用的 App，未来可能还要做一套给 Agent 用的接口。压力到了微信、小红书、B 站和微博这边。</p>
+<p>来源：<a href="https://x.com/MaxForAI/status/2128774735999943036" rel="noopener noreferrer">官方 CLI 和平台态度</a></p>
+<h2>M4 被做成了录音机，也被拿去跟 DeepSeek 对打</h2>
+<h4>Orange AI <a href="https://x.com/oran_ge" rel="noopener noreferrer">@oran_ge</a></h4>
+<p>Orange AI 给 MiniMax M4 总结了三点。眼下算力紧、蒸馏数据也紧，它还能学到 Opus 5.5 的前端审美，他觉得有点厉害。对国产卡的推理优化也很猛，能把 3T 量级的模型做到 Terra 级别的价格；他补了一句，如果 DeepSeek V5 Pro 也是 3T，估计也不能比这低太多，并说希望被打脸。在这个时间点，M4 有可能成为今年最好的开源模型。</p>
+<p>他当天就拿 M4 写了一个滑雪大冒险，自己的判断是肯定不如 Opus 5.5，大概能到 Sol 的水平。又给「科技早知道」做了一版官网，审美比 Neon 做的那版也不差。</p>
+<p>来源：<a href="https://x.com/oran_ge/status/2128652334557184258" rel="noopener noreferrer">M4 的三点神奇</a> · <a href="https://x.com/oran_ge/status/2128630456711323796" rel="noopener noreferrer">滑雪游戏</a></p>
+<h4>歸藏(guizang.ai) <a href="https://x.com/op7418" rel="noopener noreferrer">@op7418</a></h4>
+<p>歸藏用 M4 一次生成了一个纯 HTML 单文件的 3D 磁带录音机，不依赖外部图片、字体和模型资源，而且完全可交互。他还转发了一个用 M4 做的飞行小游戏，觉得效果挺好。</p>
+<p>来源：<a href="https://x.com/op7418/status/2128547768339996894" rel="noopener noreferrer">一次生成的 3D 录音机</a> · <a href="https://x.com/op7418/status/2128661953182913005" rel="noopener noreferrer">飞行小游戏</a></p>
+<h4>铁锤人 <a href="https://x.com/lxfater" rel="noopener noreferrer">@lxfater</a></h4>
+<p>铁锤人的观察是，M4 价格大概能打到闭源旗舰的十分之一，但权重还没放。前端和日常 Agent 切过去会很省钱，只看跑分却没什么感觉。他提到，黄总刚用 M4 做了一款 4.8 万行的 3D 射击手游，源码开源了。</p>
+<p>来源：<a href="https://x.com/lxfater/status/2128744189785501894" rel="noopener noreferrer">M4 和 3D 射击游戏</a></p>
+<h4>Evan (Yifeng) Wang <a href="https://x.com/ewind_dev" rel="noopener noreferrer">@ewind_dev</a></h4>
+<p>Evan 用 AX333 测完 M4，感觉很失望。除了 SolidJS，它对各种前端框架的使用能力都不超过 DeepSeek 4.1 Flash，更不要说 Neon。价格也贵，这一轮评测直接吃掉了他 55 美元订阅套餐 80% 的周额度；同样跑完这套 AX333，DeepSeek 不到 5 美元。</p>
+<p>来源：<a href="https://x.com/ewind_dev/status/2128726890043281725" rel="noopener noreferrer">AX333 测评</a></p>
+<h4>向阳乔木 <a href="https://x.com/vista8" rel="noopener noreferrer">@vista8</a></h4>
+<p>向阳乔木转发了这条评测，只写了一句：DeepSeek v4.1 Flash 牛逼。</p>
+<p>另一边，他把朱文佳谈「字节 Seed 为什么不蒸馏」的内容整理出来，并说明经过 AI 加工，原文放在了评论区。</p>
+<p>同一天他还比较了干活手感：Opus 5.5 还是比 Gemini 4 Neon 快很多，Neon 则经常会犯一些低级错误，需要不少微操。他借卡比的话说，一个是自动挡，一个是手动挡。</p>
+<p>来源：<a href="https://x.com/vista8/status/2128744123368873993" rel="noopener noreferrer">DeepSeek v4.1 Flash</a> · <a href="https://x.com/vista8/status/2128740736908849623" rel="noopener noreferrer">Seed 为什么不蒸馏</a> · <a href="https://x.com/vista8/status/2128525450951668142" rel="noopener noreferrer">自动挡和手动挡</a></p>
+<h4>歸藏(guizang.ai) <a href="https://x.com/op7418" rel="noopener noreferrer">@op7418</a></h4>
+<p>模型不只 M4。歸藏说，在可以本地跑的小模型上，阿里还是顶的。Qwen 4-35B-A3B 开源了，总参数 35B，激活 3B，原生支持 100 万上下文，而且还是多模态。Unsloth 做好的 GGUF 量化可以在 18G 内存的设备上运行，16G 以上的 Mac 就能试；另外也有 MLX 量化版。他觉得这种本地模型很适合做处理隐私内容的 Personal Agent。</p>
+<p>来源：<a href="https://x.com/op7418/status/2128703535592394812" rel="noopener noreferrer">Qwen 4-35B-A3B</a></p>
+<h4>Max For AI <a href="https://x.com/MaxForAI" rel="noopener noreferrer">@MaxForAI</a></h4>
+<p>端侧这边，面壁智能发布了 MiniCPM5-15B-A2.5B，总参数 150 亿，每次激活 25 亿，面向端侧 Agent。Max For AI 转述官方数据：Artificial Analysis v5.0.2 智能指数 11 分，排在 20B 以下第一；在 36 项基准、8 个能力维度的综合评测里平均分 64.4；在 IMO 和 CMO 2026 数学竞赛中达到金牌水平。它兼容 Codex、Claude Code、DeepSeek Harness、WorkBuddy 和 OpenCode。在 iPhone 18 Pro Max 上，最高解码速度 52 tokens/s，内存压到约 3GB 时仍有 30 tokens/s。</p>
+<p>他觉得真正值得看的是后两行。以前端侧模型多半在解决本地对话和多模态理解，现在已经开始尝试在消费级设备上跑带工具调用的 Agent。如果这条路走得通，不少日常任务也许就不必再打云端模型。</p>
+<p>来源：<a href="https://x.com/MaxForAI/status/2128772882297913676" rel="noopener noreferrer">MiniCPM5 端侧模型</a></p>
+<h4>思维怪怪 <a href="https://x.com/0xLogicrw" rel="noopener noreferrer">@0xLogicrw</a></h4>
+<p>思维怪怪把同一份模型写得更细。他记下模型支持 524K 上下文，并写了面壁自己的对比：在 10 款 9B 到 35B 开源模型的 36 项综合自测里，它以 64.4 分居首，超过总参数两倍多的 Qwen3.6-35B-A3B（59.9）和 Qwen3.6-27B（63.0）。CMO 2026 决赛它拿到 123 分，满分 126 分，按学生标准获官方金牌认定；IMO 2026 面壁自测 32 分，超过 29 分金牌线。4-bit 量化后仍有 8.49GB，常规手机装不下全量，面壁把专家预取写进了训练，预测准确率平均提高约 11 个百分点。权重按 Apache 2.0 在 Hugging Face 和魔搭开放。</p>
+<p>来源：<a href="https://x.com/0xLogicrw/status/2128795193499595014" rel="noopener noreferrer">MiniCPM5 的评测细节</a></p>
+<h2>听证会过了这一关，FSD 说要进中国</h2>
+<h4>qinbafrank <a href="https://x.com/qinbafrank" rel="noopener noreferrer">@qinbafrank</a></h4>
+<p>qinbafrank 看完黄仁勋在参议院的公开听证会，判断是：老黄暂时过了复任 CEO 之后的一道政治关口，但没有拿到国家安全或法律层面的免责。他的策略主要是防守，承认个人道德错误和管理判断不足，同时否认明知违规卖芯片、主动泄露敏感信息这类可能带来严重法律责任的行为。</p>
+<p>特朗普在听证期间继续公开支持他，也没有要求共和党议员停查，并承认如果出现新信息，政府可能改变判断。qinbafrank 认为，白宫眼下的立场仍是：在没有足以改变国家安全判断的新证据之前，支持老黄继续领导英伟达。</p>
+<p>他特别提醒看共和党内部的分化。Thom Tillis 给了老黄解释全球半导体供应链的机会，并提醒未来立法别过度损害美国企业竞争力；Pete Ricketts 则直接质疑个人可信度，还提出传唤英伟达董事会成员。听证结束当天，共和党籍委员会主席 Tim Scott 已正式发函，要求英伟达保全 2023 年 1 月以来的相关记录。这意味着调查并没有随着听证会结束而结束。</p>
+<p>他给未来两年的政策风险排了个序：加强出口管制与客户审查，先于强制性国家安全治理，再是财务和合规监管升级，全面反垄断分拆排在最后。对市场来说，要把政治噪音和真正可能改变盈利能力的出口管制、实质性违法证据分开看。</p>
+<p>来源：<a href="https://x.com/qinbafrank/status/2128752330128736660" rel="noopener noreferrer">听证会的几种情景</a></p>
+<h4>AB Kuai.Dong <a href="https://x.com/_FORAB" rel="noopener noreferrer">@_FORAB</a></h4>
+<p>AB Kuai.Dong 补上了另一层。英文区研究博主 Kevin Bass 发现，这次在国会质问黄仁勋的 23 名议员里，有 19 人曾收到和 Anthropic 有关的捐赠资金，主要是 Anthropic 员工的个人名义。全参议院里，收这类捐款最多的前 4 名中，有 3 人当天在场，最高的是 Ricketts，约 23.45 万美元。</p>
+<p>特斯拉这边，他先写到中国刚刚推送全自动智能辅助驾驶 FSD 的更新公告，预计 2 到 6 周完成开通准备。马斯克今早在股东会上表示，FSD 服务有望在 12 月获得中国批准。随后他又更新：部分中国车主已收到销售推送，官网也同步更新了支持 FSD 的中国车型，普遍为 2023 年 10 月后生产。</p>
+<p>比特币盘中再次跌近 5 万美元时，马斯克又站台了。AB Kuai.Dong 数了一下，如果算上最新转发，过去 24 小时里马斯克已经为比特币站台 3 次。</p>
+<p>他还记下《华尔街日报》的最新爆料：OpenAI 年化收入从 9 月底开始一直未见增长，11 月底仍在 500 亿美元附近。收入增长停了，烧钱却没停，公司到 2030 年的算力采购承诺大约有 7500 亿美元。</p>
+<p>来源：<a href="https://x.com/_FORAB/status/2128757457522667800" rel="noopener noreferrer">议员捐款</a> · <a href="https://x.com/_FORAB/status/2128791690601464208" rel="noopener noreferrer">FSD 入华公告</a> · <a href="https://x.com/_FORAB/status/2128794195804729591" rel="noopener noreferrer">车主已收到推送</a> · <a href="https://x.com/_FORAB/status/2128798348631265382" rel="noopener noreferrer">马斯克再为比特币站台</a> · <a href="https://x.com/_FORAB/status/2128744533659877606" rel="noopener noreferrer">OpenAI 收入停滞</a></p>
+<h4>qinbafrank <a href="https://x.com/qinbafrank" rel="noopener noreferrer">@qinbafrank</a></h4>
+<p>同一篇华尔街日报的报道，他也写了自己的判断。报道称 OpenAI 第四季度收入未达内部目标，11 月底年化收入为 500 亿美元，与 9 月底相比基本持平，实际收入较内部预测低近 20%，主要因为 GPT-6.2 表现欠佳，销售增长有限。他觉得市场本来就对 AI 的表外债和商业化没有清晰参考点，小作文一出就容易被砸下来。当晚还有 11 月非农数据，他更看重新增就业跟市场预期的偏离度。</p>
+<p>来源：<a href="https://x.com/qinbafrank/status/2128790818391740494" rel="noopener noreferrer">小作文和商业化</a></p>
+<h4>歸藏(guizang.ai) <a href="https://x.com/op7418" rel="noopener noreferrer">@op7418</a></h4>
+<p>歸藏没写听证内容，只丢出一张很眼熟的合影感：从扎克伯格到周受资再到老黄，每个人上听证会，都能有一张类似的照片。</p>
+<p>来源：<a href="https://x.com/op7418/status/2128668723372601612" rel="noopener noreferrer">听证会上的那张照片</a></p>
+<h4>向阳乔木 <a href="https://x.com/vista8" rel="noopener noreferrer">@vista8</a></h4>
+<p>向阳乔木说，比较期待马斯克的听证会。</p>
+<p>来源：<a href="https://x.com/vista8/status/2128712011668492604" rel="noopener noreferrer">期待马斯克听证会</a></p>
+<h2>注释该不该删，还有今天的新工具</h2>
+<h4>歸藏(guizang.ai) <a href="https://x.com/op7418" rel="noopener noreferrer">@op7418</a></h4>
+<p>poteto 的新建议是：删掉代码里所有非结构化文本。歸藏说，以前还跟人讨论过这件事，但模型越来越强之后，关于代码的解释文档和注释，确实不再必要。他前段时间已经清理过一批用来记录架构的文档。</p>
+<p>理由很具体。模型每次生成都可能有幻觉，代码还能靠自动化测试和检查兜住；文档和注释却很难检查，一旦有幻觉，就可能把后续的 Agent 带偏。</p>
+<p>来源：<a href="https://x.com/op7418/status/2128661464835854829" rel="noopener noreferrer">删掉非结构化文本</a></p>
+<h4>向阳乔木 <a href="https://x.com/vista8" rel="noopener noreferrer">@vista8</a></h4>
+<p>工具上，向阳乔木在网友呼声下，终于对 CleanShot X 下手了。截图和录视频生成 GIF 是他常用的能力。他觉得原软件已经很完美，费用也不贵，但在 AI 时代，做一个能按自己需求持续改的版本，仍是一种福利。调研后，他选了最像 CleanShot X 的开源项目 Snapzy 做底，计划再融合剪贴板应用 ClipMark，产品名打算叫 rockshot。</p>
+<p>来源：<a href="https://x.com/vista8/status/2128718219104195037" rel="noopener noreferrer">打算做 rockshot</a></p>
+<h4>Orange AI <a href="https://x.com/oran_ge" rel="noopener noreferrer">@oran_ge</a></h4>
+<p>今天也是火星电波成立两周年。Orange AI 写了一篇复盘《创业第二年，我们的 2026》。他写，今年 AI 技术蒸蒸日上，行业里的人却普遍觉得很难、很卷、很痛。他今年最重要的关键词是信任，并说财务目标很清楚，就是做到盈亏平衡，不只看 ARR，还要看真实利润。互联网时代的产品经验和增长经验，在他看来几乎已经失效；眼下还在上行的电梯是 AI，虽然这趟电梯不怎么喜欢载人。</p>
+<p>来源：<a href="https://x.com/oran_ge/status/2128622594282955050" rel="noopener noreferrer">创业第二年</a></p>
+<h4>陈大黄 <a href="https://x.com/realchendahuang" rel="noopener noreferrer">@realchendahuang</a></h4>
+<p>陈大黄今天把火开向了 @Da7_Tech。他写道，对方昨天断言中国实验室只会蒸馏、未来三年做不出领先模型；主页却挂着中国开源模型的 Ambassador 身份。更早之前，对方指控智谱 GLM-5.4 蒸馏，被网友戳穿后，当场拍出 1 万美元悬赏，谁按同级别复现推翻他就现场打钱。陈大黄说，有人真去要测试提示词和 GitHub 仓库，不到五个小时，对方以涉及客户隐私为由离开。</p>
+<p>他后来又翻了 Da7em Bench：网页底部写着，每个分数全凭评测者个人判断，这是一张主观观点图，不是测试集。源码里 11 个模型乘以 12 项打分，132 个格子都是 0 到 9 的手填整数。</p>
+<p>另一边，他推荐了最近一直在用的开源项目 Orbital，GitHub 快到 1.3k star。思路是把项目文件和长期记忆留在本地文件夹，底下的 Agent 随时可换。今天 Antigravity 也已经正式接进去，可以和 Claude Code、Codex、Pi 放在同一个工作台里调度。</p>
+<p>早上他还被 Google 风控卡住：扫码后给的是美国五位数短码 96831，国内卡发不出去。后来把电脑和手机都切到同一个干净的台湾节点，重新触发验证，短信收件人变成 +886 开头的台湾长号，按提示发一条国际短信才通过。他的判断是，Google 这套验证会按当前 IP 归属地分配接收号码。</p>
+<p>来源：<a href="https://x.com/realchendahuang/status/2128747657958994286" rel="noopener noreferrer">Da7_Tech 和悬赏</a> · <a href="https://x.com/realchendahuang/status/2128750420185227414" rel="noopener noreferrer">Da7em Bench</a> · <a href="https://x.com/realchendahuang/status/2128751307699957957" rel="noopener noreferrer">一万美金拍在桌上</a> · <a href="https://x.com/realchendahuang/status/2128732829253329107" rel="noopener noreferrer">Orbital</a> · <a href="https://x.com/realchendahuang/status/2128792970409529491" rel="noopener noreferrer">谷歌短码 96831</a></p>
+<h4>Max For AI <a href="https://x.com/MaxForAI" rel="noopener noreferrer">@MaxForAI</a></h4>
+<p>火山引擎今天发公告，严查 Seedance API 转售。起因是有群众因购买非官方 Seedance API 被诈骗 700 余万元，地方协查已经找到火山引擎。公告还点名了 5 家公司，并表示将视情况采取限流、封号、索赔和诉讼。过去半年，火山引擎已经发现并追责了 100 余起 API 转售。Max For AI 提醒，最近做 API 聚合、中转和视频生成应用的人，要注意上游供应链。</p>
+<p>来源：<a href="https://x.com/MaxForAI/status/2128774081311031363" rel="noopener noreferrer">严查 Seedance API 转售</a></p>
+<h4>思维怪怪 <a href="https://x.com/0xLogicrw" rel="noopener noreferrer">@0xLogicrw</a></h4>
+<p>谷歌正在 Antigravity 内测版里测试原生 Computer Use，可在后台直接操控 macOS 桌面软件，也能和此前的内置浏览器操控一起用，支持同时打开多个应用，交给不同子智能体并行处理。思维怪怪还判断，明天 Antigravity 应该会重置额度，Computer Use 也许会随着重置正式发布。</p>
+<p>来源：<a href="https://x.com/0xLogicrw/status/2128744373169144266" rel="noopener noreferrer">Antigravity Computer Use</a> · <a href="https://x.com/0xLogicrw/status/2128745146955276445" rel="noopener noreferrer">可能重置</a></p>
+<h4>Geek <a href="https://x.com/geekbb" rel="noopener noreferrer">@geekbb</a></h4>
+<p>Geek 看到的更新更具体：Antigravity 到了 V2.38.0，终于有了官方的上下文与配额指示器，要在外观界面、高级设置、对话布局里打开。</p>
+<p>来源：<a href="https://x.com/geekbb/status/2128670463949980150" rel="noopener noreferrer">官方配额指示器</a></p>
+<h4>Tw93 <a href="https://x.com/HiTw93" rel="noopener noreferrer">@HiTw93</a></h4>
+<p>Tw93 手打了两个小时，整理了一份 2026 年买到的值得买好物，从 MacBook Pro 16 英寸 M5 Pro、iPhone Air、大疆 Pocket 4P，写到漱口水、地漏芯和桂花红茶。他自己说，感觉大家喜欢看他分享买到的好东西。</p>
+<p>来源：<a href="https://x.com/HiTw93/status/2128776228471767417" rel="noopener noreferrer">2026 值得买</a></p>
+<h2>小工具</h2>
+<p><strong>Cursor 官方插件库</strong>：官方打包了 166 个免费插件，覆盖代码审查、项目记忆、可视化画布、云端多 Agent，以及 149 个常用工具连接。</p>
+<p><a href="https://x.com/lxfater/status/2128802757976981641" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>抖音开放 CLI</strong>：官方接口，让 Agent 投稿、回评论、看数据和创建 AI 分身，目前支持 macOS 和 Linux。</p>
+<p>https://lf-aihub.douyinpic.com/obj/developer/douyin-open-cli/douyin-open-cli-installation-guide.md</p>
+<p><a href="https://x.com/vista8/status/2128710878996652508" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Orbital</strong>：把项目文件和长期记忆留在本地，Claude Code、Codex、Pi 和 Antigravity 可以在同一个工作台里替换使用。</p>
+<p>https://github.com/zqiren/Orbital</p>
+<p><a href="https://x.com/realchendahuang/status/2128732829253329107" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Rex</strong>：Mitchell Hashimoto 的远程开发工具，让世界上任何一台机器用起来都像本机，今日正式公开，不再需要邀请。</p>
+<p>https://www.superlogical.com/rex</p>
+<p><a href="https://x.com/op7418/status/2128659015597252760" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>AMR</strong>：把 Mac 变成高品质音乐播放服务器，用 iPhone 或 iPad 远程控制。</p>
+<p>https://github.com/1orgar/amr</p>
+<p><a href="https://x.com/jaywcjlove/status/2128814814885822615" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Bento</strong>：面向开发者和编程学习者的 macOS 开源 AI 编程教学工具，把知识做成可以运行、交互和拆解的课程。</p>
+<p>https://github.com/lhz56/bento</p>
+<p><a href="https://x.com/jaywcjlove/status/2128807597654589682" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>EQ</strong>：macOS 全局系统级均衡器，可调整所有应用发出的声音。</p>
+<p>https://github.com/dylenq/macos-parametric-eq</p>
+<p><a href="https://x.com/jaywcjlove/status/2128803164942225841" rel="noopener noreferrer">发现者原帖</a></p>
+<h2>本期相关原帖</h2>
+<ul>
+<li><a href="https://x.com/vista8/status/2128710878996652508">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/op7418/status/2128705222373769363">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/op7418/status/2128709448449610115">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/MaxForAI/status/2128774735999943036">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/oran_ge/status/2128652334557184258">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/oran_ge/status/2128630456711323796">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/op7418/status/2128547768339996894">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/op7418/status/2128661953182913005">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/lxfater/status/2128744189785501894">铁锤人 @lxfater</a></li>
+<li><a href="https://x.com/ewind_dev/status/2128726890043281725">Evan (Yifeng) Wang @ewind_dev</a></li>
+<li><a href="https://x.com/vista8/status/2128744123368873993">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2128740736908849623">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2128525450951668142">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/op7418/status/2128703535592394812">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/MaxForAI/status/2128772882297913676">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/0xLogicrw/status/2128795193499595014">思维怪怪 @0xLogicrw</a></li>
+<li><a href="https://x.com/qinbafrank/status/2128752330128736660">qinbafrank @qinbafrank</a></li>
+<li><a href="https://x.com/_FORAB/status/2128757457522667800">AB Kuai.Dong @_FORAB</a></li>
+<li><a href="https://x.com/_FORAB/status/2128791690601464208">AB Kuai.Dong @_FORAB</a></li>
+<li><a href="https://x.com/_FORAB/status/2128794195804729591">AB Kuai.Dong @_FORAB</a></li>
+<li><a href="https://x.com/_FORAB/status/2128798348631265382">AB Kuai.Dong @_FORAB</a></li>
+<li><a href="https://x.com/_FORAB/status/2128744533659877606">AB Kuai.Dong @_FORAB</a></li>
+<li><a href="https://x.com/qinbafrank/status/2128790818391740494">qinbafrank @qinbafrank</a></li>
+<li><a href="https://x.com/op7418/status/2128668723372601612">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/vista8/status/2128712011668492604">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/op7418/status/2128661464835854829">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/vista8/status/2128718219104195037">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/oran_ge/status/2128622594282955050">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/realchendahuang/status/2128747657958994286">陈大黄 @realchendahuang</a></li>
+<li><a href="https://x.com/realchendahuang/status/2128750420185227414">陈大黄 @realchendahuang</a></li>
+<li><a href="https://x.com/realchendahuang/status/2128751307699957957">陈大黄 @realchendahuang</a></li>
+<li><a href="https://x.com/realchendahuang/status/2128732829253329107">陈大黄 @realchendahuang</a></li>
+<li><a href="https://x.com/realchendahuang/status/2128792970409529491">陈大黄 @realchendahuang</a></li>
+<li><a href="https://x.com/MaxForAI/status/2128774081311031363">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/0xLogicrw/status/2128744373169144266">思维怪怪 @0xLogicrw</a></li>
+<li><a href="https://x.com/0xLogicrw/status/2128745146955276445">思维怪怪 @0xLogicrw</a></li>
+<li><a href="https://x.com/geekbb/status/2128670463949980150">Geek @geekbb</a></li>
+<li><a href="https://x.com/HiTw93/status/2128776228471767417">Tw93 @HiTw93</a></li>
+<li><a href="https://x.com/lxfater/status/2128802757976981641">铁锤人 @lxfater</a></li>
+<li><a href="https://x.com/jaywcjlove/status/2128814814885822615">小弟调调 @jaywcjlove</a></li>
+<li><a href="https://x.com/jaywcjlove/status/2128807597654589682">小弟调调 @jaywcjlove</a></li>
+<li><a href="https://x.com/jaywcjlove/status/2128803164942225841">小弟调调 @jaywcjlove</a></li>
+<li><a href="https://x.com/op7418/status/2128659015597252760">歸藏(guizang.ai) @op7418</a></li>
+</ul>
+<p>这是中文圈日刊，不是对单一英文原文的改写。</p>]]></content:encoded>
+    </item>
     <item>
       <title>八家巨头催换后量子加密，Cloudflare CEO 发完又删</title>
       <link>https://xnews.qiaomu.ai/zh/zh-circle-2026-12-03</link>
