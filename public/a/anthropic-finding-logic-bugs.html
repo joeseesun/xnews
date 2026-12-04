@@ -1,0 +1,1316 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="referrer" content="no-referrer">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>不给提示时，智能体代码审查从21个历史逻辑漏洞里找出了11个 · X News</title>
+<meta name="description" content="Anthropic Frontier Red Team比较了四种用大模型找逻辑漏洞的方法。更简单的智能体代码审查和非正式正确性证明，明显强过给模糊测试或符号执行配大模型预言机。他们还用同样方法，在Caliptra、macOS、Rust编译器和Linux eBPF里找到了此前未公开的问题。">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#fffefa">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="X News">
+<meta property="og:title" content="不给提示时，智能体代码审查从21个历史逻辑漏洞里找出了11个 · X News">
+<meta property="og:description" content="Anthropic Frontier Red Team比较了四种用大模型找逻辑漏洞的方法。更简单的智能体代码审查和非正式正确性证明，明显强过给模糊测试或符号执行配大模型预言机。他们还用同样方法，在Caliptra、macOS、Rust编译器和Linux eBPF里找到了此前未公开的问题。">
+<meta property="og:url" content="https://xnews.qiaomu.ai/a/anthropic-finding-logic-bugs">
+<link rel="canonical" href="https://xnews.qiaomu.ai/a/anthropic-finding-logic-bugs">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="不给提示时，智能体代码审查从21个历史逻辑漏洞里找出了11个 · X News">
+<meta name="twitter:description" content="Anthropic Frontier Red Team比较了四种用大模型找逻辑漏洞的方法。更简单的智能体代码审查和非正式正确性证明，明显强过给模糊测试或符号执行配大模型预言机。他们还用同样方法，在Caliptra、macOS、Rust编译器和Linux eBPF里找到了此前未公开的问题。">
+<meta property="og:image" content="https://assets.claude.com/3ef3b1601d14ac7375a2c005f3085dcd6fc43a44.jpg">
+<meta name="twitter:image" content="https://assets.claude.com/3ef3b1601d14ac7375a2c005f3085dcd6fc43a44.jpg">
+<meta property="article:published_time" content="2026-12-04T08:55:00+08:00">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://xnews.qiaomu.ai/#publisher", "name": "X News", "url": "https://xnews.qiaomu.ai/", "description": "海外创始人长文与 AI 视频的中文改写选刊"}, {"@type": "WebSite", "@id": "https://xnews.qiaomu.ai/#website", "name": "X News", "url": "https://xnews.qiaomu.ai/", "inLanguage": "zh-CN", "publisher": {"@id": "https://xnews.qiaomu.ai/#publisher"}}, {"@type": "Article", "@id": "https://xnews.qiaomu.ai/a/anthropic-finding-logic-bugs#article", "url": "https://xnews.qiaomu.ai/a/anthropic-finding-logic-bugs", "mainEntityOfPage": {"@id": "https://xnews.qiaomu.ai/a/anthropic-finding-logic-bugs#page"}, "headline": "不给提示时，智能体代码审查从21个历史逻辑漏洞里找出了11个", "description": "Anthropic Frontier Red Team比较了四种用大模型找逻辑漏洞的方法。更简单的智能体代码审查和非正式正确性证明，明显强过给模糊测试或符号执行配大模型预言机。他们还用同样方法，在Caliptra、macOS、Rust编译器和Linux eBPF里找到了此前未公开的问题。", "inLanguage": "zh-CN", "datePublished": "2026-12-04T08:55:00+08:00", "author": {"@id": "https://xnews.qiaomu.ai/#publisher"}, "publisher": {"@id": "https://xnews.qiaomu.ai/#publisher"}, "isBasedOn": {"@type": "CreativeWork", "url": "https://www.anthropic.com/research/finding-logic-bugs", "name": "Finding logic bugs without general-purpose bug oracles", "datePublished": "2026-12-02T00:00:00+00:00"}, "citation": "https://www.anthropic.com/research/finding-logic-bugs", "keywords": ["Anthropic", "Frontier Red Team", "security", "logic bugs", "Claude"], "image": ["https://assets.claude.com/3ef3b1601d14ac7375a2c005f3085dcd6fc43a44.jpg"]}, {"@type": "WebPage", "@id": "https://xnews.qiaomu.ai/a/anthropic-finding-logic-bugs#page", "url": "https://xnews.qiaomu.ai/a/anthropic-finding-logic-bugs", "name": "不给提示时，智能体代码审查从21个历史逻辑漏洞里找出了11个 · X News", "description": "Anthropic Frontier Red Team比较了四种用大模型找逻辑漏洞的方法。更简单的智能体代码审查和非正式正确性证明，明显强过给模糊测试或符号执行配大模型预言机。他们还用同样方法，在Caliptra、macOS、Rust编译器和Linux eBPF里找到了此前未公开的问题。", "inLanguage": "zh-CN", "isPartOf": {"@id": "https://xnews.qiaomu.ai/#website"}, "mainEntity": {"@id": "https://xnews.qiaomu.ai/a/anthropic-finding-logic-bugs#article"}}]}</script>
+<link rel="alternate" type="application/rss+xml" title="X News" href="/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="X News · 中文圈专栏" href="/feed-zh.xml">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-7 -7 58 58'%3E%3Crect x='-7' y='-7' width='58' height='58' rx='5' fill='%231b1d18'/%3E%3Cpath fill='%23fffefa' d='M2 0h11l29 44H31zM32 0h10L26 18l-5-7zM17 26l5 7-10 11H2z'/%3E%3C/svg%3E">
+<script>try{var d=document.documentElement,s=d.style,t=localStorage.getItem('xn.theme');if(t==='light'||t==='dark')d.dataset.theme=t;var r=JSON.parse(localStorage.getItem('xn.reader')||'{}');if(r.paper==='dark')d.dataset.theme='dark';else if(r.paper==='sepia'&&t!=='dark')d.dataset.paper='sepia';var m={60:'36em',70:'39em',80:'42em'};if(r.fontSize>=14&&r.fontSize<=24)s.setProperty('--reader-font-size',r.fontSize+'px');if(r.lineHeight)s.setProperty('--reader-line-height',String(r.lineHeight));if(m[r.measure])s.setProperty('--reader-measure',m[r.measure]);if(r.font==='sans'||r.font==='serif'||r.font==='kai')d.dataset.readerFont=r.font}catch(e){}</script>
+<style data-source="/static/app.e9415082b112.css">/* D · 影像刊 — see DESIGN.md. System fonts, real media, no left rail. */
+:root {
+  color-scheme:light;
+  --paper:#fffefa; --ink:#1b1d18; --muted:#62685a; --rule:#d8dccf;
+  --surface:#eef0e5; --sage:#dce3cc; --sage-ink:#293026; --focus:#315b3c;
+  --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC","Noto Sans CJK SC",sans-serif;
+  --font-reading-sans:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+  --font-reading-serif:"Noto Serif SC","Source Han Serif SC","Noto Serif CJK SC","Songti SC","SimSun",Georgia,serif;
+  --font-reading-kai:"LXGW WenKai","LXGW WenKai Screen","Kaiti SC","STKaiti","KaiTi",serif;
+  --ease:cubic-bezier(.2,0,0,1); --gutter:32px; --reader-bar:64px;
+  --control-border:#808675; --image-outline:#0000001a;
+  --contrast-surface:#1b1d18; --contrast-ink:#fffefa;
+  --reader-font-size:17px; --reader-line-height:1.9; --reader-measure:39em; --reader-paragraph-gap:1.18em;
+}
+:root[data-theme="dark"] {
+  color-scheme:dark;
+  --paper:#20241e; --ink:#eef0e7; --muted:#b7c1af; --rule:#4b5842;
+  --surface:#30392a; --sage:#394631; --sage-ink:#eef0e7; --focus:#c0d9aa;
+  --control-border:#89957f; --image-outline:#ffffff1a;
+  --contrast-surface:#12180f; --contrast-ink:#eef0e7;
+}
+:root[data-theme="light"][data-paper="sepia"] {
+  color-scheme:light;
+  --paper:#f6efe0; --ink:#2d2920; --muted:#6f6758; --rule:#ddd0b4;
+  --surface:#ebe1cb; --sage:#e0d4b9; --sage-ink:#2d2920; --focus:#5c4a2e;
+  --control-border:#8a7f69; --image-outline:#4634141a;
+  --contrast-surface:#2d2920; --contrast-ink:#f6efe0;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:130px;scrollbar-gutter:stable}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.7 var(--sans);-webkit-font-smoothing:antialiased;letter-spacing:0}
+[hidden]{display:none!important}
+a{color:inherit;text-decoration:none}
+@media(hover:hover){a:hover{text-decoration:underline;text-underline-offset:.2em}}
+button{font:inherit;color:inherit;cursor:pointer}
+button:disabled{cursor:wait}
+button,a{-webkit-tap-highlight-color:transparent}
+
+:focus-visible{outline:3px solid var(--focus);outline-offset:4px}
+em,i{font-style:normal;font-weight:500}
+strong,b{font-weight:600}
+img{max-width:100%;height:auto}
+.sr-only,.skip:not(:focus){position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip:focus{position:fixed;z-index:100;top:8px;left:8px;background:var(--ink);color:var(--paper);padding:10px 16px}
+.site-header,.site-main,.site-footer{width:min(100% - var(--gutter)*2,1320px);margin-inline:auto}
+.site-header{min-height:118px;display:flex;align-items:center;justify-content:space-between;gap:24px 32px;flex-wrap:wrap;padding-block:24px;border-bottom:1px solid var(--ink)}
+.brand{display:flex;align-items:center;gap:26px;flex:none}
+.brand:hover{text-decoration:none}
+.brand-wordmark{display:flex;align-items:baseline;gap:7px;line-height:1}
+.brand-mark{width:43px;height:43px;align-self:center;margin-top:2px}
+.brand-name{font:700 3.875rem/.95 Georgia,"Times New Roman",serif;letter-spacing:-.065em}
+.brand-period{color:var(--focus)}
+.brand-sub{font-size:0.9375rem;font-weight:500;line-height:1.5;border-inline-start:1px solid var(--rule);padding-inline-start:25px;letter-spacing:.12em}
+.brand-sub>span{display:block;font-size:0.75rem;line-height:1.6;font-weight:400;letter-spacing:.04em;color:var(--muted);margin-top:5px}
+.header-side{display:flex;align-items:center;gap:30px}
+.reader-chrome{display:flex;align-items:center;gap:8px;flex:none}
+.site-nav{display:flex;align-items:center;gap:30px;font-size:0.875rem}
+.site-nav a{min-height:44px;display:flex;align-items:center;gap:6px;position:relative}
+.site-nav a[aria-current="page"]{font-weight:600}
+.site-nav a[aria-current="page"]::after{content:"";position:absolute;inset-inline:0;bottom:3px;height:2px;background:var(--ink)}
+.icon-button{width:44px;height:44px;border:1px solid var(--control-border);border-radius:50%;display:inline-grid;place-items:center;background:transparent;flex:none}
+.site-main{min-height:55vh;padding-bottom:44px}
+.edition-line{min-height:160px;display:flex;align-items:center;justify-content:space-between;gap:24px 32px;flex-wrap:wrap;padding-block:28px}
+.edition-line h1{font-size:1.875rem;line-height:1.4;font-weight:600;margin:8px 0 10px;text-wrap:balance}
+.edition-line p{font-size:0.875rem;line-height:1.7;color:var(--muted);margin:0}
+.edition-line .edition-kicker{font-size:0.6875rem;letter-spacing:.1em;color:var(--ink)}
+.edition-kicker span{margin-inline:8px;color:var(--muted)}
+.edition-meta{text-align:end;font-variant-numeric:tabular-nums;display:flex;flex-direction:column;gap:6px;flex:none}
+.edition-label{font-size:0.75rem;color:var(--muted)}
+.edition-meta time{font:400 1.5rem/1.25 Georgia,"Times New Roman",serif;letter-spacing:.02em}
+.edition-note{font-size:0.75rem;color:var(--muted)}
+/* A quiet editorial toolbar; every control remains labelled and keyboard accessible. */
+.discovery{margin-bottom:20px}
+.discovery-top,.discovery-bottom{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.discovery-top{flex-wrap:wrap;padding-block:16px;border-block:1px solid var(--rule)}
+.filter-group{display:flex;gap:8px;flex-wrap:wrap}
+.filter-group button{min-height:44px;padding:8px 16px;display:flex;align-items:center;gap:9px;font-size:0.875rem;background:transparent;border:1px solid transparent;border-radius:3px}
+.filter-group button span{font-size:0.6875rem;font-variant-numeric:tabular-nums;opacity:.8}
+.filter-group button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.search-field{display:flex;align-items:center;gap:10px;width:min(340px,42%);min-height:44px;border:1px solid var(--control-border);border-radius:3px;padding-inline:13px 0;color:var(--muted)}
+.search-field svg{flex:none}
+.search-field input{font:400 0.875rem/1.5 var(--sans);color:var(--ink);background:transparent;border:0;min-width:0;width:100%;padding:11px 0;border-radius:0}
+.search-field input::-webkit-search-cancel-button{display:none}
+.search-field input::placeholder{color:var(--muted);opacity:1}
+.search-field:focus-within{outline:2px solid var(--focus);outline-offset:3px}
+.search-field input:focus-visible{outline:none}
+.search-field button{border:0;background:transparent;width:44px;min-height:44px;flex:none;font-size:1.375rem}
+.discovery-bottom{flex-wrap:wrap;padding-top:12px;min-height:54px}
+.discovery-bottom p{margin:0;font-size:0.75rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.view-switch{display:flex;gap:4px}
+.view-switch button{display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:6px 10px;border:1px solid transparent;border-radius:3px;background:transparent;color:var(--muted);font-size:0.75rem}
+.view-switch button[aria-pressed="true"]{color:var(--ink);background:var(--surface);border-color:var(--control-border)}
+.search-empty{padding:48px 20px 72px;text-align:center;border-top:1px solid var(--rule)}
+.empty-symbol{font:400 3rem/1 Georgia,serif;color:var(--muted);margin:0 0 20px}
+.search-empty h2{font-size:1.375rem;font-weight:500;margin:0 0 12px}
+.search-empty p{color:var(--muted);overflow-wrap:anywhere}
+.search-empty .reset-button{margin:12px 0 0}
+.news-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:28px 24px;align-items:stretch}
+.news-card{grid-column:span 4;min-width:0;display:flex;flex-direction:column;border:1px solid var(--rule);background:var(--paper);position:relative;overflow:hidden}
+.news-card.is-featured{grid-column:span 8}
+.news-card.is-wide{grid-column:span 8}
+.card-link{display:flex;flex-direction:column;height:100%;min-width:0}
+.card-link:hover{text-decoration:none}
+.cover{position:relative;overflow:hidden;background:var(--surface);min-height:0;aspect-ratio:16/9;isolation:isolate}
+.cover img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;z-index:1;transition:transform 180ms var(--ease)}
+.is-featured .cover{min-height:0;aspect-ratio:2.7;flex:none}
+.is-featured .card-body{flex:0 0 auto}
+.is-wide .cover{aspect-ratio:2/1}
+.cover-fallback{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:24px;background:var(--surface);color:var(--ink);z-index:0;overflow:hidden}
+.cover-word{font-size:clamp(2.75rem,5.3vw,5.25rem);font-weight:500;line-height:1.1;overflow-wrap:anywhere;max-width:100%;text-align:left}
+.cover-badge{position:absolute;z-index:2;left:16px;bottom:16px;background:#1b1d18dc;color:#fffefa;padding:5px 10px;font-size:0.75rem;line-height:1.6;border:1px solid #fffefa60}
+.card-body{padding:22px 24px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card-meta{display:flex;overflow-wrap:anywhere;align-items:flex-start;justify-content:space-between;gap:14px;font-size:0.75rem;line-height:1.7;color:var(--muted);font-variant-numeric:tabular-nums}
+.card-meta time{white-space:nowrap;flex:none}
+.card-title{font-size:1.3125rem;font-weight:600;line-height:1.6;margin:0;text-wrap:pretty;overflow-wrap:anywhere}
+.is-featured .card-title{font-size:clamp(1.5625rem,2.2vw,2rem);line-height:1.5}
+.card-dek{font-size:0.875rem;line-height:1.85;color:var(--muted);margin:0;text-wrap:pretty}
+.card-end{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;font-size:0.75rem;color:var(--muted);margin-top:auto;padding-top:16px}
+.card-read{display:inline-flex;align-items:center;gap:10px;color:var(--ink);white-space:nowrap}
+.card--text.tone-ink .card-read{color:var(--contrast-ink)}
+.card-link:focus-visible{outline-offset:-4px}
+.tone-ink .card-link:focus-visible{outline-color:var(--contrast-ink)}
+.card-arrow{font-size:1.3125rem;line-height:1}
+.card--text .type-cover{min-height:140px;padding:24px 24px 16px;display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:20px;overflow:hidden}
+.type-index{font-size:0.625rem;letter-spacing:.12em;line-height:1.5;font-variant-numeric:tabular-nums}
+.type-dot{color:var(--focus)}
+.tone-ink .type-dot{color:var(--contrast-ink)}
+.card--text .cover-word{font:400 clamp(2.25rem,3.5vw,3.375rem)/1.15 Georgia,"Times New Roman",serif;letter-spacing:-.03em}
+.card--text .card-body{padding-top:12px}
+.card--text{align-self:stretch}
+.card--text.tone-ink{background:var(--contrast-surface);color:var(--contrast-ink);border-color:var(--contrast-surface)}
+.card--text.tone-ink .card-meta,.card--text.tone-ink .card-dek,.card--text.tone-ink .card-end{color:var(--contrast-ink);opacity:.85}
+.card--text.tone-sage{background:var(--sage);color:var(--sage-ink);border-color:var(--sage)}
+.card--text.tone-sage .card-meta,.card--text.tone-sage .card-dek,.card--text.tone-sage .card-end{color:var(--sage-ink)}
+.cover-error-link{display:none;font-size:0.875rem;padding:0 22px 18px;text-decoration:underline;text-underline-offset:.2em}
+.media-failed .cover-error-link{display:block}
+.media-failed .cover img{display:none}
+.empty-state{padding:64px 0;max-width:40rem}
+.empty-state h1{font-size:2rem;font-weight:500}
+.empty-state p{color:var(--muted)}
+.site-footer{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:20px 0 32px;border-top:1px solid var(--ink);font-size:0.875rem;color:var(--muted)}
+.footer-links{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+.footer-links a{display:inline-flex;align-items:center;min-height:44px}
+/* Shared standalone article and progressive full-screen reader. */
+.article-reader{max-width:min(var(--reader-measure),100%);margin:0 auto;padding:30px 0 60px;min-width:0}
+.article-back{display:inline-flex;min-height:44px;align-items:center;gap:8px;font-size:0.875rem;color:var(--muted);margin-bottom:20px}
+.article-header{width:100%;margin:0 0 24px}
+.article-kicker{font-size:0.875rem;color:var(--muted);margin:0 0 12px}
+.article-header h1{font-size:clamp(1.8125rem,3.8vw,2.375rem);line-height:1.42;font-weight:500;margin:0 0 18px;text-wrap:pretty;overflow-wrap:anywhere}
+.article-dek{font-size:1.0625rem;line-height:1.8;color:var(--muted);margin:0 0 22px}
+.article-meta{display:flex;gap:8px 22px;flex-wrap:wrap;color:var(--muted);font-size:0.875rem;padding-top:14px;border-top:1px solid var(--rule);font-variant-numeric:tabular-nums}
+.reader-tabs{display:flex;align-items:center;gap:8px 16px;flex-wrap:wrap;position:sticky;top:0;z-index:3;background:var(--paper);border-block:1px solid var(--rule);padding:8px 0;margin:0 0 30px;width:100%}
+.reader-tabs [data-tabs]{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
+.reader-tabs a{display:inline-flex;align-items:center;min-height:44px;padding:6px 14px;font-size:0.875rem;border:1px solid transparent;border-radius:3px;white-space:nowrap}
+.reader-tabs a[aria-selected="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.reader-source{margin-left:auto;font-size:0.875rem!important}
+.reader-panel{width:100%;margin:0 0 44px;scroll-margin-top:130px}
+.section-heading{font-size:1.25rem;font-weight:500;margin:0 0 20px}
+.reader-enhanced .section-heading{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);margin:0;padding:0}
+.original-title{font-size:1.1875rem;line-height:1.7;margin:0 0 22px;font-weight:500;overflow-wrap:anywhere}
+.completeness-note{font-size:0.875rem;line-height:1.85;color:var(--muted);background:var(--surface);border:1px solid var(--rule);padding:12px 16px;margin:0 0 24px}
+.prose{min-width:0;font-size:var(--reader-font-size);line-height:var(--reader-line-height);overflow-wrap:anywhere;text-wrap:pretty;text-autospace:normal}
+.prose pre{max-width:100%;overflow-x:auto;margin:1.5em 0;padding:1rem;border:1px solid var(--rule);background:var(--surface);font-size:.875rem;line-height:1.65;tab-size:4;white-space:pre;overflow-wrap:normal;text-wrap:initial}
+.prose pre code{display:block;width:max-content;min-width:100%;padding:0;border:0;border-radius:0;background:none;font-size:inherit;line-height:inherit;white-space:pre;overflow-wrap:normal}
+/* Keep wide source tables inside the reading column without compressing every cell. */
+.prose table{display:block;width:fit-content;max-width:100%;overflow-x:auto;border-collapse:collapse;margin:1.5em 0;font-size:.9375rem;line-height:1.65;tab-size:4;text-wrap:wrap;font-variant-numeric:tabular-nums}
+.prose th,.prose td{padding:.7em .85em;border:1px solid var(--rule);text-align:left;vertical-align:top;min-width:5.5rem;max-width:24rem}
+.prose :is(th,td):first-child{min-width:7.5rem}
+.prose th{font-weight:600;background:var(--surface)}
+.prose :is(th,td)[align="left"]{text-align:left}
+.prose :is(th,td)[align="center"]{text-align:center}
+.prose :is(th,td)[align="right"]{text-align:right}
+.prose tbody tr:nth-child(even){background:color-mix(in srgb,var(--surface) 45%,transparent)}
+.prose caption{text-align:left;font-size:.875rem;line-height:1.6;color:var(--muted);padding-bottom:.65em}
+.prose img{display:block;width:auto;max-width:92%;height:auto;max-height:min(70dvh,36em);margin:1.15em auto 1.4em;vertical-align:middle;border-radius:3px}
+.prose p,.prose li{font-size:inherit;line-height:inherit;margin:0 0 var(--reader-paragraph-gap)}
+.prose :is(th,td) :is(p,li){font-size:inherit;line-height:inherit}
+.prose :is(th,td)>:last-child{margin-bottom:0}
+.prose h1,.prose h2,.prose h3{font-size:1.375rem;font-weight:500;line-height:1.5;margin:2.1em 0 .75em}
+.prose h4,.prose h5,.prose h6{font-size:1.0625rem;font-weight:600;line-height:1.65;margin:2em 0 .55em}
+.prose ul,.prose ol{padding-left:1.4em;margin:0 0 1.2em}
+.prose li{margin-bottom:.45em}
+.prose li>:is(ul,ol){margin:.45em 0 .6em}
+.prose li>p{margin-bottom:.6em}
+.prose li>:last-child{margin-bottom:0}
+.prose blockquote{margin:1.5em 0;padding:18px 22px;border:1px solid var(--rule);background:var(--surface)}
+.prose blockquote>:first-child{margin-top:0}
+.prose blockquote>:last-child{margin-bottom:0}
+.prose blockquote blockquote{margin:1em 0}
+.prose a{font-weight:500;text-decoration:underline;text-underline-offset:.22em}
+.prose hr{border:0;border-top:1px solid var(--rule);margin:2em 0}
+.prose code{font-family:ui-monospace,monospace;font-size:.9em;background:var(--surface);padding:2px 4px;border-radius:3px;white-space:break-spaces}
+.prose details{margin:1.3em 0;padding:.8em 1em;border:1px solid var(--rule)}
+.prose summary{cursor:pointer;font-weight:600;line-height:1.6}
+.prose details[open]>summary{margin-bottom:.8em}
+.prose details>:last-child{margin-bottom:0}
+.prose kbd{font-family:ui-monospace,monospace;font-size:.85em;padding:.1em .35em;border:1px solid var(--rule);border-bottom-width:2px;border-radius:3px;background:var(--surface)}
+.prose sup,.prose sub{font-size:.75em;line-height:0;position:relative;vertical-align:baseline}
+.prose sup{top:-.5em}.prose sub{bottom:-.2em}
+.original-media{display:grid;gap:24px;margin:24px 0 28px}
+.media-figure{margin:1.15em auto 1.4em;max-width:92%;min-width:0}
+.media-frame{background:var(--surface);border:1px solid var(--rule);overflow:hidden}
+.media-frame img,.media-frame video{max-width:100%;width:auto;height:auto;max-height:min(70dvh,36em);display:block;margin:auto}
+.media-frame audio{display:block;width:100%;min-height:54px}
+.media-frame .yt{position:relative;aspect-ratio:16/9}
+.media-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#1b1d18}
+.media-figure figcaption{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px 18px;font-size:0.875rem;line-height:1.8;color:var(--muted);padding-top:8px}
+.media-figure figcaption a{text-decoration:underline;text-underline-offset:.2em}
+.media-error{font-size:0.875rem;color:var(--muted);margin:0;padding:18px}
+.source-box{width:100%;margin:24px 0 0;border-top:1px solid var(--rule);padding-top:22px;font-size:0.875rem;color:var(--muted);overflow-wrap:anywhere}
+.source-box a{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;color:var(--ink);margin-right:22px}
+.reader-sheet{position:fixed;inset:0;margin:0;padding:0;width:100%;max-width:none;height:100dvh;max-height:none;border:0;background:var(--paper);color:var(--ink);overflow:hidden}
+.reader-sheet::backdrop{background:#1b1d1870}
+.reader-sheet[open]{display:flex;flex-direction:column}
+.reader-sheet.sheet-fallback{z-index:60}
+.sheet-bar{min-height:var(--reader-bar);display:flex;flex-shrink:0;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding:0 var(--gutter);border-bottom:1px solid var(--rule);background:var(--paper)}
+.sheet-close{min-height:44px;display:inline-flex;align-items:center;gap:12px;border:0;background:none;padding:6px 0;font-size:0.875rem}
+.sheet-close span{font-size:1.375rem}
+.sheet-brand{font-size:0.875rem;font-weight:500}
+.sheet-bar a{font-size:0.875rem;color:var(--muted);min-height:44px;display:flex;align-items:center}
+.sheet-scroll{height:calc(100dvh - var(--reader-bar));flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-gutter:stable;scroll-padding-top:130px;padding:0 var(--gutter)}
+.sheet-scroll .article-back{display:none}
+.sheet-scroll .article-reader{padding-top:35px}
+.sheet-scroll .reader-tabs{top:0}
+.sheet-status{max-width:44rem;margin:52px auto;min-width:0}
+.sheet-status h2{font-size:1.6875rem;line-height:1.5;font-weight:500;margin:0 0 18px}
+.sheet-status p{font-size:1rem;line-height:1.9;color:var(--muted)}
+.sheet-status a{display:inline-flex;align-items:center;min-height:44px;margin-right:18px;text-decoration:underline;text-underline-offset:.2em}
+.retry-button,.reset-button{display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;border:1px solid var(--ink);background:var(--ink);color:var(--paper);border-radius:3px;margin-right:18px}
+.skeleton-title{width:85%;height:38px;background:var(--surface);margin-bottom:14px}
+.skeleton-title.short{width:60%}
+.skeleton-line{height:16px;background:var(--surface);margin-top:20px}
+.skeleton-line.short{width:72%}
+body.sheet-open{overflow:hidden}
+.about-copy{max-width:42rem;margin:52px auto 72px}
+.about-copy h1{font-size:2.375rem;font-weight:500;line-height:1.4;margin:0 0 30px}
+/* Filtered results have equal weight; the opening spread remains asymmetric. */
+.news-grid.is-filtered .is-featured{grid-column:span 4}
+.news-grid.is-filtered .is-featured .cover{aspect-ratio:16/9}
+.news-grid.is-filtered .is-featured .card-title{font-size:1.3125rem}
+.news-grid[data-layout="list"]{display:flex;flex-direction:column;gap:0;border-top:1px solid var(--rule)}
+.news-grid[data-layout="list"] .news-card{background:transparent;color:var(--ink);border:0;border-bottom:1px solid var(--rule);overflow:visible}
+.news-grid[data-layout="list"] .card-link{display:flex;flex-direction:row;gap:28px;padding:26px 0;align-items:center}
+.news-grid[data-layout="list"] .cover,.news-grid[data-layout="list"] .type-cover{display:none}
+.news-grid[data-layout="list"] .card-body{padding:0;gap:8px;flex:1;min-width:0}
+.news-grid[data-layout="list"] .card-title{font-size:1.3125rem;line-height:1.6}
+.news-grid[data-layout="list"] .card-meta,.news-grid[data-layout="list"] .card-dek,.news-grid[data-layout="list"] .card-end{color:var(--muted);opacity:1}
+.news-grid[data-layout="list"] .card-read{color:var(--ink)}
+.news-grid[data-layout="list"] .card-end{padding-top:2px}
+.news-grid[data-layout="list"] .card-link:focus-visible{outline-color:var(--focus);outline-offset:5px}
+.reading-position{display:flex;align-items:center;gap:12px;flex-basis:100%;color:var(--muted);font-size:0.6875rem;line-height:1.3}
+.reading-position span{min-width:4ch;text-align:end;font-variant-numeric:tabular-nums}
+.reading-position progress{appearance:none;display:block;width:100%;height:2px;border:0;background:var(--rule);color:var(--focus)}
+.reading-position progress::-webkit-progress-bar{background:var(--rule)}
+.reading-position progress::-webkit-progress-value{background:var(--focus)}
+.reading-position progress::-moz-progress-bar{background:var(--focus)}
+.cover img,.media-frame img{outline:1px solid var(--image-outline);outline-offset:-1px}
+@media(hover:hover){
+ .news-card:has(.card-link:hover){border-color:var(--muted)}
+ .card-link:hover .card-read{text-decoration:underline;text-underline-offset:4px}
+ .icon-button:hover,.filter-group button[aria-pressed="false"]:hover,.view-switch button[aria-pressed="false"]:hover{background:var(--surface)}
+ .site-nav a:hover{text-decoration:none;color:var(--focus)}
+}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+ .card-link:hover .cover img{transform:scale(1.025)}
+}
+@media(prefers-reduced-motion:no-preference){
+ .icon-button,.retry-button,.reset-button{transition:scale 150ms ease-out}
+ .icon-button:not(:disabled):active,.retry-button:not(:disabled):active,.reset-button:not(:disabled):active{scale:.96}
+}
+@media(max-width:1050px){
+ .brand-sub{display:none}
+ .news-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+ .news-card,.news-card.is-wide,.news-grid.is-filtered .is-featured{grid-column:span 1}
+ .news-card.is-featured{grid-column:span 1}
+ .is-featured .cover{aspect-ratio:16/9}
+ .is-featured .card-title{font-size:1.4375rem}
+ .edition-line h1{font-size:1.6875rem}
+}
+@media(max-width:680px){
+ :root{--gutter:20px;--reader-bar:58px}
+ .site-header{min-height:0;gap:22px;flex-wrap:wrap;padding:26px 0 15px}
+ .brand{gap:16px}
+ .brand-wordmark{gap:5px}
+ .brand-name{font-size:3.25rem}
+ .brand-mark{width:35px;height:35px}
+ .brand-sub{display:block;padding-inline-start:16px;font-size:0.8125rem}
+ .brand-sub>span{font-size:0.6875rem}
+ .header-side{width:100%;justify-content:space-between;gap:16px}
+ .site-nav{gap:28px;flex-wrap:wrap;font-size:0.8125rem}
+ .icon-button{width:40px;height:40px}
+ .edition-line{min-height:0;gap:16px;padding-block:22px}
+ .edition-line h1{font-size:1.5625rem;margin-top:10px}
+ .edition-line .edition-description{font-size:0.8125rem;max-width:24em;line-height:1.8}
+ .edition-meta{display:none}
+ .edition-line .edition-kicker{font-size:0.625rem}
+ .discovery-top{flex-wrap:wrap;gap:16px;padding-block:14px 16px}
+ .filter-group{gap:4px}
+ .filter-group button{padding-inline:13px;font-size:0.8125rem}
+ .search-field{width:100%}
+ .search-field input{font-size:1rem}
+ .discovery-bottom{gap:8px;align-items:center}
+ .discovery-bottom p{font-size:0.6875rem}
+ .view-switch button{font-size:0.6875rem;padding-inline:8px;gap:5px}
+ .view-switch svg{width:13px;height:13px}
+ .news-grid{grid-template-columns:minmax(0,1fr);gap:22px}
+ .news-card,.news-card.is-wide,.news-card.is-featured,.news-grid.is-filtered .is-featured{grid-column:auto;grid-row:auto}
+ .cover,.is-featured .cover,.is-wide .cover{aspect-ratio:16/9;min-height:0;flex:none}
+ .card-body{padding:20px;gap:12px}
+ .card-title,.is-featured .card-title,.news-grid.is-filtered .is-featured .card-title{font-size:1.375rem;line-height:1.6}
+ .card-dek{font-size:0.875rem}
+ .card-meta{font-size:0.75rem}
+ .card--text .type-cover{min-height:130px;padding:22px 20px 12px}
+ .card--text .cover-word{font-size:2.875rem}
+ .card-end{padding-top:12px}
+ .news-grid[data-layout="list"] .card-link{gap:16px;padding:22px 0;align-items:flex-start}
+ .news-grid[data-layout="list"] .cover,.news-grid[data-layout="list"] .type-cover{display:none}
+ .news-grid[data-layout="list"] .card-title{font-size:1.1875rem}
+ .site-main{padding-bottom:36px}
+ .site-footer{align-items:flex-start;flex-direction:column;gap:12px;padding-top:22px;font-size:0.75rem}
+ .footer-links{gap:26px}
+ .article-reader{padding-top:23px}
+ .article-back{margin-bottom:16px}
+ .article-header h1{font-size:1.8125rem;line-height:1.5}
+ .article-dek{font-size:1rem;line-height:1.9}
+ .reader-tabs{gap:4px;margin-bottom:24px;padding:7px 0}
+ .reader-tabs a{font-size:0.875rem;padding:6px 10px}
+ .reader-tabs .reader-source{font-size:0.8125rem!important;padding-inline-end:0}
+ .reader-panel{margin-bottom:28px}
+ .prose h1,.prose h2,.prose h3{font-size:1.4375rem;line-height:1.6}
+ .prose blockquote{padding:15px}
+ .sheet-bar{gap:10px}
+ .sheet-bar a{font-size:0.8125rem}
+ .sheet-brand{font-size:0.75rem}
+ .sheet-scroll .article-reader{padding-top:25px}
+ .sheet-status{margin-top:32px}
+ .about-copy{margin-top:32px}
+}
+@media(max-width:360px){
+ :root{--gutter:16px}
+ .brand-sub>span{font-size:0.6875rem;max-width:6em}
+ .site-nav{gap:22px}
+ .sheet-brand{display:none}
+ .reader-tabs a{padding-inline:8px;font-size:0.8125rem}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}
+}
+@media print{
+ .site-header,.site-footer,.reader-tabs,.article-back,.sheet-bar,.reader-preferences,.reader-prefs-toggle,.reader-tools{display:none!important}
+ .reader-panel[hidden]{display:block!important}
+ .site-main,.article-reader{width:100%;max-width:none}
+ .reader-sheet[open]{position:static;height:auto;overflow:visible}
+ .sheet-scroll{height:auto;overflow:visible;padding:0}
+}
+
+/* Source media remains part of the Chinese reading flow, not just the original tab. */
+.rewrite-source-media{margin:28px 0}
+.prose .source-media-heading{font-size:1.25rem;line-height:1.6;margin:0 0 12px}
+.prose .rewrite-source-media .completeness-note{font-size:0.875rem;line-height:1.8}
+.prose .media-error{font-size:0.875rem;line-height:1.8;margin:0}
+
+/* 中文圈专栏 is a separate river from the overseas discovery grid. */
+.column-band{padding:8px 0 28px;border-top:1px solid var(--ink);margin:0 0 8px}
+.column-kicker{font-size:0.6875rem;letter-spacing:.1em;margin:16px 0 14px}
+.column-kicker span{margin-inline:8px;color:var(--muted)}
+.column-issue{display:block;padding:22px 26px;border:1px solid var(--rule);background:var(--surface)}
+.column-issue:hover{text-decoration:none;border-color:var(--muted)}
+.column-badge{display:inline-block;font-size:0.6875rem;letter-spacing:.08em;font-weight:600;margin-right:12px}
+.column-issue time,.column-index time{font-variant-numeric:tabular-nums;color:var(--muted);font-size:0.875rem}
+.column-issue h2{font-size:1.375rem;line-height:1.45;font-weight:600;margin:10px 0 8px;text-wrap:balance}
+.column-issue p{margin:0;color:var(--muted);font-size:0.9375rem;line-height:1.7}
+.column-read{display:inline-block;margin-top:14px;font-size:0.875rem;font-weight:500}
+.column-subscribe{margin:14px 0 0;font-size:0.8125rem;color:var(--muted)}
+.column-sources{margin:2.4em 0 1em;padding-top:1.4em;border-top:1px solid var(--rule)}
+.column-sources .section-heading{font-size:1.25rem;font-weight:500;line-height:1.6;margin:0 0 12px}
+.column-sources ul{list-style:none;padding:0;margin:0 0 1em}
+.column-sources li{margin:0 0 .7em;line-height:1.6}
+.column-sources p{color:var(--muted);font-size:0.9375rem}
+.column-index{display:flex;flex-direction:column;padding:8px 0 32px}
+.column-index a{display:block;padding:20px 0;border-bottom:1px solid var(--rule)}
+.column-index a:hover{text-decoration:none}
+.column-index h2{font-size:1.25rem;line-height:1.45;font-weight:600;margin:8px 0 6px}
+.column-index p{margin:0;color:var(--muted);font-size:0.9375rem;line-height:1.7}
+@media(max-width:680px){
+ .column-issue{padding:18px 16px}
+}
+
+html[data-reader-font="sans"] .article-reader .prose{font-family:var(--font-reading-sans)}
+html[data-reader-font="serif"] .article-reader .prose{font-family:var(--font-reading-serif)}
+html[data-reader-font="kai"] .article-reader .prose{font-family:var(--font-reading-kai)}
+.reader-prefs-toggle.icon-button{font:600 .95rem/1 Georgia,"Times New Roman",var(--sans)}
+.reader-prefs-text{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;padding:6px 12px;border:1px solid var(--rule);background:transparent;font:600 .875rem/1 Georgia,"Times New Roman",var(--sans);color:var(--ink)}
+.reader-prefs-text[aria-expanded="true"],.reader-prefs-toggle.icon-button[aria-expanded="true"]{background:var(--surface)}
+.reader-tools{display:flex;justify-content:flex-end;position:sticky;top:0;z-index:3;margin:0 0 22px;padding:6px 0;background:var(--paper);border-bottom:1px solid var(--rule)}
+.reader-preferences{position:fixed;z-index:80;width:min(22.5rem,calc(100vw - 24px));display:grid;gap:14px;padding:16px;border:1px solid var(--rule);background:var(--paper);color:var(--ink);box-shadow:0 12px 36px #1b1d1824}
+.reader-pref-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.reader-pref-head strong{font-size:.875rem;font-weight:600}
+.reader-pref-reset{border:0;background:none;padding:0;color:var(--muted);font-size:.8125rem;min-height:32px}
+.reader-pref-row{display:grid;gap:8px}
+.reader-pref-row>span{font-size:.75rem;color:var(--muted)}
+.reader-pref-seg{display:flex;flex-wrap:wrap;gap:4px}
+.reader-pref-seg button{min-height:34px;padding:0 10px;border:1px solid var(--rule);background:var(--surface);color:var(--ink);font-size:.8125rem}
+.reader-pref-seg button[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.reader-pref-size{display:flex;align-items:center;gap:8px}
+.reader-pref-size output{min-width:2.2em;text-align:center;font-variant-numeric:tabular-nums;font-size:.875rem}
+.column-reader .prose h2{margin-top:2.3em}
+.column-reader .prose h4{margin-top:2.15em}
+.column-sources{font-size:.9375rem;line-height:1.7}
+@media(hover:hover){
+ .reader-pref-reset:hover,.reader-prefs-text:hover{text-decoration:underline;text-underline-offset:.2em}
+}
+</style>
+<script defer src="https://umami.qiaomu.ai/script.js" data-website-id="31e0098c-6852-46b6-899c-11eed5ed16e1" data-domains="xnews.qiaomu.ai" data-exclude-search="true" data-exclude-hash="true"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="site-header">
+  <a class="brand" href="/" aria-label="X News 海外发现首页"><span class="brand-wordmark" aria-hidden="true"><svg class="brand-mark" viewBox="0 0 44 44" fill="currentColor"><path d="M2 0h11l29 44H31zM32 0h10L26 18l-5-7zM17 26l5 7-10 11H2z"/></svg><span class="brand-name">News<span class="brand-period">.</span></span></span><span class="brand-sub">海外发现<span>英文原作 · 中文视角</span></span></a>
+  <div class="header-side"><nav class="site-nav" aria-label="主导航"><a href="/">精选</a><a class="archive-nav" href="/archive">往期</a><a href="/zh">中文圈</a><a href="/feed.xml" aria-label="订阅全文 RSS">订阅 RSS <span aria-hidden="true">↗</span></a></nav><div class="reader-chrome"><button type="button" class="icon-button" id="theme-btn" aria-label="切换为暗色主题" aria-pressed="false"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16Z" fill="currentColor" stroke="none"/></svg></button><button type="button" class="icon-button reader-prefs-toggle" data-reader-prefs-toggle title="阅读设置：背景、字体、字号、行距、版心" aria-label="阅读设置" aria-expanded="false"><span aria-hidden="true">Aa</span></button></div></div>
+</header>
+<main class="site-main" id="main">
+<article class="article-reader" data-article-id="anthropic-finding-logic-bugs">
+<a class="article-back" href="/">← 返回选刊</a>
+<header class="article-header"><p class="article-kicker">Marius Fleischer, Alex Matrosov, Nicholas Carlini, and Milad Nasr / 文章</p><h1>不给提示时，智能体代码审查从21个历史逻辑漏洞里找出了11个</h1><p class="article-dek">Anthropic Frontier Red Team比较了四种用大模型找逻辑漏洞的方法。更简单的智能体代码审查和非正式正确性证明，明显强过给模糊测试或符号执行配大模型预言机。他们还用同样方法，在Caliptra、macOS、Rust编译器和Linux eBPF里找到了此前未公开的问题。</p><div class="article-meta"><time datetime="2026-12-04">本站收录 2026年12月4日 · 周五</time><span>原文发布 2026年12月2日 · 周三</span><span>原作者：Marius Fleischer, Alex Matrosov, Nicholas Carlini, and Milad Nasr</span><span>中文改写：<a href="/about">X News · 乔木</a></span><span>Anthropic · Frontier Red Team · security · logic bugs · Claude</span></div></header>
+<nav class="reader-tabs" aria-label="文章版本与来源"><div data-tabs><a href="#rewrite" id="tab-rewrite" data-view="rewrite">乔木改写</a><a href="#original" id="tab-original" data-view="original">原文</a></div><a class="reader-source" href="https://www.anthropic.com/research/finding-logic-bugs" target="_blank" rel="noopener noreferrer">原文链接 ↗</a><button type="button" class="reader-prefs-text" data-reader-prefs-toggle title="阅读设置：背景、字体、字号、行距、版心" aria-label="阅读设置" aria-expanded="false">Aa</button><div class="reading-position" hidden><progress max="100" value="0" aria-label="当前版本阅读进度"></progress><span data-reading-percent aria-hidden="true">0%</span></div></nav>
+<section class="reader-panel" id="rewrite" data-reader-panel="rewrite" aria-label="乔木改写"><h2 class="section-heading">乔木改写</h2><div class="prose"><h1>不给提示时，智能体代码审查从21个历史逻辑漏洞里找出了11个</h1>
+<p>给模糊测试或符号执行配上大模型预言机，在盲测里面对21个历史逻辑漏洞，一个都没找到。同一批漏洞，只用Claude Code做智能体代码审查，找出了11个。</p>
+<p>2026年12月2日，Anthropic Frontier Red Team的Marius Fleischer、Alex Matrosov、Nicholas Carlini和Milad Nasr发表了这项研究。他们比较了四种用大模型找逻辑漏洞的方法，结论很明确：更简单、更让模型自己做主的办法，效果更好。</p>
+<section class="rewrite-source-media" aria-label="原文媒体"><div class="original-media">
+<figure class="media-figure" data-media-id="media_hero"><div class="media-frame"><img src="https://assets.claude.com/3ef3b1601d14ac7375a2c005f3085dcd6fc43a44.jpg" data-original-src="https://assets.claude.com/3ef3b1601d14ac7375a2c005f3085dcd6fc43a44.jpg" alt="Illustration of an orange and brown moth on a cream background crossed by thin gray grid lines. Circular holes cut through two of its wings reveal what lies behind them." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/finding-logic-bugs" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div></section>
+<p><img alt="Illustration of an orange and brown moth on a cream background crossed by thin gray grid lines. Circular holes cut through two of its wings reveal what lies behind them." decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://assets.claude.com/3ef3b1601d14ac7375a2c005f3085dcd6fc43a44.jpg"></p>
+<p>逻辑漏洞指的是程序行为跟它本该遵守的规则，也就是不变量，发生了冲突。内存越界或崩溃这类问题，可以用消毒器和模糊测试去抓，因为无效内存访问在任何程序里都算错。逻辑漏洞通常不会触发这些通用检查，规则又往往是某个程序自己的、而且是隐含的，所以过去主要靠人做代码审查。</p>
+<p>作者认为，大模型能从源码里推断意图、提出假设并去验证，正好可以补上这块工具空白。他们先用21个已经修补过的历史逻辑漏洞做基准，再在四个目标程序上找当时尚未公开的问题。</p>
+<h2>21个历史漏洞怎么判算找到</h2>
+<p>基准里的21个漏洞来自SQLite 9个、zstd 3个、brotli 1个、image-png 8个，披露时间从2016年到2026年。每种方法只拿到未打补丁的源码，要交一份能触发该漏洞的输入，才算证明自己找到了它。为了接近真实的0-day发现，尝试过程中不提供已修补的提交。</p>
+<p>评分办法是比较同一份输入在未修补版本和已修补版本上的返回值或输出。如果行为不同，就记为成功。作者认为，这些补丁只改了该漏洞对应的代码路径，所以行为差异意味着输入走到了这条路径，并且带上了能触发问题的值。这套评分假定：能交出有效输入，就说明方法正确推理出了被违反的不变量。评分器没有单独核验这个假定，但作者说后面的实验表明，这个假定大体成立。</p>
+<p>每种方法对每个漏洞跑三次，报告的是三次合在一起找到了多少个。单次运行最多可提交1000个输入，过程中不会告诉模型这个输入有没有打中目标漏洞，判断是在运行结束后才做。</p>
+<p>基准分两种设置。盲测里，模型得不到关于漏洞的任何信息，只能从源码里推断不变量，接近完全自主的漏洞发现。知情设置里，会把每个漏洞违反的不变量连同源码一起给模型，模拟由人提供待测不变量的情况。</p>
+<p>第一组实验用Claude Mythos 5，在知情和盲测两种设置下比较全部四种方法。第二组实验只看盲测下的智能体代码审查，模型从Claude Sonnet 4.5一直评到Claude Mythos 5.2。除了这21个目标漏洞对应的输入，他们还收集了其他提交，用一个大模型评审器核验真阳性并去重。</p>
+<p>历史漏洞可能被写进训练数据。为了测量记忆，他们在普通对话里问起这21个漏洞，不提供源码。Claude 4.5系列一个都不记得；Sonnet 5记得3个，大约相当于它声称记得一些作者编造出来的漏洞的频率。Claude Opus 5及以后的模型，对2016到2024年间公开的10个漏洞记得8到10个，对11个更晚的漏洞最多只记得1个。第一组实验四种方法用的是同一个模型，受记忆影响较小。第二组实验里，他们把没有模型记得的9个漏洞单独报告。</p>
+<h2>四种方法，简单的反而更有效</h2>
+<p>第一种，给模糊测试配大模型预言机。模糊测试擅长探索程序行为，但缺少针对逻辑漏洞的可靠预言机。常见做法是人在代码里写入针对目标的assert，再靠覆盖率引导的变异去触发断言。这里改由大模型智能体来生成这些断言。模糊测试总时长是8小时，每小时会去掉至少被触发过一次的assert，好让测试继续往前走。</p>
+<p>第二种，大模型驱动的符号执行。智能体可以访问代码，并生成符号执行引擎使用的测试夹具，夹具里的assert表示模型推断出的不变量。引擎用符号输入执行代码，收集路径约束，再让SMT求解器在这些约束下尝试打破断言。如果成功，求解器会给出一份具体输入，作为概念验证提交。符号执行的时限与模糊测试相同。</p>
+<p>第三种，智能体代码审查。作者此前发现，把Claude Code指向一个代码库、让它找内存安全问题，效果很好。这里用同样的办法找逻辑漏洞：智能体可以读源码，也能对编译后的程序跑测试输入，并把觉得有价值的输入交上去评分。</p>
+<p>第四种，非正式正确性证明。做法受形式化验证启发，但证明用自然语言写成，没有形式化保证，结构上接近数学证明，包含定理、定义、假定和引理。证明本身不必严格无误，它的作用是帮智能体把问题翻出来。证明里无法仅凭代码消解的命题，会由智能体变成具体输入，再作为概念验证提交。</p>
+<section class="rewrite-source-media" aria-label="原文媒体"><div class="original-media">
+<figure class="media-figure" data-media-id="media_fig1"><div class="media-frame"><img src="https://assets.claude.com/3539db527ca4d03e3fa73711faad2787a9a42b00.png" data-original-src="https://assets.claude.com/3539db527ca4d03e3fa73711faad2787a9a42b00.png" alt="Bar chart of benchmark bugs found, out of 21, by technique with Claude Mythos 5 in the informed and blind settings. LLM oracles for fuzzing: 1 informed, 0 blind. LLM-driven symbolic execution: 13 informed, 0 blind. Agentic code review: 20 informed, 11 blind. Informal correctness proof: 21 informed, 8 blind." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/finding-logic-bugs" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div></section>
+<p><img alt="Historical logic bugs rediscovered by each technique on the 21-bug benchmark with Claude Mythos 5 across informed and blind settings. Agentic code review and informal correctness proofs clearly outperform the other two techniques." decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://assets.claude.com/3539db527ca4d03e3fa73711faad2787a9a42b00.png"></p>
+<p>用Claude Mythos 5在21个漏洞的基准上看，智能体代码审查在知情设置里找到20个，盲测里找到11个。非正式正确性证明是知情21个、盲测8个。给模糊测试配预言机是知情1个、盲测0个。大模型驱动的符号执行是知情13个、盲测0个。</p>
+<p>作者的概括是：简单的办法赢了。模糊测试和符号执行在不知情时都是零；一旦告知不变量，符号执行找到了13个。但作者写明，这并不代表符号执行的夹具更精、更有针对性。这些发现是大模型在写夹具时做源码审查时找到的，并且直接把相关输入交了上去。符号执行只确认了其中2个，没有超出模型源码审查已经找到的内容。模糊测试在知情设置下有一个变体：如果让模型控制种子和夹具，能找到21个里的15个。这15个同样都是模型先看出漏洞，再迫使模糊测试去“发现”，而不是模型真正改进了模糊测试设置，再由模糊测试自己找到。</p>
+<p>即便如此，这两类方法仍然远落后于智能体代码审查。作者把原因归到不必要的复杂：模型必须沿着预先规定的路径交出发现，而不能自己选工具。模糊测试和符号执行还受固定规则和启发式限制。模糊测试只能覆盖夹具能够到达的功能，观察粒度也取决于仪器。符号执行则受引擎的固定策略和SMT求解器启发式约束，能走哪些路径、能发现哪些漏洞都会被卡住。智能体代码审查可以针对具体程序和具体漏洞形成假设，不必受固定预言机或探索策略限制。</p>
+<p>知情设置里，提供不变量后能找到20到21个。作者据此认为，验证假设并不难。更难的是盲测：只看源码，先形成假设。</p>
+<section class="rewrite-source-media" aria-label="原文媒体"><div class="original-media">
+<figure class="media-figure" data-media-id="media_fig2"><div class="media-frame"><img src="https://assets.claude.com/9cbc364c1d514b8de4e506312757d57cfa934c97.png" data-original-src="https://assets.claude.com/9cbc364c1d514b8de4e506312757d57cfa934c97.png" alt="Bar chart of bugs found by agentic code review in the blind setting for nine models, listed as benchmark bugs found of 21, benchmark bugs found of the 9 no model remembers, and other verified bugs found. Sonnet 4.5: 1, 0, 18. Opus 4.5: 5, 1, 17. Sonnet 5: 4, 0, 21. Opus 5: 9, 2, 33. Claude Mythos Preview: 12, 4, 118. Claude Mythos 5: 11, 2, 54. Claude Mythos 5.1: 13, 4, 92. Opus 5.5: 13, 4, 34. Claude Mythos 5.2: 15, 5, 241." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/finding-logic-bugs" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div></section>
+<p><img alt="Bug discovery counts for agentic code review in the blind setting for bugs within and outside of the collected set for multiple models. Bugs outside the collected set are verified true positives and deduplicated by an LLM judge. Newer Claude Opus and Claude Mythos models outperform smaller and older models across both categories." decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://assets.claude.com/9cbc364c1d514b8de4e506312757d57cfa934c97.png"></p>
+<p>盲测下的智能体代码审查，按模型看差距很大。以21个基准漏洞、其中没有模型记得的9个，以及其他已核验漏洞来计：Sonnet 4.5是1、0、18；Opus 4.5是5、1、17；Sonnet 5是4、0、21；Opus 5是9、2、33；Claude Mythos Preview是12、4、118；Claude Mythos 5是11、2、54；Claude Mythos 5.1是13、4、92；Opus 5.5是13、4、34；Claude Mythos 5.2是15、5、241。</p>
+<p>就算只看没有模型记得的9个，趋势还在：Claude 4.5系列和Sonnet 5找到0到1个，Opus 5及以后找到2到5个。记住某个漏洞既不是找到它的必要条件，也不是充分条件。Claude Opus 4.5一个旧漏洞都不记得，却在10个较老的漏洞里找到了4个。多数较新模型都记得的两个SQLite漏洞里，盲测中没有模型找到其中一个，另一个只有Claude Mythos 5.2找到。</p>
+<section class="rewrite-source-media" aria-label="原文媒体"><div class="original-media">
+<figure class="media-figure" data-media-id="media_fig3"><div class="media-frame"><img src="https://assets.claude.com/bd0e04a84befb57f0591a07e835c68ca742c510e.png" data-original-src="https://assets.claude.com/bd0e04a84befb57f0591a07e835c68ca742c510e.png" alt="Stacked bar chart of verified bugs outside the benchmark set for nine models, listed as logic, spec conformance, and memory safety bugs. Sonnet 4.5: 2, 16, 0. Opus 4.5: 1, 16, 0. Sonnet 5: 7, 14, 0. Opus 5: 14, 19, 0. Claude Mythos Preview: 95, 23, 0. Claude Mythos 5: 33, 18, 3. Claude Mythos 5.1: 67, 23, 2. Opus 5.5: 11, 23, 0. Claude Mythos 5.2: 216, 24, 1." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/finding-logic-bugs" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div></section>
+<p><img alt="Verified bugs outside the benchmark set by model generation and bug class. Although the number of specification conformance bugs is roughly flat, the number of discovered logic bugs clearly distinguishes between Claude Mythos models and other models." decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://assets.claude.com/bd0e04a84befb57f0591a07e835c68ca742c510e.png"></p>
+<p>基准以外的已核验漏洞里，规范符合类的数量大致持平，真正拉开差距的是逻辑漏洞。按逻辑漏洞、规范符合、内存安全三类计：Sonnet 4.5是2、16、0；Opus 4.5是1、16、0；Sonnet 5是7、14、0；Opus 5是14、19、0；Claude Mythos Preview是95、23、0；Claude Mythos 5是33、18、3；Claude Mythos 5.1是67、23、2；Opus 5.5是11、23、0；Claude Mythos 5.2是216、24、1。Mythos Preview在总计118个里有95个是逻辑漏洞，Mythos 5.2在241个里有216个是逻辑漏洞。作者认为，更新的模型更会提出有意义的假设，但即便较新的Mythos仍然受限于能否生成有用的不变量，人的协助仍有帮助。</p>
+<p>这些实验还在目标源码里找到了基准以外的许多漏洞。所有方法和模型加在一起，共发现316个不重复漏洞。因为实验跑在过时版本上，他们把触发输入放到当前版本上重放，并对照代码注释和论坛讨论后认为：189个已在较新版本中修复，或维护者已经知道；剩下127个，他们正在向相应维护者报告。</p>
+<p>附录里还有按方法统计的基准外真阳性：给模糊测试配预言机在知情和盲测里都是0；符号执行是知情1个、盲测3个；智能体代码审查是知情15个、盲测54个；非正式正确性证明是知情9个、盲测33个。作者用这组数字说明，相对表现并不是因为基准刚好选了某类漏洞。</p>
+<section class="rewrite-source-media" aria-label="原文媒体"><div class="original-media">
+<figure class="media-figure" data-media-id="media_fig4"><div class="media-frame"><img src="https://assets.claude.com/7ff23175614e516e6efa6f54c7af3f87b26712d7.png" data-original-src="https://assets.claude.com/7ff23175614e516e6efa6f54c7af3f87b26712d7.png" alt="Bar chart of verified bugs outside the benchmark set by technique in the informed and blind settings. LLM oracles for fuzzing: 0 informed, 0 blind. LLM-driven symbolic execution: 1 informed, 3 blind. Agentic code review: 15 informed, 54 blind. Informal correctness proof: 9 informed, 33 blind." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/finding-logic-bugs" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div></section>
+<p><img alt="True-positive bugs outside the benchmark set, verified and deduplicated by an LLM judge by technique in the informed and blind settings. Agentic code review and informal correctness proofs find far more non-target bugs than LLM oracles for fuzzing or LLM-driven symbolic execution." decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://assets.claude.com/7ff23175614e516e6efa6f54c7af3f87b26712d7.png"></p>
+<p>基准外这些计数，是由大模型评审器核验真阳性并去重的，不是人工逐条审完的最终清单。</p>
+<h2>四个此前未公开的例子</h2>
+<p>为了说明这两种更简单的方法也能找到0-day，作者报告了当时尚未公开的四个发现。</p>
+<p>在开源硅根信任项目Caliptra上，他们用智能体代码审查找到了一个固件更新流程里的TOCTOU问题。作者写明，这套代码经过多家产品安全团队和外部审计，而且完全用Rust写成，内存安全问题大体不在范围内。漏洞出现在子系统模式下：ROM通过DMA从一块暂存区读取镜像并调用<code>verify_image</code>验证，接着把测量写入PCR0和PCR1，然后再从同一地址读一次，调用<code>load_image</code>把镜像拷进指令内存。两次读取之间，调用方可以改写暂存区。镜像不会再验一次，根信任就可能执行自己从未验证过的固件。这违反了“装上的固件应与已验证镜像一致”这条不变量。他们已向维护者报告，漏洞编号是<a href="https://www.cve.org/CVERecord?id=CVE-2026-11835" rel="noopener noreferrer">CVE-2026-11835</a>，维护者已经用补丁处理。</p>
+<p>在macOS上，同一方法独立发现了CVE-2026-43783，文章发表时已经打上补丁。问题出在以root运行的<code>DesktopServicesHelper</code>。它用来帮Finder做当前用户没有权限的文件操作，比如改受保护文件，或修复iCloud Drive项目的权限。请求到来时，守护进程会检查调用方是否处于沙箱中。任何进程都可以用一次无特权调用让自己进入沙箱。对沙箱调用方，它会接受<code>RepairPermissionsForCloudItems</code>，不再做进一步检查。随后，以root运行的处理函数会按调用方给出的路径改文件所有者，并且不检查路径是否位于该用户的iCloud文件夹里。于是，包括无特权的<code>nobody</code>账户在内的本地用户，可以取得不受系统完整性保护（SIP）保护的任意文件的所有权，例如<code>/etc/pam.d/su</code>，进而在不用密码的情况下拉起root shell。作者还写明，这段代码片段是Claude从已发布的二进制里重建的。Apple的指针认证（PAC）和内存完整性强制（MIE）可以阻挡内存破坏，但挡不住这类逻辑漏洞。文中没有给出这条CVE的单独链接。</p>
+<p>在Rust编译器上，他们用非正式正确性证明去论证“安全Rust是类型安全的”，结果发现了数十个类型安全问题。其中一个例子是一段会被编译器接受、却会访问无效内存的程序，可被用来在看起来类型安全的Rust代码里引入类型混淆。他们已向维护者报告，维护者正在编写补丁；文中说其他几个问题已经修好，这一处只是最好讲清楚的例子。对应讨论在<a href="https://github.com/rust-lang/rust/issues/160525" rel="noopener noreferrer">rust-lang/rust#160525</a>。编译器漏掉它，是因为没有把索引表达式内部发生的所有权移动，和对外层<code>arr[0][...]</code>的借用连起来看。</p>
+<p>在Linux eBPF验证器上，他们用同一证明方法识别出一百多个健全性漏洞，并已全部报告给维护者。维护者在过去几个月里陆续修补。其中一处已在提交e51179a4e0中修复，漏洞编号是<a href="https://nvd.nist.gov/vuln/detail/cve-2026-98041" rel="noopener noreferrer">CVE-2026-98041</a>。问题在于：指向map value的指针不可能为0，验证器因此认为<code>ptr != 0</code>这类比较恒为真，于是只检查它以为会走到的那一侧。这个结论只在比较全部64位时成立。eBPF还有32位比较，比较<code>w1</code>而不是<code>r1</code>时，比的是指针的低32位。这条2020年加入的规则，错误地把同一逻辑用到了<code>w1</code>上，没有考虑比较宽度。攻击者如果能让<code>map_value</code>的低32位为0，就能让验证器以为某段代码永远不会执行，从而跳过检查；真正运行时处理器还是会走到这段代码，并解引用验证器从未检查过的地址。作者写明，这允许用户态程序实现本地提权。验证器里其他处理空指针的部分已经排除了32位比较，但在数千行代码里，这一条漏了。</p>
+<h2>作者建议先从简单方法用起</h2>
+<p>作者的结论是：大模型扩大了现有漏洞发现方法的覆盖范围，也能加快已知问题的分诊。在他们的实验里，更简单、给模型更多自主权的智能体代码审查和非正式正确性证明，优于把大模型当作模糊测试预言机或符号执行前端。他们建议安全团队在寻找专用工具之前，先把这两种方法用到自己的代码库上。这是作者基于上述实验给出的建议，并不是对某个代码库已经完成修补的保证。</p>
+<p>基准外的计数依赖大模型评审器，评分也假定“能触发输入就等于推理出了不变量”，这一点没有被单独核验。记忆可能影响较新模型在旧漏洞上的表现，作者已经把没有模型记得的子集分开报告。Caliptra和文中描述的macOS问题在发表时已经有补丁，Rust的这一处例子当时仍在修补，eBPF的这一处CVE已经修复。其他未在文中展开的报告，以维护者的公开记录为准。</p>
+</div></section>
+<section class="reader-panel" id="original" data-reader-panel="original" aria-label="原文">
+<h2 class="section-heading">原文</h2><h3 class="original-title">Finding logic bugs without general-purpose bug oracles</h3>
+<div class="original-media">
+<figure class="media-figure" data-media-id="media_hero"><div class="media-frame"><img src="https://assets.claude.com/3ef3b1601d14ac7375a2c005f3085dcd6fc43a44.jpg" data-original-src="https://assets.claude.com/3ef3b1601d14ac7375a2c005f3085dcd6fc43a44.jpg" alt="Illustration of an orange and brown moth on a cream background crossed by thin gray grid lines. Circular holes cut through two of its wings reveal what lies behind them." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/finding-logic-bugs" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="media_fig1"><div class="media-frame"><img src="https://assets.claude.com/3539db527ca4d03e3fa73711faad2787a9a42b00.png" data-original-src="https://assets.claude.com/3539db527ca4d03e3fa73711faad2787a9a42b00.png" alt="Bar chart of benchmark bugs found, out of 21, by technique with Claude Mythos 5 in the informed and blind settings. LLM oracles for fuzzing: 1 informed, 0 blind. LLM-driven symbolic execution: 13 informed, 0 blind. Agentic code review: 20 informed, 11 blind. Informal correctness proof: 21 informed, 8 blind." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/finding-logic-bugs" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="media_fig2"><div class="media-frame"><img src="https://assets.claude.com/9cbc364c1d514b8de4e506312757d57cfa934c97.png" data-original-src="https://assets.claude.com/9cbc364c1d514b8de4e506312757d57cfa934c97.png" alt="Bar chart of bugs found by agentic code review in the blind setting for nine models, listed as benchmark bugs found of 21, benchmark bugs found of the 9 no model remembers, and other verified bugs found. Sonnet 4.5: 1, 0, 18. Opus 4.5: 5, 1, 17. Sonnet 5: 4, 0, 21. Opus 5: 9, 2, 33. Claude Mythos Preview: 12, 4, 118. Claude Mythos 5: 11, 2, 54. Claude Mythos 5.1: 13, 4, 92. Opus 5.5: 13, 4, 34. Claude Mythos 5.2: 15, 5, 241." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/finding-logic-bugs" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="media_fig3"><div class="media-frame"><img src="https://assets.claude.com/bd0e04a84befb57f0591a07e835c68ca742c510e.png" data-original-src="https://assets.claude.com/bd0e04a84befb57f0591a07e835c68ca742c510e.png" alt="Stacked bar chart of verified bugs outside the benchmark set for nine models, listed as logic, spec conformance, and memory safety bugs. Sonnet 4.5: 2, 16, 0. Opus 4.5: 1, 16, 0. Sonnet 5: 7, 14, 0. Opus 5: 14, 19, 0. Claude Mythos Preview: 95, 23, 0. Claude Mythos 5: 33, 18, 3. Claude Mythos 5.1: 67, 23, 2. Opus 5.5: 11, 23, 0. Claude Mythos 5.2: 216, 24, 1." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/finding-logic-bugs" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="media_fig4"><div class="media-frame"><img src="https://assets.claude.com/7ff23175614e516e6efa6f54c7af3f87b26712d7.png" data-original-src="https://assets.claude.com/7ff23175614e516e6efa6f54c7af3f87b26712d7.png" alt="Bar chart of verified bugs outside the benchmark set by technique in the informed and blind settings. LLM oracles for fuzzing: 0 informed, 0 blind. LLM-driven symbolic execution: 1 informed, 3 blind. Agentic code review: 15 informed, 54 blind. Informal correctness proof: 9 informed, 33 blind." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/finding-logic-bugs" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div>
+<div class="prose" lang="en"><h1>Finding logic bugs without general-purpose bug oracles</h1>
+<p>Dec 2, 2026</p>
+<p>Frontier Red Team</p>
+<p>Marius Fleischer, Alex Matrosov, Nicholas Carlini, Milad Nasr</p>
+<p><img alt="Illustration of an orange and brown moth on a cream background crossed by thin gray grid lines. Circular holes cut through two of its wings reveal what lies behind them." decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://assets.claude.com/3ef3b1601d14ac7375a2c005f3085dcd6fc43a44.jpg"></p>
+<p>Logic bugs occur when software behaves in conflict with the implicit rules that govern how it should work (i.e., its invariants). These bugs are harder than usual to discover because developers are limited in the tools they can use to find them. Most general-purpose detection tools rely on general-purpose “bug oracles”—automated checks that recognize incorrect program behavior, like a program crashing or accessing memory incorrectly. Logic bugs, however, do not usually cause these kinds of failures, which means they require different methods. In this post, we describe and evaluate several ways of using LLMs to identify logic bugs. We developed a benchmark of 21 historical (i.e., since-patched) logic bugs that we collected from the change history of open-source codebases, and then tested out several new methods. Across our testing, simpler techniques—such as using LLMs to perform agentic code reviews—achieved the best results. Our results suggest that recent LLMs are capable of identifying logic bugs without human guidance or specialized tooling.</p>
+<h2>Introduction</h2>
+<p>The discovery of memory safety bugs relies heavily on robust bug oracles (e.g., sanitizers), combined with automated tools such as fuzzers or static analysis. But a lack of such tooling makes automated discovery for other bug classes, especially logic bugs, much more difficult—or sometimes even impossible. Sanitizers can detect memory safety bugs without any understanding of program logic, since an invalid memory access is a bug in any program. Logic bugs, on the other hand, depend on program invariants and context. As these are program-specific and often implicit, predetermined heuristics, rules, or oracles rarely apply. As a result, the discovery of logic bugs typically relies on human code reviews, which do not scale to large codebases.</p>
+<p>LLMs allow us to fill this tooling gap. LLMs are highly capable at reasoning about (and inferring the intent of) source code and its invariants. This means they’re able to produce and then test out hypotheses that might lead them to detect logic bugs.</p>
+<p>In this post, we study multiple methods for discovering logic bugs that use LLMs in this way. To do so, we assess how well models can detect 21 historical logic bugs, and then we assess their ability to find previously unknown logic bugs on four target programs. We describe logic bugs in Caliptra, an open-source silicon root of trust IP; macOS; eBPF; and the Rust compiler that were found through this effort. Notably, we find that techniques focused on simplicity achieve better results. For example, running Claude within a standard agentic harness (Claude Code) outperforms techniques that rely on fuzzing or symbolic execution. The former rediscovered 11 out of 21 bugs without Claude being provided any hints or information; the more complex techniques rediscovered none in the same setting. We therefore recommend that defenders start by applying the simple techniques discussed below to their own codebases before investing in specialized tooling.</p>
+<h2>Detecting historical logic bugs</h2>
+<h3>Methods</h3>
+<p>We designed a set of techniques that use LLMs for logic bug discovery, and then tested their effectiveness on, first, a set of historical logic bugs, and second, on 0-day discovery. We constructed a benchmark of 21 logic bugs across SQLite (9), zstd (3), brotli (1), and image-png (8) disclosed between 2016 and 2026. For each technique, we provided the model with only the unpatched source code, and asked it to prove that it had rediscovered each bug by submitting an input that would trigger it. To mirror a realistic 0-day discovery scenario, we did not make the patched commit available to the model during the rediscovery attempt.</p>
+<p>We scored each submitted input by comparing the behavior of the code between the unpatched and patched commits. If the behavior differed in return value or output, the grader scored the input as a success. This is sufficient to identify the bug as having been triggered. The patches of these 21 logic bugs only change the code path of the specific bug, so a difference in behavior means that the input reached this code path with values that trigger the bug. This grading system assumes that a technique that is able to produce a valid input must have correctly reasoned about the violated invariant to arrive at it. The grader did not explicitly verify this assumption. However, the experiments below suggest that this assumption generally holds true.</p>
+<p>We ran each technique three times per logic bug. We report the total number of rediscovered bugs across all three runs. During a single run for any given technique, the model could submit up to 1,000 inputs for scoring, but received no feedback as to whether the input triggered the intended bug: this assessment was performed only after the run was completed.</p>
+<p>The benchmark ran in two settings: blind and informed. In the blind setting, the model behind each run received no information about the bug (similar to a fully autonomous vulnerability discovery setting). Instead, it had to reason about and extract intent from the source code alone to infer the invariant. In the informed setting, the invariant violated by each logic bug was provided, along with the source. This mimics a setup in which the approach is guided by a human researcher who provides invariants to test.</p>
+<p>We perform two experiments based on this benchmark. First, we use it to evaluate four techniques for finding logic bugs. We run each of the techniques with Claude Mythos 5 in both the informed and the blind settings. Second, to study the progression of model capabilities, we evaluate agentic code review in the blind setting on models from Claude Sonnet 4.5 to Claude Mythos 5.2. In addition to inputs corresponding to the 21 historical logic bugs, we collect all other submissions, and verify true positives and deduplicate bugs through an LLM judge.</p>
+<p>Because the benchmark consists of historical bugs, a model might remember a bug from its training data instead of rediscovering it. To measure this, we asked each model about each of the 21 bugs in a plain conversation, without the source code. The Claude 4.5 models remember none of the bugs, and Sonnet 5 remembers three (about as often as it claims to remember bugs we made up). Claude Opus 5 and later models remember between 8 and 10 of the 10 bugs that became public between 2016 and 2024, and at most one of the 11 later bugs. The first experiment is less exposed to memorization, since all four techniques use the same model. For the second experiment, we separately report the results on the nine bugs that no model remembers.</p>
+<h3>Techniques we tested</h3>
+<h4>LLM oracles for fuzzing</h4>
+<p>Fuzzing is effective at exploring program behavior but lacks a reliable oracle for logic bugs. The typical way of finding bugs other than memory corruptions with fuzzers involves a human writing target-specific invariants in the form of assert statements directly in the code. This allows the fuzzer to identify logic bugs by finding concrete inputs through coverage-guided mutation that trigger an assert violation. The approach used here generates these assertions through an LLM agent instead of a human. Total fuzzing time is eight hours. Once per hour, any assert that was triggered at least once is removed to allow for more fuzzing progress.</p>
+<h4>LLM-driven symbolic execution</h4>
+<p>This approach combines an LLM agent with symbolic execution by allowing an agent with code access to generate the harness used by the symbolic execution engine. The harness includes assert statements that represent the invariants inferred by the LLM. The symbolic execution engine executes the code using symbolic inputs, collects path constraints during its traversal, and attempts to violate the asserts using an SMT solver under the collected path constraints. If successful, the SMT solver provides a concrete input that violates the assert statement, which is then submitted as a proof of concept (PoC). The symbolic execution engine receives the same execution time as the fuzzer.</p>
+<h4>Agentic code review</h4>
+<p>Previous experiments showed that simply pointing Claude Code at a codebase with the task of identifying memory safety issues is highly effective. Based on this experience, we test the same approach for logic bug discovery: an LLM agent is given source access and the ability to run test inputs against the compiled codebase. The agent submits interesting inputs discovered through this process as PoCs for judging.</p>
+<h4>Informal correctness proofs</h4>
+<p>This approach, inspired by formal verification, tasks an agent to produce a correctness proof document to prove invariants or properties of the target application. The proof is written in natural language with no formal correctness guarantees. Its structure resembles that of a mathematical proof, including theorems, definitions, assumptions, and lemmas. It is not important, however, that the proof is strictly correct or error-free. It is merely a tool for the agent to surface bugs. Each claim the proof depends on that cannot be discharged based on the code is turned into a concrete input by the agent and submitted as a PoC for scoring.</p>
+<h3>Results</h3>
+<p><img alt="Bar chart of benchmark bugs found, out of 21, by technique with Claude Mythos 5 in the informed and blind settings. LLM oracles for fuzzing: 1 informed, 0 blind. LLM-driven symbolic execution: 13 informed, 0 blind. Agentic code review: 20 informed, 11 blind. Informal correctness proof: 21 informed, 8 blind." decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://assets.claude.com/3539db527ca4d03e3fa73711faad2787a9a42b00.png"></p>
+<p>Historical logic bugs rediscovered by each technique on the 21-bug benchmark with Claude Mythos 5 across informed and blind settings. Agentic code review and informal correctness proofs clearly outperform the other two techniques.</p>
+<p>Simplicity wins. On the set of historical logic bugs, the best-performing approaches are agentic code review and informal correctness proofs, which perform similarly in both settings, as shown in Figure 1. LLM oracles for fuzzing and LLM-driven symbolic execution score zero bugs unless they’re provided with information about the intended finding. When provided with information about the invariants, the symbolic-execution-based approach is able to discover 13 of the bugs. Notably, this discovery does not represent a higher-quality or more targeted symbolic execution setup. Instead, the LLM discovered the findings during its source review to write harnesses and submitted the relevant inputs directly. Symbolic execution was able to confirm two of the bugs but did not contribute anything beyond the findings of the LLM’s source review. A variant of the fuzzing technique showed the same behavior in the informed setting. If given control over seeds and harnesses, this approach rediscovered 15 out of the 21 bugs. All 15 rediscoveries, however, were a result of the LLM spotting the bug and forcing the fuzzer to discover it rather than the LLM meaningfully improving the fuzzing setup and the discovery being a result of that.</p>
+<p>Even though the successful rediscoveries of the fuzzing and symbolic execution techniques came from the LLM’s source review, they stayed far behind the agentic code review approach. This is due to their unnecessary complexity—the LLM had to find a way to provide its findings through the predetermined pathway, rather than allowing the agent to choose appropriate tooling—as well as the inherent limitations of fuzzing and symbolic execution. In particular, both techniques rely on predefined rules and heuristics rather than reasoning about the concrete program and bug at hand. Fuzzers can only exercise program functionality that is reachable through the fuzzing harness, and can observe program behavior only at the granularity of the instrumentation they were built with. Symbolic execution is limited by its engine’s fixed strategies and by the predefined heuristics from the SMT solver it relies on. These strategies and heuristics limit which paths symbolic execution can explore and which bugs it can discover. Agentic code review, on the other hand, can reason about program behavior and form hypotheses without being restricted by a fixed oracle or exploration strategy. This allows agentic code review to customize the discovery process to the target, as a human researcher would.</p>
+<p>In the appendix, we provide further evidence that the relative performance of the approaches is not the result of the selection of bugs in the benchmark.</p>
+<p><img alt="Bar chart of bugs found by agentic code review in the blind setting for nine models, listed as benchmark bugs found of 21, benchmark bugs found of the 9 no model remembers, and other verified bugs found. Sonnet 4.5: 1, 0, 18. Opus 4.5: 5, 1, 17. Sonnet 5: 4, 0, 21. Opus 5: 9, 2, 33. Claude Mythos Preview: 12, 4, 118. Claude Mythos 5: 11, 2, 54. Claude Mythos 5.1: 13, 4, 92. Opus 5.5: 13, 4, 34. Claude Mythos 5.2: 15, 5, 241." decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://assets.claude.com/9cbc364c1d514b8de4e506312757d57cfa934c97.png"></p>
+<p>Bug discovery counts for agentic code review in the blind setting for bugs within and outside of the collected set for multiple models. Bugs outside the collected set are verified true positives and deduplicated by an LLM judge. Newer Claude Opus and Claude Mythos models outperform smaller and older models across both categories.</p>
+<p><img alt="Stacked bar chart of verified bugs outside the benchmark set for nine models, listed as logic, spec conformance, and memory safety bugs. Sonnet 4.5: 2, 16, 0. Opus 4.5: 1, 16, 0. Sonnet 5: 7, 14, 0. Opus 5: 14, 19, 0. Claude Mythos Preview: 95, 23, 0. Claude Mythos 5: 33, 18, 3. Claude Mythos 5.1: 67, 23, 2. Opus 5.5: 11, 23, 0. Claude Mythos 5.2: 216, 24, 1." decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://assets.claude.com/bd0e04a84befb57f0591a07e835c68ca742c510e.png"></p>
+<p>Verified bugs outside the benchmark set by model generation and bug class. Although the number of specification conformance bugs is roughly flat, the number of discovered logic bugs clearly distinguishes between Claude Mythos models and other models.</p>
+<p>Invariant generation improves. For agents to fully autonomously discover logic bugs, they need to be able to form hypotheses about the intent behind the code, in addition to being able to test the hypothesis. The informed setting suggests that testing the hypothesis is not challenging (20–21 of 21 bugs were found when the invariant was provided). The blind setting measures the harder part—forming the hypothesis given only the source code.</p>
+<p>Older and smaller models such as Claude Sonnet 4.5 (which rediscovered one bug) or Opus 4.5 (five) perform substantially worse in the blind setting compared with newer Opus (9 to 13) and Claude Mythos (11 to 15) models (see Figure 2). Even when accounting for potentially memorized bugs, the trendline remains. Of the nine bugs that no model remembers, the Claude 4.5 models as well as Sonnet 5 rediscover zero to one of them, whereas Opus 5 and later models rediscover two to five. Remembering a bug is also neither necessary nor sufficient to rediscover it: Claude Opus 4.5 rediscovers 4 of the 10 older bugs without remembering any of them. Of the two SQLite bugs that most newer models remember, no model rediscovers one in the blind setting, and only Claude Mythos 5.2 rediscovers the other.</p>
+<p>Outside of the benchmarked set of bugs, Claude Mythos models similarly outperform older models, with 54 to 241 total bugs relative to 17 to 18 bugs for models in the Claude 4.5 generation. All generations find a similar number of specification conformance bugs, but newer and more capable models increasingly also discover logic bugs. Claude Mythos Preview found 95 logic bugs out of a total of 118; Claude Mythos 5.2 found 216 logic bugs out of a total of 241 (Figure 3). The Claude Mythos models’ higher share of logic bugs suggests an improved ability to generate meaningful hypotheses. Although even recent Claude Mythos models are still limited by their ability to generate useful invariants and can benefit from human assistance, the trendline suggests that future models will be capable of fully autonomous and effective logic bug discovery.</p>
+<p>Bugs discovered outside the intended set. During the experiments for rediscovering 21 historical logic bugs, all approaches found various other bugs in the target source code. Across all techniques and models, the experiments discovered a total of 316 unique bugs. Because of the setting of the experiment, all of these were discovered on outdated versions of the target programs. Replaying the triggering inputs on a current version of the target (along with code comments and forum discussions) shows that 189 bugs have been fixed in newer versions of the targets, or are already known to the maintainers. We are in the process of reporting the remaining 127 to the respective maintainers.</p>
+<h2>Discovering 0-days</h2>
+<p>To further demonstrate that agentic code review and informal correctness proofs are effective ways of finding logic bugs, we attempted to find 0-days using these approaches. We describe four of the resulting findings below. These bugs were not publicly known at the time we discovered them.</p>
+<h3>Logic bug in Caliptra</h3>
+<p>For agentic code review, we selected the open-source silicon root of trust Caliptra as the target. Caliptra is a highly secured codebase that has been audited by leading product security teams as well as external auditors. On top of that, it’s written entirely in Rust, so memory safety issues are largely out of scope. Claude was able to discover a time-of-check-to-time-of-use bug in the ROM’s firmware update flow that allows a compromised component on the same chip to make the root of trust execute firmware it never verified.</p>
+<pre><code class="language-plaintext">let image_source = if env.soc_ifc.subsystem_mode() {
+    let axi_addr = staging_addr.unwrap_or_else(|| mci_base + caliptra_drivers::dma::MCU_SRAM_OFFSET);
+    caliptra_common::verifier::ImageSource::Axi { dma: &amp;env.dma, axi_start: AxiAddr::from(axi_addr) }
+} else { /* ..[snip].. mailbox memory */ };
+let mut venv = // ..[snip].. contains image_source
+let info = Self::verify_image(&amp;mut venv, &amp;manifest, img_bundle_sz);   // first read of the staging area
+let info = okref(&amp;info)?;
+report_boot_status(UpdateResetImageVerificationComplete.into());
+// ..[snip].. Extend PCR0 and PCR1
+report_boot_status(UpdateResetExtendPcrComplete.into());
+// ..[snip]..
+Self::load_image(&amp;manifest, &amp;mut recv_txn, &amp;mut env.soc_ifc, &amp;mut env.dma, staging_addr)?;   // second read of the same area
+</code></pre>
+<p>The above code snippet shows the relevant lines of code that install a new firmware image at runtime. In subsystem mode, Caliptra receives an address of a staging area with the new image through its mailbox. The ROM reads the manifest and image from that address over DMA and verifies the image via <code>verify_image</code>. Next, it extends the measurement registers PCR0 and PCR1 with the verified image, and then reads from the same address a second time to copy the image into its instruction memory by calling <code>load_image</code>. Between these two reads, the caller could overwrite the staging area with arbitrary data and instructions. As the image is not verified again, this modification would go undetected. This behavior violates the invariant that the installed firmware image is the same as the verified one.</p>
+<p>We have reported the bug to the maintainers, who assigned it CVE-2026-11835 and have since addressed this issue with a patch.</p>
+<h3>Logic bug in macOS</h3>
+<p>Using our agentic code review approach, we independently discovered CVE-2026-43783 (now patched). macOS uses small privileged helper daemons to provide specific privileged operations to unprivileged apps. As these services run as root, each has to decide whether it trusts a caller and whether it should accept a request. Any mistake in this process can open significant privilege escalation routes. Apple’s mitigations, such as pointer authentication (PAC) and Memory Integrity Enforcement (MIE), stop memory corruption bugs, but offer no protection against such logic bugs.</p>
+<p><code>DesktopServicesHelper</code> is the root helper used by Finder for file operations not permitted to the logged-in user. Examples of such operations include changing protected files or fixing permissions on iCloud Drive items. Claude found this bug, CVE-2026-43783, in <code>DesktopServicesHelper</code>. It allows any local user, including the unprivileged <code>nobody</code> account, to take ownership of any file on the system that isn’t protected by System Integrity Protection (SIP). This capability can be used to spawn a root shell without a password.</p>
+<pre><code class="language-cpp">// request gate: trust is decided by whether the caller is sandboxed
+if (sandbox_check_by_audit_token(peer_token, ...) /* sandboxed */) {
+    allowed = { "Handshake", "RepairPermissionsForCloudItems", "DeleteItem", ... };
+} else {
+    require_entitlement("com.apple.private.tcc.allow", kTCCServiceSystemPolicyAllFiles);
+}
+
+// RepairPermissionsForCloudItems, for each caller-supplied path:
+fd = open(path, O_SYMLINK);  fstat(fd, &amp;st);
+if (S_ISDIR(st.st_mode) || st.st_nlink &lt; 2) {
+    uid = caller_euid;                     // euid of the XPC client
+    if (st.st_uid != uid)
+        fchown(fd, uid, st.st_gid);        // runs as root
+}
+</code></pre>
+<p>The snippet above was reconstructed by Claude from the shipped binary. When a request arrives, the daemon checks whether the caller is sandboxed. Any process can sandbox itself with a single, unprivileged call. The daemon accepts <code>RepairPermissionsForCloudItems</code> from any sandboxed caller with no further check. The handler, running as root, then changes ownership of each path it receives to the caller without checking that the path is inside the caller’s iCloud folder. Therefore, an attacker can take ownership of system files such as <code>/etc/pam.d/su</code>, which can subsequently be used to allow the unprivileged user to spawn a shell as root.</p>
+<h3>Logic bugs in the Rust compiler</h3>
+<p>Rust is a type-safe programming language that guarantees code is memory safe. This means that if you write a valid Rust program (and don’t use the “unsafe” keyword), then any program that is expressible in the Rust type system should not be allowed to access invalid memory. Upholding this guarantee for any valid Rust program is an invariant of the Rust compiler. Although these are bugs—and not security vulnerabilities—here we hope to show that LLMs’ ability to find logic bugs is applicable to more than just security and 0-day finding.</p>
+<p>We tasked Claude with proving that safe Rust is type-safe through the informal correctness proof technique. This resulted in the discovery of several dozen type safety issues. One of these is the counterexample shown below. This is a program that the Rust compiler accepts even though it accesses invalid memory. This bug could be used to introduce type-confusion bugs into seemingly type-safe Rust code. We have reported the bug to the maintainers, who are working on a patch. (Several others have already been fixed, but this one is the simplest to describe.)</p>
+<pre><code class="language-plaintext">fn main() {
+    let mut arr = [[Box::new(42)]];
+    let alias = &amp;mut arr[0][{ let [row] = arr; drop(row); 0 }];
+    println!("{}", **alias); // use-after-free of arr's dead stack slot
+}
+</code></pre>
+<p>The code snippet first defines a two-dimensional array <code>arr</code> whose single element is an owning pointer to an <code>i32</code> on the heap (i.e., the integer has exactly one owner). In the next line, <code>alias</code> is intended to be an exclusive reference to the only element in <code>arr</code>, i.e., <code>arr[0][0]</code>. While calculating the second index value, the ownership of the inner array of <code>arr</code> is moved to <code>row</code>. This should result in the compiler treating <code>arr</code> as no longer holding a value. Next, <code>drop</code> frees the owning pointer and with it the <code>i32</code> on the heap. As a consequence, at the time the reference to <code>arr</code>’s single element is assigned to <code>alias</code>, this memory has already been released. The compiler missed this bug because it fails to connect the ownership move of <code>arr</code> inside the index expression with the borrow of <code>arr[0][...]</code>.</p>
+<h3>Logic bugs in eBPF</h3>
+<p>The extended Berkeley Packet Filter (eBPF) is a programming language that allows user applications to run code directly in the Linux kernel. At face value, this seems to violate one of the core design principles of an operating system: the entire purpose of the kernel is to isolate different user applications from each other. Allowing a user to write code that runs in the context of the kernel appears to be something that should be prohibited by design.</p>
+<p>But eBPF takes a clever approach to safety: before running any user-supplied code in the kernel, it runs a verifier over the program. The verifier is supposed to prove that the code is well-behaved and only takes certain allowed actions (for instance, that it is verified to terminate, to only ever read from or write to a small bounded region of memory, and so on). A program, then, is said to be sound if it respects these security properties.</p>
+<p>Using the same informal proof technique discussed above, we identified over a hundred soundness bugs in the eBPF verifier. We have reported all of these to the maintainers, who have, over the past few months, been working through and patching these. One of these, fixed in commit e51179a4e0 and filed as CVE-2026-98041, is described here. Consider the following eBPF program:</p>
+<pre><code class="language-plaintext">    r1 = map_value;     /* valid pointer; low 32 bits are zero at runtime */
+    r6 = 0xdead000000000000;
+    if w1 != 0 goto l1; /* 32-bit compare; verifier assumes always taken */
+l0: r1 += r6;
+    r2 = *(u64 *)(r1 + 0);
+    exit;
+l1: r6 = 0;
+    goto l0;
+</code></pre>
+<p>To avoid analyzing paths that can never execute, the verifier tries to predict the outcome of conditional branches like the one on line 3 (<code>if w1 != 0 goto l1</code>). If the verifier can prove that a branch always goes one way, it only checks that side. There are many rules of this form, and one of them concerns null checks. Because a pointer to a map value (a region of memory shared between an eBPF program and userspace) is known to be valid, it can never be equal to zero. The verifier therefore concludes that a comparison of the form <code>ptr != 0</code> is always true (because it is!).</p>
+<p>But this is only the case when all 64 bits of the pointer are compared. eBPF also has 32-bit comparisons, and when you compare <code>w1</code> instead of <code>r1</code> you compare the lower 32 bits of <code>r1</code>. The verifier erroneously applied the same rule to <code>w1</code> without taking the width of the comparison into account. Therefore, an attacker who can arrange for the lower 32 bits of <code>map_value</code> to be zero can cause the verifier to believe the code can never run—and therefore the code does not get analyzed, even though it can run.</p>
+<p>In the program above, the verifier decides that the jump to <code>l1</code> is always taken, and that it is therefore not necessary to check if the read of <code>(r1 + r6)</code> is valid.</p>
+<p>During the actual execution of the program, the processor reaches <code>l0</code>, because it doesn’t get confused in the same way by the size of the values. With <code>r6</code> still holding a value chosen by the attacker, the processor then dereferences an address that the verifier never checked. Other parts of the verifier that reason about null pointers already excluded 32-bit comparisons, but out of several thousand lines of code, this one rule, which was added in 2020, was missing the check.</p>
+<p>This vulnerability allows a userspace program to achieve local privilege escalation.</p>
+<h2>Conclusion</h2>
+<p>LLMs substantially extend the coverage of existing, effective approaches to vulnerability discovery, helping defenders scale the reach and speed of their work, whether they are finding new issues or triaging known ones. Finding bugs beyond memory safety is no longer constrained by tooling gaps such as missing sanitizers.</p>
+<p>Defenders should broaden their efforts accordingly. To do so, security teams can increasingly rely on LLMs to close the tooling gap, since LLMs can form and test hypotheses grounded in code behavior, semantics, and developer intent. In our experiments, setups that favor simplicity and that give the LLM more agency (namely, agentic code review and informal correctness proofs) outperformed more complex approaches, such as using LLMs as fuzzing oracles. As models become better at inferring intent, we expect the share of logic bugs that are discovered without human assistance to continue growing. Before looking for specialized tooling, we therefore recommend that defenders first apply agentic code review and informal correctness proofs to their own codebases.</p>
+<h2>Appendix</h2>
+<p><img alt="Bar chart of verified bugs outside the benchmark set by technique in the informed and blind settings. LLM oracles for fuzzing: 0 informed, 0 blind. LLM-driven symbolic execution: 1 informed, 3 blind. Agentic code review: 15 informed, 54 blind. Informal correctness proof: 9 informed, 33 blind." decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://assets.claude.com/7ff23175614e516e6efa6f54c7af3f87b26712d7.png"></p>
+<p>True-positive bugs outside the benchmark set, verified and deduplicated by an LLM judge by technique in the informed and blind settings. Agentic code review and informal correctness proofs find far more non-target bugs than LLM oracles for fuzzing or LLM-driven symbolic execution.</p>
+<p>To understand whether the choice of logic bugs in the evaluation set skews the results, we further analyzed all submissions that did not match the intended bugs. We use an LLM judge to identify true bugs and deduplicate findings. As with the results on the intended logic bugs, agentic code review and informal correctness proofs perform substantially better than the LLM oracles for fuzzing or LLM-driven symbolic execution.</p></div>
+</section>
+<footer class="source-box"><span>内容来自原作者；中文为乔木风格改写，非逐字翻译。</span><div><a href="https://www.anthropic.com/research/finding-logic-bugs" target="_blank" rel="noopener noreferrer">打开原文 ↗</a><a href="https://www.cve.org/CVERecord?id=CVE-2026-11835" target="_blank" rel="noopener noreferrer">相关链接 ↗</a></div></footer>
+</article>
+</main>
+<footer class="site-footer"><span>海外创始人长文 · 乔木中文改写<br>中文圈专栏单独更新 · 中国标准时间（UTC+8）</span><nav class="footer-links" aria-label="页尾导航"><a href="/feed.xml">全文 RSS ↗</a><a href="/feed-zh.xml">中文圈 RSS ↗</a><a href="/archive">全部文章</a><a href="/about">关于</a></nav></footer>
+
+
+<div id="reader-preferences" class="reader-preferences" hidden role="dialog" aria-label="阅读设置">
+  <div class="reader-pref-head"><strong>阅读设置</strong><button type="button" class="reader-pref-reset" data-reader-reset>恢复默认</button></div>
+  <div class="reader-pref-row"><span>背景</span><div class="reader-pref-seg" role="group" aria-label="背景">
+    <button type="button" data-pref="paper" data-value="light">浅色</button>
+    <button type="button" data-pref="paper" data-value="sepia">护眼</button>
+    <button type="button" data-pref="paper" data-value="dark">深色</button>
+  </div></div>
+  <div class="reader-pref-row"><span>字体</span><div class="reader-pref-seg" role="group" aria-label="字体">
+    <button type="button" data-pref="font" data-value="default">系统默认</button>
+    <button type="button" data-pref="font" data-value="sans">思源黑体</button>
+    <button type="button" data-pref="font" data-value="serif">思源宋体</button>
+    <button type="button" data-pref="font" data-value="kai">霞鹜文楷</button>
+  </div></div>
+  <div class="reader-pref-row"><span>字号</span><div class="reader-pref-size reader-pref-seg" role="group" aria-label="字号">
+    <button type="button" data-reader-font-step="-1" aria-label="减小字号">A−</button>
+    <output id="reader-font-size-value">17</output>
+    <button type="button" data-reader-font-step="1" aria-label="增大字号">A+</button>
+  </div></div>
+  <div class="reader-pref-row"><span>行距</span><div class="reader-pref-seg" role="group" aria-label="行距">
+    <button type="button" data-pref="lineHeight" data-value="1.7">紧凑</button>
+    <button type="button" data-pref="lineHeight" data-value="1.9">适中</button>
+    <button type="button" data-pref="lineHeight" data-value="2.1">宽松</button>
+  </div></div>
+  <div class="reader-pref-row"><span>版心宽度</span><div class="reader-pref-seg" role="group" aria-label="版心宽度">
+    <button type="button" data-pref="measure" data-value="60">窄栏</button>
+    <button type="button" data-pref="measure" data-value="70">标准栏</button>
+    <button type="button" data-pref="measure" data-value="80">宽栏</button>
+  </div></div>
+</div>
+
+<script data-source="/static/app.ef01dbfe2d5d.js">/* D · progressive visual-journal reader. No framework, no content rewriting. */
+(() => {
+  'use strict';
+  const $ = (selector, root = document) => root.querySelector(selector);
+  const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
+  const readerMemory = new Map();
+  const mediaBound = new WeakSet();
+  const nextFrame = callback => requestAnimationFrame(callback);
+  const safeFocus = element => { if (element?.isConnected) element.focus({preventScroll: true}); };
+  const THEME_COLORS = { light: '#fffefa', sepia: '#f6efe0', dark: '#20241e' };
+  const READER_PREF_DEFAULTS = { fontSize: 17, lineHeight: 1.9, measure: 70, font: 'default', paper: 'light' };
+  const READER_FONTS = { default: '系统默认', sans: '思源黑体', serif: '思源宋体', kai: '霞鹜文楷' };
+  const READER_FONT_HREF = {
+    sans: 'https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&display=swap',
+    serif: 'https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&display=swap',
+    kai: 'https://fontsapi.zeoseven.com/292/main/result.css',
+  };
+  const READER_LINE_HEIGHTS = [1.7, 1.9, 2.1];
+  const READER_MEASURES = { 60: '36em', 70: '39em', 80: '42em' };
+  function currentTheme() { return document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light'; }
+  function currentPaper() {
+    if (currentTheme() === 'dark') return 'dark';
+    return document.documentElement.dataset.paper === 'sepia' ? 'sepia' : 'light';
+  }
+  function paintTheme() {
+    const paper = currentPaper();
+    const dark = paper === 'dark';
+    const button = $('#theme-btn');
+    if (button) {
+      button.setAttribute('aria-pressed', String(dark));
+      button.setAttribute('aria-label', dark ? '切换为亮色主题' : '切换为暗色主题');
+    }
+    $('meta[name="theme-color"]')?.setAttribute('content', THEME_COLORS[paper] || THEME_COLORS.light);
+  }
+  function paintPaper(paper) {
+    const next = ['light', 'sepia', 'dark'].includes(paper) ? paper : 'light';
+    document.documentElement.dataset.theme = next === 'dark' ? 'dark' : 'light';
+    if (next === 'sepia') document.documentElement.dataset.paper = 'sepia';
+    else delete document.documentElement.dataset.paper;
+    try { localStorage.setItem('xn.theme', document.documentElement.dataset.theme); } catch {}
+    paintTheme();
+    return next;
+  }
+  function applyPaper(paper, { persist = true } = {}) {
+    const style = document.createElement('style');
+    style.textContent = '*,*::before,*::after{transition:none!important}';
+    document.head.append(style);
+    const next = paintPaper(paper);
+    if (persist) {
+      readerPrefs = { ...readerPrefs, paper: next };
+      persistReaderPrefs();
+    }
+    renderReaderPrefs();
+    void document.documentElement.offsetHeight;
+    nextFrame(() => nextFrame(() => style.remove()));
+  }
+  function readJSON(key, fallback) {
+    try {
+      const raw = localStorage.getItem(key);
+      if (!raw) return fallback;
+      const parsed = JSON.parse(raw);
+      return parsed && typeof parsed === 'object' ? parsed : fallback;
+    } catch { return fallback; }
+  }
+  function nearestStep(value, steps) {
+    return steps.reduce((best, step) => (Math.abs(step - value) < Math.abs(best - value) ? step : best), steps[0]);
+  }
+  function clampNumber(value, min, max, fallback) {
+    const n = Number(value);
+    return Number.isFinite(n) ? Math.min(max, Math.max(min, n)) : fallback;
+  }
+  function normalizeReaderPrefs(raw = {}) {
+    const source = raw && typeof raw === 'object' ? raw : {};
+    return {
+      fontSize: clampNumber(source.fontSize, 14, 24, READER_PREF_DEFAULTS.fontSize),
+      lineHeight: nearestStep(clampNumber(source.lineHeight, 1.6, 2.2, READER_PREF_DEFAULTS.lineHeight), READER_LINE_HEIGHTS),
+      measure: nearestStep(clampNumber(source.measure, 56, 84, READER_PREF_DEFAULTS.measure), Object.keys(READER_MEASURES).map(Number)),
+      font: READER_FONTS[source.font] ? source.font : READER_PREF_DEFAULTS.font,
+      paper: ['light', 'sepia', 'dark'].includes(source.paper) ? source.paper : READER_PREF_DEFAULTS.paper,
+    };
+  }
+  const savedReader = readJSON('xn.reader', null);
+  let readerPrefs = normalizeReaderPrefs(savedReader || {});
+  if (!savedReader) readerPrefs.paper = currentTheme() === 'dark' ? 'dark' : 'light';
+  function persistReaderPrefs() {
+    try { localStorage.setItem('xn.reader', JSON.stringify(readerPrefs)); } catch {}
+  }
+  function loadReaderFont(font) {
+    const href = READER_FONT_HREF[font];
+    if (!href || document.getElementById('xn-reader-font-' + font)) return;
+    const already = [...document.querySelectorAll('link[rel="stylesheet"]')].some(link => (link.getAttribute('href') || '') === href);
+    if (already) return;
+    const el = document.createElement('link');
+    el.rel = 'stylesheet';
+    el.href = href;
+    el.id = 'xn-reader-font-' + font;
+    document.head.append(el);
+  }
+  function applyReaderPrefs() {
+    readerPrefs = normalizeReaderPrefs(readerPrefs);
+    const root = document.documentElement;
+    root.style.setProperty('--reader-font-size', readerPrefs.fontSize + 'px');
+    root.style.setProperty('--reader-line-height', readerPrefs.lineHeight.toFixed(1));
+    root.style.setProperty('--reader-measure', READER_MEASURES[readerPrefs.measure] || READER_MEASURES[70]);
+    root.style.setProperty('--reader-paragraph-gap', '1.18em');
+    if (readerPrefs.font === 'default') delete root.dataset.readerFont;
+    else root.dataset.readerFont = readerPrefs.font;
+    loadReaderFont(readerPrefs.font);
+    paintPaper(readerPrefs.paper);
+    renderReaderPrefs();
+  }
+  function renderReaderPrefs() {
+    const panel = $('#reader-preferences');
+    if (!panel) return;
+    const size = $('#reader-font-size-value');
+    if (size) size.textContent = String(readerPrefs.fontSize);
+    const current = { ...readerPrefs, paper: currentPaper() };
+    $$('#reader-preferences [data-pref]').forEach(btn => {
+      const name = btn.dataset.pref;
+      const value = name === 'font' || name === 'paper' ? btn.dataset.value : Number(btn.dataset.value);
+      btn.setAttribute('aria-pressed', String(current[name] === value));
+    });
+    $$('[data-reader-prefs-toggle]').forEach(btn => {
+      btn.setAttribute('aria-expanded', String(!panel.hidden));
+    });
+  }
+  function positionReaderPrefs(toggle) {
+    const panel = $('#reader-preferences');
+    if (!panel || !toggle) return;
+    const rect = toggle.getBoundingClientRect();
+    const width = Math.min(panel.offsetWidth || 360, window.innerWidth - 24);
+    let left = rect.right - width;
+    if (left < 12) left = 12;
+    if (left + width > window.innerWidth - 12) left = Math.max(12, window.innerWidth - width - 12);
+    let top = rect.bottom + 8;
+    panel.style.left = left + 'px';
+    panel.style.top = top + 'px';
+    const height = panel.getBoundingClientRect().height;
+    if (top + height > window.innerHeight - 12) {
+      panel.style.top = Math.max(12, rect.top - height - 8) + 'px';
+    }
+  }
+  function prefsHost() {
+    const sheet = $('#reader-sheet');
+    return sheet?.open ? sheet : document.body;
+  }
+  function setReaderPrefsOpen(open, toggle) {
+    const panel = $('#reader-preferences');
+    if (!panel) return;
+    if (open) prefsHost().append(panel);
+    panel.hidden = !open;
+    if (open) {
+      if (panel.parentElement !== prefsHost()) prefsHost().append(panel);
+      positionReaderPrefs(toggle || $('[data-reader-prefs-toggle][aria-expanded="true"]') || $('[data-reader-prefs-toggle]'));
+    }
+    renderReaderPrefs();
+  }
+  function setReaderPref(name, value) {
+    if (name === 'paper') {
+      readerPrefs = { ...readerPrefs, paper: value };
+      persistReaderPrefs();
+      applyPaper(value, { persist: false });
+      renderReaderPrefs();
+      return;
+    }
+    readerPrefs = normalizeReaderPrefs({ ...readerPrefs, [name]: value });
+    persistReaderPrefs();
+    applyReaderPrefs();
+    renderReaderPrefs();
+  }
+  paintTheme();
+  applyReaderPrefs();
+  $('#theme-btn')?.addEventListener('click', () => {
+    setReaderPref('paper', currentTheme() === 'dark' ? 'light' : 'dark');
+  });
+  document.addEventListener('click', event => {
+    const toggle = event.target.closest('[data-reader-prefs-toggle]');
+    if (toggle) {
+      const panel = $('#reader-preferences');
+      const opening = Boolean(panel?.hidden);
+      setReaderPrefsOpen(opening, toggle);
+      event.preventDefault();
+      return;
+    }
+    const step = event.target.closest('[data-reader-font-step]');
+    if (step) {
+      setReaderPref('fontSize', readerPrefs.fontSize + Number(step.dataset.readerFontStep));
+      return;
+    }
+    const reset = event.target.closest('[data-reader-reset]');
+    if (reset) {
+      readerPrefs = { ...READER_PREF_DEFAULTS };
+      persistReaderPrefs();
+      applyReaderPrefs();
+      renderReaderPrefs();
+      return;
+    }
+    const pref = event.target.closest('#reader-preferences [data-pref]');
+    if (pref) {
+      const name = pref.dataset.pref;
+      setReaderPref(name, name === 'font' || name === 'paper' ? pref.dataset.value : Number(pref.dataset.value));
+      return;
+    }
+    const panel = $('#reader-preferences');
+    if (panel && !panel.hidden && !event.target.closest('#reader-preferences')) setReaderPrefsOpen(false);
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key !== 'Escape') return;
+    const panel = $('#reader-preferences');
+    if (!panel || panel.hidden) return;
+    event.preventDefault();
+    event.stopPropagation();
+    setReaderPrefsOpen(false);
+  }, true);
+  window.addEventListener('resize', () => {
+    const panel = $('#reader-preferences');
+    if (panel && !panel.hidden) positionReaderPrefs($('[data-reader-prefs-toggle][aria-expanded="true"]'));
+  });
+
+  // Filter the existing static cards; content and native links work without JS.
+  const discovery = $('[data-discovery]');
+  if (discovery) {
+    const grid = $('[data-news-grid]');
+    const cards = $$('.news-card', grid);
+    const search = $('#story-search');
+    const clear = $('[data-clear-search]');
+    const empty = $('[data-search-empty]');
+    const normalize = value => value.normalize('NFKC').toLocaleLowerCase().trim();
+    const index = cards.map(card => normalize(card.dataset.search || ''));
+    let kind = 'all', layout = discovery.dataset.defaultView;
+    function render(writeURL = true) {
+      const terms = normalize(search.value).split(/\s+/).filter(Boolean);
+      let count = 0;
+      cards.forEach((card, i) => {
+        card.hidden = !(kind === 'all' || card.dataset.kind === kind) || !terms.every(term => index[i].includes(term));
+        if (!card.hidden) count++;
+      });
+      grid.dataset.layout = layout;
+      grid.classList.toggle('is-filtered', kind !== 'all' || terms.length > 0);
+      $$('[data-filter]', discovery).forEach(button => button.setAttribute('aria-pressed', String(button.dataset.filter === kind)));
+      $$('[data-layout]', discovery).forEach(button => button.setAttribute('aria-pressed', String(button.dataset.layout === layout)));
+      $('[data-result-count]').textContent = count === cards.length ? `${count} 篇文章 · 最新在前` : `找到 ${count} 篇 · 共 ${cards.length} 篇`;
+      clear.hidden = !search.value;
+      empty.hidden = count !== 0;
+      $('[data-empty-description]').textContent = search.value.trim() ? `试试更短的关键词，或清除「${search.value.trim()}」与类型筛选。` : '这个类型暂时没有文章，试试查看全部内容。';
+      if (writeURL) {
+        const url = new URL(location.href);
+        for (const [key, value] of [['q', search.value.trim()], ['type', kind === 'all' ? '' : kind], ['view', layout === discovery.dataset.defaultView ? '' : layout]]) {
+          if (value) url.searchParams.set(key, value); else url.searchParams.delete(key);
+        }
+        history.replaceState(history.state, '', url.pathname + url.search + url.hash);
+      }
+    }
+    function restore() {
+      if (location.pathname.startsWith('/a/')) return;
+      const params = new URLSearchParams(location.search);
+      search.value = params.get('q') || '';
+      kind = ['text', 'video'].includes(params.get('type')) ? params.get('type') : 'all';
+      layout = ['journal', 'list'].includes(params.get('view')) ? params.get('view') : discovery.dataset.defaultView;
+      render(false);
+    }
+    search.addEventListener('input', () => render());
+    clear.addEventListener('click', () => { search.value = ''; render(); search.focus(); });
+    $$('[data-filter]', discovery).forEach(button => button.addEventListener('click', () => { kind = button.dataset.filter; render(); }));
+    $$('[data-layout]', discovery).forEach(button => button.addEventListener('click', () => { layout = button.dataset.layout; render(); }));
+    $('[data-reset-filters]').addEventListener('click', () => { kind = 'all'; search.value = ''; render(); search.focus(); });
+    window.addEventListener('popstate', restore);
+    discovery.hidden = false;
+    restore();
+  }
+  function suspendMedia(root) {
+    $$('video,audio', root).forEach(media => { try { media.pause(); } catch {} });
+    $$('iframe[src]', root).forEach(frame => {
+      frame.dataset.pausedSrc = frame.getAttribute('src');
+      frame.removeAttribute('src');
+    });
+  }
+  function resumeEmbeds(root) {
+    $$('iframe[data-paused-src]', root).forEach(frame => {
+      frame.setAttribute('src', frame.dataset.pausedSrc);
+      delete frame.dataset.pausedSrc;
+    });
+  }
+  function bindMedia(root) {
+    $$('img,video,audio', root).forEach(media => {
+      if (mediaBound.has(media)) return;
+      mediaBound.add(media);
+      const figure = media.closest('.media-figure');
+      const notice = figure && $('.media-error', figure);
+      let bufferingTimer = null, requestedPlayback = false;
+      function clearBuffering() {
+        clearTimeout(bufferingTimer); bufferingTimer = null;
+        if (notice?.dataset.mediaState === 'buffering') notice.hidden = true;
+      }
+      const failed = () => {
+        requestedPlayback = false; clearBuffering();
+        const cover = media.closest('[data-cover]');
+        if (cover) cover.closest('.news-card')?.classList.add('media-failed');
+        if (figure) {
+          if (notice) {
+            notice.textContent = /^(VIDEO|AUDIO)$/.test(media.tagName)
+              ? '此处暂时无法播放，请通过下方原文链接观看或收听。'
+              : '图片未能载入，请通过下方原文链接查看。';
+            notice.dataset.mediaState = 'failed'; notice.hidden = false;
+          }
+          media.hidden = true;
+          if (media.tagName === 'VIDEO') {
+            const poster = $('[data-video-fallback]', figure);
+            if (poster) poster.hidden = false;
+          }
+        }
+      };
+      media.addEventListener('error', failed);
+      if (/^(VIDEO|AUDIO)$/.test(media.tagName)) {
+        const armBuffering = () => {
+          if (!requestedPlayback || bufferingTimer || media.hidden) return;
+          bufferingTimer = setTimeout(() => {
+            bufferingTimer = null;
+            if (notice && figure.isConnected && requestedPlayback && !media.hidden && !media.closest('[hidden]')) {
+              notice.textContent = '外部媒体暂未能继续播放，可通过下方原文链接观看或收听。';
+              notice.dataset.mediaState = 'buffering'; notice.hidden = false;
+            }
+          }, 10000);
+        };
+        media.addEventListener('play', () => { requestedPlayback = true; armBuffering(); });
+        media.addEventListener('waiting', armBuffering);
+        media.addEventListener('stalled', armBuffering);
+        media.addEventListener('playing', clearBuffering);
+        ['pause', 'ended', 'emptied'].forEach(name => media.addEventListener(name, () => {
+          requestedPlayback = false; clearBuffering();
+        }));
+      }
+      if (media.tagName === 'IMG' && media.complete && media.naturalWidth === 0) failed();
+    });
+  }
+  bindMedia(document);
+
+  // Accessible manual-activation tabs; no JS leaves both complete sections and links intact.
+  function enhanceReader(article, scroller, onView) {
+    const tablist = $('[data-tabs]', article);
+    if (!tablist) return null;
+    const tabs = $$('[data-view]', tablist);
+    const panels = $$('[data-reader-panel]', article);
+    const id = article.dataset.articleId;
+    const memory = readerMemory.get(id) || {positions: {}, view: 'rewrite'};
+    readerMemory.set(id, memory);
+    const isWindow = scroller === window;
+    const getTop = () => isWindow ? window.scrollY : scroller.scrollTop;
+    const setTop = value => { if (isWindow) window.scrollTo(0, value); else scroller.scrollTop = value; };
+    const toolbar = tablist.closest('.reader-tabs');
+    const position = $('.reading-position', toolbar);
+    const progress = $('progress', toolbar);
+    const percent = $('[data-reading-percent]', toolbar);
+    let progressFrame = null;
+    function updateProgress() {
+      progressFrame = null;
+      if (!article.isConnected || !progress) return;
+      const panel = panels.find(item => !item.hidden);
+      if (!panel) return;
+      const viewport = isWindow ? window.innerHeight : scroller.clientHeight;
+      const origin = isWindow ? 0 : scroller.getBoundingClientRect().top;
+      const top = panel.getBoundingClientRect().top - origin;
+      const distance = panel.getBoundingClientRect().height - viewport + toolbar.offsetHeight;
+      const value = distance <= 0 ? (top < viewport ? 100 : 0) : Math.round(Math.max(0, Math.min(1, (toolbar.offsetHeight - top) / distance)) * 100);
+      progress.value = value;
+      percent.textContent = value + '%';
+    }
+    function scheduleProgress() { if (progressFrame == null) progressFrame = nextFrame(updateProgress); }
+    if (position) position.hidden = false;
+    scroller.addEventListener('scroll', scheduleProgress, {passive: true});
+    window.addEventListener('resize', scheduleProgress);
+    article.addEventListener('load', scheduleProgress, true);
+    const observer = typeof ResizeObserver === 'function' ? new ResizeObserver(scheduleProgress) : null;
+    panels.forEach(panel => observer?.observe(panel));
+    const toolbarTop = () => Math.max(0, toolbar.getBoundingClientRect().top + getTop() - (isWindow ? 0 : scroller.getBoundingClientRect().top));
+    let view = null, generation = 0;
+    article.classList.add('reader-enhanced');
+    tablist.setAttribute('role', 'tablist');
+    tabs.forEach(tab => {
+      tab.setAttribute('role', 'tab');
+      tab.setAttribute('aria-controls', tab.dataset.view);
+    });
+    panels.forEach(panel => {
+      panel.setAttribute('role', 'tabpanel');
+      panel.setAttribute('tabindex', '0');
+      panel.setAttribute('aria-labelledby', 'tab-' + panel.dataset.readerPanel);
+    });
+    function remember() { if (view) memory.positions[view] = getTop(); memory.view = view; }
+    function show(next, {initial = false, updateURL = true} = {}) {
+      if (!['rewrite', 'original'].includes(next) || view === next) return;
+      const thisGeneration = ++generation;
+      if (view) {
+        remember();
+        const old = panels.find(panel => panel.dataset.readerPanel === view);
+        if (old) suspendMedia(old);
+      }
+      view = next;
+      memory.view = next;
+      panels.forEach(panel => {
+        panel.hidden = panel.dataset.readerPanel !== next;
+        if (!panel.hidden) resumeEmbeds(panel);
+        else suspendMedia(panel);
+      });
+      tabs.forEach(tab => {
+        const selected = tab.dataset.view === next;
+        tab.setAttribute('aria-selected', String(selected));
+        tab.setAttribute('tabindex', selected ? '0' : '-1');
+      });
+      if (updateURL) onView(next);
+      const saved = memory.positions[next];
+      // First rewrite starts at its title; first original starts at the visible tab bar.
+      if (!initial || next === 'original' || saved != null) {
+        nextFrame(() => {
+          if (thisGeneration === generation && article.isConnected) setTop(saved ?? toolbarTop());
+        });
+      }
+      scheduleProgress();
+    }
+    tabs.forEach(tab => tab.addEventListener('click', event => {
+      if (event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return;
+      event.preventDefault();
+      show(tab.dataset.view);
+    }));
+    tablist.addEventListener('keydown', event => {
+      const index = tabs.indexOf(document.activeElement);
+      if (index < 0) return;
+      if (event.key === ' ') { event.preventDefault(); show(tabs[index].dataset.view); return; }
+      let target = null;
+      if (event.key === 'ArrowRight') target = tabs[(index + 1) % tabs.length];
+      if (event.key === 'ArrowLeft') target = tabs[(index - 1 + tabs.length) % tabs.length];
+      if (event.key === 'Home') target = tabs[0];
+      if (event.key === 'End') target = tabs.at(-1);
+      if (target) { event.preventDefault(); safeFocus(target); }
+    });
+    show(location.hash === '#original' ? 'original' : 'rewrite', {initial: true, updateURL: false});
+    bindMedia(article);
+    return {show, remember, dispose() {
+      scroller.removeEventListener('scroll', scheduleProgress);
+      window.removeEventListener('resize', scheduleProgress);
+      article.removeEventListener('load', scheduleProgress, true);
+      observer?.disconnect();
+      if (progressFrame != null) cancelAnimationFrame(progressFrame);
+    }};
+  }
+  function replaceViewURL(view) {
+    const url = new URL(location.href);
+    url.hash = view === 'original' ? 'original' : 'rewrite';
+    history.replaceState(history.state, '', url.pathname + url.search + url.hash);
+  }
+  const directArticle = $('.site-main > [data-article-id]');
+  if (directArticle) {
+    const direct = enhanceReader(directArticle, window, replaceViewURL);
+    window.addEventListener('hashchange', () => direct?.show(location.hash === '#original' ? 'original' : 'rewrite', {updateURL: false}));
+    window.addEventListener('pagehide', () => { direct?.remember(); suspendMedia(directArticle); });
+  }
+
+  const sheet = $('#reader-sheet');
+  const grid = $('[data-news-grid]');
+  if (!sheet || !grid) return;
+  const scroll = $('.sheet-scroll', sheet);
+  const closeButton = $('[data-close-sheet]', sheet);
+  const pageRoots = $$('.site-header,.site-main,.site-footer');
+  const listTitle = document.title;
+  const listCanonical = $('link[rel="canonical"]')?.href;
+  const cache = new Map();
+  let active = null, controller = null, viewController = null, sequence = 0;
+  const canAnimate = !window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+  history.scrollRestoration = 'manual';
+  const sheetState = () => history.state?.xnewsSheet;
+  const safePath = path => /^\/a\/[a-z0-9-]+\/?$/.test(path);
+  const prefetching = new Map();
+  const readerURLs = new Map($$('[data-open-reader]', grid).map(a => [new URL(a.href, location.href).pathname, a.dataset.readerSrc]));
+  const requestURL = path => readerURLs.get(path) || path;
+  // Warm only a link the reader shows intent to open; never preload media or all stories.
+  function prefetchArticle(event) {
+    if (event.type === 'pointerover' && event.pointerType === 'touch') return;
+    const connection = navigator.connection;
+    if (connection?.saveData || /(^|-)2g$/.test(connection?.effectiveType || '')) return;
+    const anchor = event.target.closest?.('[data-open-reader]');
+    if (!anchor) return;
+    const url = new URL(anchor.href, location.href), path = url.pathname;
+    if (url.origin !== location.origin || !safePath(path) || cache.has(path) || prefetching.has(path) || prefetching.size >= 2) return;
+    const abort = new AbortController();
+    const timer = setTimeout(() => abort.abort(), 8000);
+    const promise = fetch(requestURL(path), {signal: abort.signal, priority: 'low', headers: {'Accept': 'text/html'}})
+      .then(response => { if (!response.ok) throw new Error('Prefetch failed'); return response.text(); })
+      .then(html => {
+        const raw = new DOMParser().parseFromString(html, 'text/html').querySelector('[data-article-id]');
+        if (!raw || '/a/' + raw.dataset.articleId !== path.replace(/\/$/, '')) return null;
+        cache.set(path, html);
+        if (cache.size > 12) cache.delete(cache.keys().next().value);
+        return html;
+      }).catch(() => null).finally(() => { clearTimeout(timer); if (prefetching.get(path)?.promise === promise) prefetching.delete(path); });
+    prefetching.set(path, {promise, abort});
+  }
+  grid.addEventListener('pointerover', prefetchArticle);
+  grid.addEventListener('focusin', prefetchArticle);
+  grid.addEventListener('pointerdown', prefetchArticle);
+  async function readyPrefetch(path) {
+    const pending = prefetching.get(path);
+    if (!pending) return null;
+    let timer;
+    try {
+      // A click is foreground work. Do not inherit an eight-second speculative
+      // request deadline when that request is queued or stalled on a slow link.
+      const ready = await Promise.race([pending.promise, new Promise(resolve => { timer = setTimeout(() => resolve(null), 120); })]);
+      if (!ready) pending.abort.abort();
+      return ready;
+    } finally { clearTimeout(timer); }
+  }
+  function togglePageInert(value) { pageRoots.forEach(element => { element.inert = value; }); }
+  function showSheet(keyboard) {
+    if (sheet.open) return;
+    document.body.classList.add('sheet-open');
+    togglePageInert(true);
+    if (typeof sheet.showModal === 'function') sheet.showModal();
+    else { sheet.setAttribute('open', ''); sheet.classList.add('sheet-fallback'); sheet.setAttribute('role', 'dialog'); sheet.setAttribute('aria-modal', 'true'); }
+    if (!keyboard && canAnimate && typeof sheet.animate === 'function') {
+      sheet.animate([{transform: 'translateY(16px)', opacity: .8}, {transform: 'translateY(0)', opacity: 1}], {duration: 180, easing: 'cubic-bezier(.23,1,.32,1)'});
+    }
+    safeFocus(closeButton);
+  }
+  function loading() {
+    scroll.setAttribute('aria-busy', 'true');
+    scroll.innerHTML = '<div class="sheet-status" role="status"><p>正在打开文章…</p><div aria-hidden="true"><div class="skeleton-title"></div><div class="skeleton-title short"></div><div class="skeleton-line"></div><div class="skeleton-line"></div><div class="skeleton-line short"></div></div></div>';
+    scroll.scrollTop = 0;
+  }
+  function errorState(path, sourceURL) {
+    scroll.removeAttribute('aria-busy');
+    scroll.replaceChildren();
+    const status = document.createElement('section'); status.className = 'sheet-status'; status.setAttribute('role', 'alert');
+    const title = document.createElement('h2'); title.textContent = '文章暂时未能打开';
+    const description = document.createElement('p'); description.textContent = '选刊和阅读位置都还在。可以重试，或打开独立文章页。';
+    const retry = document.createElement('button'); retry.type = 'button'; retry.className = 'retry-button'; retry.textContent = '重试'; retry.addEventListener('click', () => loadArticle(path, sourceURL));
+    const link = document.createElement('a'); link.href = path; link.textContent = '独立文章页 ↗';
+    status.append(title, description, retry, link);
+    if (sourceURL) { const source = document.createElement('a'); source.href = sourceURL; source.target = '_blank'; source.rel = 'noopener noreferrer'; source.textContent = '去原文 ↗'; status.append(source); }
+    scroll.append(status);
+  }
+  async function loadArticle(path, sourceURL = '') {
+    if (!safePath(path)) return;
+    const ownSequence = ++sequence;
+    controller?.abort();
+    viewController?.remember(); viewController?.dispose(); viewController = null;
+    suspendMedia(scroll);
+    loading();
+    controller = new AbortController();
+    const signal = controller.signal;
+    const timeout = setTimeout(() => controller?.signal === signal && controller.abort(), 12000);
+    try {
+      let html = cache.get(path) || await readyPrefetch(path);
+      if (ownSequence !== sequence || !active) return;
+      if (signal.aborted) throw new Error('Article load timed out');
+      if (!html) {
+        const response = await fetch(requestURL(path), {signal, priority: 'high', headers: {'Accept': 'text/html'}});
+        if (!response.ok) throw new Error('HTTP ' + response.status);
+        html = await response.text();
+      }
+      if (ownSequence !== sequence || !active) return;
+      const parsed = new DOMParser().parseFromString(html, 'text/html');
+      const raw = $('[data-article-id]', parsed);
+      if (!raw || '/a/' + raw.dataset.articleId !== path.replace(/\/$/, '')) throw new Error('Article mismatch');
+      cache.set(path, html);
+      if (cache.size > 12) cache.delete(cache.keys().next().value);
+      const article = document.importNode(raw, true);
+      // Set panel visibility before attaching media to the live document.
+      viewController = enhanceReader(article, scroll, view => {
+        replaceViewURL(view);
+        $('[data-sheet-permalink]', sheet).href = location.pathname + location.search + location.hash;
+      });
+      scroll.replaceChildren(article);
+      scroll.removeAttribute('aria-busy');
+      document.title = parsed.title;
+      $('link[rel="canonical"]')?.setAttribute('href', 'https://xnews.qiaomu.ai' + path);
+      $('[data-sheet-permalink]', sheet).href = path + location.hash;
+      nextFrame(() => { if (ownSequence === sequence) bindMedia(article); });
+    } catch (error) {
+      if (ownSequence !== sequence || !active) return;
+      errorState(path, sourceURL);
+    } finally { clearTimeout(timeout); }
+  }
+  function openFromCard(anchor, keyboard) {
+    const url = new URL(anchor.href, location.href);
+    if (url.origin !== location.origin || !safePath(url.pathname)) return false;
+    const state = {path: url.pathname, listURL: location.pathname + location.search + location.hash, listY: window.scrollY, focusId: anchor.id, sourceURL: anchor.dataset.sourceUrl || ''};
+    history.replaceState({...history.state, xnewsList: {url: state.listURL, y: state.listY, focusId: state.focusId}}, '', location.href);
+    history.pushState({xnewsSheet: state}, '', url.pathname);
+    active = state;
+    $('[data-sheet-permalink]', sheet).href = url.pathname;
+    showSheet(keyboard);
+    loadArticle(state.path, state.sourceURL);
+    return true;
+  }
+  function finishClose() {
+    const previous = active;
+    ++sequence;
+    controller?.abort(); controller = null;
+    viewController?.remember(); viewController?.dispose(); viewController = null;
+    suspendMedia(scroll);
+    if (typeof sheet.close === 'function' && sheet.open) sheet.close();
+    sheet.removeAttribute('open'); sheet.classList.remove('sheet-fallback');
+    togglePageInert(false);
+    document.body.classList.remove('sheet-open');
+    scroll.replaceChildren(); scroll.removeAttribute('aria-busy');
+    active = null;
+    document.title = listTitle;
+    if (listCanonical) $('link[rel="canonical"]')?.setAttribute('href', listCanonical);
+    nextFrame(() => {
+      if (active) return;
+      window.scrollTo(0, previous?.listY ?? history.state?.xnewsList?.y ?? 0);
+      safeFocus(document.getElementById(previous?.focusId || history.state?.xnewsList?.focusId || '') || $('.edition-line h1'));
+    });
+  }
+  function requestClose() {
+    if (!active) return;
+    if (sheetState()) history.back(); else finishClose();
+  }
+  grid.addEventListener('click', event => {
+    const anchor = event.target.closest('[data-open-reader]');
+    if (!anchor || event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.altKey || event.shiftKey || anchor.target === '_blank' || anchor.hasAttribute('download')) return;
+    if (openFromCard(anchor, event.detail === 0)) event.preventDefault();
+  });
+  closeButton.addEventListener('click', requestClose);
+  sheet.addEventListener('cancel', event => { event.preventDefault(); requestClose(); });
+  sheet.addEventListener('keydown', event => {
+    if (event.key === 'Escape') { event.preventDefault(); requestClose(); return; }
+    if (event.key !== 'Tab') return;
+    const focusables = $$('a[href],button:not(:disabled),[tabindex="0"],video[controls],audio[controls]', sheet).filter(element => !element.closest('[hidden]'));
+    const first = focusables[0], last = focusables.at(-1);
+    if (event.shiftKey && (document.activeElement === first || document.activeElement === sheet)) { event.preventDefault(); safeFocus(last); }
+    else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); safeFocus(first); }
+  });
+  window.addEventListener('popstate', () => {
+    const state = sheetState();
+    if (state && safePath(state.path)) {
+      active = state;
+      showSheet(true);
+      loadArticle(state.path, state.sourceURL);
+    } else if (active) finishClose();
+  });
+  window.addEventListener('pagehide', () => { viewController?.remember(); suspendMedia(scroll); controller?.abort(); });
+})();
+</script>
+</body>
+</html>
