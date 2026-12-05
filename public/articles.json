@@ -1,5 +1,21 @@
 [
   {
+    "id": "anthropic-pacing-frontier",
+    "date": "2026-12-04",
+    "title": "三个Sonnet损失几乎一样，内部能力指数却从130升到140",
+    "dek": "Anthropic首席科学家Jared Kaplan公布自家预训练损失曲线，认为损失看不到强化学习带来的能力提升，也不适合单独当作前线节奏的上限。",
+    "url": "/a/anthropic-pacing-frontier",
+    "source_url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+    "tags": [
+      "Anthropic",
+      "Jared Kaplan",
+      "pretraining",
+      "loss",
+      "safety",
+      "evaluation"
+    ]
+  },
+  {
     "id": "anthropic-finding-logic-bugs",
     "date": "2026-12-02",
     "title": "不给提示时，智能体代码审查从21个历史逻辑漏洞里找出了11个",
