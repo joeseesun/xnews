@@ -5,8 +5,339 @@
     <link>https://xnews.qiaomu.ai/zh</link>
     <description>中文推特圈日刊，按主题整理。这不是对单一英文原文的乔木改写；海外发现请订阅 https://xnews.qiaomu.ai/feed.xml。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 05 Dec 2026 00:17:17 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 11:55:33 +0000</lastBuildDate>
     <atom:link href="https://xnews.qiaomu.ai/feed-zh.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>假消息砸了比特币，抖音 CLI 开放一天就被砍</title>
+      <link>https://xnews.qiaomu.ai/zh/zh-circle-2026-12-05</link>
+      <guid isPermaLink="true">https://xnews.qiaomu.ai/zh/zh-circle-2026-12-05</guid>
+      <pubDate>Fri, 04 Dec 2026 16:00:00 +0000</pubDate>
+      <author>X News · 乔木</author>
+      <description><![CDATA[<p><em>今天凌晨，Martin Shkreli 声称 OpenAI 证明了 P=BQP，比特币一度跌到 4.5 万美元附近。OpenAI 科学家随后公开否认。同一天，抖音把昨天下午刚上线的官方 CLI 从 47 个命令砍到只剩 9 个。</em></p>
+<p>今天凌晨，一条未经证实的帖，把比特币砸到了 4.5 万美元附近。发帖的人是以前靠炒药出了名、后来又因证券欺诈坐过牢的 Martin Shkreli。他声称 OpenAI 已经证明了 P=BQP，并把结果告知了美国情报部门。OpenAI 的科学家随后公开否认。</p>
+<p>同一天，抖音把昨天下午刚开放的官方 CLI，从 47 个命令砍到只剩 9 个。发布、评论、观看历史和 AI 分身都没了。向阳乔木猜测，可能是被黑产利用了。</p>
+<p>Anthropic 的人则说了一件更反直觉的事：今年大多数 Claude 模型，包括那些把能力往前推的，训练算力都不到加州监管线 1e26 FLOPs。Orange AI 把它和 MiniMax M4 能在国产卡上做大规模强化学习，写成了同一件事。</p>
+<h2>一条谣言，就够把市场吓一跳</h2>
+<h4>Max For AI <a href="https://x.com/MaxForAI" rel="noopener noreferrer">@MaxForAI</a></h4>
+<p>凌晨这条消息先在圈里炸开。Max For AI 写到，Martin Shkreli 援引消息人士称，OpenAI 已向美国情报部门披露 P=BQP 的研究成果，眼下计算开销还极大，但将来可能降到可用水平，现有密码学系统会受到冲击。</p>
+<p>几个小时后，他改口报了好消息：密码学暂时不用完蛋。OpenAI 研究员 Dan Roberts 和首席研究官 Mark Chen 已先后公开否认。不过他补了一句更耐人寻味的话。12 月 2 日，美国国家安全局确实发过公告，确认美国前沿 AI 公司已经向政府披露了影响部分现有密码系统安全性的研究发现，并要求加速向后量子密码学迁移。Mark Chen 辟谣时也重申了这一点。也就是说，P=BQP 的传闻被否认了，但 AI 在密码学上拿到了有实际安全影响的成果，这件事已经被美国政府确认。至于到底发现了什么，目前还没有完整的公开信息。</p>
+<p>他还写了一场更像乌龙的事。12 月 3 日晚，DeepSeek 在官网发布《AI 系统性风险管理政策摘要》，第一次写明在何种情况下可能不再公开前沿模型权重，路透社、彭博社、华尔街日报和 The Information 都跟了报道。12 月 4 日凌晨 1 点左右，这份文件的官网入口被撤下。圈里流传的说法是，个别法务员工为了赶欧盟《人工智能法案》的要求，在理解不完整的情况下用 AI 辅助起草，未经内部审核就发上了官网，内容与公司战略不符，公司发现后立刻撤下，并规范了对外发布流程。文件被撤下已经有多方证实，但上述原因尚未得到 DeepSeek 公开确认。Max For AI 说，如果属实，就是一家顶尖 AI 公司用 AI 起草了一份管理 AI 风险的文件，结果这份文件本身成了需要管理的风险。</p>
+<p>来源：<a href="https://x.com/MaxForAI/status/2128967328608268398" rel="noopener noreferrer">凌晨的 P=BQP 传闻</a> · <a href="https://x.com/MaxForAI/status/2129119345972543871" rel="noopener noreferrer">辟谣和 NSA 公告</a> · <a href="https://x.com/MaxForAI/status/2128970276214084015" rel="noopener noreferrer">DeepSeek 政策文件被撤</a></p>
+<h4>AB Kuai.Dong <a href="https://x.com/_FORAB" rel="noopener noreferrer">@_FORAB</a></h4>
+<p>AB Kuai.Dong 拿到了 OpenAI 科学家 Dan Roberts 的独家回应：Martin Shkreli 传播的相关谣言是假的。他指出，这个人和前阵子恶意传播密码学被攻破的人，背景往往类似，一边制造恐慌，一边兜售自家服务。</p>
+<p>他把 Shkreli 的履历写得很完整。此人外号「药神哥」，2015 年把抗寄生虫药达拉匹林的批发价从每片 13.5 美元炒到 750 美元出了名，后来因证券欺诈被判有罪，2018 年确认刑期 7 年，并被永久禁止担任上市公司高管，2022 年 5 月提前出狱。出狱后他做金融软件，是 DL Software 的联合创始人，产品叫 Godel Terminal，号称对标彭博终端。为了展示消息推送有多独家，他用彭博消息的格式，推送了 OpenAI 向美国情报机构披露 P=BQP 这个虚假快讯。链上追踪博主 ZachXBT 还翻出更早的记录：2024 年他发行过一个冒充特朗普家族官方的 DJT 币，后来归零。</p>
+<p>市场这边，他写到早间比特币跌至 45000 美元，以太坊跌至 1420 美元。马斯克在过去 48 小时里第 4 次为比特币站台。他还补了持仓：特斯拉持有 11509 枚，买入均价 33539 美元；SpaceX 持有 18712 枚，均价 35325 美元；两家合计 30221 枚，平均成本约 34645 美元。</p>
+<p>另一头更硬。他根据英伟达向美国证券交易委员会提交的文件写道，正式季报将延期提交，宽限期 5 天，原因是董事会还在调查黄仁勋等人的事情，公司还发现财务报告内部控制存在重大缺陷，这可能会导致未来财报数据出现重大错误。</p>
+<p>他还写到，没想到能看到现任美国总统的公司被追加保证金、被迫补仓。11 月底这家公司刚拿比特币做抵押，借了 4.5 亿美元去回购可转债，借完不到一周就被抵押物暴跌反杀。qinbafrank 后来补了数字：这笔和 Blockchain.com 签订的 2 亿美元比特币质押贷款差点被强制平仓，追加了 2500 万美元保证金才躲过。</p>
+<p>傍晚他又记下，全球最大的加密货币交易所币安在周末发布声明，加入抗量子升级阵营。币安说，量子计算机现在还破解不了比特币，不必恐慌转移资产，但会提前把冷钱包里的币，分批挪到从未在链上暴露过公钥的新地址，并拿出至少 1000 万美元成立专项基金。他最后叹了一句：现在随便一条猜测性的假新闻，就能给比特币瞬间插针 2000 美元。</p>
+<p>来源：<a href="https://x.com/_FORAB/status/2129005545340411970" rel="noopener noreferrer">Dan Roberts 辟谣</a> · <a href="https://x.com/_FORAB/status/2129020000178765835" rel="noopener noreferrer">药神哥的履历</a> · <a href="https://x.com/_FORAB/status/2129060589439979899" rel="noopener noreferrer">假币旧案</a> · <a href="https://x.com/_FORAB/status/2129010125881184593" rel="noopener noreferrer">币价和持仓亏损</a> · <a href="https://x.com/_FORAB/status/2129040791716892962" rel="noopener noreferrer">马斯克再站台</a> · <a href="https://x.com/_FORAB/status/2129054323980304499" rel="noopener noreferrer">特斯拉和 SpaceX 持仓</a> · <a href="https://x.com/_FORAB/status/2129015981020426288" rel="noopener noreferrer">英伟达季报延期</a> · <a href="https://x.com/_FORAB/status/2129045650184818942" rel="noopener noreferrer">追加保证金</a> · <a href="https://x.com/_FORAB/status/2129163727945838919" rel="noopener noreferrer">币安加入抗量子</a> · <a href="https://x.com/_FORAB/status/2129165520679428509" rel="noopener noreferrer">假新闻插针</a></p>
+<h4>qinbafrank <a href="https://x.com/qinbafrank" rel="noopener noreferrer">@qinbafrank</a></h4>
+<p>qinbafrank 一早先踩了刹车。他写，这是一个未经证实的说法，只有单一来源，也没有论文，发布者本身有证券欺诈定罪，Godel Terminal 还是他自己的产品，这条推文同时也是在给它做宣传。随后他转发了 Dan Roberts 的确认：OpenAI 没有这个结果。</p>
+<p>他更担心的是，这种恐慌会怎么被用。安全业务不像降本增效，目标是降低潜在损失，本身不好量化；要让企业加投入，往往靠重大安全事件，或者对未来风险的恐惧。大模型厂商现在既造矛又造盾，制造恐惧的动机并不弱。末日恐慌搞多了，会让民众对 AI 更反感，再叠上就业和基建推高物价，可能给主张限制前沿模型的力量提供政治空间。</p>
+<p>下午他看到 Anthropic 联创 Sam McCandlish 说，外界高估了 Claude 的训练算力，并建议把大型 AI 开发商的监管算力门槛从 1e26 降到 1e25 FLOPs。qinbafrank 认为，市场听见的不是技术细节，而是「训练不需要那么多算力了」，硬件和算力产业链可能再被砸一遍。他特别点出时机：正赶上 11 月大跌后的反弹、英伟达 10-Q 延期，以及华尔街日报称 OpenAI 四季度营收不及预期。在他看来，这是借监管之名限制竞争对手获取算力。</p>
+<p>他还判断，明年美国新一届国会讨论限制前沿模型继续开发，已经是大概率事件。如果 AI 安全问题开始涉及普通人的银行账户、通信和金融资产，公众态度就可能从经济利益上的不满，转成对技术本身的不信任。</p>
+<p>来源：<a href="https://x.com/qinbafrank/status/2128994019120497040" rel="noopener noreferrer">先指出传闻靠不住</a> · <a href="https://x.com/qinbafrank/status/2129003699943219262" rel="noopener noreferrer">OpenAI 科学家确认没有此结果</a> · <a href="https://x.com/qinbafrank/status/2129007322794180798" rel="noopener noreferrer">Shkreli 的旧案</a> · <a href="https://x.com/qinbafrank/status/2129016894724477005" rel="noopener noreferrer">恐惧和安全生意</a> · <a href="https://x.com/qinbafrank/status/2129089293843136732" rel="noopener noreferrer">算力表态的时机</a> · <a href="https://x.com/qinbafrank/status/2129122064481280049" rel="noopener noreferrer">国会和监管风险</a> · <a href="https://x.com/qinbafrank/status/2129132425527881797" rel="noopener noreferrer">质押贷款补仓</a> · <a href="https://x.com/qinbafrank/status/2129142834716668017" rel="noopener noreferrer">币安专项基金</a></p>
+<h4>郭宇 guoyu.eth <a href="https://x.com/turingou" rel="noopener noreferrer">@turingou</a></h4>
+<p>谣言还没被否认的早上，郭宇写：我们已经身处奇点之中，一个明显特征是最近的新闻非常混乱。昨天时间线上还在说，应该在 6 个月之内把加密迁到后量子时代；结果一小时前，又有消息称 OpenAI 证明了量子计算能做到的事，传统计算机靠改进算法也能做到。</p>
+<p>来源：<a href="https://x.com/turingou/status/2128973344414499145" rel="noopener noreferrer">混乱的新闻</a></p>
+<h4>Max For AI <a href="https://x.com/MaxForAI" rel="noopener noreferrer">@MaxForAI</a></h4>
+<p>傍晚他又记下，OpenAI 研究员 Vie McCoy 宣布离职，将全职投入人类与 AI 的共同进化。McCoy 担心的不是人类灭绝，而是 p(zoo)：超级智能不必消灭人类，甚至可以给人充足的物质、医疗和娱乐，代价是人类永久失去对自身命运的控制权。他主张放缓前沿模型，用神经技术提升人类智能，让人类自己也成为超级智能，而不是只给超级智能当引导程序。Max For AI 觉得，过去几年硅谷主要在加速主义和 AI 安全主义之间争论，现在又有人想立一个共同进化派。</p>
+<p>同一天，他还整理了比尔·盖茨写给美国国会的信。盖茨呼吁新一届国会在 2027 年上任后的前 100 天里推进七项工作，包括建立有实权的跨部门 AI 管理机构、提前应对大规模失业、要求前沿模型发布前向政府提交安全评估，以及在 G7 峰会前纳入某种形式的中美合作。盖茨承认，自己过去一直希望技术进步越快越好，面对 AI，他的想法变了。</p>
+<p>来源：<a href="https://x.com/MaxForAI/status/2129129426889867511" rel="noopener noreferrer">Vie McCoy 离职</a> · <a href="https://x.com/MaxForAI/status/2128972771552305180" rel="noopener noreferrer">盖茨写给国会的信</a></p>
+<h2>官方 CLI 开放一天，就只剩 9 个命令了</h2>
+<h4>歸藏(guizang.ai) <a href="https://x.com/op7418" rel="noopener noreferrer">@op7418</a></h4>
+<p>歸藏说，白高兴了。昨天下午，抖音大幅砍掉了官方 CLI 的多个功能，47 个命令只剩 9 个。比较主要的发布内容、查看观看和互动历史、评论互动，以及 AI 分身和自建 Agent 都砍掉了。只留下用户与社交关系，以及自己作品的读写与解析，无法再做第三方和别人的数据分析。他后来补了两句：砍得基本不可用了；连自己粉丝数都看不了了。</p>
+<p>早上他先看到另一条好消息：Antigravity 正式支持香港和澳门使用了。</p>
+<p>来源：<a href="https://x.com/op7418/status/2129073337582354760" rel="noopener noreferrer">CLI 被砍到 9 个命令</a> · <a href="https://x.com/op7418/status/2129075063513358350" rel="noopener noreferrer">砍得基本不可用</a> · <a href="https://x.com/op7418/status/2129075137089839573" rel="noopener noreferrer">粉丝数也看不了</a> · <a href="https://x.com/op7418/status/2129035451457794543" rel="noopener noreferrer">Antigravity 支持港澳</a></p>
+<h4>向阳乔木 <a href="https://x.com/vista8" rel="noopener noreferrer">@vista8</a></h4>
+<p>有人在他帖下问，为什么刚还说抖音 CLI 值得小红书和腾讯学，转头就关掉不少功能，是不是内部意见不统一。向阳乔木回了一句：猜测是被黑产利用了，等后续发展。</p>
+<p>凌晨他还写了 Qwen4-35B-A3B 开源，开源社区反馈不错，并做了个命名小科普：B 是 Billion，35B 就是 350 亿参数；A 是 Active，A3B 就是每次只激活 30 亿参数。</p>
+<p>来源：<a href="https://x.com/vista8/status/2129164167718523261" rel="noopener noreferrer">猜测被黑产利用</a> · <a href="https://x.com/vista8/status/2128895470613516542" rel="noopener noreferrer">Qwen 命名小科普</a></p>
+<h4>宝玉 <a href="https://x.com/dotey" rel="noopener noreferrer">@dotey</a></h4>
+<p>宝玉也记下了 Antigravity 现已支持香港和澳门。</p>
+<p>他还翻译并推荐了 Anthropic 工程师 Felix Rieseberg 的文章《垃圾内容制造机也可以是绝佳的文字编辑》。Felix 的判断是，代码能不能跑、数学题对不对，机器自己能测；一段话有没有灵气，电脑没法判断，只能靠人打分，于是熟悉、顺耳、四平八稳的文字更容易得高分。要用好 AI 写作，关键是别把它当作者，要当思考陪练和文字编辑：自己写初稿，让 AI 审稿和拷问。</p>
+<p>他另外还转了一句判断：快手被老系统拖累了，要去为 AI 解决大量本不该存在的问题。</p>
+<p>来源：<a href="https://x.com/dotey/status/2128951419625685077" rel="noopener noreferrer">Antigravity 支持港澳</a> · <a href="https://x.com/dotey/status/2129078824780378514" rel="noopener noreferrer">当编辑，别当作者</a> · <a href="https://x.com/dotey/status/2129132435556241641" rel="noopener noreferrer">快手和老系统</a></p>
+<h2>训练没那么费算力，审美却被摆上台面比</h2>
+<h4>Orange AI <a href="https://x.com/oran_ge" rel="noopener noreferrer">@oran_ge</a></h4>
+<p>Orange AI 觉得 Anthropic 首席科学家这篇文章有点反直觉。文章说，外界一直高估了前沿模型的算力需求，Anthropic 今年发布的大多数 Claude 模型，包括那些推动了能力前沿的，训练计算量都低于 1e26 FLOPs。这个数字之所以重要，是因为它是加州 SB 53 的触发线，过线就得按前沿模型报安全框架，GPT-4.5 大概就是这个计算量。现在 Anthropic 等于说，训练一个危险的前沿模型，根本不必过线。</p>
+<p>他解释，这是因为 AI 把研发生产率大幅抬上去了，不再需要那么多计算量也能训出前沿模型。Anthropic 还强调，能力大幅提升里，作用更大的其实是大规模强化学习，所以限制算力不能只限制预训练，也要限制大规模 RL 的算力。有趣的是，MiniMax M4 刚发过报告，说大规模 RL 其实不必用英伟达的卡，国产卡也能搞定。他把这两件事写成了连在一起的一条线。</p>
+<p>白天他做了个更轻松的实验。早晨分别用 Fable、Neon、Sol、M4 给 orangesai.com 做了四个个人主页，图片顺序打乱，让大家盲测哪个模型审美最好，后来又加了 DeepSeek Flash 做对照，提示词都一样。公布的答案是：1 是 M4，2 是 Sol，3 是 Neon，4 是 Fable。他觉得第 4 张静态看有点吃亏，去官网看动态版会发现很多小巧思，还把橘子和落日的意象融在一起，他自己还是最喜欢 Fable。</p>
+<p>谈到本地模型，他笑着说，Qwen4 35B 是达到 Luna 水平的本地模型；考虑到是本地，已经相当不错。</p>
+<p>来源：<a href="https://x.com/oran_ge/status/2129152682414022928" rel="noopener noreferrer">算力需求被高估</a> · <a href="https://x.com/oran_ge/status/2129153346791710950" rel="noopener noreferrer">原文链接</a> · <a href="https://x.com/oran_ge/status/2129074793160871948" rel="noopener noreferrer">审美盲测</a> · <a href="https://x.com/oran_ge/status/2129093706053484853" rel="noopener noreferrer">公布答案</a> · <a href="https://x.com/oran_ge/status/2129120074435060119" rel="noopener noreferrer">本地模型到了 Luna 水平</a></p>
+<h4>思维怪怪 <a href="https://x.com/0xLogicrw" rel="noopener noreferrer">@0xLogicrw</a></h4>
+<p>思维怪怪把 Sam McCandlish 的话写得更细。Anthropic 联合创始人兼首席架构师说，公司今年发布的大多数 Claude 模型，包括将能力推向新高的前沿版本，单次训练算力都不到 1e26 FLOPs，不少甚至远低于这个水平。在他看来，近来能力跃升很大程度上源于算法改进；随着 AI 越来越多地参与算法研究，哪怕单次训练规模不再大幅扩张，前沿进展依然会继续提速。</p>
+<p>监管上，加州 SB 53 规定训练算力超过 1e26 FLOPs 才算「前沿模型」，发生严重安全事故须向州政府强制上报。但加州政府 11 月的评估报告指出，单靠这条算力线卡不住低算力的高危模型。McCandlish 说，Anthropic 当初支持 SB 53 时就把 1e26 当成起步线，自今年 6 月起更主张针对大型 AI 公司，把门槛降到十分之一，也就是 1e25 FLOPs。他承认，真把门槛降下来，Anthropic 自己受的影响可能比大多数同行都大，但他们依然认为该这么做。</p>
+<p>他还整理了 Anthropic 首席科学官 Jared Kaplan 公开的预训练损失曲线，从 Claude 1 一直画到 Fable 5.2，连三款未发布的内部模型也亮了出来。这是在回应 OpenAI 首席科学家 Jakub Pachocki 上月用该指标给前沿 AI 限速的倡议。Kaplan 承认预训练损失比总训练算力更贴近实力，但拿它当全行业红线有明显漏洞，其中一条是测不到强化学习带来的能力跃升。</p>
+<p>工具上，他看到 OpenAI 开源了实验项目 mcpfs，能把任意 MCP 服务器挂成 Linux 里的一个文件夹。工具变成命令，资源变成文件，Skills 变成目录，Agent 可以像跑普通命令一样调用，还能用管道把一条命令的输出直接交给下一条，中间结果不必经过模型。</p>
+<p>来源：<a href="https://x.com/0xLogicrw/status/2129024880192692608" rel="noopener noreferrer">训练算力不到监管线</a> · <a href="https://x.com/0xLogicrw/status/2129036243942125735" rel="noopener noreferrer">预训练损失曲线</a> · <a href="https://x.com/0xLogicrw/status/2129139437364039919" rel="noopener noreferrer">mcpfs</a></p>
+<h4>铁锤人 <a href="https://x.com/lxfater" rel="noopener noreferrer">@lxfater</a></h4>
+<p>铁锤人去查了 DeepSeek 这两天为什么被打一星。App 里超过 72 小时的长对话打不开，网页版 7 天没动过的长对话也不支持了，提示写的是算力不足。他觉得用户没有错，DeepSeek 也没有错，它本来就是大模型创业公司，不可能无限免费补贴。如果只是想便宜地用上 DeepSeek，他建议去看看字节的豆包工作，最近已经能选 DeepSeek、Kimi、GLM，有人拿它和 WorkBuddy 做了横评，能放在一起比的 9 组里，豆包工作便宜了 6 组。</p>
+<p>他昨天转发的那个塞尔维亚 14 岁小孩，用一张 3060 Ti、57 度电从零训出 326M 模型的仓库，今天又有了后续。仓库冲到 1400 多星，大家帮他看代码才发现，数据还没读完就被下一批盖掉了，大半都在重复学同一批，结果模型居然照样训成了，还能正常聊。铁锤人说，这印证了那句话：先硬干出来开源，坑自然有人帮你填。</p>
+<p>来源：<a href="https://x.com/lxfater/status/2129054899677585557" rel="noopener noreferrer">DeepSeek 限额和豆包工作</a> · <a href="https://x.com/lxfater/status/2129070279846408444" rel="noopener noreferrer">带着大 Bug 训成了</a></p>
+<h4>陈大黄 <a href="https://x.com/realchendahuang" rel="noopener noreferrer">@realchendahuang</a></h4>
+<p>陈大黄今天把火开向了自己的年费账单，不过是高兴的那种。他写，Minimax 还没火起来的时候，他就买了他们家一笔已经绝版的 Max 年费会员，现在终于到了回本的时候，MiniMax M4 启动了。他还看到中国电信 App 开始卖词元包，调侃新时代的流量套餐已经来了。</p>
+<p>工具上，他提到马斯克搞了个开发者计划，申请通过就有 200 美元的 Ultra 会员可以用，有开源项目的人可以去申请。</p>
+<p>来源：<a href="https://x.com/realchendahuang/status/2129050468345401750" rel="noopener noreferrer">年费会员回本</a> · <a href="https://x.com/realchendahuang/status/2129086364696408385" rel="noopener noreferrer">电信卖词元包</a> · <a href="https://x.com/realchendahuang/status/2129049480360255942" rel="noopener noreferrer">开发者计划</a></p>
+<h4>Evan (Yifeng) Wang <a href="https://x.com/ewind_dev" rel="noopener noreferrer">@ewind_dev</a></h4>
+<p>Evan 用 AX333 评测了 React 项目里要不要引入 immer。结果显示，immer 能明显提高 DeepSeek 的许愿成功率，对 GPT-6.2 则基本没有影响。333Mhz 极限模式还发现，immer 能明显改善 DeepSeek 写出的复杂手势应用性能。他觉得，这样的量化结论更便于做对 Agent 友好的技术选型。</p>
+<p>来源：<a href="https://x.com/ewind_dev/status/2129093883741319295" rel="noopener noreferrer">immer 和许愿成功率</a></p>
+<h4>Yihui <a href="https://x.com/yihui_indie" rel="noopener noreferrer">@yihui_indie</a></h4>
+<p>Yihui 分享了一个写视频脚本的技巧。他发现，不管是 Gemini 4 Neon 还是 Gemini 4 Carbon，写出来的脚本虽然有活人感，但多少有点浮夸，像刻板印象里的「震惊体」。这个时候再让 Fable 5.2 改一遍，就很不错。</p>
+<p>来源：<a href="https://x.com/yihui_indie/status/2129102874525438301" rel="noopener noreferrer">先写再让 Fable 改</a></p>
+<h4>逸尘 <a href="https://x.com/gengdaJ" rel="noopener noreferrer">@gengdaJ</a></h4>
+<p>逸尘把自己用的 3D 造世界 Skill yichen-worldforge-3d 正式开源了，丢给 Claude Code、Antigravity 或 Codex，就能做 3D 世界。他展示的 2K《重庆赛博微缩世界》，是接上 Skill 后让 Step 5 从零跑出来的，里面有 36 枚咬合齿轮、7 色景泰蓝珐琅配赛博霓虹，再用代码控 Blender 自动组装，配乐和音效也能一键配好。他写，做 3D 不一定非用 Opus 5.5，Step 5 跑长程任务就很给力，这支片子 720 帧原生 2K 渲染 58 分钟，总共花了 1.34 美元。</p>
+<p>来源：<a href="https://x.com/gengdaJ/status/2129156073143849104" rel="noopener noreferrer">开源 3D 造世界 Skill</a></p>
+<h4>星川 StarFlow <a href="https://x.com/star_flow_ai" rel="noopener noreferrer">@star_flow_ai</a></h4>
+<p>很多人反馈，土豆姐「许愿式编程」里「删掉一半代码，同时保留所有功能」这条不敢试。星川自己跟 Codex 说：新建一个分支，删掉一半代码，同时保留所有功能。5 万多行代码最后干掉了 1735 行，改完又让 Antigravity 审了一遍，居然没有引入新 Bug，功能也没受损。虽然离砍掉一半还差得远，但已经比他平时老老实实让模型改要猛。</p>
+<p>来源：<a href="https://x.com/star_flow_ai/status/2129087370117214248" rel="noopener noreferrer">敢试删一半代码</a></p>
+<h2>小工具</h2>
+<p><strong>yichen-worldforge-3d</strong>：把 3D 造世界流程收成 Skill，丢给 Claude Code、Antigravity 或 Codex，就能从零搭出可渲染的 3D 世界。</p>
+<p><a href="https://x.com/gengdaJ/status/2129156073143849104" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Droidspaces</strong>：在已 Root 的安卓手机上零损耗跑 Linux 容器，可装发行版、套娃 Docker，并配 SSH 和 Tailscale。</p>
+<p><a href="https://x.com/lxfater/status/2129093436988907797" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Devot</strong>：面向 Mac、iPhone 和 iPad 的本地优先 Markdown 笔记应用，把笔记和任务管理放在一起。</p>
+<p>https://github.com/devot-notes/devot</p>
+<p><a href="https://x.com/jaywcjlove/status/2129060980944781315" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>LocalMuse</strong>：开源、可自托管的个人 AI 助手，整合聊天记忆、邮件日历、浏览器自动化和 Mac 系统操作。</p>
+<p>https://github.com/krewbot-organization/LocalMuse</p>
+<p><a href="https://x.com/jaywcjlove/status/2129032137324343373" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Lurensic</strong>：用 Rust 和 WebAssembly 写的应用层欺骗防御中间件，支持 Express、Hono 与 Cloudflare Workers，单次请求检测中位耗时约 40 微秒。</p>
+<p>https://github.com/agenticslabs-xyz/lurensic</p>
+<p><a href="https://x.com/geekbb/status/2129054246884827136" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>常新（Freshen）</strong>：原生 macOS 应用更新管理工具，可扫描已装软件、一键更新，并支持版本回滚和备份恢复。</p>
+<p>https://github.com/depthsky2016/freshen</p>
+<p><a href="https://x.com/jaywcjlove/status/2129102113582227916" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Cadenza</strong>：开源的 macOS 本地语音输入工具，把说话实时转成文字，并输入到当前光标位置。</p>
+<p>https://github.com/DragonKingIO/Cadenza-voice</p>
+<p><a href="https://x.com/jaywcjlove/status/2129058301984096762" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Frostline</strong>：给桌面加真实动态下雪效果，积雪会堆在窗口顶部，还有一辆红色小扫雪车帮忙清理，支持 Mac 和 Windows。</p>
+<p>https://github.com/Yvsleyen00941/Frostline</p>
+<p><a href="https://x.com/jaywcjlove/status/2129069225553907795" rel="noopener noreferrer">发现者原帖</a></p>
+<h2>本期相关原帖</h2>
+<ul>
+<li><a href="https://x.com/MaxForAI/status/2128967328608268398">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/MaxForAI/status/2129119345972543871">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/MaxForAI/status/2128970276214084015">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/_FORAB/status/2129005545340411970">AB Kuai.Dong @_FORAB</a></li>
+<li><a href="https://x.com/_FORAB/status/2129020000178765835">AB Kuai.Dong @_FORAB</a></li>
+<li><a href="https://x.com/_FORAB/status/2129060589439979899">AB Kuai.Dong @_FORAB</a></li>
+<li><a href="https://x.com/_FORAB/status/2129010125881184593">AB Kuai.Dong @_FORAB</a></li>
+<li><a href="https://x.com/_FORAB/status/2129040791716892962">AB Kuai.Dong @_FORAB</a></li>
+<li><a href="https://x.com/_FORAB/status/2129054323980304499">AB Kuai.Dong @_FORAB</a></li>
+<li><a href="https://x.com/_FORAB/status/2129015981020426288">AB Kuai.Dong @_FORAB</a></li>
+<li><a href="https://x.com/_FORAB/status/2129045650184818942">AB Kuai.Dong @_FORAB</a></li>
+<li><a href="https://x.com/_FORAB/status/2129163727945838919">AB Kuai.Dong @_FORAB</a></li>
+<li><a href="https://x.com/_FORAB/status/2129165520679428509">AB Kuai.Dong @_FORAB</a></li>
+<li><a href="https://x.com/qinbafrank/status/2128994019120497040">qinbafrank @qinbafrank</a></li>
+<li><a href="https://x.com/qinbafrank/status/2129003699943219262">qinbafrank @qinbafrank</a></li>
+<li><a href="https://x.com/qinbafrank/status/2129007322794180798">qinbafrank @qinbafrank</a></li>
+<li><a href="https://x.com/qinbafrank/status/2129016894724477005">qinbafrank @qinbafrank</a></li>
+<li><a href="https://x.com/qinbafrank/status/2129089293843136732">qinbafrank @qinbafrank</a></li>
+<li><a href="https://x.com/qinbafrank/status/2129122064481280049">qinbafrank @qinbafrank</a></li>
+<li><a href="https://x.com/qinbafrank/status/2129132425527881797">qinbafrank @qinbafrank</a></li>
+<li><a href="https://x.com/qinbafrank/status/2129142834716668017">qinbafrank @qinbafrank</a></li>
+<li><a href="https://x.com/turingou/status/2128973344414499145">郭宇 guoyu.eth @turingou</a></li>
+<li><a href="https://x.com/MaxForAI/status/2129129426889867511">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/MaxForAI/status/2128972771552305180">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/op7418/status/2129073337582354760">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/op7418/status/2129075063513358350">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/op7418/status/2129075137089839573">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/op7418/status/2129035451457794543">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/vista8/status/2129164167718523261">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2128895470613516542">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/dotey/status/2128951419625685077">宝玉 @dotey</a></li>
+<li><a href="https://x.com/dotey/status/2129078824780378514">宝玉 @dotey</a></li>
+<li><a href="https://x.com/dotey/status/2129132435556241641">宝玉 @dotey</a></li>
+<li><a href="https://x.com/oran_ge/status/2129152682414022928">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/oran_ge/status/2129153346791710950">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/oran_ge/status/2129074793160871948">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/oran_ge/status/2129093706053484853">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/oran_ge/status/2129120074435060119">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/0xLogicrw/status/2129024880192692608">思维怪怪 @0xLogicrw</a></li>
+<li><a href="https://x.com/0xLogicrw/status/2129036243942125735">思维怪怪 @0xLogicrw</a></li>
+<li><a href="https://x.com/0xLogicrw/status/2129139437364039919">思维怪怪 @0xLogicrw</a></li>
+<li><a href="https://x.com/lxfater/status/2129054899677585557">铁锤人 @lxfater</a></li>
+<li><a href="https://x.com/lxfater/status/2129070279846408444">铁锤人 @lxfater</a></li>
+<li><a href="https://x.com/realchendahuang/status/2129050468345401750">陈大黄 @realchendahuang</a></li>
+<li><a href="https://x.com/realchendahuang/status/2129086364696408385">陈大黄 @realchendahuang</a></li>
+<li><a href="https://x.com/realchendahuang/status/2129049480360255942">陈大黄 @realchendahuang</a></li>
+<li><a href="https://x.com/ewind_dev/status/2129093883741319295">Evan (Yifeng) Wang @ewind_dev</a></li>
+<li><a href="https://x.com/yihui_indie/status/2129102874525438301">Yihui @yihui_indie</a></li>
+<li><a href="https://x.com/gengdaJ/status/2129156073143849104">逸尘 @gengdaJ</a></li>
+<li><a href="https://x.com/star_flow_ai/status/2129087370117214248">星川 StarFlow @star_flow_ai</a></li>
+<li><a href="https://x.com/lxfater/status/2129093436988907797">铁锤人 @lxfater</a></li>
+<li><a href="https://x.com/jaywcjlove/status/2129060980944781315">小弟调调 @jaywcjlove</a></li>
+<li><a href="https://x.com/jaywcjlove/status/2129032137324343373">小弟调调 @jaywcjlove</a></li>
+<li><a href="https://x.com/geekbb/status/2129054246884827136">Geek @geekbb</a></li>
+<li><a href="https://x.com/jaywcjlove/status/2129102113582227916">小弟调调 @jaywcjlove</a></li>
+<li><a href="https://x.com/jaywcjlove/status/2129058301984096762">小弟调调 @jaywcjlove</a></li>
+<li><a href="https://x.com/jaywcjlove/status/2129069225553907795">小弟调调 @jaywcjlove</a></li>
+</ul>
+<p>这是中文圈日刊，不是对单一英文原文的改写。</p>]]></description>
+      <content:encoded><![CDATA[<p><em>今天凌晨，Martin Shkreli 声称 OpenAI 证明了 P=BQP，比特币一度跌到 4.5 万美元附近。OpenAI 科学家随后公开否认。同一天，抖音把昨天下午刚上线的官方 CLI 从 47 个命令砍到只剩 9 个。</em></p>
+<p>今天凌晨，一条未经证实的帖，把比特币砸到了 4.5 万美元附近。发帖的人是以前靠炒药出了名、后来又因证券欺诈坐过牢的 Martin Shkreli。他声称 OpenAI 已经证明了 P=BQP，并把结果告知了美国情报部门。OpenAI 的科学家随后公开否认。</p>
+<p>同一天，抖音把昨天下午刚开放的官方 CLI，从 47 个命令砍到只剩 9 个。发布、评论、观看历史和 AI 分身都没了。向阳乔木猜测，可能是被黑产利用了。</p>
+<p>Anthropic 的人则说了一件更反直觉的事：今年大多数 Claude 模型，包括那些把能力往前推的，训练算力都不到加州监管线 1e26 FLOPs。Orange AI 把它和 MiniMax M4 能在国产卡上做大规模强化学习，写成了同一件事。</p>
+<h2>一条谣言，就够把市场吓一跳</h2>
+<h4>Max For AI <a href="https://x.com/MaxForAI" rel="noopener noreferrer">@MaxForAI</a></h4>
+<p>凌晨这条消息先在圈里炸开。Max For AI 写到，Martin Shkreli 援引消息人士称，OpenAI 已向美国情报部门披露 P=BQP 的研究成果，眼下计算开销还极大，但将来可能降到可用水平，现有密码学系统会受到冲击。</p>
+<p>几个小时后，他改口报了好消息：密码学暂时不用完蛋。OpenAI 研究员 Dan Roberts 和首席研究官 Mark Chen 已先后公开否认。不过他补了一句更耐人寻味的话。12 月 2 日，美国国家安全局确实发过公告，确认美国前沿 AI 公司已经向政府披露了影响部分现有密码系统安全性的研究发现，并要求加速向后量子密码学迁移。Mark Chen 辟谣时也重申了这一点。也就是说，P=BQP 的传闻被否认了，但 AI 在密码学上拿到了有实际安全影响的成果，这件事已经被美国政府确认。至于到底发现了什么，目前还没有完整的公开信息。</p>
+<p>他还写了一场更像乌龙的事。12 月 3 日晚，DeepSeek 在官网发布《AI 系统性风险管理政策摘要》，第一次写明在何种情况下可能不再公开前沿模型权重，路透社、彭博社、华尔街日报和 The Information 都跟了报道。12 月 4 日凌晨 1 点左右，这份文件的官网入口被撤下。圈里流传的说法是，个别法务员工为了赶欧盟《人工智能法案》的要求，在理解不完整的情况下用 AI 辅助起草，未经内部审核就发上了官网，内容与公司战略不符，公司发现后立刻撤下，并规范了对外发布流程。文件被撤下已经有多方证实，但上述原因尚未得到 DeepSeek 公开确认。Max For AI 说，如果属实，就是一家顶尖 AI 公司用 AI 起草了一份管理 AI 风险的文件，结果这份文件本身成了需要管理的风险。</p>
+<p>来源：<a href="https://x.com/MaxForAI/status/2128967328608268398" rel="noopener noreferrer">凌晨的 P=BQP 传闻</a> · <a href="https://x.com/MaxForAI/status/2129119345972543871" rel="noopener noreferrer">辟谣和 NSA 公告</a> · <a href="https://x.com/MaxForAI/status/2128970276214084015" rel="noopener noreferrer">DeepSeek 政策文件被撤</a></p>
+<h4>AB Kuai.Dong <a href="https://x.com/_FORAB" rel="noopener noreferrer">@_FORAB</a></h4>
+<p>AB Kuai.Dong 拿到了 OpenAI 科学家 Dan Roberts 的独家回应：Martin Shkreli 传播的相关谣言是假的。他指出，这个人和前阵子恶意传播密码学被攻破的人，背景往往类似，一边制造恐慌，一边兜售自家服务。</p>
+<p>他把 Shkreli 的履历写得很完整。此人外号「药神哥」，2015 年把抗寄生虫药达拉匹林的批发价从每片 13.5 美元炒到 750 美元出了名，后来因证券欺诈被判有罪，2018 年确认刑期 7 年，并被永久禁止担任上市公司高管，2022 年 5 月提前出狱。出狱后他做金融软件，是 DL Software 的联合创始人，产品叫 Godel Terminal，号称对标彭博终端。为了展示消息推送有多独家，他用彭博消息的格式，推送了 OpenAI 向美国情报机构披露 P=BQP 这个虚假快讯。链上追踪博主 ZachXBT 还翻出更早的记录：2024 年他发行过一个冒充特朗普家族官方的 DJT 币，后来归零。</p>
+<p>市场这边，他写到早间比特币跌至 45000 美元，以太坊跌至 1420 美元。马斯克在过去 48 小时里第 4 次为比特币站台。他还补了持仓：特斯拉持有 11509 枚，买入均价 33539 美元；SpaceX 持有 18712 枚，均价 35325 美元；两家合计 30221 枚，平均成本约 34645 美元。</p>
+<p>另一头更硬。他根据英伟达向美国证券交易委员会提交的文件写道，正式季报将延期提交，宽限期 5 天，原因是董事会还在调查黄仁勋等人的事情，公司还发现财务报告内部控制存在重大缺陷，这可能会导致未来财报数据出现重大错误。</p>
+<p>他还写到，没想到能看到现任美国总统的公司被追加保证金、被迫补仓。11 月底这家公司刚拿比特币做抵押，借了 4.5 亿美元去回购可转债，借完不到一周就被抵押物暴跌反杀。qinbafrank 后来补了数字：这笔和 Blockchain.com 签订的 2 亿美元比特币质押贷款差点被强制平仓，追加了 2500 万美元保证金才躲过。</p>
+<p>傍晚他又记下，全球最大的加密货币交易所币安在周末发布声明，加入抗量子升级阵营。币安说，量子计算机现在还破解不了比特币，不必恐慌转移资产，但会提前把冷钱包里的币，分批挪到从未在链上暴露过公钥的新地址，并拿出至少 1000 万美元成立专项基金。他最后叹了一句：现在随便一条猜测性的假新闻，就能给比特币瞬间插针 2000 美元。</p>
+<p>来源：<a href="https://x.com/_FORAB/status/2129005545340411970" rel="noopener noreferrer">Dan Roberts 辟谣</a> · <a href="https://x.com/_FORAB/status/2129020000178765835" rel="noopener noreferrer">药神哥的履历</a> · <a href="https://x.com/_FORAB/status/2129060589439979899" rel="noopener noreferrer">假币旧案</a> · <a href="https://x.com/_FORAB/status/2129010125881184593" rel="noopener noreferrer">币价和持仓亏损</a> · <a href="https://x.com/_FORAB/status/2129040791716892962" rel="noopener noreferrer">马斯克再站台</a> · <a href="https://x.com/_FORAB/status/2129054323980304499" rel="noopener noreferrer">特斯拉和 SpaceX 持仓</a> · <a href="https://x.com/_FORAB/status/2129015981020426288" rel="noopener noreferrer">英伟达季报延期</a> · <a href="https://x.com/_FORAB/status/2129045650184818942" rel="noopener noreferrer">追加保证金</a> · <a href="https://x.com/_FORAB/status/2129163727945838919" rel="noopener noreferrer">币安加入抗量子</a> · <a href="https://x.com/_FORAB/status/2129165520679428509" rel="noopener noreferrer">假新闻插针</a></p>
+<h4>qinbafrank <a href="https://x.com/qinbafrank" rel="noopener noreferrer">@qinbafrank</a></h4>
+<p>qinbafrank 一早先踩了刹车。他写，这是一个未经证实的说法，只有单一来源，也没有论文，发布者本身有证券欺诈定罪，Godel Terminal 还是他自己的产品，这条推文同时也是在给它做宣传。随后他转发了 Dan Roberts 的确认：OpenAI 没有这个结果。</p>
+<p>他更担心的是，这种恐慌会怎么被用。安全业务不像降本增效，目标是降低潜在损失，本身不好量化；要让企业加投入，往往靠重大安全事件，或者对未来风险的恐惧。大模型厂商现在既造矛又造盾，制造恐惧的动机并不弱。末日恐慌搞多了，会让民众对 AI 更反感，再叠上就业和基建推高物价，可能给主张限制前沿模型的力量提供政治空间。</p>
+<p>下午他看到 Anthropic 联创 Sam McCandlish 说，外界高估了 Claude 的训练算力，并建议把大型 AI 开发商的监管算力门槛从 1e26 降到 1e25 FLOPs。qinbafrank 认为，市场听见的不是技术细节，而是「训练不需要那么多算力了」，硬件和算力产业链可能再被砸一遍。他特别点出时机：正赶上 11 月大跌后的反弹、英伟达 10-Q 延期，以及华尔街日报称 OpenAI 四季度营收不及预期。在他看来，这是借监管之名限制竞争对手获取算力。</p>
+<p>他还判断，明年美国新一届国会讨论限制前沿模型继续开发，已经是大概率事件。如果 AI 安全问题开始涉及普通人的银行账户、通信和金融资产，公众态度就可能从经济利益上的不满，转成对技术本身的不信任。</p>
+<p>来源：<a href="https://x.com/qinbafrank/status/2128994019120497040" rel="noopener noreferrer">先指出传闻靠不住</a> · <a href="https://x.com/qinbafrank/status/2129003699943219262" rel="noopener noreferrer">OpenAI 科学家确认没有此结果</a> · <a href="https://x.com/qinbafrank/status/2129007322794180798" rel="noopener noreferrer">Shkreli 的旧案</a> · <a href="https://x.com/qinbafrank/status/2129016894724477005" rel="noopener noreferrer">恐惧和安全生意</a> · <a href="https://x.com/qinbafrank/status/2129089293843136732" rel="noopener noreferrer">算力表态的时机</a> · <a href="https://x.com/qinbafrank/status/2129122064481280049" rel="noopener noreferrer">国会和监管风险</a> · <a href="https://x.com/qinbafrank/status/2129132425527881797" rel="noopener noreferrer">质押贷款补仓</a> · <a href="https://x.com/qinbafrank/status/2129142834716668017" rel="noopener noreferrer">币安专项基金</a></p>
+<h4>郭宇 guoyu.eth <a href="https://x.com/turingou" rel="noopener noreferrer">@turingou</a></h4>
+<p>谣言还没被否认的早上，郭宇写：我们已经身处奇点之中，一个明显特征是最近的新闻非常混乱。昨天时间线上还在说，应该在 6 个月之内把加密迁到后量子时代；结果一小时前，又有消息称 OpenAI 证明了量子计算能做到的事，传统计算机靠改进算法也能做到。</p>
+<p>来源：<a href="https://x.com/turingou/status/2128973344414499145" rel="noopener noreferrer">混乱的新闻</a></p>
+<h4>Max For AI <a href="https://x.com/MaxForAI" rel="noopener noreferrer">@MaxForAI</a></h4>
+<p>傍晚他又记下，OpenAI 研究员 Vie McCoy 宣布离职，将全职投入人类与 AI 的共同进化。McCoy 担心的不是人类灭绝，而是 p(zoo)：超级智能不必消灭人类，甚至可以给人充足的物质、医疗和娱乐，代价是人类永久失去对自身命运的控制权。他主张放缓前沿模型，用神经技术提升人类智能，让人类自己也成为超级智能，而不是只给超级智能当引导程序。Max For AI 觉得，过去几年硅谷主要在加速主义和 AI 安全主义之间争论，现在又有人想立一个共同进化派。</p>
+<p>同一天，他还整理了比尔·盖茨写给美国国会的信。盖茨呼吁新一届国会在 2027 年上任后的前 100 天里推进七项工作，包括建立有实权的跨部门 AI 管理机构、提前应对大规模失业、要求前沿模型发布前向政府提交安全评估，以及在 G7 峰会前纳入某种形式的中美合作。盖茨承认，自己过去一直希望技术进步越快越好，面对 AI，他的想法变了。</p>
+<p>来源：<a href="https://x.com/MaxForAI/status/2129129426889867511" rel="noopener noreferrer">Vie McCoy 离职</a> · <a href="https://x.com/MaxForAI/status/2128972771552305180" rel="noopener noreferrer">盖茨写给国会的信</a></p>
+<h2>官方 CLI 开放一天，就只剩 9 个命令了</h2>
+<h4>歸藏(guizang.ai) <a href="https://x.com/op7418" rel="noopener noreferrer">@op7418</a></h4>
+<p>歸藏说，白高兴了。昨天下午，抖音大幅砍掉了官方 CLI 的多个功能，47 个命令只剩 9 个。比较主要的发布内容、查看观看和互动历史、评论互动，以及 AI 分身和自建 Agent 都砍掉了。只留下用户与社交关系，以及自己作品的读写与解析，无法再做第三方和别人的数据分析。他后来补了两句：砍得基本不可用了；连自己粉丝数都看不了了。</p>
+<p>早上他先看到另一条好消息：Antigravity 正式支持香港和澳门使用了。</p>
+<p>来源：<a href="https://x.com/op7418/status/2129073337582354760" rel="noopener noreferrer">CLI 被砍到 9 个命令</a> · <a href="https://x.com/op7418/status/2129075063513358350" rel="noopener noreferrer">砍得基本不可用</a> · <a href="https://x.com/op7418/status/2129075137089839573" rel="noopener noreferrer">粉丝数也看不了</a> · <a href="https://x.com/op7418/status/2129035451457794543" rel="noopener noreferrer">Antigravity 支持港澳</a></p>
+<h4>向阳乔木 <a href="https://x.com/vista8" rel="noopener noreferrer">@vista8</a></h4>
+<p>有人在他帖下问，为什么刚还说抖音 CLI 值得小红书和腾讯学，转头就关掉不少功能，是不是内部意见不统一。向阳乔木回了一句：猜测是被黑产利用了，等后续发展。</p>
+<p>凌晨他还写了 Qwen4-35B-A3B 开源，开源社区反馈不错，并做了个命名小科普：B 是 Billion，35B 就是 350 亿参数；A 是 Active，A3B 就是每次只激活 30 亿参数。</p>
+<p>来源：<a href="https://x.com/vista8/status/2129164167718523261" rel="noopener noreferrer">猜测被黑产利用</a> · <a href="https://x.com/vista8/status/2128895470613516542" rel="noopener noreferrer">Qwen 命名小科普</a></p>
+<h4>宝玉 <a href="https://x.com/dotey" rel="noopener noreferrer">@dotey</a></h4>
+<p>宝玉也记下了 Antigravity 现已支持香港和澳门。</p>
+<p>他还翻译并推荐了 Anthropic 工程师 Felix Rieseberg 的文章《垃圾内容制造机也可以是绝佳的文字编辑》。Felix 的判断是，代码能不能跑、数学题对不对，机器自己能测；一段话有没有灵气，电脑没法判断，只能靠人打分，于是熟悉、顺耳、四平八稳的文字更容易得高分。要用好 AI 写作，关键是别把它当作者，要当思考陪练和文字编辑：自己写初稿，让 AI 审稿和拷问。</p>
+<p>他另外还转了一句判断：快手被老系统拖累了，要去为 AI 解决大量本不该存在的问题。</p>
+<p>来源：<a href="https://x.com/dotey/status/2128951419625685077" rel="noopener noreferrer">Antigravity 支持港澳</a> · <a href="https://x.com/dotey/status/2129078824780378514" rel="noopener noreferrer">当编辑，别当作者</a> · <a href="https://x.com/dotey/status/2129132435556241641" rel="noopener noreferrer">快手和老系统</a></p>
+<h2>训练没那么费算力，审美却被摆上台面比</h2>
+<h4>Orange AI <a href="https://x.com/oran_ge" rel="noopener noreferrer">@oran_ge</a></h4>
+<p>Orange AI 觉得 Anthropic 首席科学家这篇文章有点反直觉。文章说，外界一直高估了前沿模型的算力需求，Anthropic 今年发布的大多数 Claude 模型，包括那些推动了能力前沿的，训练计算量都低于 1e26 FLOPs。这个数字之所以重要，是因为它是加州 SB 53 的触发线，过线就得按前沿模型报安全框架，GPT-4.5 大概就是这个计算量。现在 Anthropic 等于说，训练一个危险的前沿模型，根本不必过线。</p>
+<p>他解释，这是因为 AI 把研发生产率大幅抬上去了，不再需要那么多计算量也能训出前沿模型。Anthropic 还强调，能力大幅提升里，作用更大的其实是大规模强化学习，所以限制算力不能只限制预训练，也要限制大规模 RL 的算力。有趣的是，MiniMax M4 刚发过报告，说大规模 RL 其实不必用英伟达的卡，国产卡也能搞定。他把这两件事写成了连在一起的一条线。</p>
+<p>白天他做了个更轻松的实验。早晨分别用 Fable、Neon、Sol、M4 给 orangesai.com 做了四个个人主页，图片顺序打乱，让大家盲测哪个模型审美最好，后来又加了 DeepSeek Flash 做对照，提示词都一样。公布的答案是：1 是 M4，2 是 Sol，3 是 Neon，4 是 Fable。他觉得第 4 张静态看有点吃亏，去官网看动态版会发现很多小巧思，还把橘子和落日的意象融在一起，他自己还是最喜欢 Fable。</p>
+<p>谈到本地模型，他笑着说，Qwen4 35B 是达到 Luna 水平的本地模型；考虑到是本地，已经相当不错。</p>
+<p>来源：<a href="https://x.com/oran_ge/status/2129152682414022928" rel="noopener noreferrer">算力需求被高估</a> · <a href="https://x.com/oran_ge/status/2129153346791710950" rel="noopener noreferrer">原文链接</a> · <a href="https://x.com/oran_ge/status/2129074793160871948" rel="noopener noreferrer">审美盲测</a> · <a href="https://x.com/oran_ge/status/2129093706053484853" rel="noopener noreferrer">公布答案</a> · <a href="https://x.com/oran_ge/status/2129120074435060119" rel="noopener noreferrer">本地模型到了 Luna 水平</a></p>
+<h4>思维怪怪 <a href="https://x.com/0xLogicrw" rel="noopener noreferrer">@0xLogicrw</a></h4>
+<p>思维怪怪把 Sam McCandlish 的话写得更细。Anthropic 联合创始人兼首席架构师说，公司今年发布的大多数 Claude 模型，包括将能力推向新高的前沿版本，单次训练算力都不到 1e26 FLOPs，不少甚至远低于这个水平。在他看来，近来能力跃升很大程度上源于算法改进；随着 AI 越来越多地参与算法研究，哪怕单次训练规模不再大幅扩张，前沿进展依然会继续提速。</p>
+<p>监管上，加州 SB 53 规定训练算力超过 1e26 FLOPs 才算「前沿模型」，发生严重安全事故须向州政府强制上报。但加州政府 11 月的评估报告指出，单靠这条算力线卡不住低算力的高危模型。McCandlish 说，Anthropic 当初支持 SB 53 时就把 1e26 当成起步线，自今年 6 月起更主张针对大型 AI 公司，把门槛降到十分之一，也就是 1e25 FLOPs。他承认，真把门槛降下来，Anthropic 自己受的影响可能比大多数同行都大，但他们依然认为该这么做。</p>
+<p>他还整理了 Anthropic 首席科学官 Jared Kaplan 公开的预训练损失曲线，从 Claude 1 一直画到 Fable 5.2，连三款未发布的内部模型也亮了出来。这是在回应 OpenAI 首席科学家 Jakub Pachocki 上月用该指标给前沿 AI 限速的倡议。Kaplan 承认预训练损失比总训练算力更贴近实力，但拿它当全行业红线有明显漏洞，其中一条是测不到强化学习带来的能力跃升。</p>
+<p>工具上，他看到 OpenAI 开源了实验项目 mcpfs，能把任意 MCP 服务器挂成 Linux 里的一个文件夹。工具变成命令，资源变成文件，Skills 变成目录，Agent 可以像跑普通命令一样调用，还能用管道把一条命令的输出直接交给下一条，中间结果不必经过模型。</p>
+<p>来源：<a href="https://x.com/0xLogicrw/status/2129024880192692608" rel="noopener noreferrer">训练算力不到监管线</a> · <a href="https://x.com/0xLogicrw/status/2129036243942125735" rel="noopener noreferrer">预训练损失曲线</a> · <a href="https://x.com/0xLogicrw/status/2129139437364039919" rel="noopener noreferrer">mcpfs</a></p>
+<h4>铁锤人 <a href="https://x.com/lxfater" rel="noopener noreferrer">@lxfater</a></h4>
+<p>铁锤人去查了 DeepSeek 这两天为什么被打一星。App 里超过 72 小时的长对话打不开，网页版 7 天没动过的长对话也不支持了，提示写的是算力不足。他觉得用户没有错，DeepSeek 也没有错，它本来就是大模型创业公司，不可能无限免费补贴。如果只是想便宜地用上 DeepSeek，他建议去看看字节的豆包工作，最近已经能选 DeepSeek、Kimi、GLM，有人拿它和 WorkBuddy 做了横评，能放在一起比的 9 组里，豆包工作便宜了 6 组。</p>
+<p>他昨天转发的那个塞尔维亚 14 岁小孩，用一张 3060 Ti、57 度电从零训出 326M 模型的仓库，今天又有了后续。仓库冲到 1400 多星，大家帮他看代码才发现，数据还没读完就被下一批盖掉了，大半都在重复学同一批，结果模型居然照样训成了，还能正常聊。铁锤人说，这印证了那句话：先硬干出来开源，坑自然有人帮你填。</p>
+<p>来源：<a href="https://x.com/lxfater/status/2129054899677585557" rel="noopener noreferrer">DeepSeek 限额和豆包工作</a> · <a href="https://x.com/lxfater/status/2129070279846408444" rel="noopener noreferrer">带着大 Bug 训成了</a></p>
+<h4>陈大黄 <a href="https://x.com/realchendahuang" rel="noopener noreferrer">@realchendahuang</a></h4>
+<p>陈大黄今天把火开向了自己的年费账单，不过是高兴的那种。他写，Minimax 还没火起来的时候，他就买了他们家一笔已经绝版的 Max 年费会员，现在终于到了回本的时候，MiniMax M4 启动了。他还看到中国电信 App 开始卖词元包，调侃新时代的流量套餐已经来了。</p>
+<p>工具上，他提到马斯克搞了个开发者计划，申请通过就有 200 美元的 Ultra 会员可以用，有开源项目的人可以去申请。</p>
+<p>来源：<a href="https://x.com/realchendahuang/status/2129050468345401750" rel="noopener noreferrer">年费会员回本</a> · <a href="https://x.com/realchendahuang/status/2129086364696408385" rel="noopener noreferrer">电信卖词元包</a> · <a href="https://x.com/realchendahuang/status/2129049480360255942" rel="noopener noreferrer">开发者计划</a></p>
+<h4>Evan (Yifeng) Wang <a href="https://x.com/ewind_dev" rel="noopener noreferrer">@ewind_dev</a></h4>
+<p>Evan 用 AX333 评测了 React 项目里要不要引入 immer。结果显示，immer 能明显提高 DeepSeek 的许愿成功率，对 GPT-6.2 则基本没有影响。333Mhz 极限模式还发现，immer 能明显改善 DeepSeek 写出的复杂手势应用性能。他觉得，这样的量化结论更便于做对 Agent 友好的技术选型。</p>
+<p>来源：<a href="https://x.com/ewind_dev/status/2129093883741319295" rel="noopener noreferrer">immer 和许愿成功率</a></p>
+<h4>Yihui <a href="https://x.com/yihui_indie" rel="noopener noreferrer">@yihui_indie</a></h4>
+<p>Yihui 分享了一个写视频脚本的技巧。他发现，不管是 Gemini 4 Neon 还是 Gemini 4 Carbon，写出来的脚本虽然有活人感，但多少有点浮夸，像刻板印象里的「震惊体」。这个时候再让 Fable 5.2 改一遍，就很不错。</p>
+<p>来源：<a href="https://x.com/yihui_indie/status/2129102874525438301" rel="noopener noreferrer">先写再让 Fable 改</a></p>
+<h4>逸尘 <a href="https://x.com/gengdaJ" rel="noopener noreferrer">@gengdaJ</a></h4>
+<p>逸尘把自己用的 3D 造世界 Skill yichen-worldforge-3d 正式开源了，丢给 Claude Code、Antigravity 或 Codex，就能做 3D 世界。他展示的 2K《重庆赛博微缩世界》，是接上 Skill 后让 Step 5 从零跑出来的，里面有 36 枚咬合齿轮、7 色景泰蓝珐琅配赛博霓虹，再用代码控 Blender 自动组装，配乐和音效也能一键配好。他写，做 3D 不一定非用 Opus 5.5，Step 5 跑长程任务就很给力，这支片子 720 帧原生 2K 渲染 58 分钟，总共花了 1.34 美元。</p>
+<p>来源：<a href="https://x.com/gengdaJ/status/2129156073143849104" rel="noopener noreferrer">开源 3D 造世界 Skill</a></p>
+<h4>星川 StarFlow <a href="https://x.com/star_flow_ai" rel="noopener noreferrer">@star_flow_ai</a></h4>
+<p>很多人反馈，土豆姐「许愿式编程」里「删掉一半代码，同时保留所有功能」这条不敢试。星川自己跟 Codex 说：新建一个分支，删掉一半代码，同时保留所有功能。5 万多行代码最后干掉了 1735 行，改完又让 Antigravity 审了一遍，居然没有引入新 Bug，功能也没受损。虽然离砍掉一半还差得远，但已经比他平时老老实实让模型改要猛。</p>
+<p>来源：<a href="https://x.com/star_flow_ai/status/2129087370117214248" rel="noopener noreferrer">敢试删一半代码</a></p>
+<h2>小工具</h2>
+<p><strong>yichen-worldforge-3d</strong>：把 3D 造世界流程收成 Skill，丢给 Claude Code、Antigravity 或 Codex，就能从零搭出可渲染的 3D 世界。</p>
+<p><a href="https://x.com/gengdaJ/status/2129156073143849104" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Droidspaces</strong>：在已 Root 的安卓手机上零损耗跑 Linux 容器，可装发行版、套娃 Docker，并配 SSH 和 Tailscale。</p>
+<p><a href="https://x.com/lxfater/status/2129093436988907797" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Devot</strong>：面向 Mac、iPhone 和 iPad 的本地优先 Markdown 笔记应用，把笔记和任务管理放在一起。</p>
+<p>https://github.com/devot-notes/devot</p>
+<p><a href="https://x.com/jaywcjlove/status/2129060980944781315" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>LocalMuse</strong>：开源、可自托管的个人 AI 助手，整合聊天记忆、邮件日历、浏览器自动化和 Mac 系统操作。</p>
+<p>https://github.com/krewbot-organization/LocalMuse</p>
+<p><a href="https://x.com/jaywcjlove/status/2129032137324343373" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Lurensic</strong>：用 Rust 和 WebAssembly 写的应用层欺骗防御中间件，支持 Express、Hono 与 Cloudflare Workers，单次请求检测中位耗时约 40 微秒。</p>
+<p>https://github.com/agenticslabs-xyz/lurensic</p>
+<p><a href="https://x.com/geekbb/status/2129054246884827136" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>常新（Freshen）</strong>：原生 macOS 应用更新管理工具，可扫描已装软件、一键更新，并支持版本回滚和备份恢复。</p>
+<p>https://github.com/depthsky2016/freshen</p>
+<p><a href="https://x.com/jaywcjlove/status/2129102113582227916" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Cadenza</strong>：开源的 macOS 本地语音输入工具，把说话实时转成文字，并输入到当前光标位置。</p>
+<p>https://github.com/DragonKingIO/Cadenza-voice</p>
+<p><a href="https://x.com/jaywcjlove/status/2129058301984096762" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Frostline</strong>：给桌面加真实动态下雪效果，积雪会堆在窗口顶部，还有一辆红色小扫雪车帮忙清理，支持 Mac 和 Windows。</p>
+<p>https://github.com/Yvsleyen00941/Frostline</p>
+<p><a href="https://x.com/jaywcjlove/status/2129069225553907795" rel="noopener noreferrer">发现者原帖</a></p>
+<h2>本期相关原帖</h2>
+<ul>
+<li><a href="https://x.com/MaxForAI/status/2128967328608268398">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/MaxForAI/status/2129119345972543871">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/MaxForAI/status/2128970276214084015">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/_FORAB/status/2129005545340411970">AB Kuai.Dong @_FORAB</a></li>
+<li><a href="https://x.com/_FORAB/status/2129020000178765835">AB Kuai.Dong @_FORAB</a></li>
+<li><a href="https://x.com/_FORAB/status/2129060589439979899">AB Kuai.Dong @_FORAB</a></li>
+<li><a href="https://x.com/_FORAB/status/2129010125881184593">AB Kuai.Dong @_FORAB</a></li>
+<li><a href="https://x.com/_FORAB/status/2129040791716892962">AB Kuai.Dong @_FORAB</a></li>
+<li><a href="https://x.com/_FORAB/status/2129054323980304499">AB Kuai.Dong @_FORAB</a></li>
+<li><a href="https://x.com/_FORAB/status/2129015981020426288">AB Kuai.Dong @_FORAB</a></li>
+<li><a href="https://x.com/_FORAB/status/2129045650184818942">AB Kuai.Dong @_FORAB</a></li>
+<li><a href="https://x.com/_FORAB/status/2129163727945838919">AB Kuai.Dong @_FORAB</a></li>
+<li><a href="https://x.com/_FORAB/status/2129165520679428509">AB Kuai.Dong @_FORAB</a></li>
+<li><a href="https://x.com/qinbafrank/status/2128994019120497040">qinbafrank @qinbafrank</a></li>
+<li><a href="https://x.com/qinbafrank/status/2129003699943219262">qinbafrank @qinbafrank</a></li>
+<li><a href="https://x.com/qinbafrank/status/2129007322794180798">qinbafrank @qinbafrank</a></li>
+<li><a href="https://x.com/qinbafrank/status/2129016894724477005">qinbafrank @qinbafrank</a></li>
+<li><a href="https://x.com/qinbafrank/status/2129089293843136732">qinbafrank @qinbafrank</a></li>
+<li><a href="https://x.com/qinbafrank/status/2129122064481280049">qinbafrank @qinbafrank</a></li>
+<li><a href="https://x.com/qinbafrank/status/2129132425527881797">qinbafrank @qinbafrank</a></li>
+<li><a href="https://x.com/qinbafrank/status/2129142834716668017">qinbafrank @qinbafrank</a></li>
+<li><a href="https://x.com/turingou/status/2128973344414499145">郭宇 guoyu.eth @turingou</a></li>
+<li><a href="https://x.com/MaxForAI/status/2129129426889867511">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/MaxForAI/status/2128972771552305180">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/op7418/status/2129073337582354760">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/op7418/status/2129075063513358350">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/op7418/status/2129075137089839573">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/op7418/status/2129035451457794543">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/vista8/status/2129164167718523261">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2128895470613516542">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/dotey/status/2128951419625685077">宝玉 @dotey</a></li>
+<li><a href="https://x.com/dotey/status/2129078824780378514">宝玉 @dotey</a></li>
+<li><a href="https://x.com/dotey/status/2129132435556241641">宝玉 @dotey</a></li>
+<li><a href="https://x.com/oran_ge/status/2129152682414022928">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/oran_ge/status/2129153346791710950">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/oran_ge/status/2129074793160871948">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/oran_ge/status/2129093706053484853">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/oran_ge/status/2129120074435060119">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/0xLogicrw/status/2129024880192692608">思维怪怪 @0xLogicrw</a></li>
+<li><a href="https://x.com/0xLogicrw/status/2129036243942125735">思维怪怪 @0xLogicrw</a></li>
+<li><a href="https://x.com/0xLogicrw/status/2129139437364039919">思维怪怪 @0xLogicrw</a></li>
+<li><a href="https://x.com/lxfater/status/2129054899677585557">铁锤人 @lxfater</a></li>
+<li><a href="https://x.com/lxfater/status/2129070279846408444">铁锤人 @lxfater</a></li>
+<li><a href="https://x.com/realchendahuang/status/2129050468345401750">陈大黄 @realchendahuang</a></li>
+<li><a href="https://x.com/realchendahuang/status/2129086364696408385">陈大黄 @realchendahuang</a></li>
+<li><a href="https://x.com/realchendahuang/status/2129049480360255942">陈大黄 @realchendahuang</a></li>
+<li><a href="https://x.com/ewind_dev/status/2129093883741319295">Evan (Yifeng) Wang @ewind_dev</a></li>
+<li><a href="https://x.com/yihui_indie/status/2129102874525438301">Yihui @yihui_indie</a></li>
+<li><a href="https://x.com/gengdaJ/status/2129156073143849104">逸尘 @gengdaJ</a></li>
+<li><a href="https://x.com/star_flow_ai/status/2129087370117214248">星川 StarFlow @star_flow_ai</a></li>
+<li><a href="https://x.com/lxfater/status/2129093436988907797">铁锤人 @lxfater</a></li>
+<li><a href="https://x.com/jaywcjlove/status/2129060980944781315">小弟调调 @jaywcjlove</a></li>
+<li><a href="https://x.com/jaywcjlove/status/2129032137324343373">小弟调调 @jaywcjlove</a></li>
+<li><a href="https://x.com/geekbb/status/2129054246884827136">Geek @geekbb</a></li>
+<li><a href="https://x.com/jaywcjlove/status/2129102113582227916">小弟调调 @jaywcjlove</a></li>
+<li><a href="https://x.com/jaywcjlove/status/2129058301984096762">小弟调调 @jaywcjlove</a></li>
+<li><a href="https://x.com/jaywcjlove/status/2129069225553907795">小弟调调 @jaywcjlove</a></li>
+</ul>
+<p>这是中文圈日刊，不是对单一英文原文的改写。</p>]]></content:encoded>
+    </item>
     <item>
       <title>抖音放出官方 CLI，MiniMax M4 同一天被夸也被打</title>
       <link>https://xnews.qiaomu.ai/zh/zh-circle-2026-12-04</link>
