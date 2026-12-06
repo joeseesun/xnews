@@ -1,0 +1,1324 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="referrer" content="no-referrer">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>两家公司联合认领密码学弱点，许愿式编程开始收菜 · X News</title>
+<meta name="description" content="美东时间 12 月 5 日，OpenAI 和 Anthropic 罕见地发布同一份联合声明，确认未发布模型在现有互联网加密里找到了底层数学弱点。同一天，谷歌因为 Antigravity 周活破 500 万再次重置额度。圈里则把「把性能提升 100 倍」这类许愿提示词用出了真结果。">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#fffefa">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="X News">
+<meta property="og:title" content="两家公司联合认领密码学弱点，许愿式编程开始收菜 · X News">
+<meta property="og:description" content="美东时间 12 月 5 日，OpenAI 和 Anthropic 罕见地发布同一份联合声明，确认未发布模型在现有互联网加密里找到了底层数学弱点。同一天，谷歌因为 Antigravity 周活破 500 万再次重置额度。圈里则把「把性能提升 100 倍」这类许愿提示词用出了真结果。">
+<meta property="og:url" content="https://xnews.qiaomu.ai/zh/zh-circle-2026-12-06">
+<link rel="canonical" href="https://xnews.qiaomu.ai/zh/zh-circle-2026-12-06">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="两家公司联合认领密码学弱点，许愿式编程开始收菜 · X News">
+<meta name="twitter:description" content="美东时间 12 月 5 日，OpenAI 和 Anthropic 罕见地发布同一份联合声明，确认未发布模型在现有互联网加密里找到了底层数学弱点。同一天，谷歌因为 Antigravity 周活破 500 万再次重置额度。圈里则把「把性能提升 100 倍」这类许愿提示词用出了真结果。">
+<meta property="article:published_time" content="2026-12-06T20:00:00+08:00">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://xnews.qiaomu.ai/#publisher", "name": "X News", "url": "https://xnews.qiaomu.ai/", "description": "海外创始人长文与 AI 视频的中文改写选刊"}, {"@type": "WebSite", "@id": "https://xnews.qiaomu.ai/#website", "name": "X News", "url": "https://xnews.qiaomu.ai/", "inLanguage": "zh-CN", "publisher": {"@id": "https://xnews.qiaomu.ai/#publisher"}}, {"@type": "Article", "@id": "https://xnews.qiaomu.ai/zh/zh-circle-2026-12-06#article", "url": "https://xnews.qiaomu.ai/zh/zh-circle-2026-12-06", "mainEntityOfPage": {"@id": "https://xnews.qiaomu.ai/zh/zh-circle-2026-12-06#page"}, "headline": "两家公司联合认领密码学弱点，许愿式编程开始收菜", "description": "美东时间 12 月 5 日，OpenAI 和 Anthropic 罕见地发布同一份联合声明，确认未发布模型在现有互联网加密里找到了底层数学弱点。同一天，谷歌因为 Antigravity 周活破 500 万再次重置额度。圈里则把「把性能提升 100 倍」这类许愿提示词用出了真结果。", "inLanguage": "zh-CN", "datePublished": "2026-12-06T20:00:00+08:00", "author": {"@id": "https://xnews.qiaomu.ai/#publisher"}, "publisher": {"@id": "https://xnews.qiaomu.ai/#publisher"}, "keywords": ["中文圈", "专栏"], "articleSection": "中文圈专栏"}, {"@type": "WebPage", "@id": "https://xnews.qiaomu.ai/zh/zh-circle-2026-12-06#page", "url": "https://xnews.qiaomu.ai/zh/zh-circle-2026-12-06", "name": "两家公司联合认领密码学弱点，许愿式编程开始收菜 · X News", "description": "美东时间 12 月 5 日，OpenAI 和 Anthropic 罕见地发布同一份联合声明，确认未发布模型在现有互联网加密里找到了底层数学弱点。同一天，谷歌因为 Antigravity 周活破 500 万再次重置额度。圈里则把「把性能提升 100 倍」这类许愿提示词用出了真结果。", "inLanguage": "zh-CN", "isPartOf": {"@id": "https://xnews.qiaomu.ai/#website"}, "mainEntity": {"@id": "https://xnews.qiaomu.ai/zh/zh-circle-2026-12-06#article"}}]}</script>
+<link rel="alternate" type="application/rss+xml" title="X News" href="/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="X News · 中文圈专栏" href="/feed-zh.xml">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-7 -7 58 58'%3E%3Crect x='-7' y='-7' width='58' height='58' rx='5' fill='%231b1d18'/%3E%3Cpath fill='%23fffefa' d='M2 0h11l29 44H31zM32 0h10L26 18l-5-7zM17 26l5 7-10 11H2z'/%3E%3C/svg%3E">
+<script>try{var d=document.documentElement,s=d.style,t=localStorage.getItem('xn.theme');if(t==='light'||t==='dark')d.dataset.theme=t;var r=JSON.parse(localStorage.getItem('xn.reader')||'{}');if(r.paper==='dark')d.dataset.theme='dark';else if(r.paper==='sepia'&&t!=='dark')d.dataset.paper='sepia';var m={60:'36em',70:'39em',80:'42em'};if(r.fontSize>=14&&r.fontSize<=24)s.setProperty('--reader-font-size',r.fontSize+'px');if(r.lineHeight)s.setProperty('--reader-line-height',String(r.lineHeight));if(m[r.measure])s.setProperty('--reader-measure',m[r.measure]);if(r.font==='sans'||r.font==='serif'||r.font==='kai')d.dataset.readerFont=r.font}catch(e){}</script>
+<style data-source="/static/app.e9415082b112.css">/* D · 影像刊 — see DESIGN.md. System fonts, real media, no left rail. */
+:root {
+  color-scheme:light;
+  --paper:#fffefa; --ink:#1b1d18; --muted:#62685a; --rule:#d8dccf;
+  --surface:#eef0e5; --sage:#dce3cc; --sage-ink:#293026; --focus:#315b3c;
+  --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC","Noto Sans CJK SC",sans-serif;
+  --font-reading-sans:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+  --font-reading-serif:"Noto Serif SC","Source Han Serif SC","Noto Serif CJK SC","Songti SC","SimSun",Georgia,serif;
+  --font-reading-kai:"LXGW WenKai","LXGW WenKai Screen","Kaiti SC","STKaiti","KaiTi",serif;
+  --ease:cubic-bezier(.2,0,0,1); --gutter:32px; --reader-bar:64px;
+  --control-border:#808675; --image-outline:#0000001a;
+  --contrast-surface:#1b1d18; --contrast-ink:#fffefa;
+  --reader-font-size:17px; --reader-line-height:1.9; --reader-measure:39em; --reader-paragraph-gap:1.18em;
+}
+:root[data-theme="dark"] {
+  color-scheme:dark;
+  --paper:#20241e; --ink:#eef0e7; --muted:#b7c1af; --rule:#4b5842;
+  --surface:#30392a; --sage:#394631; --sage-ink:#eef0e7; --focus:#c0d9aa;
+  --control-border:#89957f; --image-outline:#ffffff1a;
+  --contrast-surface:#12180f; --contrast-ink:#eef0e7;
+}
+:root[data-theme="light"][data-paper="sepia"] {
+  color-scheme:light;
+  --paper:#f6efe0; --ink:#2d2920; --muted:#6f6758; --rule:#ddd0b4;
+  --surface:#ebe1cb; --sage:#e0d4b9; --sage-ink:#2d2920; --focus:#5c4a2e;
+  --control-border:#8a7f69; --image-outline:#4634141a;
+  --contrast-surface:#2d2920; --contrast-ink:#f6efe0;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:130px;scrollbar-gutter:stable}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.7 var(--sans);-webkit-font-smoothing:antialiased;letter-spacing:0}
+[hidden]{display:none!important}
+a{color:inherit;text-decoration:none}
+@media(hover:hover){a:hover{text-decoration:underline;text-underline-offset:.2em}}
+button{font:inherit;color:inherit;cursor:pointer}
+button:disabled{cursor:wait}
+button,a{-webkit-tap-highlight-color:transparent}
+
+:focus-visible{outline:3px solid var(--focus);outline-offset:4px}
+em,i{font-style:normal;font-weight:500}
+strong,b{font-weight:600}
+img{max-width:100%;height:auto}
+.sr-only,.skip:not(:focus){position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip:focus{position:fixed;z-index:100;top:8px;left:8px;background:var(--ink);color:var(--paper);padding:10px 16px}
+.site-header,.site-main,.site-footer{width:min(100% - var(--gutter)*2,1320px);margin-inline:auto}
+.site-header{min-height:118px;display:flex;align-items:center;justify-content:space-between;gap:24px 32px;flex-wrap:wrap;padding-block:24px;border-bottom:1px solid var(--ink)}
+.brand{display:flex;align-items:center;gap:26px;flex:none}
+.brand:hover{text-decoration:none}
+.brand-wordmark{display:flex;align-items:baseline;gap:7px;line-height:1}
+.brand-mark{width:43px;height:43px;align-self:center;margin-top:2px}
+.brand-name{font:700 3.875rem/.95 Georgia,"Times New Roman",serif;letter-spacing:-.065em}
+.brand-period{color:var(--focus)}
+.brand-sub{font-size:0.9375rem;font-weight:500;line-height:1.5;border-inline-start:1px solid var(--rule);padding-inline-start:25px;letter-spacing:.12em}
+.brand-sub>span{display:block;font-size:0.75rem;line-height:1.6;font-weight:400;letter-spacing:.04em;color:var(--muted);margin-top:5px}
+.header-side{display:flex;align-items:center;gap:30px}
+.reader-chrome{display:flex;align-items:center;gap:8px;flex:none}
+.site-nav{display:flex;align-items:center;gap:30px;font-size:0.875rem}
+.site-nav a{min-height:44px;display:flex;align-items:center;gap:6px;position:relative}
+.site-nav a[aria-current="page"]{font-weight:600}
+.site-nav a[aria-current="page"]::after{content:"";position:absolute;inset-inline:0;bottom:3px;height:2px;background:var(--ink)}
+.icon-button{width:44px;height:44px;border:1px solid var(--control-border);border-radius:50%;display:inline-grid;place-items:center;background:transparent;flex:none}
+.site-main{min-height:55vh;padding-bottom:44px}
+.edition-line{min-height:160px;display:flex;align-items:center;justify-content:space-between;gap:24px 32px;flex-wrap:wrap;padding-block:28px}
+.edition-line h1{font-size:1.875rem;line-height:1.4;font-weight:600;margin:8px 0 10px;text-wrap:balance}
+.edition-line p{font-size:0.875rem;line-height:1.7;color:var(--muted);margin:0}
+.edition-line .edition-kicker{font-size:0.6875rem;letter-spacing:.1em;color:var(--ink)}
+.edition-kicker span{margin-inline:8px;color:var(--muted)}
+.edition-meta{text-align:end;font-variant-numeric:tabular-nums;display:flex;flex-direction:column;gap:6px;flex:none}
+.edition-label{font-size:0.75rem;color:var(--muted)}
+.edition-meta time{font:400 1.5rem/1.25 Georgia,"Times New Roman",serif;letter-spacing:.02em}
+.edition-note{font-size:0.75rem;color:var(--muted)}
+/* A quiet editorial toolbar; every control remains labelled and keyboard accessible. */
+.discovery{margin-bottom:20px}
+.discovery-top,.discovery-bottom{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.discovery-top{flex-wrap:wrap;padding-block:16px;border-block:1px solid var(--rule)}
+.filter-group{display:flex;gap:8px;flex-wrap:wrap}
+.filter-group button{min-height:44px;padding:8px 16px;display:flex;align-items:center;gap:9px;font-size:0.875rem;background:transparent;border:1px solid transparent;border-radius:3px}
+.filter-group button span{font-size:0.6875rem;font-variant-numeric:tabular-nums;opacity:.8}
+.filter-group button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.search-field{display:flex;align-items:center;gap:10px;width:min(340px,42%);min-height:44px;border:1px solid var(--control-border);border-radius:3px;padding-inline:13px 0;color:var(--muted)}
+.search-field svg{flex:none}
+.search-field input{font:400 0.875rem/1.5 var(--sans);color:var(--ink);background:transparent;border:0;min-width:0;width:100%;padding:11px 0;border-radius:0}
+.search-field input::-webkit-search-cancel-button{display:none}
+.search-field input::placeholder{color:var(--muted);opacity:1}
+.search-field:focus-within{outline:2px solid var(--focus);outline-offset:3px}
+.search-field input:focus-visible{outline:none}
+.search-field button{border:0;background:transparent;width:44px;min-height:44px;flex:none;font-size:1.375rem}
+.discovery-bottom{flex-wrap:wrap;padding-top:12px;min-height:54px}
+.discovery-bottom p{margin:0;font-size:0.75rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.view-switch{display:flex;gap:4px}
+.view-switch button{display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:6px 10px;border:1px solid transparent;border-radius:3px;background:transparent;color:var(--muted);font-size:0.75rem}
+.view-switch button[aria-pressed="true"]{color:var(--ink);background:var(--surface);border-color:var(--control-border)}
+.search-empty{padding:48px 20px 72px;text-align:center;border-top:1px solid var(--rule)}
+.empty-symbol{font:400 3rem/1 Georgia,serif;color:var(--muted);margin:0 0 20px}
+.search-empty h2{font-size:1.375rem;font-weight:500;margin:0 0 12px}
+.search-empty p{color:var(--muted);overflow-wrap:anywhere}
+.search-empty .reset-button{margin:12px 0 0}
+.news-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:28px 24px;align-items:stretch}
+.news-card{grid-column:span 4;min-width:0;display:flex;flex-direction:column;border:1px solid var(--rule);background:var(--paper);position:relative;overflow:hidden}
+.news-card.is-featured{grid-column:span 8}
+.news-card.is-wide{grid-column:span 8}
+.card-link{display:flex;flex-direction:column;height:100%;min-width:0}
+.card-link:hover{text-decoration:none}
+.cover{position:relative;overflow:hidden;background:var(--surface);min-height:0;aspect-ratio:16/9;isolation:isolate}
+.cover img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;z-index:1;transition:transform 180ms var(--ease)}
+.is-featured .cover{min-height:0;aspect-ratio:2.7;flex:none}
+.is-featured .card-body{flex:0 0 auto}
+.is-wide .cover{aspect-ratio:2/1}
+.cover-fallback{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:24px;background:var(--surface);color:var(--ink);z-index:0;overflow:hidden}
+.cover-word{font-size:clamp(2.75rem,5.3vw,5.25rem);font-weight:500;line-height:1.1;overflow-wrap:anywhere;max-width:100%;text-align:left}
+.cover-badge{position:absolute;z-index:2;left:16px;bottom:16px;background:#1b1d18dc;color:#fffefa;padding:5px 10px;font-size:0.75rem;line-height:1.6;border:1px solid #fffefa60}
+.card-body{padding:22px 24px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card-meta{display:flex;overflow-wrap:anywhere;align-items:flex-start;justify-content:space-between;gap:14px;font-size:0.75rem;line-height:1.7;color:var(--muted);font-variant-numeric:tabular-nums}
+.card-meta time{white-space:nowrap;flex:none}
+.card-title{font-size:1.3125rem;font-weight:600;line-height:1.6;margin:0;text-wrap:pretty;overflow-wrap:anywhere}
+.is-featured .card-title{font-size:clamp(1.5625rem,2.2vw,2rem);line-height:1.5}
+.card-dek{font-size:0.875rem;line-height:1.85;color:var(--muted);margin:0;text-wrap:pretty}
+.card-end{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;font-size:0.75rem;color:var(--muted);margin-top:auto;padding-top:16px}
+.card-read{display:inline-flex;align-items:center;gap:10px;color:var(--ink);white-space:nowrap}
+.card--text.tone-ink .card-read{color:var(--contrast-ink)}
+.card-link:focus-visible{outline-offset:-4px}
+.tone-ink .card-link:focus-visible{outline-color:var(--contrast-ink)}
+.card-arrow{font-size:1.3125rem;line-height:1}
+.card--text .type-cover{min-height:140px;padding:24px 24px 16px;display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:20px;overflow:hidden}
+.type-index{font-size:0.625rem;letter-spacing:.12em;line-height:1.5;font-variant-numeric:tabular-nums}
+.type-dot{color:var(--focus)}
+.tone-ink .type-dot{color:var(--contrast-ink)}
+.card--text .cover-word{font:400 clamp(2.25rem,3.5vw,3.375rem)/1.15 Georgia,"Times New Roman",serif;letter-spacing:-.03em}
+.card--text .card-body{padding-top:12px}
+.card--text{align-self:stretch}
+.card--text.tone-ink{background:var(--contrast-surface);color:var(--contrast-ink);border-color:var(--contrast-surface)}
+.card--text.tone-ink .card-meta,.card--text.tone-ink .card-dek,.card--text.tone-ink .card-end{color:var(--contrast-ink);opacity:.85}
+.card--text.tone-sage{background:var(--sage);color:var(--sage-ink);border-color:var(--sage)}
+.card--text.tone-sage .card-meta,.card--text.tone-sage .card-dek,.card--text.tone-sage .card-end{color:var(--sage-ink)}
+.cover-error-link{display:none;font-size:0.875rem;padding:0 22px 18px;text-decoration:underline;text-underline-offset:.2em}
+.media-failed .cover-error-link{display:block}
+.media-failed .cover img{display:none}
+.empty-state{padding:64px 0;max-width:40rem}
+.empty-state h1{font-size:2rem;font-weight:500}
+.empty-state p{color:var(--muted)}
+.site-footer{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:20px 0 32px;border-top:1px solid var(--ink);font-size:0.875rem;color:var(--muted)}
+.footer-links{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+.footer-links a{display:inline-flex;align-items:center;min-height:44px}
+/* Shared standalone article and progressive full-screen reader. */
+.article-reader{max-width:min(var(--reader-measure),100%);margin:0 auto;padding:30px 0 60px;min-width:0}
+.article-back{display:inline-flex;min-height:44px;align-items:center;gap:8px;font-size:0.875rem;color:var(--muted);margin-bottom:20px}
+.article-header{width:100%;margin:0 0 24px}
+.article-kicker{font-size:0.875rem;color:var(--muted);margin:0 0 12px}
+.article-header h1{font-size:clamp(1.8125rem,3.8vw,2.375rem);line-height:1.42;font-weight:500;margin:0 0 18px;text-wrap:pretty;overflow-wrap:anywhere}
+.article-dek{font-size:1.0625rem;line-height:1.8;color:var(--muted);margin:0 0 22px}
+.article-meta{display:flex;gap:8px 22px;flex-wrap:wrap;color:var(--muted);font-size:0.875rem;padding-top:14px;border-top:1px solid var(--rule);font-variant-numeric:tabular-nums}
+.reader-tabs{display:flex;align-items:center;gap:8px 16px;flex-wrap:wrap;position:sticky;top:0;z-index:3;background:var(--paper);border-block:1px solid var(--rule);padding:8px 0;margin:0 0 30px;width:100%}
+.reader-tabs [data-tabs]{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
+.reader-tabs a{display:inline-flex;align-items:center;min-height:44px;padding:6px 14px;font-size:0.875rem;border:1px solid transparent;border-radius:3px;white-space:nowrap}
+.reader-tabs a[aria-selected="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.reader-source{margin-left:auto;font-size:0.875rem!important}
+.reader-panel{width:100%;margin:0 0 44px;scroll-margin-top:130px}
+.section-heading{font-size:1.25rem;font-weight:500;margin:0 0 20px}
+.reader-enhanced .section-heading{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);margin:0;padding:0}
+.original-title{font-size:1.1875rem;line-height:1.7;margin:0 0 22px;font-weight:500;overflow-wrap:anywhere}
+.completeness-note{font-size:0.875rem;line-height:1.85;color:var(--muted);background:var(--surface);border:1px solid var(--rule);padding:12px 16px;margin:0 0 24px}
+.prose{min-width:0;font-size:var(--reader-font-size);line-height:var(--reader-line-height);overflow-wrap:anywhere;text-wrap:pretty;text-autospace:normal}
+.prose pre{max-width:100%;overflow-x:auto;margin:1.5em 0;padding:1rem;border:1px solid var(--rule);background:var(--surface);font-size:.875rem;line-height:1.65;tab-size:4;white-space:pre;overflow-wrap:normal;text-wrap:initial}
+.prose pre code{display:block;width:max-content;min-width:100%;padding:0;border:0;border-radius:0;background:none;font-size:inherit;line-height:inherit;white-space:pre;overflow-wrap:normal}
+/* Keep wide source tables inside the reading column without compressing every cell. */
+.prose table{display:block;width:fit-content;max-width:100%;overflow-x:auto;border-collapse:collapse;margin:1.5em 0;font-size:.9375rem;line-height:1.65;tab-size:4;text-wrap:wrap;font-variant-numeric:tabular-nums}
+.prose th,.prose td{padding:.7em .85em;border:1px solid var(--rule);text-align:left;vertical-align:top;min-width:5.5rem;max-width:24rem}
+.prose :is(th,td):first-child{min-width:7.5rem}
+.prose th{font-weight:600;background:var(--surface)}
+.prose :is(th,td)[align="left"]{text-align:left}
+.prose :is(th,td)[align="center"]{text-align:center}
+.prose :is(th,td)[align="right"]{text-align:right}
+.prose tbody tr:nth-child(even){background:color-mix(in srgb,var(--surface) 45%,transparent)}
+.prose caption{text-align:left;font-size:.875rem;line-height:1.6;color:var(--muted);padding-bottom:.65em}
+.prose img{display:block;width:auto;max-width:92%;height:auto;max-height:min(70dvh,36em);margin:1.15em auto 1.4em;vertical-align:middle;border-radius:3px}
+.prose p,.prose li{font-size:inherit;line-height:inherit;margin:0 0 var(--reader-paragraph-gap)}
+.prose :is(th,td) :is(p,li){font-size:inherit;line-height:inherit}
+.prose :is(th,td)>:last-child{margin-bottom:0}
+.prose h1,.prose h2,.prose h3{font-size:1.375rem;font-weight:500;line-height:1.5;margin:2.1em 0 .75em}
+.prose h4,.prose h5,.prose h6{font-size:1.0625rem;font-weight:600;line-height:1.65;margin:2em 0 .55em}
+.prose ul,.prose ol{padding-left:1.4em;margin:0 0 1.2em}
+.prose li{margin-bottom:.45em}
+.prose li>:is(ul,ol){margin:.45em 0 .6em}
+.prose li>p{margin-bottom:.6em}
+.prose li>:last-child{margin-bottom:0}
+.prose blockquote{margin:1.5em 0;padding:18px 22px;border:1px solid var(--rule);background:var(--surface)}
+.prose blockquote>:first-child{margin-top:0}
+.prose blockquote>:last-child{margin-bottom:0}
+.prose blockquote blockquote{margin:1em 0}
+.prose a{font-weight:500;text-decoration:underline;text-underline-offset:.22em}
+.prose hr{border:0;border-top:1px solid var(--rule);margin:2em 0}
+.prose code{font-family:ui-monospace,monospace;font-size:.9em;background:var(--surface);padding:2px 4px;border-radius:3px;white-space:break-spaces}
+.prose details{margin:1.3em 0;padding:.8em 1em;border:1px solid var(--rule)}
+.prose summary{cursor:pointer;font-weight:600;line-height:1.6}
+.prose details[open]>summary{margin-bottom:.8em}
+.prose details>:last-child{margin-bottom:0}
+.prose kbd{font-family:ui-monospace,monospace;font-size:.85em;padding:.1em .35em;border:1px solid var(--rule);border-bottom-width:2px;border-radius:3px;background:var(--surface)}
+.prose sup,.prose sub{font-size:.75em;line-height:0;position:relative;vertical-align:baseline}
+.prose sup{top:-.5em}.prose sub{bottom:-.2em}
+.original-media{display:grid;gap:24px;margin:24px 0 28px}
+.media-figure{margin:1.15em auto 1.4em;max-width:92%;min-width:0}
+.media-frame{background:var(--surface);border:1px solid var(--rule);overflow:hidden}
+.media-frame img,.media-frame video{max-width:100%;width:auto;height:auto;max-height:min(70dvh,36em);display:block;margin:auto}
+.media-frame audio{display:block;width:100%;min-height:54px}
+.media-frame .yt{position:relative;aspect-ratio:16/9}
+.media-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#1b1d18}
+.media-figure figcaption{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px 18px;font-size:0.875rem;line-height:1.8;color:var(--muted);padding-top:8px}
+.media-figure figcaption a{text-decoration:underline;text-underline-offset:.2em}
+.media-error{font-size:0.875rem;color:var(--muted);margin:0;padding:18px}
+.source-box{width:100%;margin:24px 0 0;border-top:1px solid var(--rule);padding-top:22px;font-size:0.875rem;color:var(--muted);overflow-wrap:anywhere}
+.source-box a{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;color:var(--ink);margin-right:22px}
+.reader-sheet{position:fixed;inset:0;margin:0;padding:0;width:100%;max-width:none;height:100dvh;max-height:none;border:0;background:var(--paper);color:var(--ink);overflow:hidden}
+.reader-sheet::backdrop{background:#1b1d1870}
+.reader-sheet[open]{display:flex;flex-direction:column}
+.reader-sheet.sheet-fallback{z-index:60}
+.sheet-bar{min-height:var(--reader-bar);display:flex;flex-shrink:0;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding:0 var(--gutter);border-bottom:1px solid var(--rule);background:var(--paper)}
+.sheet-close{min-height:44px;display:inline-flex;align-items:center;gap:12px;border:0;background:none;padding:6px 0;font-size:0.875rem}
+.sheet-close span{font-size:1.375rem}
+.sheet-brand{font-size:0.875rem;font-weight:500}
+.sheet-bar a{font-size:0.875rem;color:var(--muted);min-height:44px;display:flex;align-items:center}
+.sheet-scroll{height:calc(100dvh - var(--reader-bar));flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-gutter:stable;scroll-padding-top:130px;padding:0 var(--gutter)}
+.sheet-scroll .article-back{display:none}
+.sheet-scroll .article-reader{padding-top:35px}
+.sheet-scroll .reader-tabs{top:0}
+.sheet-status{max-width:44rem;margin:52px auto;min-width:0}
+.sheet-status h2{font-size:1.6875rem;line-height:1.5;font-weight:500;margin:0 0 18px}
+.sheet-status p{font-size:1rem;line-height:1.9;color:var(--muted)}
+.sheet-status a{display:inline-flex;align-items:center;min-height:44px;margin-right:18px;text-decoration:underline;text-underline-offset:.2em}
+.retry-button,.reset-button{display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;border:1px solid var(--ink);background:var(--ink);color:var(--paper);border-radius:3px;margin-right:18px}
+.skeleton-title{width:85%;height:38px;background:var(--surface);margin-bottom:14px}
+.skeleton-title.short{width:60%}
+.skeleton-line{height:16px;background:var(--surface);margin-top:20px}
+.skeleton-line.short{width:72%}
+body.sheet-open{overflow:hidden}
+.about-copy{max-width:42rem;margin:52px auto 72px}
+.about-copy h1{font-size:2.375rem;font-weight:500;line-height:1.4;margin:0 0 30px}
+/* Filtered results have equal weight; the opening spread remains asymmetric. */
+.news-grid.is-filtered .is-featured{grid-column:span 4}
+.news-grid.is-filtered .is-featured .cover{aspect-ratio:16/9}
+.news-grid.is-filtered .is-featured .card-title{font-size:1.3125rem}
+.news-grid[data-layout="list"]{display:flex;flex-direction:column;gap:0;border-top:1px solid var(--rule)}
+.news-grid[data-layout="list"] .news-card{background:transparent;color:var(--ink);border:0;border-bottom:1px solid var(--rule);overflow:visible}
+.news-grid[data-layout="list"] .card-link{display:flex;flex-direction:row;gap:28px;padding:26px 0;align-items:center}
+.news-grid[data-layout="list"] .cover,.news-grid[data-layout="list"] .type-cover{display:none}
+.news-grid[data-layout="list"] .card-body{padding:0;gap:8px;flex:1;min-width:0}
+.news-grid[data-layout="list"] .card-title{font-size:1.3125rem;line-height:1.6}
+.news-grid[data-layout="list"] .card-meta,.news-grid[data-layout="list"] .card-dek,.news-grid[data-layout="list"] .card-end{color:var(--muted);opacity:1}
+.news-grid[data-layout="list"] .card-read{color:var(--ink)}
+.news-grid[data-layout="list"] .card-end{padding-top:2px}
+.news-grid[data-layout="list"] .card-link:focus-visible{outline-color:var(--focus);outline-offset:5px}
+.reading-position{display:flex;align-items:center;gap:12px;flex-basis:100%;color:var(--muted);font-size:0.6875rem;line-height:1.3}
+.reading-position span{min-width:4ch;text-align:end;font-variant-numeric:tabular-nums}
+.reading-position progress{appearance:none;display:block;width:100%;height:2px;border:0;background:var(--rule);color:var(--focus)}
+.reading-position progress::-webkit-progress-bar{background:var(--rule)}
+.reading-position progress::-webkit-progress-value{background:var(--focus)}
+.reading-position progress::-moz-progress-bar{background:var(--focus)}
+.cover img,.media-frame img{outline:1px solid var(--image-outline);outline-offset:-1px}
+@media(hover:hover){
+ .news-card:has(.card-link:hover){border-color:var(--muted)}
+ .card-link:hover .card-read{text-decoration:underline;text-underline-offset:4px}
+ .icon-button:hover,.filter-group button[aria-pressed="false"]:hover,.view-switch button[aria-pressed="false"]:hover{background:var(--surface)}
+ .site-nav a:hover{text-decoration:none;color:var(--focus)}
+}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+ .card-link:hover .cover img{transform:scale(1.025)}
+}
+@media(prefers-reduced-motion:no-preference){
+ .icon-button,.retry-button,.reset-button{transition:scale 150ms ease-out}
+ .icon-button:not(:disabled):active,.retry-button:not(:disabled):active,.reset-button:not(:disabled):active{scale:.96}
+}
+@media(max-width:1050px){
+ .brand-sub{display:none}
+ .news-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+ .news-card,.news-card.is-wide,.news-grid.is-filtered .is-featured{grid-column:span 1}
+ .news-card.is-featured{grid-column:span 1}
+ .is-featured .cover{aspect-ratio:16/9}
+ .is-featured .card-title{font-size:1.4375rem}
+ .edition-line h1{font-size:1.6875rem}
+}
+@media(max-width:680px){
+ :root{--gutter:20px;--reader-bar:58px}
+ .site-header{min-height:0;gap:22px;flex-wrap:wrap;padding:26px 0 15px}
+ .brand{gap:16px}
+ .brand-wordmark{gap:5px}
+ .brand-name{font-size:3.25rem}
+ .brand-mark{width:35px;height:35px}
+ .brand-sub{display:block;padding-inline-start:16px;font-size:0.8125rem}
+ .brand-sub>span{font-size:0.6875rem}
+ .header-side{width:100%;justify-content:space-between;gap:16px}
+ .site-nav{gap:28px;flex-wrap:wrap;font-size:0.8125rem}
+ .icon-button{width:40px;height:40px}
+ .edition-line{min-height:0;gap:16px;padding-block:22px}
+ .edition-line h1{font-size:1.5625rem;margin-top:10px}
+ .edition-line .edition-description{font-size:0.8125rem;max-width:24em;line-height:1.8}
+ .edition-meta{display:none}
+ .edition-line .edition-kicker{font-size:0.625rem}
+ .discovery-top{flex-wrap:wrap;gap:16px;padding-block:14px 16px}
+ .filter-group{gap:4px}
+ .filter-group button{padding-inline:13px;font-size:0.8125rem}
+ .search-field{width:100%}
+ .search-field input{font-size:1rem}
+ .discovery-bottom{gap:8px;align-items:center}
+ .discovery-bottom p{font-size:0.6875rem}
+ .view-switch button{font-size:0.6875rem;padding-inline:8px;gap:5px}
+ .view-switch svg{width:13px;height:13px}
+ .news-grid{grid-template-columns:minmax(0,1fr);gap:22px}
+ .news-card,.news-card.is-wide,.news-card.is-featured,.news-grid.is-filtered .is-featured{grid-column:auto;grid-row:auto}
+ .cover,.is-featured .cover,.is-wide .cover{aspect-ratio:16/9;min-height:0;flex:none}
+ .card-body{padding:20px;gap:12px}
+ .card-title,.is-featured .card-title,.news-grid.is-filtered .is-featured .card-title{font-size:1.375rem;line-height:1.6}
+ .card-dek{font-size:0.875rem}
+ .card-meta{font-size:0.75rem}
+ .card--text .type-cover{min-height:130px;padding:22px 20px 12px}
+ .card--text .cover-word{font-size:2.875rem}
+ .card-end{padding-top:12px}
+ .news-grid[data-layout="list"] .card-link{gap:16px;padding:22px 0;align-items:flex-start}
+ .news-grid[data-layout="list"] .cover,.news-grid[data-layout="list"] .type-cover{display:none}
+ .news-grid[data-layout="list"] .card-title{font-size:1.1875rem}
+ .site-main{padding-bottom:36px}
+ .site-footer{align-items:flex-start;flex-direction:column;gap:12px;padding-top:22px;font-size:0.75rem}
+ .footer-links{gap:26px}
+ .article-reader{padding-top:23px}
+ .article-back{margin-bottom:16px}
+ .article-header h1{font-size:1.8125rem;line-height:1.5}
+ .article-dek{font-size:1rem;line-height:1.9}
+ .reader-tabs{gap:4px;margin-bottom:24px;padding:7px 0}
+ .reader-tabs a{font-size:0.875rem;padding:6px 10px}
+ .reader-tabs .reader-source{font-size:0.8125rem!important;padding-inline-end:0}
+ .reader-panel{margin-bottom:28px}
+ .prose h1,.prose h2,.prose h3{font-size:1.4375rem;line-height:1.6}
+ .prose blockquote{padding:15px}
+ .sheet-bar{gap:10px}
+ .sheet-bar a{font-size:0.8125rem}
+ .sheet-brand{font-size:0.75rem}
+ .sheet-scroll .article-reader{padding-top:25px}
+ .sheet-status{margin-top:32px}
+ .about-copy{margin-top:32px}
+}
+@media(max-width:360px){
+ :root{--gutter:16px}
+ .brand-sub>span{font-size:0.6875rem;max-width:6em}
+ .site-nav{gap:22px}
+ .sheet-brand{display:none}
+ .reader-tabs a{padding-inline:8px;font-size:0.8125rem}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}
+}
+@media print{
+ .site-header,.site-footer,.reader-tabs,.article-back,.sheet-bar,.reader-preferences,.reader-prefs-toggle,.reader-tools{display:none!important}
+ .reader-panel[hidden]{display:block!important}
+ .site-main,.article-reader{width:100%;max-width:none}
+ .reader-sheet[open]{position:static;height:auto;overflow:visible}
+ .sheet-scroll{height:auto;overflow:visible;padding:0}
+}
+
+/* Source media remains part of the Chinese reading flow, not just the original tab. */
+.rewrite-source-media{margin:28px 0}
+.prose .source-media-heading{font-size:1.25rem;line-height:1.6;margin:0 0 12px}
+.prose .rewrite-source-media .completeness-note{font-size:0.875rem;line-height:1.8}
+.prose .media-error{font-size:0.875rem;line-height:1.8;margin:0}
+
+/* 中文圈专栏 is a separate river from the overseas discovery grid. */
+.column-band{padding:8px 0 28px;border-top:1px solid var(--ink);margin:0 0 8px}
+.column-kicker{font-size:0.6875rem;letter-spacing:.1em;margin:16px 0 14px}
+.column-kicker span{margin-inline:8px;color:var(--muted)}
+.column-issue{display:block;padding:22px 26px;border:1px solid var(--rule);background:var(--surface)}
+.column-issue:hover{text-decoration:none;border-color:var(--muted)}
+.column-badge{display:inline-block;font-size:0.6875rem;letter-spacing:.08em;font-weight:600;margin-right:12px}
+.column-issue time,.column-index time{font-variant-numeric:tabular-nums;color:var(--muted);font-size:0.875rem}
+.column-issue h2{font-size:1.375rem;line-height:1.45;font-weight:600;margin:10px 0 8px;text-wrap:balance}
+.column-issue p{margin:0;color:var(--muted);font-size:0.9375rem;line-height:1.7}
+.column-read{display:inline-block;margin-top:14px;font-size:0.875rem;font-weight:500}
+.column-subscribe{margin:14px 0 0;font-size:0.8125rem;color:var(--muted)}
+.column-sources{margin:2.4em 0 1em;padding-top:1.4em;border-top:1px solid var(--rule)}
+.column-sources .section-heading{font-size:1.25rem;font-weight:500;line-height:1.6;margin:0 0 12px}
+.column-sources ul{list-style:none;padding:0;margin:0 0 1em}
+.column-sources li{margin:0 0 .7em;line-height:1.6}
+.column-sources p{color:var(--muted);font-size:0.9375rem}
+.column-index{display:flex;flex-direction:column;padding:8px 0 32px}
+.column-index a{display:block;padding:20px 0;border-bottom:1px solid var(--rule)}
+.column-index a:hover{text-decoration:none}
+.column-index h2{font-size:1.25rem;line-height:1.45;font-weight:600;margin:8px 0 6px}
+.column-index p{margin:0;color:var(--muted);font-size:0.9375rem;line-height:1.7}
+@media(max-width:680px){
+ .column-issue{padding:18px 16px}
+}
+
+html[data-reader-font="sans"] .article-reader .prose{font-family:var(--font-reading-sans)}
+html[data-reader-font="serif"] .article-reader .prose{font-family:var(--font-reading-serif)}
+html[data-reader-font="kai"] .article-reader .prose{font-family:var(--font-reading-kai)}
+.reader-prefs-toggle.icon-button{font:600 .95rem/1 Georgia,"Times New Roman",var(--sans)}
+.reader-prefs-text{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;padding:6px 12px;border:1px solid var(--rule);background:transparent;font:600 .875rem/1 Georgia,"Times New Roman",var(--sans);color:var(--ink)}
+.reader-prefs-text[aria-expanded="true"],.reader-prefs-toggle.icon-button[aria-expanded="true"]{background:var(--surface)}
+.reader-tools{display:flex;justify-content:flex-end;position:sticky;top:0;z-index:3;margin:0 0 22px;padding:6px 0;background:var(--paper);border-bottom:1px solid var(--rule)}
+.reader-preferences{position:fixed;z-index:80;width:min(22.5rem,calc(100vw - 24px));display:grid;gap:14px;padding:16px;border:1px solid var(--rule);background:var(--paper);color:var(--ink);box-shadow:0 12px 36px #1b1d1824}
+.reader-pref-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.reader-pref-head strong{font-size:.875rem;font-weight:600}
+.reader-pref-reset{border:0;background:none;padding:0;color:var(--muted);font-size:.8125rem;min-height:32px}
+.reader-pref-row{display:grid;gap:8px}
+.reader-pref-row>span{font-size:.75rem;color:var(--muted)}
+.reader-pref-seg{display:flex;flex-wrap:wrap;gap:4px}
+.reader-pref-seg button{min-height:34px;padding:0 10px;border:1px solid var(--rule);background:var(--surface);color:var(--ink);font-size:.8125rem}
+.reader-pref-seg button[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.reader-pref-size{display:flex;align-items:center;gap:8px}
+.reader-pref-size output{min-width:2.2em;text-align:center;font-variant-numeric:tabular-nums;font-size:.875rem}
+.column-reader .prose h2{margin-top:2.3em}
+.column-reader .prose h4{margin-top:2.15em}
+.column-sources{font-size:.9375rem;line-height:1.7}
+@media(hover:hover){
+ .reader-pref-reset:hover,.reader-prefs-text:hover{text-decoration:underline;text-underline-offset:.2em}
+}
+</style>
+<script defer src="https://umami.qiaomu.ai/script.js" data-website-id="31e0098c-6852-46b6-899c-11eed5ed16e1" data-domains="xnews.qiaomu.ai" data-exclude-search="true" data-exclude-hash="true"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="site-header">
+  <a class="brand" href="/" aria-label="X News 海外发现首页"><span class="brand-wordmark" aria-hidden="true"><svg class="brand-mark" viewBox="0 0 44 44" fill="currentColor"><path d="M2 0h11l29 44H31zM32 0h10L26 18l-5-7zM17 26l5 7-10 11H2z"/></svg><span class="brand-name">News<span class="brand-period">.</span></span></span><span class="brand-sub">海外发现<span>英文原作 · 中文视角</span></span></a>
+  <div class="header-side"><nav class="site-nav" aria-label="主导航"><a href="/">精选</a><a class="archive-nav" href="/archive">往期</a><a href="/zh" aria-current="page">中文圈</a><a href="/feed.xml" aria-label="订阅全文 RSS">订阅 RSS <span aria-hidden="true">↗</span></a></nav><div class="reader-chrome"><button type="button" class="icon-button" id="theme-btn" aria-label="切换为暗色主题" aria-pressed="false"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16Z" fill="currentColor" stroke="none"/></svg></button><button type="button" class="icon-button reader-prefs-toggle" data-reader-prefs-toggle title="阅读设置：背景、字体、字号、行距、版心" aria-label="阅读设置" aria-expanded="false"><span aria-hidden="true">Aa</span></button></div></div>
+</header>
+<main class="site-main" id="main">
+<article class="article-reader column-reader" data-column-id="zh-circle-2026-12-06">
+<a class="article-back" href="/">← 返回选刊</a>
+<header class="article-header"><p class="article-kicker">中文圈专栏</p><h1>两家公司联合认领密码学弱点，许愿式编程开始收菜</h1><p class="article-dek">美东时间 12 月 5 日，OpenAI 和 Anthropic 罕见地发布同一份联合声明，确认未发布模型在现有互联网加密里找到了底层数学弱点。同一天，谷歌因为 Antigravity 周活破 500 万再次重置额度。圈里则把「把性能提升 100 倍」这类许愿提示词用出了真结果。</p><div class="article-meta"><time datetime="2026-12-06">刊期 2026年12月6日 · 周日</time><span>本站收录 2026年12月6日 · 周日</span><span>整理：<a href="/about">X News · 乔木</a></span><span>中文圈 · 专栏</span></div></header>
+<div class="reader-tools"><button type="button" class="reader-prefs-text" data-reader-prefs-toggle title="阅读设置：背景、字体、字号、行距、版心" aria-label="阅读设置" aria-expanded="false">Aa</button></div>
+<section class="prose" aria-label="专栏正文"><p>美东时间 12 月 5 日，OpenAI 和 Anthropic 罕见地在官网发了同一份联合声明。两家在测试还没发布的模型时，各自在保护日常互联网的部分加密算法里，找到了底层数学弱点。他们说，这对公众没有现实威胁，但会把换成后量子加密的期限，提前到 2027 年上半年。</p>
+<p>同一天，谷歌的 Antigravity 周活突破 500 万，官方再次给所有人重置了 Gemini 额度。圈里则把「把性能提升 100 倍」这类许愿提示词，用出了真结果。赵纯想让 Neon 把服务器成本砍到一半，结果砍到了四分之一。</p>
+<p>向阳乔木把开源截图工具 Rockshot 推到了能用的程度。歸藏则重做了自己的个人网站，说个人站点会成为 Agent 认识你的入口。</p>
+<h2>联合声明把恐慌落了地</h2>
+<h4>Max For AI <a href="https://x.com/MaxForAI" rel="noopener noreferrer">@MaxForAI</a></h4>
+<p>凌晨这条消息先在圈里炸开。Max For AI 写到，OpenAI 和 Anthropic 刚刚确认，过去几个月里，他们在测试各自尚未发布的模型时，独立发现了目前互联网所使用的部分密码学算法，存在数学层面的弱点。这些弱点一直存在，只是现在被发现了。</p>
+<p>来源：<a href="https://x.com/MaxForAI/status/2129287666613326308" rel="noopener noreferrer">两家公司的联合声明</a></p>
+<h4>宝玉 <a href="https://x.com/dotey" rel="noopener noreferrer">@dotey</a></h4>
+<p>宝玉把声明拆得很清楚。核心是三点：弱点藏在底层数学公式里，不是新造出来的漏洞，也不影响新一代后量子加密标准，对公众没有现实威胁；涉及哪种算法、用了什么方法、哪天发现的，声明都没提，两家拒绝公布，是为了防止有人拿去搞破坏；他们把自家系统换成后量子加密的期限，从「几年后」提前到 2027 年上半年，核心系统排在前面完成。</p>
+<p>他把这几天的事按时间排开。12 月 2 日，美国国家安全局发通知催着换锁，称收到「前沿 AI 公司」的非公开通报，但没有点名。12 月 3 日市场陷入恐慌，比特币单日跌幅超过 10%。12 月 5 日，两家公司出面认领，称发现问题后向美国政府做了报告。几分钟后，白宫账号转发了国家情报总监的表态，称双方做了「前所未有的协调」。</p>
+<p>哪把锁出了问题，官方仍然没有证实。《金融时报》援引知情人称，老牌算法 RSA-2048 没有被攻破。密码学工程师 Filippo Valsorda 对照国家安全局的排查清单，用排除法推断问题出在 256 位椭圆曲线上。今天多数网站加密、聊天软件 Signal、程序员登录服务器用的 SSH，都靠它运行。比特币钱包签名用的算法属于它的近亲，这才引发了前几天的抛售。宝玉特意写明，这是专家的个人推断，官方没有证实。</p>
+<p>他还澄清了另一件容易混在一起的事。11 月 30 日，Anthropic 公开过四篇论文，提出一种攻击新一代后量子标准的量子算法。外部专家组和英美相关机构评估后认为，算法跑不起来，新标准安全。联合声明也说，那几篇公开论文和这次保密发现不是同一件事。</p>
+<p>对普通人，他的建议是不必做特殊操作，保持系统自动更新即可。企业和开发者则需要开始盘点系统里还在用 RSA 和椭圆曲线的位置。</p>
+<p>来源：<a href="https://x.com/dotey/status/2129365734069329958" rel="noopener noreferrer">把声明拆清楚</a></p>
+<h4>AB Kuai.Dong <a href="https://x.com/_FORAB" rel="noopener noreferrer">@_FORAB</a></h4>
+<p>AB Kuai.Dong 觉得，这两家是在市场流传攻破密码学的恐慌传闻一段时间后，才发布联合声明的。官方说法是，这些数学漏洞其实一直都在，只是现在才被 AI 找出来，并不构成对公众的即时威胁。</p>
+<p>前红杉合伙人、加密风投 Paradigm 的联创 Matt Huang 也出来做了澄清。AB Kuai.Dong 转述他按自己所知道的信息梳理的结论：币圈用的椭圆曲线加密，被找到了新的破解思路，用的是普通计算机，跟量子计算机没关系，受影响的也不止一条曲线。</p>
+<p>同一天，围绕中本聪早期约 100 万枚比特币该如何处理，争论还在继续。一种方案是什么都不管，哪怕将来有人破解了这些地址，也要保住「你的币就是你的」这个初衷。另一种方案是限期搬家，让所有老钱包迁到新地址。</p>
+<p>傍晚他又记下，马斯克在过去 3 天里第 5 次为比特币站台。马斯克引用博主 tetsuo 的分析：控制比特币私钥的组合多到离谱，现有被盗几乎都源于私钥泄露，而不是数学被攻破。</p>
+<p>来源：<a href="https://x.com/_FORAB/status/2129375933119475848" rel="noopener noreferrer">联合声明</a> · <a href="https://x.com/_FORAB/status/2129379355881324923" rel="noopener noreferrer">Matt Huang 的澄清</a> · <a href="https://x.com/_FORAB/status/2129443485346583011" rel="noopener noreferrer">中本聪的币怎么处理</a> · <a href="https://x.com/_FORAB/status/2129487191252562167" rel="noopener noreferrer">马斯克再站台</a></p>
+<h4>qinbafrank <a href="https://x.com/qinbafrank" rel="noopener noreferrer">@qinbafrank</a></h4>
+<p>qinbafrank 也把这份声明看成重磅消息。他写，两家公司确认，过去几个月里，它们曾各自利用尚未发布的模型，发现了用于保护互联网安全的密码学方法中的漏洞。这些漏洞存在于底层数学本身，因此一直都在。在他看来，美国政府 12 月 2 日那份公告说的，正是这件事。</p>
+<p>下午他还看到，Bitget 成立了抗量子研究实验室。介绍里说，核心成员已经在内部干了一年，实验室不只盯「什么时候量子机能打穿 ECDSA」，还会同时评估量子计算和 AI 驱动的密码分析，并在自己的钱包和托管架构上做密码学敏捷性准备。</p>
+<p>来源：<a href="https://x.com/qinbafrank/status/2129356529715523969" rel="noopener noreferrer">联合声明</a> · <a href="https://x.com/qinbafrank/status/2129467309370835022" rel="noopener noreferrer">Bitget 的实验室</a></p>
+<h4>思维怪怪 <a href="https://x.com/0xLogicrw" rel="noopener noreferrer">@0xLogicrw</a></h4>
+<p>思维怪怪写得更短一些。他同样记下，两家公司证实近几个月在测试未发布模型时，各自发现了部分互联网常用加密的底层数学弱点，并已上报美国政府，也就是 12 月 2 日那份国家安全局警报所指的事情。</p>
+<p>来源：<a href="https://x.com/0xLogicrw/status/2129381511866855694" rel="noopener noreferrer">联合声明和上报</a></p>
+<h2>额度又重置了，许愿开始收菜</h2>
+<h4>思维怪怪 <a href="https://x.com/0xLogicrw" rel="noopener noreferrer">@0xLogicrw</a></h4>
+<p>额度这边，他也记了一笔。谷歌 AI 编程工具 Antigravity 周活跃用户突破 500 万，官方同步面向所有用户重置 Gemini 额度。Antigravity 负责人 Varun Mohan 在北京时间早晨公布了这件事。思维怪怪还调侃，希望以后每增加一百万都能重置一次。</p>
+<p>工具上，他看到 MagicPath 创始人 Pietro Schirano 推出了专门面向界面审美的「设计品味模型」Juice-1。参数量只有 27B，体量小到能放进个人电脑，专治通用大模型做前端页面时那种千篇一律的模板味。官方自测里，它的表现超过了 Claude Opus 5.5 和 GPT-6.2。</p>
+<p>傍晚他又记下，MiniMax 在 OpenDay 上为编程和办公工具 MiniMax Code 推出了内置 AI 管家 Bunny，用来替用户统一管理多个并行会话。</p>
+<p>来源：<a href="https://x.com/0xLogicrw/status/2129382885618860543" rel="noopener noreferrer">额度重置</a> · <a href="https://x.com/0xLogicrw/status/2129350623044993049" rel="noopener noreferrer">五百万周活</a> · <a href="https://x.com/0xLogicrw/status/2129452068947755172" rel="noopener noreferrer">Juice-1</a> · <a href="https://x.com/0xLogicrw/status/2129537558371770709" rel="noopener noreferrer">Bunny</a></p>
+<h4>歸藏(guizang.ai) <a href="https://x.com/op7418" rel="noopener noreferrer">@op7418</a></h4>
+<p>歸藏早上也看到了谷歌重置额度。</p>
+<p>他后来说，Fable 做游戏真的厉害，并分享了一个用 Fable 做的类银河城平台跳跃游戏。跳跃动作和场景都已经相当完整，该有的系统都有。他希望谷歌的下一个模型在这块能再强一点，或者下一个 Opus 也能达到类似水平。</p>
+<p>来源：<a href="https://x.com/op7418/status/2129394662737924458" rel="noopener noreferrer">额度重置</a> · <a href="https://x.com/op7418/status/2129427338484166963" rel="noopener noreferrer">Fable 做的游戏</a></p>
+<h4>宝玉 <a href="https://x.com/dotey" rel="noopener noreferrer">@dotey</a></h4>
+<p>宝玉也为额度重置叫好。</p>
+<p>更早一些，他还推荐了 Anthropic 两篇关于 AI 原生研发生命周期的文章。他的判断是，以前构建是最耗时、成本最高的阶段，但随着 AI 编程能力变强，计划、设计和测试反而成了新的瓶颈。Anthropic 的做法是把整个周期接成一个环，用文档和共享代码库在阶段之间交接，用 Skill 约束模型，用 Hooks 做强制验证。人则负责定方向、验收、在关键操作上把关，以及盯着这个环转得对不对。</p>
+<p>来源：<a href="https://x.com/dotey/status/2129336736497139807" rel="noopener noreferrer">额度又重置了</a> · <a href="https://x.com/dotey/status/2129327785533444505" rel="noopener noreferrer">AI 原生研发的环</a></p>
+<h4>图拉鼎 <a href="https://x.com/tualatrix" rel="noopener noreferrer">@tualatrix</a></h4>
+<p>图拉鼎说，Antigravity 额度又重置了。他从用 agy 开始，Ultra 套餐的额度就没有用完过。</p>
+<p>他也试了「给 PopAgent 找出可以优化 100 倍性能的地方」，结果 Neon 真的找出好多 Bug，他已经开始优化。不过他补了一句，主要都是边边角角，核心体验自己已经优化过一轮了。</p>
+<p>来源：<a href="https://x.com/tualatrix/status/2129386857649905860" rel="noopener noreferrer">额度没用完过</a> · <a href="https://x.com/tualatrix/status/2129486654675337636" rel="noopener noreferrer">让 Neon 找 100 倍优化</a></p>
+<h4>赵纯想 <a href="https://x.com/chunxiangai" rel="noopener noreferrer">@chunxiangai</a></h4>
+<p>赵纯想写得更冲。他让 Neon 把服务器成本优化到现在的一半，结果砍到了四分之一。他觉得，这和土豆姐送了自己几千刀没什么区别，并称现在是全民大优化时代。</p>
+<p>他还安慰 GEB 用户：必须、也即将推出 3.0 版本，篇幅大减 40%，取消对从前笨模型的启发。他最喜欢的部分，是每一轮工作结束后那个「用户可能不知道自己不知道的部分」。</p>
+<p>来源：<a href="https://x.com/chunxiangai/status/2129452820650967495" rel="noopener noreferrer">成本砍到四分之一</a> · <a href="https://x.com/chunxiangai/status/2129510493492768892" rel="noopener noreferrer">GEB 3.0</a></p>
+<h4>KC <a href="https://x.com/ScarletKc" rel="noopener noreferrer">@ScarletKc</a></h4>
+<p>KC 也去试了土豆姐那套思路。他觉得，让 Neon 优化性能，必须得有点不切实际的幻想。平时如果只让模型帮忙优化一下，它大多只在原来的写法上小修小补；但把目标给得夸张一点，它反而会去找真正的瓶颈，直接改底层实现。他拿手头两个项目试了一轮，并把实测数据发了出来。</p>
+<p>来源：<a href="https://x.com/ScarletKc/status/2129416401027027365" rel="noopener noreferrer">夸张一点才会改底层</a></p>
+<h4>星川 StarFlow <a href="https://x.com/star_flow_ai" rel="noopener noreferrer">@star_flow_ai</a></h4>
+<p>星川把这套「许愿式编程」增强版写得很完整：软件运行速度提升 100 倍，内存和磁盘降到原来的 1/100，整体性能和代码质量各提升 100 倍，Bug 减少 99%，代码量精简到原来的 1/100。</p>
+<p>他后来又记了一条好消息。谷歌把 Antigravity 里 Gemini 4 Neon 的缓存问题修了。按他引用的统计，缓存命中率从 70% 提到 94%，同等 Token 的 API 成本明显下降，再加上 Agent 运行框架的优化，订阅用户在相同额度下能完成的工作量增加了近 75%。他觉得，这也解释了为什么最近有人感觉 Neon 的额度更耐用了。</p>
+<p>来源：<a href="https://x.com/star_flow_ai/status/2129367214293766384" rel="noopener noreferrer">许愿式编程增强版</a> · <a href="https://x.com/star_flow_ai/status/2129517726226067471" rel="noopener noreferrer">Neon 缓存修复</a></p>
+<h4>向阳乔木 <a href="https://x.com/vista8" rel="noopener noreferrer">@vista8</a></h4>
+<p>向阳乔木最近也在看土豆姐的 Prompt 和许愿式编程。他翻到两个月前的感言，觉得果然是这样。傍晚他又说，全民用许愿提示词去 PUA 谷歌的 Gemini Neon 和 Carbon，可以先收菜了。有朋友跟他说，以后工程目标是连这些词都不用说，让 AI 自己 PUA 自己迭代。</p>
+<p>他特别推荐了宝玉做的一组黑话提示词科普。在他看来，提示词其实一直都很重要，了解行业黑话往往事半功倍，尤其是谷歌 Gemini 系列，世界知识非常丰富，更适合把许愿式提示词的效果打出来。他还提到，宝玉开源的 openartifacts 也很适合做 harness 的朋友集成。</p>
+<p>有人觉得，许愿式提示词会让所有人又回到同一起点。他的回应是，许愿 Prompt 也是 Prompt，知道行业黑话、会定义角色，写出来的效果会更好。如果只是简单的一句话，确实大家又到了同一起跑线，还是得把提示词写得更清楚。</p>
+<p>提到模型，他今天还回答了「写作最好的模型是什么」。想了想，最好的依然是 Opus 4.6 和 Gemini 4 Argon，都是强化学习做的少、快要退役的模型。不过玉伯说，除了这两个，还要看豆包，更懂中文。他试了 Carbon，号称对标 Opus，除了慢，好像确实更强一点。</p>
+<p>来源：<a href="https://x.com/vista8/status/2129472584903508312" rel="noopener noreferrer">两个月前的感言</a> · <a href="https://x.com/vista8/status/2129528733724008751" rel="noopener noreferrer">许愿提示词可以收菜了</a> · <a href="https://x.com/vista8/status/2129504594443325901" rel="noopener noreferrer">黑话提示词</a> · <a href="https://x.com/vista8/status/2129504832700764238" rel="noopener noreferrer">openartifacts</a> · <a href="https://x.com/vista8/status/2129486743531581602" rel="noopener noreferrer">许愿也是 Prompt</a> · <a href="https://x.com/vista8/status/2129430399252353367" rel="noopener noreferrer">写作模型</a> · <a href="https://x.com/vista8/status/2129483852355912178" rel="noopener noreferrer">Carbon 更强一点</a></p>
+<h2>截图工具、个人网站，还有一个发了又收回的模型</h2>
+<h4>向阳乔木 <a href="https://x.com/vista8" rel="noopener noreferrer">@vista8</a></h4>
+<p>产品这边，向阳乔木今天把 CleanShot X 的开源平替版 Rockshot 推到了能下载的程度。官网是 rockshot.qiaomu.ai，名字来自摇滚乐。他自己本来没想替换 CleanShot X，一年订阅费也不贵，但朋友们都说很需要类似的产品，干脆做一个，好处是开源，可以持续迭代。开发两天后，他觉得已经可以拿出来用了。</p>
+<p>白天他先演示了新加的图表 OCR：用快捷键截屏后，工具会自动检测画面里是否包含表格，并能粘贴成飞书、Excel 或者 Markdown 表格。稍后又补了打码功能，包括密码自动识别打码。有人问支不支持命令行，他说支持，并打算做成默认开启。</p>
+<p>开发前，他让 AI 先做了调研，对方推荐了一个现有工具。测试后他觉得底子相当棒，只是有些交互设计太复杂，于是做了减法，又加了一些自己觉得好用的功能。更新说明里保留了原版声明，把功能介绍重写了。他特意说，原版真的很强，贡献者很多，感谢开源生态。</p>
+<p>来源：<a href="https://x.com/vista8/status/2129425732103462986" rel="noopener noreferrer">Rockshot 上线</a> · <a href="https://x.com/vista8/status/2129388379150360665" rel="noopener noreferrer">表格 OCR</a> · <a href="https://x.com/vista8/status/2129407760815313124" rel="noopener noreferrer">打码</a> · <a href="https://x.com/vista8/status/2129426612932460862" rel="noopener noreferrer">支持命令行</a> · <a href="https://x.com/vista8/status/2129507338960933245" rel="noopener noreferrer">向原版致敬</a></p>
+<h4>歸藏(guizang.ai) <a href="https://x.com/op7418" rel="noopener noreferrer">@op7418</a></h4>
+<p>歸藏终于找时间重做了自己的个人网站，地址是 guizang.ai。主要用到的模型是 Fable 5.2、Google Neon 和 Opus 5.5，做素材用了即梦 CLI 和 Tripo CLI，信息和数据来自他的个人 Agent 记忆项目。</p>
+<p>他后来补了一句更像主张的话。他们最近在播客里反复聊到，个人网站是一个非常好的、能帮助 Agent 了解你，并且适合做 GEO 的东西。你可以借此定义自己在 AI 模型和 Agent 里的形象，以及真实信息。如果内容只停留在封闭平台里，未来很容易被模型幻觉或者其他 GEO 手段曲解。</p>
+<p>页面细节他还没全部做完，主要先做了首页，动效和内容后面会慢慢补。有人在站点里找到了没删的测试，他笑着说，就当彩蛋吧。</p>
+<p>傍晚他还看到，DHH 居然在给搭载玄戒 o3 芯片的小米平板做 Omarchy 适配。</p>
+<p>来源：<a href="https://x.com/op7418/status/2129473465493471252" rel="noopener noreferrer">重做个人网站</a> · <a href="https://x.com/op7418/status/2129473871145582916" rel="noopener noreferrer">个人网站和 GEO</a> · <a href="https://x.com/op7418/status/2129531486084927702" rel="noopener noreferrer">DHH 适配小米平板</a></p>
+<h4>Orange AI <a href="https://x.com/oran_ge" rel="noopener noreferrer">@oran_ge</a></h4>
+<p>Orange AI 转发了 MiniMax 的 io 的一段话：以前做 M3 的时候，公司里一度只有一个部门在做语言模型；后来他们才意识到，既然是大模型公司，就应该整个公司来做大语言模型。</p>
+<p>来源：<a href="https://x.com/oran_ge/status/2129486312030003284" rel="noopener noreferrer">整个公司做语言模型</a></p>
+<h4>陈大黄 <a href="https://x.com/realchendahuang" rel="noopener noreferrer">@realchendahuang</a></h4>
+<p>陈大黄这边则更直接。他说 MiniMax 一下子给自己送了五张重置卡，这下不得不用了，M4 启动。</p>
+<p>来源：<a href="https://x.com/realchendahuang/status/2129534850810196464" rel="noopener noreferrer">五张重置卡</a></p>
+<h4>Gorden Sun <a href="https://x.com/Gorden_Sun" rel="noopener noreferrer">@Gorden_Sun</a></h4>
+<p>Gorden Sun 则拿 Gemini 4 Neon 做了一次更猛的实验。他用 Antigravity 配上 Neon，加上两台各有 8 张英伟达 H100 80GB 显卡的服务器，全程零人工介入，用 24 小时从零训练出一个总参数 53 亿、激活参数 10 亿的 MoE 模型，并说性能超过了同等规模的稠密模型。</p>
+<p>来源：<a href="https://x.com/Gorden_Sun/status/2129516489418080546" rel="noopener noreferrer">用 Neon 从零训练</a></p>
+<h4>KC <a href="https://x.com/ScarletKc" rel="noopener noreferrer">@ScarletKc</a></h4>
+<p>凌晨，KC 正式开源了 ScarletKc-3.0-Flash。模型基于 Qwen4-35B-A3B 微调，采用 Apache-2.0 协议，主要针对情感陪伴和去 AI 味做了优化。他强调，这版的目标是改善聊天体验的同时，尽量保留基座模型原有的推理和编程能力。训练只动了 220 个 Attention 和 Shared Expert 矩阵，可训练参数约 1622 万，其余大部分组件保持冻结。权重已经放到 Hugging Face，同时提供了多种 GGUF 量化版本。</p>
+<p>他另外写了一段更像方法论的话：他不喜欢靠暴力堆叠语料去改变一个模型，以免为了强化某种行为，反而把思考、工具调用和写代码的能力弄坏。基座模型的智能是研究人员投入大量心血和算力换来的，没有理由为了塑造人格轻易破坏这些能力。</p>
+<p>到了下午，他又让大家先别急着下载试用。这版确实发得太急，他准备重新训一个检查点替换掉。这几天实测下来，DPO 的长度偏差让长文、文案和角色扮演场景的细节变少了很多，中文闲聊里的语气词也偏多，身份微调还有点过拟合。原因已经查清楚，等算力到位后会一次性修好。已经下载旧版的朋友，他建议先等一等。</p>
+<p>来源：<a href="https://x.com/ScarletKc/status/2129255807204352433" rel="noopener noreferrer">开源发布</a> · <a href="https://x.com/ScarletKc/status/2129255814636662799" rel="noopener noreferrer">训练细节和权重</a> · <a href="https://x.com/ScarletKc/status/2129425767885091010" rel="noopener noreferrer">少动权重</a> · <a href="https://x.com/ScarletKc/status/2129488626111394039" rel="noopener noreferrer">先别急着下载</a></p>
+<h4>逸尘 <a href="https://x.com/gengdaJ" rel="noopener noreferrer">@gengdaJ</a></h4>
+<p>逸尘今天力荐一套组合：只要在用任何 Agent，就该装上 Ego-Lite 浏览器和 CUA。他已经把 Codex 的 LCU 和 Vercel 的 Agent-Desktop 打入冷宫。Ego-Lite 是给 Agent 操作的浏览器，后台工作不抢鼠标，人也能随时介入，最特别的是 Space 功能，理论上内存够大就可以开很多个空间。他试用 Orca 之后还有一个判断：Agent 工具接下来很难再靠大幅提升效率赚钱，一个人能处理的工作上限，大概率只取决于硬件。</p>
+<p>来源：<a href="https://x.com/gengdaJ/status/2129404586700230959" rel="noopener noreferrer">Ego-Lite 和 CUA</a> · <a href="https://x.com/gengdaJ/status/2129424309139685606" rel="noopener noreferrer">效率上限在硬件</a></p>
+<h4>Evan (Yifeng) Wang <a href="https://x.com/ewind_dev" rel="noopener noreferrer">@ewind_dev</a></h4>
+<p>Evan 拿本地的 Qwen4-35B-A3B 测了一下 AX333 的 Clear 题，用 SolidJS 拿到了接近 60 分。这道题是从头还原 HTML5 Clear，也就是尤雨溪在做 Vue 之前那件出道作品。他开玩笑说，四舍五入就是本地尤雨溪平替了。</p>
+<p>他还坐了一次 C919，觉得没什么特别的感觉。他由此想到，换飞机型号和换模型可能也会越来越像：API 背后也许有极其复杂的工程和完全不同的技术路线，但对使用者来说一切都很自然。「没什么特别的感觉」，其实可能是对一项技术相当高的评价。</p>
+<p>来源：<a href="https://x.com/ewind_dev/status/2129466607890243878" rel="noopener noreferrer">本地模型做 Clear</a> · <a href="https://x.com/ewind_dev/status/2129518795199041609" rel="noopener noreferrer">第一次坐 C919</a></p>
+<h4>低空飞行 <a href="https://x.com/localhost_4173" rel="noopener noreferrer">@localhost_4173</a></h4>
+<p>低空飞行也试了 Neon 的 100 倍优化，还分享了一个他觉得启动最快的 harness，地址是 oi.egoist.dev。向阳乔木在回复里说，预计明天发布的 Next Token 节目里推荐了 mygo 框架，没想到现在又更强了。</p>
+<p>来源：<a href="https://x.com/localhost_4173/status/2129519820303667459" rel="noopener noreferrer">启动最快的 harness</a> · <a href="https://x.com/localhost_4173/status/2129502818306523626" rel="noopener noreferrer">Neon 100 倍</a></p>
+<h2>小工具</h2>
+<p><strong>Rockshot</strong>：CleanShot X 的免费开源平替，支持表格 OCR、打码和命令行调用。</p>
+<p>https://rockshot.qiaomu.ai/</p>
+<p><a href="https://x.com/vista8/status/2129425732103462986" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>openartifacts</strong>：宝玉开源的 Artifact 方案，适合做 harness 的朋友集成。</p>
+<p>https://open-artifacts.ai/</p>
+<p><a href="https://x.com/vista8/status/2129504832700764238" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>ScarletKc-3.0-Flash</strong>：基于 Qwen4-35B-A3B 微调的开源陪伴模型，作者傍晚表示这版发得太急，建议等新检查点。</p>
+<p>https://huggingface.co/ScarletKc/ScarletKc-3.0-Flash</p>
+<p><a href="https://x.com/ScarletKc/status/2129255807204352433" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Ego-Lite</strong>：给 Agent 操作的浏览器，后台工作不抢鼠标，人也随时能介入。</p>
+<p>https://lite.ego.app/</p>
+<p><a href="https://x.com/gengdaJ/status/2129404586700230959" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Juice-1</strong>：参数量 27B 的界面审美模型，专治前端页面里的 AI 模板味。</p>
+<p>http://tryjuice.ai</p>
+<p><a href="https://x.com/0xLogicrw/status/2129452068947755172" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>OpenUU</strong>：开源跨平台单应用窗口远程桌面，支持桌面、移动端原生客户端和免安装网页端。</p>
+<p>https://github.com/onekb/OpenUU</p>
+<p><a href="https://x.com/geekbb/status/2129453209152540787" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Usagebar</strong>：在菜单栏查看多个 AI 编程工具还剩多少额度，不必挨个打开应用。</p>
+<p>https://github.com/betoxf/Usagebar</p>
+<p><a href="https://x.com/jaywcjlove/status/2129365092471013852" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Sive</strong>：阿里 AntV 团队的 AI 数据分析桌面工作台，可用自然语言查询 Excel、CSV 和数据库并生成图表。</p>
+<p>https://github.com/antvis/Sive</p>
+<p><a href="https://x.com/jaywcjlove/status/2129471977345978450" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>DictaZero</strong>：开源免费的 AI 语音输入法，说话即可把文字输入到当前应用。</p>
+<p>https://github.com/nasadunadu/TypeZero</p>
+<p><a href="https://x.com/jaywcjlove/status/2129469215526855103" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>NSH</strong>：用 Rust 写的动效和界面框架，方便 Agent 做出风格更多样的应用。</p>
+<p>https://github.com/longbridge/nsh</p>
+<p><a href="https://x.com/huacnlee/status/2129420374987456851" rel="noopener noreferrer">发现者原帖</a></p></section>
+<section class="column-sources" aria-label="本期相关原帖">
+<h2 class="section-heading">本期相关原帖</h2>
+<ul>
+<li><a href="https://x.com/MaxForAI/status/2129287666613326308" target="_blank" rel="noopener noreferrer">Max For AI @MaxForAI</a> · <time datetime="2026-12-05T18:51:54+00:00">12月6日 02:51</time></li>
+<li><a href="https://x.com/dotey/status/2129365734069329958" target="_blank" rel="noopener noreferrer">宝玉 @dotey</a> · <time datetime="2026-12-06T00:02:07+00:00">12月6日 08:02</time></li>
+<li><a href="https://x.com/_FORAB/status/2129375933119475848" target="_blank" rel="noopener noreferrer">AB Kuai.Dong @_FORAB</a> · <time datetime="2026-12-06T00:42:39+00:00">12月6日 08:42</time></li>
+<li><a href="https://x.com/_FORAB/status/2129379355881324923" target="_blank" rel="noopener noreferrer">AB Kuai.Dong @_FORAB</a> · <time datetime="2026-12-06T00:56:15+00:00">12月6日 08:56</time></li>
+<li><a href="https://x.com/_FORAB/status/2129443485346583011" target="_blank" rel="noopener noreferrer">AB Kuai.Dong @_FORAB</a> · <time datetime="2026-12-06T05:11:04+00:00">12月6日 13:11</time></li>
+<li><a href="https://x.com/_FORAB/status/2129487191252562167" target="_blank" rel="noopener noreferrer">AB Kuai.Dong @_FORAB</a> · <time datetime="2026-12-06T08:04:45+00:00">12月6日 16:04</time></li>
+<li><a href="https://x.com/qinbafrank/status/2129356529715523969" target="_blank" rel="noopener noreferrer">qinbafrank @qinbafrank</a> · <time datetime="2026-12-05T23:25:32+00:00">12月6日 07:25</time></li>
+<li><a href="https://x.com/qinbafrank/status/2129467309370835022" target="_blank" rel="noopener noreferrer">qinbafrank @qinbafrank</a> · <time datetime="2026-12-06T06:45:44+00:00">12月6日 14:45</time></li>
+<li><a href="https://x.com/0xLogicrw/status/2129381511866855694" target="_blank" rel="noopener noreferrer">思维怪怪 @0xLogicrw</a> · <time datetime="2026-12-06T01:04:49+00:00">12月6日 09:04</time></li>
+<li><a href="https://x.com/0xLogicrw/status/2129382885618860543" target="_blank" rel="noopener noreferrer">思维怪怪 @0xLogicrw</a> · <time datetime="2026-12-06T01:10:16+00:00">12月6日 09:10</time></li>
+<li><a href="https://x.com/0xLogicrw/status/2129350623044993049" target="_blank" rel="noopener noreferrer">思维怪怪 @0xLogicrw</a> · <time datetime="2026-12-05T23:02:04+00:00">12月6日 07:02</time></li>
+<li><a href="https://x.com/0xLogicrw/status/2129452068947755172" target="_blank" rel="noopener noreferrer">思维怪怪 @0xLogicrw</a> · <time datetime="2026-12-06T05:45:11+00:00">12月6日 13:45</time></li>
+<li><a href="https://x.com/0xLogicrw/status/2129537558371770709" target="_blank" rel="noopener noreferrer">思维怪怪 @0xLogicrw</a> · <time datetime="2026-12-06T11:24:53+00:00">12月6日 19:24</time></li>
+<li><a href="https://x.com/op7418/status/2129394662737924458" target="_blank" rel="noopener noreferrer">歸藏(guizang.ai) @op7418</a> · <time datetime="2026-12-06T01:57:04+00:00">12月6日 09:57</time></li>
+<li><a href="https://x.com/op7418/status/2129427338484166963" target="_blank" rel="noopener noreferrer">歸藏(guizang.ai) @op7418</a> · <time datetime="2026-12-06T04:06:54+00:00">12月6日 12:06</time></li>
+<li><a href="https://x.com/dotey/status/2129336736497139807" target="_blank" rel="noopener noreferrer">宝玉 @dotey</a> · <time datetime="2026-12-05T22:06:53+00:00">12月6日 06:06</time></li>
+<li><a href="https://x.com/dotey/status/2129327785533444505" target="_blank" rel="noopener noreferrer">宝玉 @dotey</a> · <time datetime="2026-12-05T21:31:19+00:00">12月6日 05:31</time></li>
+<li><a href="https://x.com/tualatrix/status/2129386857649905860" target="_blank" rel="noopener noreferrer">图拉鼎 @tualatrix</a> · <time datetime="2026-12-06T01:26:03+00:00">12月6日 09:26</time></li>
+<li><a href="https://x.com/tualatrix/status/2129486654675337636" target="_blank" rel="noopener noreferrer">图拉鼎 @tualatrix</a> · <time datetime="2026-12-06T08:02:37+00:00">12月6日 16:02</time></li>
+<li><a href="https://x.com/chunxiangai/status/2129452820650967495" target="_blank" rel="noopener noreferrer">赵纯想 @chunxiangai</a> · <time datetime="2026-12-06T05:48:10+00:00">12月6日 13:48</time></li>
+<li><a href="https://x.com/chunxiangai/status/2129510493492768892" target="_blank" rel="noopener noreferrer">赵纯想 @chunxiangai</a> · <time datetime="2026-12-06T09:37:20+00:00">12月6日 17:37</time></li>
+<li><a href="https://x.com/ScarletKc/status/2129416401027027365" target="_blank" rel="noopener noreferrer">KC @ScarletKc</a> · <time datetime="2026-12-06T03:23:27+00:00">12月6日 11:23</time></li>
+<li><a href="https://x.com/star_flow_ai/status/2129367214293766384" target="_blank" rel="noopener noreferrer">星川 ✨ StarFlow @star_flow_ai</a> · <time datetime="2026-12-06T00:08:00+00:00">12月6日 08:08</time></li>
+<li><a href="https://x.com/star_flow_ai/status/2129517726226067471" target="_blank" rel="noopener noreferrer">星川 ✨ StarFlow @star_flow_ai</a> · <time datetime="2026-12-06T10:06:05+00:00">12月6日 18:06</time></li>
+<li><a href="https://x.com/vista8/status/2129472584903508312" target="_blank" rel="noopener noreferrer">向阳乔木 @vista8</a> · <time datetime="2026-12-06T07:06:42+00:00">12月6日 15:06</time></li>
+<li><a href="https://x.com/vista8/status/2129528733724008751" target="_blank" rel="noopener noreferrer">向阳乔木 @vista8</a> · <time datetime="2026-12-06T10:49:49+00:00">12月6日 18:49</time></li>
+<li><a href="https://x.com/vista8/status/2129504594443325901" target="_blank" rel="noopener noreferrer">向阳乔木 @vista8</a> · <time datetime="2026-12-06T09:13:54+00:00">12月6日 17:13</time></li>
+<li><a href="https://x.com/vista8/status/2129504832700764238" target="_blank" rel="noopener noreferrer">向阳乔木 @vista8</a> · <time datetime="2026-12-06T09:14:51+00:00">12月6日 17:14</time></li>
+<li><a href="https://x.com/vista8/status/2129486743531581602" target="_blank" rel="noopener noreferrer">向阳乔木 @vista8</a> · <time datetime="2026-12-06T08:02:58+00:00">12月6日 16:02</time></li>
+<li><a href="https://x.com/vista8/status/2129430399252353367" target="_blank" rel="noopener noreferrer">向阳乔木 @vista8</a> · <time datetime="2026-12-06T04:19:04+00:00">12月6日 12:19</time></li>
+<li><a href="https://x.com/vista8/status/2129483852355912178" target="_blank" rel="noopener noreferrer">向阳乔木 @vista8</a> · <time datetime="2026-12-06T07:51:28+00:00">12月6日 15:51</time></li>
+<li><a href="https://x.com/vista8/status/2129425732103462986" target="_blank" rel="noopener noreferrer">向阳乔木 @vista8</a> · <time datetime="2026-12-06T04:00:32+00:00">12月6日 12:00</time></li>
+<li><a href="https://x.com/vista8/status/2129388379150360665" target="_blank" rel="noopener noreferrer">向阳乔木 @vista8</a> · <time datetime="2026-12-06T01:32:06+00:00">12月6日 09:32</time></li>
+<li><a href="https://x.com/vista8/status/2129407760815313124" target="_blank" rel="noopener noreferrer">向阳乔木 @vista8</a> · <time datetime="2026-12-06T02:49:07+00:00">12月6日 10:49</time></li>
+<li><a href="https://x.com/vista8/status/2129426612932460862" target="_blank" rel="noopener noreferrer">向阳乔木 @vista8</a> · <time datetime="2026-12-06T04:04:02+00:00">12月6日 12:04</time></li>
+<li><a href="https://x.com/vista8/status/2129507338960933245" target="_blank" rel="noopener noreferrer">向阳乔木 @vista8</a> · <time datetime="2026-12-06T09:24:48+00:00">12月6日 17:24</time></li>
+<li><a href="https://x.com/op7418/status/2129473465493471252" target="_blank" rel="noopener noreferrer">歸藏(guizang.ai) @op7418</a> · <time datetime="2026-12-06T07:10:12+00:00">12月6日 15:10</time></li>
+<li><a href="https://x.com/op7418/status/2129473871145582916" target="_blank" rel="noopener noreferrer">歸藏(guizang.ai) @op7418</a> · <time datetime="2026-12-06T07:11:49+00:00">12月6日 15:11</time></li>
+<li><a href="https://x.com/op7418/status/2129531486084927702" target="_blank" rel="noopener noreferrer">歸藏(guizang.ai) @op7418</a> · <time datetime="2026-12-06T11:00:45+00:00">12月6日 19:00</time></li>
+<li><a href="https://x.com/oran_ge/status/2129486312030003284" target="_blank" rel="noopener noreferrer">Orange AI @oran_ge</a> · <time datetime="2026-12-06T08:01:15+00:00">12月6日 16:01</time></li>
+<li><a href="https://x.com/realchendahuang/status/2129534850810196464" target="_blank" rel="noopener noreferrer">陈大黄 @realchendahuang</a> · <time datetime="2026-12-06T11:14:07+00:00">12月6日 19:14</time></li>
+<li><a href="https://x.com/Gorden_Sun/status/2129516489418080546" target="_blank" rel="noopener noreferrer">Gorden Sun @Gorden_Sun</a> · <time datetime="2026-12-06T10:01:10+00:00">12月6日 18:01</time></li>
+<li><a href="https://x.com/ScarletKc/status/2129255807204352433" target="_blank" rel="noopener noreferrer">KC @ScarletKc</a> · <time datetime="2026-12-05T16:45:18+00:00">12月6日 00:45</time></li>
+<li><a href="https://x.com/ScarletKc/status/2129255814636662799" target="_blank" rel="noopener noreferrer">KC @ScarletKc</a> · <time datetime="2026-12-05T16:45:20+00:00">12月6日 00:45</time></li>
+<li><a href="https://x.com/ScarletKc/status/2129425767885091010" target="_blank" rel="noopener noreferrer">KC @ScarletKc</a> · <time datetime="2026-12-06T04:00:40+00:00">12月6日 12:00</time></li>
+<li><a href="https://x.com/ScarletKc/status/2129488626111394039" target="_blank" rel="noopener noreferrer">KC @ScarletKc</a> · <time datetime="2026-12-06T08:10:27+00:00">12月6日 16:10</time></li>
+<li><a href="https://x.com/gengdaJ/status/2129404586700230959" target="_blank" rel="noopener noreferrer">逸尘 @gengdaJ</a> · <time datetime="2026-12-06T02:36:30+00:00">12月6日 10:36</time></li>
+<li><a href="https://x.com/gengdaJ/status/2129424309139685606" target="_blank" rel="noopener noreferrer">逸尘 @gengdaJ</a> · <time datetime="2026-12-06T03:54:52+00:00">12月6日 11:54</time></li>
+<li><a href="https://x.com/ewind_dev/status/2129466607890243878" target="_blank" rel="noopener noreferrer">Evan (Yifeng) Wang @ewind_dev</a> · <time datetime="2026-12-06T06:42:57+00:00">12月6日 14:42</time></li>
+<li><a href="https://x.com/ewind_dev/status/2129518795199041609" target="_blank" rel="noopener noreferrer">Evan (Yifeng) Wang @ewind_dev</a> · <time datetime="2026-12-06T10:10:19+00:00">12月6日 18:10</time></li>
+<li><a href="https://x.com/localhost_4173/status/2129519820303667459" target="_blank" rel="noopener noreferrer">低空飞行 @localhost_4173</a> · <time datetime="2026-12-06T10:14:24+00:00">12月6日 18:14</time></li>
+<li><a href="https://x.com/localhost_4173/status/2129502818306523626" target="_blank" rel="noopener noreferrer">低空飞行 @localhost_4173</a> · <time datetime="2026-12-06T09:06:50+00:00">12月6日 17:06</time></li>
+<li><a href="https://x.com/geekbb/status/2129453209152540787" target="_blank" rel="noopener noreferrer">Geek @geekbb</a> · <time datetime="2026-12-06T05:49:43+00:00">12月6日 13:49</time></li>
+<li><a href="https://x.com/jaywcjlove/status/2129365092471013852" target="_blank" rel="noopener noreferrer">小弟调调 @jaywcjlove</a> · <time datetime="2026-12-05T23:59:34+00:00">12月6日 07:59</time></li>
+<li><a href="https://x.com/jaywcjlove/status/2129471977345978450" target="_blank" rel="noopener noreferrer">小弟调调 @jaywcjlove</a> · <time datetime="2026-12-06T07:04:17+00:00">12月6日 15:04</time></li>
+<li><a href="https://x.com/jaywcjlove/status/2129469215526855103" target="_blank" rel="noopener noreferrer">小弟调调 @jaywcjlove</a> · <time datetime="2026-12-06T06:53:19+00:00">12月6日 14:53</time></li>
+<li><a href="https://x.com/huacnlee/status/2129420374987456851" target="_blank" rel="noopener noreferrer">Jason Lee @huacnlee</a> · <time datetime="2026-12-06T03:39:14+00:00">12月6日 11:39</time></li>
+</ul>
+<p>这是中文圈日刊，不是对单一英文原文的改写。点开作者账号或原帖，可以读到他们自己的话。</p>
+</section>
+</article>
+</main>
+<footer class="site-footer"><span>海外创始人长文 · 乔木中文改写<br>中文圈专栏单独更新 · 中国标准时间（UTC+8）</span><nav class="footer-links" aria-label="页尾导航"><a href="/feed.xml">全文 RSS ↗</a><a href="/feed-zh.xml">中文圈 RSS ↗</a><a href="/archive">全部文章</a><a href="/about">关于</a></nav></footer>
+
+
+<div id="reader-preferences" class="reader-preferences" hidden role="dialog" aria-label="阅读设置">
+  <div class="reader-pref-head"><strong>阅读设置</strong><button type="button" class="reader-pref-reset" data-reader-reset>恢复默认</button></div>
+  <div class="reader-pref-row"><span>背景</span><div class="reader-pref-seg" role="group" aria-label="背景">
+    <button type="button" data-pref="paper" data-value="light">浅色</button>
+    <button type="button" data-pref="paper" data-value="sepia">护眼</button>
+    <button type="button" data-pref="paper" data-value="dark">深色</button>
+  </div></div>
+  <div class="reader-pref-row"><span>字体</span><div class="reader-pref-seg" role="group" aria-label="字体">
+    <button type="button" data-pref="font" data-value="default">系统默认</button>
+    <button type="button" data-pref="font" data-value="sans">思源黑体</button>
+    <button type="button" data-pref="font" data-value="serif">思源宋体</button>
+    <button type="button" data-pref="font" data-value="kai">霞鹜文楷</button>
+  </div></div>
+  <div class="reader-pref-row"><span>字号</span><div class="reader-pref-size reader-pref-seg" role="group" aria-label="字号">
+    <button type="button" data-reader-font-step="-1" aria-label="减小字号">A−</button>
+    <output id="reader-font-size-value">17</output>
+    <button type="button" data-reader-font-step="1" aria-label="增大字号">A+</button>
+  </div></div>
+  <div class="reader-pref-row"><span>行距</span><div class="reader-pref-seg" role="group" aria-label="行距">
+    <button type="button" data-pref="lineHeight" data-value="1.7">紧凑</button>
+    <button type="button" data-pref="lineHeight" data-value="1.9">适中</button>
+    <button type="button" data-pref="lineHeight" data-value="2.1">宽松</button>
+  </div></div>
+  <div class="reader-pref-row"><span>版心宽度</span><div class="reader-pref-seg" role="group" aria-label="版心宽度">
+    <button type="button" data-pref="measure" data-value="60">窄栏</button>
+    <button type="button" data-pref="measure" data-value="70">标准栏</button>
+    <button type="button" data-pref="measure" data-value="80">宽栏</button>
+  </div></div>
+</div>
+
+<script data-source="/static/app.ef01dbfe2d5d.js">/* D · progressive visual-journal reader. No framework, no content rewriting. */
+(() => {
+  'use strict';
+  const $ = (selector, root = document) => root.querySelector(selector);
+  const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
+  const readerMemory = new Map();
+  const mediaBound = new WeakSet();
+  const nextFrame = callback => requestAnimationFrame(callback);
+  const safeFocus = element => { if (element?.isConnected) element.focus({preventScroll: true}); };
+  const THEME_COLORS = { light: '#fffefa', sepia: '#f6efe0', dark: '#20241e' };
+  const READER_PREF_DEFAULTS = { fontSize: 17, lineHeight: 1.9, measure: 70, font: 'default', paper: 'light' };
+  const READER_FONTS = { default: '系统默认', sans: '思源黑体', serif: '思源宋体', kai: '霞鹜文楷' };
+  const READER_FONT_HREF = {
+    sans: 'https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&display=swap',
+    serif: 'https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&display=swap',
+    kai: 'https://fontsapi.zeoseven.com/292/main/result.css',
+  };
+  const READER_LINE_HEIGHTS = [1.7, 1.9, 2.1];
+  const READER_MEASURES = { 60: '36em', 70: '39em', 80: '42em' };
+  function currentTheme() { return document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light'; }
+  function currentPaper() {
+    if (currentTheme() === 'dark') return 'dark';
+    return document.documentElement.dataset.paper === 'sepia' ? 'sepia' : 'light';
+  }
+  function paintTheme() {
+    const paper = currentPaper();
+    const dark = paper === 'dark';
+    const button = $('#theme-btn');
+    if (button) {
+      button.setAttribute('aria-pressed', String(dark));
+      button.setAttribute('aria-label', dark ? '切换为亮色主题' : '切换为暗色主题');
+    }
+    $('meta[name="theme-color"]')?.setAttribute('content', THEME_COLORS[paper] || THEME_COLORS.light);
+  }
+  function paintPaper(paper) {
+    const next = ['light', 'sepia', 'dark'].includes(paper) ? paper : 'light';
+    document.documentElement.dataset.theme = next === 'dark' ? 'dark' : 'light';
+    if (next === 'sepia') document.documentElement.dataset.paper = 'sepia';
+    else delete document.documentElement.dataset.paper;
+    try { localStorage.setItem('xn.theme', document.documentElement.dataset.theme); } catch {}
+    paintTheme();
+    return next;
+  }
+  function applyPaper(paper, { persist = true } = {}) {
+    const style = document.createElement('style');
+    style.textContent = '*,*::before,*::after{transition:none!important}';
+    document.head.append(style);
+    const next = paintPaper(paper);
+    if (persist) {
+      readerPrefs = { ...readerPrefs, paper: next };
+      persistReaderPrefs();
+    }
+    renderReaderPrefs();
+    void document.documentElement.offsetHeight;
+    nextFrame(() => nextFrame(() => style.remove()));
+  }
+  function readJSON(key, fallback) {
+    try {
+      const raw = localStorage.getItem(key);
+      if (!raw) return fallback;
+      const parsed = JSON.parse(raw);
+      return parsed && typeof parsed === 'object' ? parsed : fallback;
+    } catch { return fallback; }
+  }
+  function nearestStep(value, steps) {
+    return steps.reduce((best, step) => (Math.abs(step - value) < Math.abs(best - value) ? step : best), steps[0]);
+  }
+  function clampNumber(value, min, max, fallback) {
+    const n = Number(value);
+    return Number.isFinite(n) ? Math.min(max, Math.max(min, n)) : fallback;
+  }
+  function normalizeReaderPrefs(raw = {}) {
+    const source = raw && typeof raw === 'object' ? raw : {};
+    return {
+      fontSize: clampNumber(source.fontSize, 14, 24, READER_PREF_DEFAULTS.fontSize),
+      lineHeight: nearestStep(clampNumber(source.lineHeight, 1.6, 2.2, READER_PREF_DEFAULTS.lineHeight), READER_LINE_HEIGHTS),
+      measure: nearestStep(clampNumber(source.measure, 56, 84, READER_PREF_DEFAULTS.measure), Object.keys(READER_MEASURES).map(Number)),
+      font: READER_FONTS[source.font] ? source.font : READER_PREF_DEFAULTS.font,
+      paper: ['light', 'sepia', 'dark'].includes(source.paper) ? source.paper : READER_PREF_DEFAULTS.paper,
+    };
+  }
+  const savedReader = readJSON('xn.reader', null);
+  let readerPrefs = normalizeReaderPrefs(savedReader || {});
+  if (!savedReader) readerPrefs.paper = currentTheme() === 'dark' ? 'dark' : 'light';
+  function persistReaderPrefs() {
+    try { localStorage.setItem('xn.reader', JSON.stringify(readerPrefs)); } catch {}
+  }
+  function loadReaderFont(font) {
+    const href = READER_FONT_HREF[font];
+    if (!href || document.getElementById('xn-reader-font-' + font)) return;
+    const already = [...document.querySelectorAll('link[rel="stylesheet"]')].some(link => (link.getAttribute('href') || '') === href);
+    if (already) return;
+    const el = document.createElement('link');
+    el.rel = 'stylesheet';
+    el.href = href;
+    el.id = 'xn-reader-font-' + font;
+    document.head.append(el);
+  }
+  function applyReaderPrefs() {
+    readerPrefs = normalizeReaderPrefs(readerPrefs);
+    const root = document.documentElement;
+    root.style.setProperty('--reader-font-size', readerPrefs.fontSize + 'px');
+    root.style.setProperty('--reader-line-height', readerPrefs.lineHeight.toFixed(1));
+    root.style.setProperty('--reader-measure', READER_MEASURES[readerPrefs.measure] || READER_MEASURES[70]);
+    root.style.setProperty('--reader-paragraph-gap', '1.18em');
+    if (readerPrefs.font === 'default') delete root.dataset.readerFont;
+    else root.dataset.readerFont = readerPrefs.font;
+    loadReaderFont(readerPrefs.font);
+    paintPaper(readerPrefs.paper);
+    renderReaderPrefs();
+  }
+  function renderReaderPrefs() {
+    const panel = $('#reader-preferences');
+    if (!panel) return;
+    const size = $('#reader-font-size-value');
+    if (size) size.textContent = String(readerPrefs.fontSize);
+    const current = { ...readerPrefs, paper: currentPaper() };
+    $$('#reader-preferences [data-pref]').forEach(btn => {
+      const name = btn.dataset.pref;
+      const value = name === 'font' || name === 'paper' ? btn.dataset.value : Number(btn.dataset.value);
+      btn.setAttribute('aria-pressed', String(current[name] === value));
+    });
+    $$('[data-reader-prefs-toggle]').forEach(btn => {
+      btn.setAttribute('aria-expanded', String(!panel.hidden));
+    });
+  }
+  function positionReaderPrefs(toggle) {
+    const panel = $('#reader-preferences');
+    if (!panel || !toggle) return;
+    const rect = toggle.getBoundingClientRect();
+    const width = Math.min(panel.offsetWidth || 360, window.innerWidth - 24);
+    let left = rect.right - width;
+    if (left < 12) left = 12;
+    if (left + width > window.innerWidth - 12) left = Math.max(12, window.innerWidth - width - 12);
+    let top = rect.bottom + 8;
+    panel.style.left = left + 'px';
+    panel.style.top = top + 'px';
+    const height = panel.getBoundingClientRect().height;
+    if (top + height > window.innerHeight - 12) {
+      panel.style.top = Math.max(12, rect.top - height - 8) + 'px';
+    }
+  }
+  function prefsHost() {
+    const sheet = $('#reader-sheet');
+    return sheet?.open ? sheet : document.body;
+  }
+  function setReaderPrefsOpen(open, toggle) {
+    const panel = $('#reader-preferences');
+    if (!panel) return;
+    if (open) prefsHost().append(panel);
+    panel.hidden = !open;
+    if (open) {
+      if (panel.parentElement !== prefsHost()) prefsHost().append(panel);
+      positionReaderPrefs(toggle || $('[data-reader-prefs-toggle][aria-expanded="true"]') || $('[data-reader-prefs-toggle]'));
+    }
+    renderReaderPrefs();
+  }
+  function setReaderPref(name, value) {
+    if (name === 'paper') {
+      readerPrefs = { ...readerPrefs, paper: value };
+      persistReaderPrefs();
+      applyPaper(value, { persist: false });
+      renderReaderPrefs();
+      return;
+    }
+    readerPrefs = normalizeReaderPrefs({ ...readerPrefs, [name]: value });
+    persistReaderPrefs();
+    applyReaderPrefs();
+    renderReaderPrefs();
+  }
+  paintTheme();
+  applyReaderPrefs();
+  $('#theme-btn')?.addEventListener('click', () => {
+    setReaderPref('paper', currentTheme() === 'dark' ? 'light' : 'dark');
+  });
+  document.addEventListener('click', event => {
+    const toggle = event.target.closest('[data-reader-prefs-toggle]');
+    if (toggle) {
+      const panel = $('#reader-preferences');
+      const opening = Boolean(panel?.hidden);
+      setReaderPrefsOpen(opening, toggle);
+      event.preventDefault();
+      return;
+    }
+    const step = event.target.closest('[data-reader-font-step]');
+    if (step) {
+      setReaderPref('fontSize', readerPrefs.fontSize + Number(step.dataset.readerFontStep));
+      return;
+    }
+    const reset = event.target.closest('[data-reader-reset]');
+    if (reset) {
+      readerPrefs = { ...READER_PREF_DEFAULTS };
+      persistReaderPrefs();
+      applyReaderPrefs();
+      renderReaderPrefs();
+      return;
+    }
+    const pref = event.target.closest('#reader-preferences [data-pref]');
+    if (pref) {
+      const name = pref.dataset.pref;
+      setReaderPref(name, name === 'font' || name === 'paper' ? pref.dataset.value : Number(pref.dataset.value));
+      return;
+    }
+    const panel = $('#reader-preferences');
+    if (panel && !panel.hidden && !event.target.closest('#reader-preferences')) setReaderPrefsOpen(false);
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key !== 'Escape') return;
+    const panel = $('#reader-preferences');
+    if (!panel || panel.hidden) return;
+    event.preventDefault();
+    event.stopPropagation();
+    setReaderPrefsOpen(false);
+  }, true);
+  window.addEventListener('resize', () => {
+    const panel = $('#reader-preferences');
+    if (panel && !panel.hidden) positionReaderPrefs($('[data-reader-prefs-toggle][aria-expanded="true"]'));
+  });
+
+  // Filter the existing static cards; content and native links work without JS.
+  const discovery = $('[data-discovery]');
+  if (discovery) {
+    const grid = $('[data-news-grid]');
+    const cards = $$('.news-card', grid);
+    const search = $('#story-search');
+    const clear = $('[data-clear-search]');
+    const empty = $('[data-search-empty]');
+    const normalize = value => value.normalize('NFKC').toLocaleLowerCase().trim();
+    const index = cards.map(card => normalize(card.dataset.search || ''));
+    let kind = 'all', layout = discovery.dataset.defaultView;
+    function render(writeURL = true) {
+      const terms = normalize(search.value).split(/\s+/).filter(Boolean);
+      let count = 0;
+      cards.forEach((card, i) => {
+        card.hidden = !(kind === 'all' || card.dataset.kind === kind) || !terms.every(term => index[i].includes(term));
+        if (!card.hidden) count++;
+      });
+      grid.dataset.layout = layout;
+      grid.classList.toggle('is-filtered', kind !== 'all' || terms.length > 0);
+      $$('[data-filter]', discovery).forEach(button => button.setAttribute('aria-pressed', String(button.dataset.filter === kind)));
+      $$('[data-layout]', discovery).forEach(button => button.setAttribute('aria-pressed', String(button.dataset.layout === layout)));
+      $('[data-result-count]').textContent = count === cards.length ? `${count} 篇文章 · 最新在前` : `找到 ${count} 篇 · 共 ${cards.length} 篇`;
+      clear.hidden = !search.value;
+      empty.hidden = count !== 0;
+      $('[data-empty-description]').textContent = search.value.trim() ? `试试更短的关键词，或清除「${search.value.trim()}」与类型筛选。` : '这个类型暂时没有文章，试试查看全部内容。';
+      if (writeURL) {
+        const url = new URL(location.href);
+        for (const [key, value] of [['q', search.value.trim()], ['type', kind === 'all' ? '' : kind], ['view', layout === discovery.dataset.defaultView ? '' : layout]]) {
+          if (value) url.searchParams.set(key, value); else url.searchParams.delete(key);
+        }
+        history.replaceState(history.state, '', url.pathname + url.search + url.hash);
+      }
+    }
+    function restore() {
+      if (location.pathname.startsWith('/a/')) return;
+      const params = new URLSearchParams(location.search);
+      search.value = params.get('q') || '';
+      kind = ['text', 'video'].includes(params.get('type')) ? params.get('type') : 'all';
+      layout = ['journal', 'list'].includes(params.get('view')) ? params.get('view') : discovery.dataset.defaultView;
+      render(false);
+    }
+    search.addEventListener('input', () => render());
+    clear.addEventListener('click', () => { search.value = ''; render(); search.focus(); });
+    $$('[data-filter]', discovery).forEach(button => button.addEventListener('click', () => { kind = button.dataset.filter; render(); }));
+    $$('[data-layout]', discovery).forEach(button => button.addEventListener('click', () => { layout = button.dataset.layout; render(); }));
+    $('[data-reset-filters]').addEventListener('click', () => { kind = 'all'; search.value = ''; render(); search.focus(); });
+    window.addEventListener('popstate', restore);
+    discovery.hidden = false;
+    restore();
+  }
+  function suspendMedia(root) {
+    $$('video,audio', root).forEach(media => { try { media.pause(); } catch {} });
+    $$('iframe[src]', root).forEach(frame => {
+      frame.dataset.pausedSrc = frame.getAttribute('src');
+      frame.removeAttribute('src');
+    });
+  }
+  function resumeEmbeds(root) {
+    $$('iframe[data-paused-src]', root).forEach(frame => {
+      frame.setAttribute('src', frame.dataset.pausedSrc);
+      delete frame.dataset.pausedSrc;
+    });
+  }
+  function bindMedia(root) {
+    $$('img,video,audio', root).forEach(media => {
+      if (mediaBound.has(media)) return;
+      mediaBound.add(media);
+      const figure = media.closest('.media-figure');
+      const notice = figure && $('.media-error', figure);
+      let bufferingTimer = null, requestedPlayback = false;
+      function clearBuffering() {
+        clearTimeout(bufferingTimer); bufferingTimer = null;
+        if (notice?.dataset.mediaState === 'buffering') notice.hidden = true;
+      }
+      const failed = () => {
+        requestedPlayback = false; clearBuffering();
+        const cover = media.closest('[data-cover]');
+        if (cover) cover.closest('.news-card')?.classList.add('media-failed');
+        if (figure) {
+          if (notice) {
+            notice.textContent = /^(VIDEO|AUDIO)$/.test(media.tagName)
+              ? '此处暂时无法播放，请通过下方原文链接观看或收听。'
+              : '图片未能载入，请通过下方原文链接查看。';
+            notice.dataset.mediaState = 'failed'; notice.hidden = false;
+          }
+          media.hidden = true;
+          if (media.tagName === 'VIDEO') {
+            const poster = $('[data-video-fallback]', figure);
+            if (poster) poster.hidden = false;
+          }
+        }
+      };
+      media.addEventListener('error', failed);
+      if (/^(VIDEO|AUDIO)$/.test(media.tagName)) {
+        const armBuffering = () => {
+          if (!requestedPlayback || bufferingTimer || media.hidden) return;
+          bufferingTimer = setTimeout(() => {
+            bufferingTimer = null;
+            if (notice && figure.isConnected && requestedPlayback && !media.hidden && !media.closest('[hidden]')) {
+              notice.textContent = '外部媒体暂未能继续播放，可通过下方原文链接观看或收听。';
+              notice.dataset.mediaState = 'buffering'; notice.hidden = false;
+            }
+          }, 10000);
+        };
+        media.addEventListener('play', () => { requestedPlayback = true; armBuffering(); });
+        media.addEventListener('waiting', armBuffering);
+        media.addEventListener('stalled', armBuffering);
+        media.addEventListener('playing', clearBuffering);
+        ['pause', 'ended', 'emptied'].forEach(name => media.addEventListener(name, () => {
+          requestedPlayback = false; clearBuffering();
+        }));
+      }
+      if (media.tagName === 'IMG' && media.complete && media.naturalWidth === 0) failed();
+    });
+  }
+  bindMedia(document);
+
+  // Accessible manual-activation tabs; no JS leaves both complete sections and links intact.
+  function enhanceReader(article, scroller, onView) {
+    const tablist = $('[data-tabs]', article);
+    if (!tablist) return null;
+    const tabs = $$('[data-view]', tablist);
+    const panels = $$('[data-reader-panel]', article);
+    const id = article.dataset.articleId;
+    const memory = readerMemory.get(id) || {positions: {}, view: 'rewrite'};
+    readerMemory.set(id, memory);
+    const isWindow = scroller === window;
+    const getTop = () => isWindow ? window.scrollY : scroller.scrollTop;
+    const setTop = value => { if (isWindow) window.scrollTo(0, value); else scroller.scrollTop = value; };
+    const toolbar = tablist.closest('.reader-tabs');
+    const position = $('.reading-position', toolbar);
+    const progress = $('progress', toolbar);
+    const percent = $('[data-reading-percent]', toolbar);
+    let progressFrame = null;
+    function updateProgress() {
+      progressFrame = null;
+      if (!article.isConnected || !progress) return;
+      const panel = panels.find(item => !item.hidden);
+      if (!panel) return;
+      const viewport = isWindow ? window.innerHeight : scroller.clientHeight;
+      const origin = isWindow ? 0 : scroller.getBoundingClientRect().top;
+      const top = panel.getBoundingClientRect().top - origin;
+      const distance = panel.getBoundingClientRect().height - viewport + toolbar.offsetHeight;
+      const value = distance <= 0 ? (top < viewport ? 100 : 0) : Math.round(Math.max(0, Math.min(1, (toolbar.offsetHeight - top) / distance)) * 100);
+      progress.value = value;
+      percent.textContent = value + '%';
+    }
+    function scheduleProgress() { if (progressFrame == null) progressFrame = nextFrame(updateProgress); }
+    if (position) position.hidden = false;
+    scroller.addEventListener('scroll', scheduleProgress, {passive: true});
+    window.addEventListener('resize', scheduleProgress);
+    article.addEventListener('load', scheduleProgress, true);
+    const observer = typeof ResizeObserver === 'function' ? new ResizeObserver(scheduleProgress) : null;
+    panels.forEach(panel => observer?.observe(panel));
+    const toolbarTop = () => Math.max(0, toolbar.getBoundingClientRect().top + getTop() - (isWindow ? 0 : scroller.getBoundingClientRect().top));
+    let view = null, generation = 0;
+    article.classList.add('reader-enhanced');
+    tablist.setAttribute('role', 'tablist');
+    tabs.forEach(tab => {
+      tab.setAttribute('role', 'tab');
+      tab.setAttribute('aria-controls', tab.dataset.view);
+    });
+    panels.forEach(panel => {
+      panel.setAttribute('role', 'tabpanel');
+      panel.setAttribute('tabindex', '0');
+      panel.setAttribute('aria-labelledby', 'tab-' + panel.dataset.readerPanel);
+    });
+    function remember() { if (view) memory.positions[view] = getTop(); memory.view = view; }
+    function show(next, {initial = false, updateURL = true} = {}) {
+      if (!['rewrite', 'original'].includes(next) || view === next) return;
+      const thisGeneration = ++generation;
+      if (view) {
+        remember();
+        const old = panels.find(panel => panel.dataset.readerPanel === view);
+        if (old) suspendMedia(old);
+      }
+      view = next;
+      memory.view = next;
+      panels.forEach(panel => {
+        panel.hidden = panel.dataset.readerPanel !== next;
+        if (!panel.hidden) resumeEmbeds(panel);
+        else suspendMedia(panel);
+      });
+      tabs.forEach(tab => {
+        const selected = tab.dataset.view === next;
+        tab.setAttribute('aria-selected', String(selected));
+        tab.setAttribute('tabindex', selected ? '0' : '-1');
+      });
+      if (updateURL) onView(next);
+      const saved = memory.positions[next];
+      // First rewrite starts at its title; first original starts at the visible tab bar.
+      if (!initial || next === 'original' || saved != null) {
+        nextFrame(() => {
+          if (thisGeneration === generation && article.isConnected) setTop(saved ?? toolbarTop());
+        });
+      }
+      scheduleProgress();
+    }
+    tabs.forEach(tab => tab.addEventListener('click', event => {
+      if (event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return;
+      event.preventDefault();
+      show(tab.dataset.view);
+    }));
+    tablist.addEventListener('keydown', event => {
+      const index = tabs.indexOf(document.activeElement);
+      if (index < 0) return;
+      if (event.key === ' ') { event.preventDefault(); show(tabs[index].dataset.view); return; }
+      let target = null;
+      if (event.key === 'ArrowRight') target = tabs[(index + 1) % tabs.length];
+      if (event.key === 'ArrowLeft') target = tabs[(index - 1 + tabs.length) % tabs.length];
+      if (event.key === 'Home') target = tabs[0];
+      if (event.key === 'End') target = tabs.at(-1);
+      if (target) { event.preventDefault(); safeFocus(target); }
+    });
+    show(location.hash === '#original' ? 'original' : 'rewrite', {initial: true, updateURL: false});
+    bindMedia(article);
+    return {show, remember, dispose() {
+      scroller.removeEventListener('scroll', scheduleProgress);
+      window.removeEventListener('resize', scheduleProgress);
+      article.removeEventListener('load', scheduleProgress, true);
+      observer?.disconnect();
+      if (progressFrame != null) cancelAnimationFrame(progressFrame);
+    }};
+  }
+  function replaceViewURL(view) {
+    const url = new URL(location.href);
+    url.hash = view === 'original' ? 'original' : 'rewrite';
+    history.replaceState(history.state, '', url.pathname + url.search + url.hash);
+  }
+  const directArticle = $('.site-main > [data-article-id]');
+  if (directArticle) {
+    const direct = enhanceReader(directArticle, window, replaceViewURL);
+    window.addEventListener('hashchange', () => direct?.show(location.hash === '#original' ? 'original' : 'rewrite', {updateURL: false}));
+    window.addEventListener('pagehide', () => { direct?.remember(); suspendMedia(directArticle); });
+  }
+
+  const sheet = $('#reader-sheet');
+  const grid = $('[data-news-grid]');
+  if (!sheet || !grid) return;
+  const scroll = $('.sheet-scroll', sheet);
+  const closeButton = $('[data-close-sheet]', sheet);
+  const pageRoots = $$('.site-header,.site-main,.site-footer');
+  const listTitle = document.title;
+  const listCanonical = $('link[rel="canonical"]')?.href;
+  const cache = new Map();
+  let active = null, controller = null, viewController = null, sequence = 0;
+  const canAnimate = !window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+  history.scrollRestoration = 'manual';
+  const sheetState = () => history.state?.xnewsSheet;
+  const safePath = path => /^\/a\/[a-z0-9-]+\/?$/.test(path);
+  const prefetching = new Map();
+  const readerURLs = new Map($$('[data-open-reader]', grid).map(a => [new URL(a.href, location.href).pathname, a.dataset.readerSrc]));
+  const requestURL = path => readerURLs.get(path) || path;
+  // Warm only a link the reader shows intent to open; never preload media or all stories.
+  function prefetchArticle(event) {
+    if (event.type === 'pointerover' && event.pointerType === 'touch') return;
+    const connection = navigator.connection;
+    if (connection?.saveData || /(^|-)2g$/.test(connection?.effectiveType || '')) return;
+    const anchor = event.target.closest?.('[data-open-reader]');
+    if (!anchor) return;
+    const url = new URL(anchor.href, location.href), path = url.pathname;
+    if (url.origin !== location.origin || !safePath(path) || cache.has(path) || prefetching.has(path) || prefetching.size >= 2) return;
+    const abort = new AbortController();
+    const timer = setTimeout(() => abort.abort(), 8000);
+    const promise = fetch(requestURL(path), {signal: abort.signal, priority: 'low', headers: {'Accept': 'text/html'}})
+      .then(response => { if (!response.ok) throw new Error('Prefetch failed'); return response.text(); })
+      .then(html => {
+        const raw = new DOMParser().parseFromString(html, 'text/html').querySelector('[data-article-id]');
+        if (!raw || '/a/' + raw.dataset.articleId !== path.replace(/\/$/, '')) return null;
+        cache.set(path, html);
+        if (cache.size > 12) cache.delete(cache.keys().next().value);
+        return html;
+      }).catch(() => null).finally(() => { clearTimeout(timer); if (prefetching.get(path)?.promise === promise) prefetching.delete(path); });
+    prefetching.set(path, {promise, abort});
+  }
+  grid.addEventListener('pointerover', prefetchArticle);
+  grid.addEventListener('focusin', prefetchArticle);
+  grid.addEventListener('pointerdown', prefetchArticle);
+  async function readyPrefetch(path) {
+    const pending = prefetching.get(path);
+    if (!pending) return null;
+    let timer;
+    try {
+      // A click is foreground work. Do not inherit an eight-second speculative
+      // request deadline when that request is queued or stalled on a slow link.
+      const ready = await Promise.race([pending.promise, new Promise(resolve => { timer = setTimeout(() => resolve(null), 120); })]);
+      if (!ready) pending.abort.abort();
+      return ready;
+    } finally { clearTimeout(timer); }
+  }
+  function togglePageInert(value) { pageRoots.forEach(element => { element.inert = value; }); }
+  function showSheet(keyboard) {
+    if (sheet.open) return;
+    document.body.classList.add('sheet-open');
+    togglePageInert(true);
+    if (typeof sheet.showModal === 'function') sheet.showModal();
+    else { sheet.setAttribute('open', ''); sheet.classList.add('sheet-fallback'); sheet.setAttribute('role', 'dialog'); sheet.setAttribute('aria-modal', 'true'); }
+    if (!keyboard && canAnimate && typeof sheet.animate === 'function') {
+      sheet.animate([{transform: 'translateY(16px)', opacity: .8}, {transform: 'translateY(0)', opacity: 1}], {duration: 180, easing: 'cubic-bezier(.23,1,.32,1)'});
+    }
+    safeFocus(closeButton);
+  }
+  function loading() {
+    scroll.setAttribute('aria-busy', 'true');
+    scroll.innerHTML = '<div class="sheet-status" role="status"><p>正在打开文章…</p><div aria-hidden="true"><div class="skeleton-title"></div><div class="skeleton-title short"></div><div class="skeleton-line"></div><div class="skeleton-line"></div><div class="skeleton-line short"></div></div></div>';
+    scroll.scrollTop = 0;
+  }
+  function errorState(path, sourceURL) {
+    scroll.removeAttribute('aria-busy');
+    scroll.replaceChildren();
+    const status = document.createElement('section'); status.className = 'sheet-status'; status.setAttribute('role', 'alert');
+    const title = document.createElement('h2'); title.textContent = '文章暂时未能打开';
+    const description = document.createElement('p'); description.textContent = '选刊和阅读位置都还在。可以重试，或打开独立文章页。';
+    const retry = document.createElement('button'); retry.type = 'button'; retry.className = 'retry-button'; retry.textContent = '重试'; retry.addEventListener('click', () => loadArticle(path, sourceURL));
+    const link = document.createElement('a'); link.href = path; link.textContent = '独立文章页 ↗';
+    status.append(title, description, retry, link);
+    if (sourceURL) { const source = document.createElement('a'); source.href = sourceURL; source.target = '_blank'; source.rel = 'noopener noreferrer'; source.textContent = '去原文 ↗'; status.append(source); }
+    scroll.append(status);
+  }
+  async function loadArticle(path, sourceURL = '') {
+    if (!safePath(path)) return;
+    const ownSequence = ++sequence;
+    controller?.abort();
+    viewController?.remember(); viewController?.dispose(); viewController = null;
+    suspendMedia(scroll);
+    loading();
+    controller = new AbortController();
+    const signal = controller.signal;
+    const timeout = setTimeout(() => controller?.signal === signal && controller.abort(), 12000);
+    try {
+      let html = cache.get(path) || await readyPrefetch(path);
+      if (ownSequence !== sequence || !active) return;
+      if (signal.aborted) throw new Error('Article load timed out');
+      if (!html) {
+        const response = await fetch(requestURL(path), {signal, priority: 'high', headers: {'Accept': 'text/html'}});
+        if (!response.ok) throw new Error('HTTP ' + response.status);
+        html = await response.text();
+      }
+      if (ownSequence !== sequence || !active) return;
+      const parsed = new DOMParser().parseFromString(html, 'text/html');
+      const raw = $('[data-article-id]', parsed);
+      if (!raw || '/a/' + raw.dataset.articleId !== path.replace(/\/$/, '')) throw new Error('Article mismatch');
+      cache.set(path, html);
+      if (cache.size > 12) cache.delete(cache.keys().next().value);
+      const article = document.importNode(raw, true);
+      // Set panel visibility before attaching media to the live document.
+      viewController = enhanceReader(article, scroll, view => {
+        replaceViewURL(view);
+        $('[data-sheet-permalink]', sheet).href = location.pathname + location.search + location.hash;
+      });
+      scroll.replaceChildren(article);
+      scroll.removeAttribute('aria-busy');
+      document.title = parsed.title;
+      $('link[rel="canonical"]')?.setAttribute('href', 'https://xnews.qiaomu.ai' + path);
+      $('[data-sheet-permalink]', sheet).href = path + location.hash;
+      nextFrame(() => { if (ownSequence === sequence) bindMedia(article); });
+    } catch (error) {
+      if (ownSequence !== sequence || !active) return;
+      errorState(path, sourceURL);
+    } finally { clearTimeout(timeout); }
+  }
+  function openFromCard(anchor, keyboard) {
+    const url = new URL(anchor.href, location.href);
+    if (url.origin !== location.origin || !safePath(url.pathname)) return false;
+    const state = {path: url.pathname, listURL: location.pathname + location.search + location.hash, listY: window.scrollY, focusId: anchor.id, sourceURL: anchor.dataset.sourceUrl || ''};
+    history.replaceState({...history.state, xnewsList: {url: state.listURL, y: state.listY, focusId: state.focusId}}, '', location.href);
+    history.pushState({xnewsSheet: state}, '', url.pathname);
+    active = state;
+    $('[data-sheet-permalink]', sheet).href = url.pathname;
+    showSheet(keyboard);
+    loadArticle(state.path, state.sourceURL);
+    return true;
+  }
+  function finishClose() {
+    const previous = active;
+    ++sequence;
+    controller?.abort(); controller = null;
+    viewController?.remember(); viewController?.dispose(); viewController = null;
+    suspendMedia(scroll);
+    if (typeof sheet.close === 'function' && sheet.open) sheet.close();
+    sheet.removeAttribute('open'); sheet.classList.remove('sheet-fallback');
+    togglePageInert(false);
+    document.body.classList.remove('sheet-open');
+    scroll.replaceChildren(); scroll.removeAttribute('aria-busy');
+    active = null;
+    document.title = listTitle;
+    if (listCanonical) $('link[rel="canonical"]')?.setAttribute('href', listCanonical);
+    nextFrame(() => {
+      if (active) return;
+      window.scrollTo(0, previous?.listY ?? history.state?.xnewsList?.y ?? 0);
+      safeFocus(document.getElementById(previous?.focusId || history.state?.xnewsList?.focusId || '') || $('.edition-line h1'));
+    });
+  }
+  function requestClose() {
+    if (!active) return;
+    if (sheetState()) history.back(); else finishClose();
+  }
+  grid.addEventListener('click', event => {
+    const anchor = event.target.closest('[data-open-reader]');
+    if (!anchor || event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.altKey || event.shiftKey || anchor.target === '_blank' || anchor.hasAttribute('download')) return;
+    if (openFromCard(anchor, event.detail === 0)) event.preventDefault();
+  });
+  closeButton.addEventListener('click', requestClose);
+  sheet.addEventListener('cancel', event => { event.preventDefault(); requestClose(); });
+  sheet.addEventListener('keydown', event => {
+    if (event.key === 'Escape') { event.preventDefault(); requestClose(); return; }
+    if (event.key !== 'Tab') return;
+    const focusables = $$('a[href],button:not(:disabled),[tabindex="0"],video[controls],audio[controls]', sheet).filter(element => !element.closest('[hidden]'));
+    const first = focusables[0], last = focusables.at(-1);
+    if (event.shiftKey && (document.activeElement === first || document.activeElement === sheet)) { event.preventDefault(); safeFocus(last); }
+    else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); safeFocus(first); }
+  });
+  window.addEventListener('popstate', () => {
+    const state = sheetState();
+    if (state && safePath(state.path)) {
+      active = state;
+      showSheet(true);
+      loadArticle(state.path, state.sourceURL);
+    } else if (active) finishClose();
+  });
+  window.addEventListener('pagehide', () => { viewController?.remember(); suspendMedia(scroll); controller?.abort(); });
+})();
+</script>
+</body>
+</html>
