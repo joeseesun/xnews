@@ -1,5 +1,20 @@
 [
   {
+    "id": "anthropic-openai-cryptography-joint-statement",
+    "date": "2026-12-05",
+    "title": "两家实验室把自身系统的后量子迁移，从几年后提前到了2027年上半年",
+    "dek": "Anthropic和OpenAI在测试未发布模型时，分别发现了保护互联网的部分密码学里的数学弱点。他们判断，这不影响NIST后量子标准，对公众也构不成眼前的直接威胁，但已向美国政府报告，并把自身迁移提前到2027年上半年。",
+    "url": "/a/anthropic-openai-cryptography-joint-statement",
+    "source_url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "tags": [
+      "Anthropic",
+      "OpenAI",
+      "cryptography",
+      "post-quantum",
+      "security"
+    ]
+  },
+  {
     "id": "anthropic-pacing-frontier",
     "date": "2026-12-04",
     "title": "三个Sonnet损失几乎一样，内部能力指数却从130升到140",
