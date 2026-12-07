@@ -1,0 +1,203 @@
+{
+  "id": "zh-circle-2026-12-07",
+  "type": "curated_column",
+  "column": "zh-circle",
+  "date": "2026-12-07",
+  "published_at": "2026-12-07T00:00:00+08:00",
+  "ingested_at": "2026-12-07T20:00:00+08:00",
+  "title": "MiniMax 开源 MFlashKV，密码学恐慌开始退潮",
+  "dek": "MiniMax 以 MIT 协议开源高性能 NVMe 引擎 MFlashKV，把大模型的历史上下文缓存放到固态硬盘上，768 路并发时延迟和全显存方案打平。同一天，美国国家安全局要求几家公司暂停用 AI 研究密码学，上周掀起抛售的 Martin Shkreli 也改口说大家可以无视。",
+  "tags": [
+    "中文圈",
+    "专栏"
+  ],
+  "sources": [
+    {
+      "author": "思维怪怪",
+      "handle": "0xLogicrw",
+      "url": "https://x.com/0xLogicrw/status/2129771248251203667",
+      "published_at": "2026-12-07T02:53:29+00:00"
+    },
+    {
+      "author": "Orange AI",
+      "handle": "oran_ge",
+      "url": "https://x.com/oran_ge/status/2129874795571589364",
+      "published_at": "2026-12-07T09:44:57+00:00"
+    },
+    {
+      "author": "Max For AI",
+      "handle": "MaxForAI",
+      "url": "https://x.com/MaxForAI/status/2129881727363674543",
+      "published_at": "2026-12-07T10:12:29+00:00"
+    },
+    {
+      "author": "Gorden Sun",
+      "handle": "Gorden_Sun",
+      "url": "https://x.com/Gorden_Sun/status/2129893807395389715",
+      "published_at": "2026-12-07T11:00:29+00:00"
+    },
+    {
+      "author": "AB Kuai.Dong",
+      "handle": "_FORAB",
+      "url": "https://x.com/_FORAB/status/2129746688827142413",
+      "published_at": "2026-12-07T01:15:54+00:00"
+    },
+    {
+      "author": "AB Kuai.Dong",
+      "handle": "_FORAB",
+      "url": "https://x.com/_FORAB/status/2129757477470376075",
+      "published_at": "2026-12-07T01:58:46+00:00"
+    },
+    {
+      "author": "AB Kuai.Dong",
+      "handle": "_FORAB",
+      "url": "https://x.com/_FORAB/status/2129784909753626746",
+      "published_at": "2026-12-07T03:47:46+00:00"
+    },
+    {
+      "author": "qinbafrank",
+      "handle": "qinbafrank",
+      "url": "https://x.com/qinbafrank/status/2129738778147463556",
+      "published_at": "2026-12-07T00:44:28+00:00"
+    },
+    {
+      "author": "思维怪怪",
+      "handle": "0xLogicrw",
+      "url": "https://x.com/0xLogicrw/status/2129821735750918632",
+      "published_at": "2026-12-07T06:14:06+00:00"
+    },
+    {
+      "author": "思维怪怪",
+      "handle": "0xLogicrw",
+      "url": "https://x.com/0xLogicrw/status/2129843949816991856",
+      "published_at": "2026-12-07T07:42:22+00:00"
+    },
+    {
+      "author": "向阳乔木",
+      "handle": "vista8",
+      "url": "https://x.com/vista8/status/2129719382154867012",
+      "published_at": "2026-12-06T23:27:23+00:00"
+    },
+    {
+      "author": "向阳乔木",
+      "handle": "vista8",
+      "url": "https://x.com/vista8/status/2129719510638919714",
+      "published_at": "2026-12-06T23:27:54+00:00"
+    },
+    {
+      "author": "向阳乔木",
+      "handle": "vista8",
+      "url": "https://x.com/vista8/status/2129762449935192224",
+      "published_at": "2026-12-07T02:18:31+00:00"
+    },
+    {
+      "author": "向阳乔木",
+      "handle": "vista8",
+      "url": "https://x.com/vista8/status/2129852097843859869",
+      "published_at": "2026-12-07T08:14:45+00:00"
+    },
+    {
+      "author": "向阳乔木",
+      "handle": "vista8",
+      "url": "https://x.com/vista8/status/2129871080806662307",
+      "published_at": "2026-12-07T09:30:11+00:00"
+    },
+    {
+      "author": "歸藏(guizang.ai)",
+      "handle": "op7418",
+      "url": "https://x.com/op7418/status/2129777767105618183",
+      "published_at": "2026-12-07T03:19:23+00:00"
+    },
+    {
+      "author": "歸藏(guizang.ai)",
+      "handle": "op7418",
+      "url": "https://x.com/op7418/status/2129777851583070332",
+      "published_at": "2026-12-07T03:19:43+00:00"
+    },
+    {
+      "author": "郭宇 guoyu.eth",
+      "handle": "turingou",
+      "url": "https://x.com/turingou/status/2129760842099065297",
+      "published_at": "2026-12-07T02:12:08+00:00"
+    },
+    {
+      "author": "yetone",
+      "handle": "yetone",
+      "url": "https://x.com/yetone/status/2129612798951076109",
+      "published_at": "2026-12-06T16:23:52+00:00"
+    },
+    {
+      "author": "yetone",
+      "handle": "yetone",
+      "url": "https://x.com/yetone/status/2129860558287757683",
+      "published_at": "2026-12-07T08:48:22+00:00"
+    },
+    {
+      "author": "逸尘",
+      "handle": "gengdaJ",
+      "url": "https://x.com/gengdaJ/status/2129747218160582854",
+      "published_at": "2026-12-07T01:18:00+00:00"
+    },
+    {
+      "author": "KC",
+      "handle": "ScarletKc",
+      "url": "https://x.com/ScarletKc/status/2129823421618118827",
+      "published_at": "2026-12-07T06:20:48+00:00"
+    },
+    {
+      "author": "KC",
+      "handle": "ScarletKc",
+      "url": "https://x.com/ScarletKc/status/2129851495827071399",
+      "published_at": "2026-12-07T08:12:21+00:00"
+    },
+    {
+      "author": "Tw93",
+      "handle": "HiTw93",
+      "url": "https://x.com/HiTw93/status/2129786715313467490",
+      "published_at": "2026-12-07T03:54:57+00:00"
+    },
+    {
+      "author": "Tw93",
+      "handle": "HiTw93",
+      "url": "https://x.com/HiTw93/status/2129881152039309598",
+      "published_at": "2026-12-07T10:10:12+00:00"
+    },
+    {
+      "author": "铁锤人",
+      "handle": "lxfater",
+      "url": "https://x.com/lxfater/status/2129759256798732684",
+      "published_at": "2026-12-07T02:05:50+00:00"
+    },
+    {
+      "author": "Jason Lee",
+      "handle": "huacnlee",
+      "url": "https://x.com/huacnlee/status/2129765026752090603",
+      "published_at": "2026-12-07T02:28:46+00:00"
+    },
+    {
+      "author": "低空飞行",
+      "handle": "localhost_4173",
+      "url": "https://x.com/localhost_4173/status/2129794525015298506",
+      "published_at": "2026-12-07T04:25:59+00:00"
+    },
+    {
+      "author": "低空飞行",
+      "handle": "localhost_4173",
+      "url": "https://x.com/localhost_4173/status/2129878300550168605",
+      "published_at": "2026-12-07T09:58:52+00:00"
+    },
+    {
+      "author": "Geek",
+      "handle": "geekbb",
+      "url": "https://x.com/geekbb/status/2129764342199734356",
+      "published_at": "2026-12-07T02:26:02+00:00"
+    },
+    {
+      "author": "星川 ✨ StarFlow",
+      "handle": "star_flow_ai",
+      "url": "https://x.com/star_flow_ai/status/2129795284968296569",
+      "published_at": "2026-12-07T04:29:00+00:00"
+    }
+  ],
+  "body_md": "MiniMax 今天开源了一套叫 MFlashKV 的引擎，协议是 MIT。它把大模型推理时要反复读取的历史上下文缓存，从昂贵紧缺的高带宽显存，搬到了普通固态硬盘上。\n\n按他们自己的测算，每 GB 显存大约 220 美元，主机内存 10 到 34 美元，固态硬盘只要 1.25 美元。\n\n在 2.74 万亿参数的 MiniMax-M4 上，768 路并发回放时，固态硬盘方案的单 Token 中位延迟是 14.2 毫秒，和全部放在显存里打平，输出吞吐相当于全显存方案的 99.3%。Orange AI 说，这件事的重要程度堪比 DeepSeek 那次开源 KV Cache，并称它是业界良心。\n\n同一天，上周那场密码学恐慌开始退潮。美国国家安全局要求谷歌、OpenAI 和 Anthropic 暂停用 AI 研究密码学。上周发帖声称已经有足够证明、还带崩软件股和比特币的 Martin Shkreli，也改口说那份证明还没公开，大家可以无视。\n\n圈里的人则继续给 Agent 让路。向阳乔木给截图工具加上了命令行，歸藏用一套电影感提示词给产品做循环演示，郭宇把各个 Agent 的云浏览器收进了 iPhone。\n\n## 一块硬盘，扛住了显存装不下的上下文\n\n#### 思维怪怪 [@0xLogicrw](https://x.com/0xLogicrw)\n\n思维怪怪把这篇技术博客写得很清楚。MFlashKV 是一套高性能 NVMe 读写引擎，用来把 KV Cache 放到固态硬盘上，绕开昂贵的高带宽显存。配套论文也一起公开了。\n\n测试是在 MiniMax-M4 上做的真实并发回放，平均会话长度大约 11.4 万 Token。768 路并发时，固态硬盘方案单 Token 中位延迟 14.2 毫秒，直接打平全显存方案；输出吞吐达到每秒 3.85 万 Token，相当于全显存方案每秒 3.88 万 Token 的 99.3%。等读盘的时间，只占解码耗时的 1.7%。\n\n并发再拉高，差距就从容量变成了吞吐。到 1152 路时，单卡显存彻底装不下，全显存方案因为历史缓存被挤掉、下一轮只好重算，吞吐掉到每秒 2100 Token。MFlashKV 则把吞吐推到每秒 4.76 万 Token，中位延迟 17.1 毫秒。\n\n在 25 毫秒中位延迟的目标下，它的最高可持续吞吐比全显存方案和内存分层方案 HiCache 高出 39%，也比自己的内存版高出 25%。和现有代表性预取方案 Janus 比，输出吞吐是对方的 1.5 到 1.8 倍，单 Token 延迟低 48% 到 52%。思维怪怪写道，Janus 把模型当黑盒，只能事后补读漏掉的数据块，有 23.4% 的解码时间耗在等盘上；MFlashKV 则把提前两层预判和 4 KiB 页对齐写进了模型架构，再由 GPU 异步批量读盘。\n\n开源仓库给了两套硬件后端和 Linux 内核驱动，分别支持英伟达 Hopper 及以上的 GPU，以及华为昇腾 950 AIV。和它配套的稀疏注意力仓库 MSA 也在前一晚更新，公开了 MSA v2 论文，还有社区维护的英伟达 GPU 算子分支。\n\n来源：[开源 MFlashKV](https://x.com/0xLogicrw/status/2129771248251203667)\n\n#### Orange AI [@oran_ge](https://x.com/oran_ge)\n\nOrange AI 直接转了 MiniMax 的公告。他的判断就两句：重要程度堪比 DeepSeek 那次开源 KV Cache，这是业界良心。\n\n来源：[堪比 KV Cache 开源](https://x.com/oran_ge/status/2129874795571589364)\n\n#### Max For AI [@MaxForAI](https://x.com/MaxForAI)\n\n开源这边还有另一件事。Max For AI 写到，Google DeepMind 在 GitHub 上开源了 Formal Papers，用 AI 把超过 2 万篇数学和计算机科学论文里的定义、定理和证明，转成 Lean 4 代码，再交给机器做形式化验证。\n\n目前有 829 篇论文的部分形式化结论，被 AI 找出了反例。其中甚至包括 1986 年图灵奖得主 Robert Tarjan 在 2018 年发表的一篇图连通性算法论文。论文里的定理 2 认为，两种算法在执行过程中，每一步对节点父节点的更新都相同。AI 构造了一张只有 8 个节点的图，两个算法跑到第三轮，结果就出现了差异。\n\n他特意写明，这 829 篇并不意味着全部存在错误，AI 在形式化时也可能误解原文，或者漏掉隐含条件。让他觉得有意思的是，过去一直是人在验证 AI 生成的内容对不对，现在 AI 开始规模化地复查人类过去几十年积累下来的知识。\n\n来源：[形式化验证论文](https://x.com/MaxForAI/status/2129881727363674543)\n\n#### Gorden Sun [@Gorden_Sun](https://x.com/Gorden_Sun)\n\nGorden Sun 也记下了同一个项目。仓库里有公共基础定理库 PaperLib，还有 Agent 工作流规范，可以把论文翻译成 Lean 4，再用编译器核对推理过程。官方提醒，这些证明都由 AI 自动生成，可能存在对公式的理解偏差。\n\n谷歌还用内部系统批量跑过一批数学和计算机科学论文，按发表年代拆开放在 42 个独立子仓库里，可以直接拉取验证。他的看法是，如果额度够用，差不多可以天天去给新论文挑错。\n\n来源：[Formal Papers](https://x.com/Gorden_Sun/status/2129893807395389715)\n\n## 密码学恐慌开始退潮\n\n#### AB Kuai.Dong [@_FORAB](https://x.com/_FORAB)\n\nAB Kuai.Dong 写道，谷歌、OpenAI 和 Anthropic 已经应美国国家安全局的要求，把用 AI 研究密码学的工作全部暂停。其中 Anthropic 从 10 月开始停，谷歌从 11 月开始停。在他看来，这意味着近两个月市面上新流传的、说这几家公司又破解了加密的传闻，并不可信，因为相关工作已经停了一段时间。\n\n同一天，上周发帖声称已经有足够证明、还带崩软件股和比特币的 Martin Shkreli 改口了。他说那份证明还没公开，根本没法用来破解密码，大家可以无视，并补了一句抱歉。AB Kuai.Dong 还看到，有投资者把 Shkreli 从上周五到周末的帖和回复都存了档，正在搜集证据，准备指控他预谋做空和干扰市场，有人甚至开帖教大家怎么向美国证监会、商品期货交易委员会和纽约州总检察长办公室提交材料和损失说明。\n\n比特币这边，马斯克这几天第 6 次出来讲话。他认为大家不必恐慌，只需把密码加长，比如从 256 位加到 2048 位，这样 AI 很长时间都破解不了。真正的难点不在能不能防破解，而是密码位数越长，传输和计算就越费劲，大家只是舍不得这点算力成本。\n\n来源：[暂停密码学研究](https://x.com/_FORAB/status/2129746688827142413) · [Shkreli 改口](https://x.com/_FORAB/status/2129757477470376075) · [马斯克再谈比特币](https://x.com/_FORAB/status/2129784909753626746)\n\n#### qinbafrank [@qinbafrank](https://x.com/qinbafrank)\n\nqinbafrank 写得更早一些。他转述的消息是，美国国家安全局正秘密推动，放缓前沿模型在破解加密相关数学上的进展。从夏天开始，至少三家前沿 AI 公司向国家安全局和“AI 标准与创新中心”通报，他们在相关数学上的进展快于预期，如果投入足够算力，有可能破解加密，但目前还没有真正破解。\n\n来源：[放缓加密相关研究](https://x.com/qinbafrank/status/2129738778147463556)\n\n#### 思维怪怪 [@0xLogicrw](https://x.com/0xLogicrw)\n\n监管和路线也在同一天被拿出来说。思维怪怪记下，Anthropic 的 CEO Dario Amodei 回复网友时澄清：他反对 Anthropic 或美国单方面叫停 AI 研发；但如果全球一起停，能把中国算进去，大家也能互相核查，那就该停，哪怕很难谈成也值得一试。\n\nDario Amodei 自己也觉得，想让各国谈成协议、把研发长期彻底停下来，概率极低。比起全面叫停，更现实的是用多种手段把全球研发速度整体拖慢。他判断，如果再叠上出口管制、防住模型失窃、严打蒸馏抄近道，以及中美之间有限的沟通，有把握给安全和对齐挤出至少 1 到 2 年缓冲期。\n\n微软 CEO 纳德拉则写了一篇文章，不点名地反驳 Dario Amodei 常提的“数据中心里的天才之国”路线。思维怪怪转述他的核心意思是：只顾着把单一前沿模型推向极限、不算成本账，就像把铁路修到荒郊野外，拉不动经济增长。日常办公和边界清晰的企业任务早已能力过剩，处理普通流程用不着会证明黎曼猜想的模型。\n\n纳德拉给出的办法是按需调度。能用轻量模型解决的分类和派活，就不惊动大模型；真要上大模型，也按难度分派。他举了 GitHub Copilot Fusion 的例子，上周在一项编程代理评测里拿了 60 分，领先 Gemini 4 Neon 的 59 分和 Claude Fable 5.2 的 58 分，单任务成本大约只有 Claude Code 配 Opus 5.5 方案的三分之一。\n\n来源：[全球暂停的前提](https://x.com/0xLogicrw/status/2129821735750918632) · [纳德拉算成本账](https://x.com/0xLogicrw/status/2129843949816991856)\n\n## 工具开始为 Agent 让路\n\n#### 向阳乔木 [@vista8](https://x.com/vista8)\n\n向阳乔木说，现在开发 Mac 应用，会习惯性加上命令行。这样任意 Agent 都能调用，不必打开软件，也方便和各种工作流打通。他举的例子是：用 Rockshot 的命令行截下 Antigravity 的操作界面，再加上美化边框，自动截图标注，适合做教程。\n\nRockshot 是他做的截图工具，定位是 CleanShot X 的平替，下载地址就在回复里。\n\n本地模型他也测了一圈。几种引擎搭配 Qwen4-35B-A3B 之后，他觉得最匹配自己电脑的是 Splash 1.7.7，加上 UD-Q4_K_M 量化，再配上 DFlash2。为了让下载更快、装完就能用 Cherry Studio 对话，他还让 AI 写了一段一键部署提示词：先审计内存、磁盘和 GPU，再按机器条件选择量化档位，配好开机自启和本地接口，最后做一次连通性和内存压力验证。\n\n下午他又跟着大家，用阿里的新模型试了视频生成。他说有竞争是好事儿，百花齐放。其中有一条，是给深圳大排档常见的红色“省凳”做宣传片。这种凳子 1961 年就有了，在他看来，虽然看起来和深圳的繁华格格不入，却正是这座城市发展速度的一种象征。\n\n来源：[给应用加上命令行](https://x.com/vista8/status/2129719382154867012) · [Rockshot 下载](https://x.com/vista8/status/2129719510638919714) · [本地部署 Qwen4](https://x.com/vista8/status/2129762449935192224) · [用新模型做视频](https://x.com/vista8/status/2129852097843859869) · [省凳宣传片](https://x.com/vista8/status/2129871080806662307)\n\n#### 歸藏(guizang.ai) [@op7418](https://x.com/op7418)\n\n歸藏根据 Rex 的产品动画，给 Codepilot 做了一段界面演示。他觉得这种无限循环、看起来像实拍、还有漂亮虚焦的效果，挺好看。方法来自 Rex 的设计师 almonk，他也把提示词整理了出来，方便别人给自己的产品做一条。\n\n提示词写得很细。目标画面是暗色界面的斜拍特写，镜头贴得很近，只有一条清楚的对焦带，前后都虚；字要发亮，黑色要深，带细颗粒和一圈暖光，画面里只留一个强调色。流程是先用 HTML 重做界面里“故事发生的那一块”，再逐帧截图，最后做成 12 秒循环短片。\n\n来源：[Codepilot 演示动画](https://x.com/op7418/status/2129777767105618183) · [提示词](https://x.com/op7418/status/2129777851583070332)\n\n#### 郭宇 guoyu.eth [@turingou](https://x.com/turingou)\n\n郭宇今天发布了今年第 25 款产品 kumomado，中文名叫云窗，已经在 App Store 上架。它把各个 Agent 的云浏览器收进 iPhone，并同步登录状态。\n\n他的烦恼很具体。全面转到云上开发之后，Claude Code、Codex、Grok Bot 的云电脑浏览器散落得到处都是。需要人接管时，每次都要从登录页重新来；远程桌面里那个小小的鼠标指针，在手机上根本点不准。\n\n云窗要做的事情是：把这些云浏览器放到手机上，一处登录，处处登录。人要接手时，页面按手机排版，用自己的键盘和手指直接点，支持长按粘贴，也可以从苹果密码或 1Password 里选，用面容识别填进去。登录状态会加密同步，新开的浏览器也是已经登录好的。如果 Agent 自己没有云，云窗也可以按分钟计费，临时开一个云浏览器。网站老是要验证时，还可以让云浏览器走自己的 iPhone 网络，对方看到的是你的网络，不是机房。\n\n它免费试用三天，之后 9.99 美元买断，没有订阅。自己的浏览器和手机可以各连一台，Agent 临时新开的云浏览器按分钟计费。\n\n来源：[云窗上架](https://x.com/turingou/status/2129760842099065297)\n\n#### yetone [@yetone](https://x.com/yetone)\n\n许愿式编程还在收菜。yetone 说，当初 GPT-5.6 和 6.x 遇到文件还要算 SHA-256，再疯狂补测试，看上去像过度设计，其实是为了今天能用 Gemini 4 Neon 去跑那两个“妄想式”提示词：让这个快 100 倍；删掉一半的代码，但不破坏任何东西。他调侃 OpenAI 是牺牲小我成就大我，谷歌的股票大涨，起码要给奥特曼分红一半。\n\n下午又有人想把项目里 AI 写的单元测试全部清掉。yetone 的建议是，先让 Agent 统计每个测试拦住了多少次 bug 回归，再把贡献率最低的那些清理掉。\n\n来源：[为许愿式编程铺路](https://x.com/yetone/status/2129612798951076109) · [先看测试贡献率](https://x.com/yetone/status/2129860558287757683)\n\n#### 逸尘 [@gengdaJ](https://x.com/gengdaJ)\n\n逸尘也还在鼓励大家对 Agent 大胆许愿，100 倍、1000 倍、10000 倍都可以试。他把自己的性能优化提示词也贴了出来：先盘点电脑上常用的技能、MCP 和脚本，能写成脚本的就优化脚本，其次才是技能，只有封装不了的不确定性任务，才让 Agent 自由探索，并且按提效 10000 倍的标准来做系统优化。\n\n他同时提醒，这套提示词很强，但如果没有给 Agent 足够的上下文，不要随便用在人生系统上，可能会走偏。因为它管的是有日志的电脑操作，许愿一旦用错地方，走的可能是邪路。\n\n来源：[继续许愿](https://x.com/gengdaJ/status/2129747218160582854)\n\n#### KC [@ScarletKc](https://x.com/ScarletKc)\n\nKC 对 Antigravity 的上下文压缩意见很大。他觉得每一次压缩都是一场灾难。忘记东西还是小事，更可怕的是它会歪曲已经发生的事实，甚至编造根本不存在的上下文，再基于错误的记忆继续工作。在复杂的研究和开发里，人往往很难第一时间察觉记忆已经被污染。\n\n他现在宁可直接清空上下文，改用文档维护项目状态，哪怕让模型自己总结、亲手写一份交接文档，也比自动压缩强。在他看来，遗忘可以补救，错误的记忆比没有记忆更危险。\n\n另一件更硬的发现是，他在给 Qwen4-35B-A3B 做微调、直接采原始基座数据时，发现思考链里混着 Amazon Kiro 和 Claude 的痕迹。测试时没有挂 LoRA，也没有传系统提示词或工具定义，只用英文问了一句该怎么称呼这个模型。思考链里却出现了两块系统指令：一块要求它扮演 Qwen，另一块是 Kiro 编程助手的开发环境说明。\n\n他的推断是，有人可能通过 Kiro 的通道批量合成训练数据，再在外层加上要求模型自称 Qwen 的人设。作为老师的 Claude 在思考时同时看到两块冲突的指令，这段思考链没有过滤干净，就进了权重。后面在只改了 0.04% 参数、训练集里从未出现过 Kiro 的轻量微调里，模型甚至用日文回答说，自己是 Kiro 开发的 AI 助手，底层是 Anthropic 的 Claude。\n\n来源：[上下文压缩](https://x.com/ScarletKc/status/2129823421618118827) · [基座里的 Kiro 痕迹](https://x.com/ScarletKc/status/2129851495827071399)\n\n#### Tw93 [@HiTw93](https://x.com/HiTw93)\n\nTw93 写了一篇很长的感想。身边有人推荐 AI 短剧《持械入宋》，说已经很好看，他忍着看了几集还是关了，随后高高兴兴去 B 站看别人去各城市吃饭、旅行的视频。朋友后来说，看这种短剧得把脑子交出去，不要思考，如果按看电影的要求去看，肯定看不下去。\n\n他并不排斥别人爱看，只是自己几乎不用抖音、快手、红果，也担心信息太密、节奏太急。他想起刘慈欣《赡养上帝》里的情节：那个活了三千多年的上帝，偏偏会被地球上技术粗糙、甚至有些俗套的戏剧打动，因为那是真实生命亲手做出来的，带着机器算不出来的活人感。他的结论是，世界既需要 AI 生成的短剧，也需要人用心拍出来的作品，自己管好喜好就够了。\n\n产品上，他把 macOS 工具 Mole 最近的更新也介绍了一遍：能看配件电量和充放电功率曲线，一键隐藏桌面上的图标和小组件，补上了很多人念念不忘的 Command+X 剪切文件，还可以给内屏和外屏设置快捷开关，风扇策略也加强了，他觉得差不多可以卸掉专门的风扇控制软件。测试版几乎每天发布，正式版大概一两周一个。\n\n来源：[看不进去 AI 短剧](https://x.com/HiTw93/status/2129786715313467490) · [Mole 的新功能](https://x.com/HiTw93/status/2129881152039309598)\n\n#### 铁锤人 [@lxfater](https://x.com/lxfater)\n\n铁锤人推荐了苹果芯片上的开源推理引擎 oMLX。它用原生 Swift 写成，定位比 Ollama 和 LM Studio 更适合长期挂编码 Agent。他看重的几个能力是：内存和固态硬盘两级缓存，长上下文满了可以存到磁盘，重启还能复用；支持连续批处理，多个请求可以一起算；兼容 OpenAI 和 Anthropic 的接口，能接上 Claude Code 和 Codex；主力跑 MLX，外接 Splash 也能跑 GGUF。最新的 0.8.5 已经适配 Qwen4-35B-A3B。\n\n来源：[oMLX](https://x.com/lxfater/status/2129759256798732684)\n\n#### Jason Lee [@huacnlee](https://x.com/huacnlee)\n\n向阳乔木前一天还在说，换笔记本两个月，2T 硬盘就被 Rust 编译缓存写满了。Jason Lee 今天推荐大家装上 huacnlee/cargo，把这件事管起来。如果用的是 NSH，还可以直接用 TSX 开发，不必总去碰 Rust，依然能保持原生性能。向阳乔木稍后回复说，已经装上了，看了说明觉得很强，编译速度也能明显提升。\n\n来源：[把编译缓存管起来](https://x.com/huacnlee/status/2129765026752090603)\n\n## 小工具\n\n**MFlashKV**：MiniMax 开源的高性能 NVMe 引擎，把大模型的 KV Cache 放到固态硬盘上，用来降低显存成本。\n\n[https://github.com/MiniMax-AI/MFlashKV](https://github.com/MiniMax-AI/MFlashKV)\n[发现者原帖](https://x.com/0xLogicrw/status/2129771248251203667)\n\n**Formal Papers**：Google DeepMind 开源的论文形式化验证项目，用 AI 把论文译成 Lean 4，再交给编译器核对推理过程。\n\n[https://github.com/google-deepmind/formal-papers](https://github.com/google-deepmind/formal-papers)\n[发现者原帖](https://x.com/MaxForAI/status/2129881727363674543)\n\n**Rockshot**：向阳乔木做的 Mac 截图工具，今天加上了可供 Agent 调用的命令行。\n\n[https://rockshot.qiaomu.ai/](https://rockshot.qiaomu.ai/)\n[发现者原帖](https://x.com/vista8/status/2129719510638919714)\n\n**kumomado（云窗）**：把各个 Agent 的云浏览器收进 iPhone，登录状态加密同步，需要人接管时直接在手机上操作。\n\n[https://kumomado.com](https://kumomado.com)\n[发现者原帖](https://x.com/turingou/status/2129760842099065297)\n\n**Mole**：Tw93 的 macOS 系统工具，新版本加了配件电量与功率曲线、一键隐藏桌面图标、Command+X 剪切文件、内外屏快捷开关和动态风扇。\n\n[https://mole.fit/](https://mole.fit/)\n[发现者原帖](https://x.com/HiTw93/status/2129881152039309598)\n\n**oMLX**：苹果芯片上的开源本地推理引擎，适合长期挂编码 Agent，最新版已适配 Qwen4-35B-A3B。\n\n[https://github.com/jundot/omlx](https://github.com/jundot/omlx)\n[发现者原帖](https://x.com/lxfater/status/2129759256798732684)\n\n**huacnlee/cargo**：把 Rust 编译缓存管起来，避免项目把硬盘写满。\n\n[https://huacnlee.github.io/cargo](https://huacnlee.github.io/cargo)\n[发现者原帖](https://x.com/huacnlee/status/2129765026752090603)\n\n**MyGo 1.0**：低空飞行发布的 1.0 版本，介绍页在官网。\n\n[https://mygo.run/zh/blog/introducing-mygo-1-0-beta](https://mygo.run/zh/blog/introducing-mygo-1-0-beta)\n[发现者原帖](https://x.com/localhost_4173/status/2129794525015298506)\n\n**gostash**：给 Go 编译缓存做清理的小工具，避免几十个 worktree 占满几十 GB。\n\n[https://github.com/egoist/gostash](https://github.com/egoist/gostash)\n[发现者原帖](https://x.com/localhost_4173/status/2129878300550168605)\n\n**Levelrail**：一个 Go 单二进制的自托管 PaaS，在小 VPS 上用 git push 完成从反代、证书到 CI 和上线。\n\n[https://github.com/glincker/levelrail](https://github.com/glincker/levelrail)\n[发现者原帖](https://x.com/geekbb/status/2129764342199734356)\n\n**小米 AI 眼镜开源接入方案**：让小米 AI 眼镜接上任意大模型，支持全双工语音和后台 Agent。\n\n[https://github.com/slchy/xiaomi-ai-glasses2grok-and-so-on](https://github.com/slchy/xiaomi-ai-glasses2grok-and-so-on)\n[发现者原帖](https://x.com/star_flow_ai/status/2129795284968296569)\n"
+}
