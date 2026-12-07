@@ -1,5 +1,21 @@
 [
   {
+    "id": "binder-quantifying-mathocalypse",
+    "date": "2026-12-02",
+    "title": "过去六个月，前100个开放问题里解决了32个，比1992到2025年加起来还多",
+    "dek": "Coefficient Giving研究员Damon Binder用文献提及次数给数学开放问题排序，估算这相当于超过25年的正常进度，或10亿到30亿美元的数学家时间。他把已接受、机器核验和尚未核验的声称都算了进去。",
+    "url": "/a/binder-quantifying-mathocalypse",
+    "source_url": "https://defensesindepth.bio/quantifying-the-mathocalypse/",
+    "tags": [
+      "mathematics",
+      "AI",
+      "Damon Binder",
+      "Ethan Mollick",
+      "formal verification",
+      "open problems"
+    ]
+  },
+  {
     "id": "anthropic-openai-cryptography-joint-statement",
     "date": "2026-12-05",
     "title": "两家实验室把自身系统的后量子迁移，从几年后提前到了2027年上半年",
