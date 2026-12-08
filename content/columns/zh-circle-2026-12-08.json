@@ -1,0 +1,161 @@
+{
+  "id": "zh-circle-2026-12-08",
+  "type": "curated_column",
+  "column": "zh-circle",
+  "date": "2026-12-08",
+  "published_at": "2026-12-08T00:00:00+08:00",
+  "ingested_at": "2026-12-08T20:00:00+08:00",
+  "title": "阿里放出 HappyWan，字节的即梦也把它摆上了首页",
+  "dek": "阿里发布全模态视频生成模型 HappyWan，单次原生直出最长 45 秒有声视频，一次最多 70 个参考素材。字节旗下的即梦也上线了它，有人传的「二选一」被圈里人看了一圈后辟谣。同一天，Orange AI 盘出今年三个低调的新晋独角兽，向阳乔木和郭宇也各自交出了新应用。",
+  "tags": [
+    "中文圈",
+    "专栏"
+  ],
+  "sources": [
+    {
+      "author": "思维怪怪",
+      "handle": "0xLogicrw",
+      "url": "https://x.com/0xLogicrw/status/2130102810771681331",
+      "published_at": "2026-12-08T00:51:00+00:00"
+    },
+    {
+      "author": "歸藏(guizang.ai)",
+      "handle": "op7418",
+      "url": "https://x.com/op7418/status/2129976238332875052",
+      "published_at": "2026-12-07T16:28:02+00:00"
+    },
+    {
+      "author": "小互",
+      "handle": "xiaohu",
+      "url": "https://x.com/xiaohu/status/2130099611427799091",
+      "published_at": "2026-12-08T00:38:17+00:00"
+    },
+    {
+      "author": "小互",
+      "handle": "xiaohu",
+      "url": "https://x.com/xiaohu/status/2130166700859597068",
+      "published_at": "2026-12-08T05:04:52+00:00"
+    },
+    {
+      "author": "铁锤人",
+      "handle": "lxfater",
+      "url": "https://x.com/lxfater/status/2130167440952713317",
+      "published_at": "2026-12-08T05:07:49+00:00"
+    },
+    {
+      "author": "Gorden Sun",
+      "handle": "Gorden_Sun",
+      "url": "https://x.com/Gorden_Sun/status/2129975646206242945",
+      "published_at": "2026-12-07T16:25:41+00:00"
+    },
+    {
+      "author": "Orange AI",
+      "handle": "oran_ge",
+      "url": "https://x.com/oran_ge/status/2130087857398464706",
+      "published_at": "2026-12-07T23:51:34+00:00"
+    },
+    {
+      "author": "真白大小姐",
+      "handle": "Mashiro_0619",
+      "url": "https://x.com/Mashiro_0619/status/2130202559004745921",
+      "published_at": "2026-12-08T07:27:21+00:00"
+    },
+    {
+      "author": "向阳乔木",
+      "handle": "vista8",
+      "url": "https://x.com/vista8/status/2130193714769506401",
+      "published_at": "2026-12-08T06:52:13+00:00"
+    },
+    {
+      "author": "向阳乔木",
+      "handle": "vista8",
+      "url": "https://x.com/vista8/status/2130213242823999893",
+      "published_at": "2026-12-08T08:09:49+00:00"
+    },
+    {
+      "author": "向阳乔木",
+      "handle": "vista8",
+      "url": "https://x.com/vista8/status/2130226617800872370",
+      "published_at": "2026-12-08T09:02:58+00:00"
+    },
+    {
+      "author": "向阳乔木",
+      "handle": "vista8",
+      "url": "https://x.com/vista8/status/2130126366146453572",
+      "published_at": "2026-12-08T02:24:36+00:00"
+    },
+    {
+      "author": "向阳乔木",
+      "handle": "vista8",
+      "url": "https://x.com/vista8/status/2130151205469049114",
+      "published_at": "2026-12-08T04:03:18+00:00"
+    },
+    {
+      "author": "Orange AI",
+      "handle": "oran_ge",
+      "url": "https://x.com/oran_ge/status/2130212617935622522",
+      "published_at": "2026-12-08T08:07:20+00:00"
+    },
+    {
+      "author": "郭宇 guoyu.eth",
+      "handle": "turingou",
+      "url": "https://x.com/turingou/status/2130216217697042522",
+      "published_at": "2026-12-08T08:21:38+00:00"
+    },
+    {
+      "author": "小互",
+      "handle": "xiaohu",
+      "url": "https://x.com/xiaohu/status/2130111095570661686",
+      "published_at": "2026-12-08T01:23:55+00:00"
+    },
+    {
+      "author": "Gorden Sun",
+      "handle": "Gorden_Sun",
+      "url": "https://x.com/Gorden_Sun/status/2130198827164696727",
+      "published_at": "2026-12-08T07:12:32+00:00"
+    },
+    {
+      "author": "图拉鼎",
+      "handle": "tualatrix",
+      "url": "https://x.com/tualatrix/status/2130112909523202230",
+      "published_at": "2026-12-08T01:31:07+00:00"
+    },
+    {
+      "author": "宝玉",
+      "handle": "dotey",
+      "url": "https://x.com/dotey/status/2130131316016554356",
+      "published_at": "2026-12-08T02:44:16+00:00"
+    },
+    {
+      "author": "图拉鼎",
+      "handle": "tualatrix",
+      "url": "https://x.com/tualatrix/status/2130133265893949736",
+      "published_at": "2026-12-08T02:52:01+00:00"
+    },
+    {
+      "author": "图拉鼎",
+      "handle": "tualatrix",
+      "url": "https://x.com/tualatrix/status/2130242774087913606",
+      "published_at": "2026-12-08T10:07:09+00:00"
+    },
+    {
+      "author": "宝玉",
+      "handle": "dotey",
+      "url": "https://x.com/dotey/status/2130010175675179317",
+      "published_at": "2026-12-07T18:42:54+00:00"
+    },
+    {
+      "author": "数字生命卡兹克",
+      "handle": "Khazix0918",
+      "url": "https://x.com/Khazix0918/status/2130126462825243134",
+      "published_at": "2026-12-08T02:24:59+00:00"
+    },
+    {
+      "author": "宝玉",
+      "handle": "dotey",
+      "url": "https://x.com/dotey/status/2130185003959021891",
+      "published_at": "2026-12-08T06:17:36+00:00"
+    }
+  ],
+  "body_md": "阿里今天发布了新一代全模态视频生成模型 HappyWan。它支持单次原生直出最长 45 秒的有声视频，一次最多可以喂 70 个参考素材。此前主流的视频模型，单次最长大多只能生成 30 秒。\n\n更让人意外的是，字节旗下的即梦也把它摆上了首页。白天有人传，字节拿新模型的首发权搞二选一，狙击阿里。小互和铁锤人各自去看了一圈，发现即梦首页的大弹窗推的就是 HappyWan，那条原帖后来也删了。\n\n同一天，Orange AI 盘了一下今年国内 AI 圈的融资。大家体感上觉得冷清，他数出来三个新晋独角兽，加起来拿了近十亿美元。\n\n圈里的人则在交自己的新东西。向阳乔木的第一款免费 iOS 应用 QMReader 上架了，十分钟后又让 Gemini 4 Neon 改出了安卓版。郭宇发布了今年第 26 款 App Shipkey，专门管云端 Agent 的密钥。\n\n## 阿里的 45 秒，即梦也摆上了首页\n\n#### 思维怪怪 [@0xLogicrw](https://x.com/0xLogicrw)\n\n思维怪怪把 HappyWan 的规格写得很全。阿里称它是新一代全模态视频生成模型，全球首次支持单次原生直出最长 45 秒有声视频，默认 24 帧每秒。此前主流视频模型如字节 Seedance 2.5、三呆科技 MAGI-2，单次最长只能生成 30 秒，多模态参考上限也在 20 个左右。\n\n70 个参考素材最多可以是 50 张图片、10 段视频和 10 段音频，参考视频和音频各自总时长不超过 45 秒。创作者能同时传入角色、场景、站位图、分镜草图和音色，用来锁住一致性。模型支持文生视频、首尾帧生成、单双向视频延长，也能对长片段里指定的时间段和元素做精准编辑，并原生生成数十种语言和方言的对白、音乐与画面文字。\n\n价格方面，阿里云百炼国内标准版按秒计费，480P、720P 和 1080P 分别是每秒 0.3 元、0.6 元和 1.2 元，开启或关闭音频同价。只算生成端，一条 45 秒的 720P 视频要 27 元，1080P 要 54 元。同分辨率下，它的 720P 单价低于字节 Seedance 2.5 Flash 的约 0.99 元每秒，1080P 则高于三呆科技 MAGI-2 的 0.5 元每秒。\n\n模型已上线阿里云百炼、QwenCloud 和 LibTV 等平台。今年 7 月，阿里把通义万相团队并入张迪负责的未来生活实验室，和 HappyHorse 统一管理，HappyWan 是整合后推出的新一代视频模型。\n\n来源：[HappyWan 规格与价格](https://x.com/0xLogicrw/status/2130102810771681331)\n\n#### 歸藏(guizang.ai) [@op7418](https://x.com/op7418)\n\n歸藏在北京时间刚过零点时发了一句：啊？即梦居然上线了阿里的 HappyWan 视频模型，并附了截图。\n\n来源：[即梦上线 HappyWan](https://x.com/op7418/status/2129976238332875052)\n\n#### 小互 [@xiaohu](https://x.com/xiaohu)\n\n小互早上说，阿里支棱起来了，这个 HappyWan 模型确实很强，一次直出，没有抽卡，直接生成 45 秒的视频，并附上了成片。\n\n下午他又出来替字节辟谣。有人说字节搞二选一，小互的回应是，字节旗下的即梦 AI 自己都上线了 HappyWan，国内包括 LibTV、TapNow、OiiOii 也都首发了这个模型。他说好在原推已经删帖了，避免了律师函。\n\n来源：[一次直出 45 秒](https://x.com/xiaohu/status/2130099611427799091) · [替字节辟谣](https://x.com/xiaohu/status/2130166700859597068)\n\n#### 铁锤人 [@lxfater](https://x.com/lxfater)\n\n铁锤人看到同一条传闻，说字节拿 sd3.0 的首发权搞二选一、狙击阿里的新模型。他觉得这是业内大瓜，就让 Agent 去调研。\n\n跑完他笑了。国内主流 AI 视频平台基本都在首页大弹窗推 HappyWan，LibTV、TapNow、OiiOii、万兴全都上了。更巧的是，即梦也在首页大弹窗主推 HappyWan，直接和 sd2.5 摆在一起促销。他认为所谓字节狙击的说法太荒唐，明显是炒作，之前的信源也删了帖子。他还顺带夸了一句，Neon 调研起来是一把好手，会先说结论，再去浏览器里一个个打开找证据。\n\n来源：[让 Agent 查二选一](https://x.com/lxfater/status/2130167440952713317)\n\n#### Gorden Sun [@Gorden_Sun](https://x.com/Gorden_Sun)\n\nGorden Sun 用相同的提示词试了 HappyWan。他觉得效果不错，能跟 Seedance 2.5 竞争。但他也担心另一件事：AI 短剧行业完了，市场还需要那么多视频模型的额度吗？\n\n来源：[同样提示词的对比](https://x.com/Gorden_Sun/status/2129975646206242945)\n\n## 三个低调的独角兽，和 DeepSeek 的昇腾押注\n\n#### Orange AI [@oran_ge](https://x.com/oran_ge)\n\nOrange AI 说，昨天群里大家聊到，今年 AI 赛道体感上挺冷清的，国内好像没啥大融资。其实今年冒出来三个新晋独角兽，都偏 neolab 路线，钱融得一点不少，只是在大众 AI 圈子里相对低调。\n\n名气最大的是林俊旸的语用科技。他 3 月从 Qwen 离职，8 月零产品零收入就融到 2.2 亿美元、估值 20 亿，11 月直接跳到 50 亿美元，是三家里估值最高的。他们至今还没发产品，只说是个数字加物理世界的 Agent。\n\n融资最多的是代季峰的 Naive AI。这是一位清华副教授拉出来的学者团队，8 个人平均不到 32 岁，论文引用已经超过 24 万次。成立 7 个月连融三轮，据说总共有 4 到 5 亿美元。他们训模型，但不做预训练，认为拿开源架构做后训练加强化学习，是现在收益最高的路线。9 月底他们开源了 Naive-N0.5-Flash，推理峰值到每秒 2000 token。他们说重点方向叫 AI for AI，也就是让 AI 自己递归迭代自己。\n\n赚钱最多的是 UniPat AI。创始人李宽是 95 后，去年 8 月还是阿里通义实验室的实习生，一年多就做到 25 亿美元估值，最新一轮由阿里领投 3 亿美元。它既不做模型也不做 Agent，专门给大模型造合成数据、出 benchmark。\n\nOrange AI 算了一下，这三家加起来拿了近十亿美元，背后都有腾讯和红杉。\n\n来源：[三个新晋独角兽](https://x.com/oran_ge/status/2130087857398464706)\n\n#### 真白大小姐 [@Mashiro_0619](https://x.com/Mashiro_0619)\n\n真白大小姐转述了 The Information 的一组消息。DeepSeek 正在训练约 2T 参数的模型，并已规划 8T 模型。梁文锋向投资人透露，在华为芯片上训练是公司最大的押注之一，而且必须成功。DeepSeek 计划采购至少 16 万颗华为昇腾 950DT 加速卡，2026 年第四季度起交付。梁文锋估算，OpenAI 规模的训练大约需要 5 万颗 Nvidia GB300，或者 20 万颗昇腾。\n\n来源：[DeepSeek 与昇腾](https://x.com/Mashiro_0619/status/2130202559004745921)\n\n## 自己的应用上架了，新东西也在往外拿\n\n#### 向阳乔木 [@vista8](https://x.com/vista8)\n\n向阳乔木今天上架了自己开发的第一款免费 iOS 应用 QMReader，定位是国内最新 AI 资讯的合集，让人在信息上不落伍。他特别说明，需要海外 Apple ID，国内 AIGC 备案太烦，所以只上架到了美国等其他国家和地区。\n\n很多人想要安卓版。他让 Gemini 4 Neon 来改，花了 10 多分钟，就把 Swift 写成的 QMReader 改成了安卓版。第一版有点丑，他又让它美化，并加上自动更新。他说自己都震惊了，改造已有软件可以这么快。美化用的是 Orange AI 分享的那句提示词：用你觉得最美的方式。向阳乔木说效果非常好。\n\n本地模型他也改了看法。他说以前也觉得本地模型只是玩具，现在吹爆阿里 Qwen4-35B-A3B，配合本地小工具直呼过瘾。\n\n额度上他有点不满。他说最近 Gemini 更新感觉不抗用了，两个 99 刀的账号两天就用完了，只能继续升级，并补了一句：谷歌别作恶啊。\n\n来源：[QMReader 上架](https://x.com/vista8/status/2130193714769506401) · [十分钟改出安卓版](https://x.com/vista8/status/2130213242823999893) · [美化用的提示词](https://x.com/vista8/status/2130226617800872370) · [本地模型不再是玩具](https://x.com/vista8/status/2130126366146453572) · [Gemini 额度](https://x.com/vista8/status/2130151205469049114)\n\n#### Orange AI [@oran_ge](https://x.com/oran_ge)\n\nOrange AI 分享了一个自用的提示词，就一句：用你觉得最美的方式。他说模型越好，效果越好，特别是 Fable 和 Neon，一线模型的审美已经超越了 99% 的人。\n\n来源：[用你觉得最美的方式](https://x.com/oran_ge/status/2130212617935622522)\n\n#### 郭宇 guoyu.eth [@turingou](https://x.com/turingou)\n\n郭宇今天正式发布了今年第 26 款 App，Shipkey 1.0 在 App Store 上架。\n\n他的麻烦来自全面转到云环境开发之后。所有工作都在云端的 Claude Projects 和 Codex Cloud 里跑，每开一个云环境都要自己配一遍密钥。密钥没法发在聊天里，可把长期有效的 key 直接塞进一个自己管不了的沙盒，一次提示注入或者一个有问题的依赖，就漏出去了。\n\nShipkey 年初就有了。2 月写的时候只是个命令行工具，帮他把散在各个 .env 里的 key 扫出来存进 1Password。这次他重做了一遍，用它统一所有云环境的启动脚本和密钥管理。\n\n现在云环境里不放任何 key，真 key 只在你自己 Cloudflare 账户里的网关里。新环境跑同一份启动脚本，开口要它需要的权限，拿到的是几小时就过期的令牌。每一次授权，都是你用 passkey 签的名。\n\n他说自己现在大量时间反而花在思考和审批上，每天的工作就是批各个云环境里 Agent 要的权限：收到通知，看一眼，扫脸。App 里每个 Agent 像群聊里的一个人，说清楚要什么、为什么，每一项按风险标成绿、黄、红，Face ID 签下去的，就是你看到的那一条。\n\nShipkey 仍然是 MIT 协议开源，不需要 Shipkey 账号，签发方和网关部署在你自己的 Cloudflare 里，App 扫码配对。Claude Code、Codex、Cursor、Gemini CLI 都有插件。\n\n来源：[Shipkey 1.0 上架](https://x.com/turingou/status/2130216217697042522)\n\n#### 小互 [@xiaohu](https://x.com/xiaohu)\n\n开源这边，小互推荐了生数开源的 Vidu S3，一套实时数字人模型。数字人能边聊边听，听你指挥拿道具、换衣服，1080p 实时出画面。\n\n接入摄像头或录好的视频，给一句话或一两张参考图，就能实时换装、换人、换背景、加特效，人物原本的动作和节奏完全不变。数字人聊到一半可以随时接新指令，动作不断档。单个编辑模型通吃换装、换风格、换背景、换主体、局部修改和视觉特效。他说支持 1080p 实时输出，多张消费级显卡就能跑起来。两款模型都有 Pro 和 Mini 两档，权重、推理代码和网页客户端全部开源。\n\n来源：[生数开源 Vidu S3](https://x.com/xiaohu/status/2130111095570661686)\n\n#### Gorden Sun [@Gorden_Sun](https://x.com/Gorden_Sun)\n\nGorden Sun 补充了 Vidu S3 的规模。它包括实时数字人模型和实时视频编辑模型。数字人完整版 Avatar Pro 是 MoE 架构，总参数 133B，激活 24B；轻量版 Avatar Mini 是 Dense 架构，总参数 19B。视频编辑完整版 Editing Pro 总参数 125B，激活 16B；轻量版 Editing Mini 总参数 12.8B。他说想要流畅运行，得 4 个 5090 组合。\n\n来源：[Vidu S3 的参数规模](https://x.com/Gorden_Sun/status/2130198827164696727)\n\n## 「清理一半代码」这句话，问出了两种答案\n\n#### 图拉鼎 [@tualatrix](https://x.com/tualatrix)\n\n图拉鼎请 Gemini 4 Neon 处理一个他基本 100% 用 GPT 写的项目，说了那句话：在不影响功能的情况下，清理一半的代码。Neon 最后得出结论，纯 Swift 代码可以稳健地净削减 40% 到 48%，大约 5.8 万到 7.0 万行。他感叹：天呐，GPT 你是堆了多少屎山代码。\n\n来源：[GPT 写的项目能削一半](https://x.com/tualatrix/status/2130112909523202230)\n\n#### 宝玉 [@dotey](https://x.com/dotey)\n\n宝玉那条帖是接着图拉鼎的结果说的。他认为 AI 像老板最喜欢的员工：无条件执行，不质疑，不反对，任劳任怨。让它清理一半代码，它不会考虑这个要求合不合理，让清理就清理，哪怕搞出其他问题，它只管把清理一半代码的目标达成。\n\n来源：[老板最喜欢的员工](https://x.com/dotey/status/2130131316016554356)\n\n#### 图拉鼎 [@tualatrix](https://x.com/tualatrix)\n\n图拉鼎不同意宝玉这个说法套在 Neon 身上。他说 Gemini 4 Neon 聪明得多，不是无条件执行的。他的百万行代码项目 PopAgent，同样的提示词，Neon 告诉他删除不掉，只能优化约几千行。\n\n另外，PopAgent for iOS 的 TestFlight 也上线了，PopAgent 1.1 同时发布。\n\n来源：[Neon 不是无条件执行](https://x.com/tualatrix/status/2130133265893949736) · [PopAgent iOS 测试版](https://x.com/tualatrix/status/2130242774087913606)\n\n#### 宝玉 [@dotey](https://x.com/dotey)\n\n宝玉还写了一篇长帖，说在 AI 时代，大部分设计模式不仅不重要，甚至可能是有害的。设计模式本身是好东西，但很多人顺序是反的，拿着模式找地方套，三行能写完的逻辑，加上工厂、策略、观察者，变成十几个类，他称之为过早抽象。\n\n他的理由是，设计模式过去有两个用处：沟通，以及提前留扩展点。现在所有模式 AI 都学过，把场景讲清楚它会选合适的写法；改代码的成本也大幅下降，等变化真的来了再重构也来得及。反过来，一个功能被拆进接口、工厂、适配器、装饰器，逻辑散在十几个文件里，智能体得一层层跳转才能拼出完整流程，改的时候也更容易漏。\n\n他的结论是，人的精力该放在定边界、理数据和搭验证闭环上。模块内部先用简单直接的代码跑起来，等业务演进到真有瓶颈，再让 AI 按需重构。\n\n来源：[设计模式在 AI 时代](https://x.com/dotey/status/2130010175675179317)\n\n#### 数字生命卡兹克 [@Khazix0918](https://x.com/Khazix0918)\n\n数字生命卡兹克写了一篇长文，讲他最近玩上瘾的那个提示词：一句话把一切优化 100 倍。他说起因是土豆姐之前发帖，说提示词应该有点妄想，比如让某个速度直接提升 100 倍，或者在不破坏任何功能的前提下砍掉一半代码库。\n\n他用排行榜举例解释为什么有效。让你把响应速度提升 10%，你会去优化查询和排序。让你提升 100 倍，原有的路走不通，你才会跳出框架，发现同一时间所有人看到的排行榜内容一样，那就每分钟提前算好一次存下来。原本一万个用户要算一万次，现在只算一次。他的总结是：目标的量级，会改变你思考问题的层级。\n\n他还观察到，社区里几乎所有感受到正反馈的人，用的都是同一个模型 Gemini 4 Neon。他形容这个模型世界知识极高，又幻觉拉满，敢下判断。他自己的工作流已经固定下来：Gemini 负责探索，Claude 负责独立验证，Codex 负责工程实现。他提醒，独立验证时要让模型自己去看原始的代码、数据和日志，别只把 Gemini 的报告递过去，因为有些报告从头到尾逻辑都通，唯一的问题是第一行数据就是错的。\n\n来源：[一句话优化 100 倍](https://x.com/Khazix0918/status/2130126462825243134)\n\n## 小工具\n\n**HappyWan**：阿里发布的全模态视频生成模型，单次原生直出最长 45 秒有声视频，最多支持 70 个参考素材。\n\n[https://www.happywan.cn/](https://www.happywan.cn/)\n[发现者原帖](https://x.com/0xLogicrw/status/2130102810771681331)\n\n**QMReader**：向阳乔木开发的第一款免费 iOS 应用，汇总国内最新 AI 资讯，今天又用 Gemini 4 Neon 改出了安卓版。\n\n[https://apps.apple.com/us/app/qmreader/id6809315860?l=zh-Hans-CN](https://apps.apple.com/us/app/qmreader/id6809315860?l=zh-Hans-CN)\n[安卓版下载](https://airss.qiaomu.ai/)\n[发现者原帖](https://x.com/vista8/status/2130193714769506401)\n\n**Shipkey**：郭宇重做的云端 Agent 密钥管理工具，云环境里不放真 key，每次授权用 passkey 签名，拿到的是几小时就过期的令牌。\n\n[https://shipkey.dev](https://shipkey.dev)\n[https://github.com/chekusu/shipkey](https://github.com/chekusu/shipkey)\n[发现者原帖](https://x.com/turingou/status/2130216217697042522)\n\n**Vidu S3**：生数开源的实时数字人和实时视频编辑模型，能边聊边听指令换装、换背景，1080p 实时出画面。\n\n[https://huggingface.co/GensPI/Vidu-S3](https://huggingface.co/GensPI/Vidu-S3)\n[发现者原帖](https://x.com/xiaohu/status/2130111095570661686)\n\n**EmbeddingGemma 2**：Google 的嵌入模型，宝玉推荐用它做纯本地的知识库检索，速度快、支持多模态，普通 Mac 就能跑。\n\n[https://blog.google/innovation-and-ai/technology/developers-tools/embeddinggemma-2/](https://blog.google/innovation-and-ai/technology/developers-tools/embeddinggemma-2/)\n[发现者原帖](https://x.com/dotey/status/2130185003959021891)\n\n**PopAgent for iOS**：图拉鼎的 PopAgent 推出 iOS 测试版，PopAgent 1.1 同时发布。\n\n[https://testflight.apple.com/join/q2JJwPHQ](https://testflight.apple.com/join/q2JJwPHQ)\n[发现者原帖](https://x.com/tualatrix/status/2130242774087913606)\n"
+}
