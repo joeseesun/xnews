@@ -1,5 +1,20 @@
 [
   {
+    "id": "anthropic-social-science-rct",
+    "date": "2026-12-07",
+    "title": "随机给400名研究者Claude Code，新开的实证项目多了14%，投稿的论文却没增加",
+    "dek": "Anthropic经济学团队做了一项随机对照试验：给400名还没用过编程智能体的社会科学研究者两个月免费Claude Code，再随访六个月。处理组多用AI做数据清洗和分析，新开的项目更多，但完成的论文和质量评分都和控制组差不多。早就自己用上这类工具的早期采用者，产出和质量评分都更高。",
+    "url": "/a/anthropic-social-science-rct",
+    "source_url": "https://www.anthropic.com/research/social-science-rct",
+    "tags": [
+      "Anthropic",
+      "coding agents",
+      "Claude Code",
+      "social science",
+      "randomized controlled trial"
+    ]
+  },
+  {
     "id": "binder-quantifying-mathocalypse",
     "date": "2026-12-02",
     "title": "过去六个月，前100个开放问题里解决了32个，比1992到2025年加起来还多",
