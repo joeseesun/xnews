@@ -5,8 +5,237 @@
     <link>https://xnews.qiaomu.ai/zh</link>
     <description>中文推特圈日刊，按主题整理。这不是对单一英文原文的乔木改写；海外发现请订阅 https://xnews.qiaomu.ai/feed.xml。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 09 Dec 2026 00:26:22 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 12:01:37 +0000</lastBuildDate>
     <atom:link href="https://xnews.qiaomu.ai/feed-zh.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>谷歌放出 Nano Banana 3，向阳乔木记下第一笔 iOS 收入</title>
+      <link>https://xnews.qiaomu.ai/zh/zh-circle-2026-12-09</link>
+      <guid isPermaLink="true">https://xnews.qiaomu.ai/zh/zh-circle-2026-12-09</guid>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
+      <author>X News · 乔木</author>
+      <description><![CDATA[<p><em>谷歌发布图像模型 Nano Banana 3，主打只改图里的一个物体、拆图层和透明背景。歸藏和郭宇夸它的可控性，Orange AI 说还是不如 GPT 2.6。同一天，向阳乔木记下苹果 iOS 产品的第一笔收入，5.94 美元，来自美区的 Subcast。</em></p>
+<p>谷歌今天发布了图像模型 Nano Banana 3。歸藏说，这一代在图像的可控性上提升很大，可以点选或用提示词把物体单独隔出来，精确控制颜色和字体，还能直接输出透明 PNG 和可以编辑的 SVG 图层。</p>
+<p>郭宇看得更直接。他说太牛太离谱了，这个在过去就是 Photoshop 一样的东西。</p>
+<p>Orange AI 不买账。他说谷歌到底在干嘛，Nano Banana 3 还是不如 GPT 2.6。</p>
+<p>同一天，向阳乔木记下自己苹果 iOS 产品的第一笔收入，5.94 美元，来自美区的 Subcast。</p>
+<h2>一张图能拆开改，也有人说还是不如 GPT</h2>
+<h4>歸藏(guizang.ai) <a href="https://x.com/op7418" rel="noopener noreferrer">@op7418</a></h4>
+<p>北京时间刚过零点半，歸藏先说 Nano Banana 3 已经向部分 Gemini app 用户推出，感觉肯定是今晚发布了。</p>
+<p>过了半小时，他说正式发布了。这次的新版本在图像的可控性上有了非常大的提升。支持通过点选或者提示词隔离物体，支持颜色和字体的精确控制，支持直接输出透明 PNG，支持直接输出可以编辑的 SVG 图层。而且 SVG 拖动的时候，还会根据背景图片的纹理进行变化。</p>
+<p>他又补了一句，在 Gemini APP、flow、antigravity、Notebooklm 上都能使用。</p>
+<p>来源：<a href="https://x.com/op7418/status/2130341213752770814" rel="noopener noreferrer">部分用户已能用</a> · <a href="https://x.com/op7418/status/2130349507137482899" rel="noopener noreferrer">正式发布</a> · <a href="https://x.com/op7418/status/2130350661913194774" rel="noopener noreferrer">可用入口</a></p>
+<h4>郭宇 guoyu.eth <a href="https://x.com/turingou" rel="noopener noreferrer">@turingou</a></h4>
+<p>郭宇引用了 Google DeepMind 的发布，只写了一句：太牛太离谱了！这个在过去就是 Photoshop 一样的东西。</p>
+<p>来源：<a href="https://x.com/turingou/status/2130364875293782046" rel="noopener noreferrer">过去就是 Photoshop</a></p>
+<h4>宝玉 <a href="https://x.com/dotey" rel="noopener noreferrer">@dotey</a></h4>
+<p>宝玉把这一代的规格整理得很全。Google 说 Nano Banana 3 是自家最好、最精准的图像模型，这一代主攻改图：点一下画面里的某个东西就能单独改，其余部分不动。</p>
+<p>用 AI 改图，常见的麻烦是改一处、乱一片。Nano Banana 3 能认出画面里的每个物体，点一下、圈一下或用文字描述，就能只改那一个。它还能把一张图拆成背景、物体、文字几层，被挡住的部分自动补全。API 文档写的是一次拆 3 到 6 层。颜色可以直接给十六进制色号，字体可以点名。透明背景也能直接出。在 API 和 Google Flow 里，还能输出 SVG，里面的文字可以继续改。</p>
+<p>Gemini App 里 18 岁以上用户都能用，免费用户也有，只是额度更少。App 里最高出 2K，而且只给 Pro 和 Ultra 用户。官方推文说的放大到 8K，是 API 里的能力。</p>
+<p>开发者接口型号是 gemini-nano-banana-3，没有免费层。价格和上一代 Nano Banana 2.1 一样：1K 图约 0.034 美元一张，2K 约 0.05 美元，4K 约 0.11 美元，新增的 8K 约 0.34 美元一张，批量模式半价。原生输出是 1K 和 2K，4K、8K 是放大出来的。</p>
+<p>Google 自己的对比里，拆图层、精准修改、人物一致性，Nano Banana 3 领先 OpenAI 的 GPT-Image-2.5 Sunburst。颜色控制和字体控制是 OpenAI 略高。画风转换这一项，它还不如上一代 2.1。宝玉提醒，这些评测是 Google 自己做的，对比对象也不是 11 月发布的 GPT-Image-2.6。</p>
+<p>来源：<a href="https://x.com/dotey/status/2130369392919900410" rel="noopener noreferrer">Nano Banana 3 规格与对比</a></p>
+<h4>铁锤人 <a href="https://x.com/lxfater" rel="noopener noreferrer">@lxfater</a></h4>
+<p>铁锤人上午说，Google 今天发了 Nano Banana 3，真正让他觉得有意思的，是它终于能拆图层改图。AI 画图好看现在不稀奇，但吐出来往往是一张死图。海报里想换个标题、挪一下产品，重新跑一次，人物长相和光影全跟着变。</p>
+<p>他说这次可以把整张图拆开单独改。点一下、涂一笔或者说句话，只动那一个物体。透明背景也能直接出。在 Google Flow 和 API 里，甚至能导出能改字的 SVG。</p>
+<p>下午他又补了一句。上午刚夸完能出 SVG，看完一篇 14 题实测，他直接笑出声。网页上敲键盘确实能换文案，结果点导出，解压出来只有一张原图 PNG。不过干活这块他仍觉得够硬：8K 长卷、指定换色和自动拆层。写实和中文日常，他还是觉得 GPT 稳。</p>
+<p>来源：<a href="https://x.com/lxfater/status/2130483984110952572" rel="noopener noreferrer">终于能拆图层</a> · <a href="https://x.com/lxfater/status/2130556396458459542" rel="noopener noreferrer">导出只有一张 PNG</a></p>
+<h4>Orange AI <a href="https://x.com/oran_ge" rel="noopener noreferrer">@oran_ge</a></h4>
+<p>Orange AI 早上写了三句：谷歌到底在干嘛，Nano Banana 3 还是不如 GPT 2.6，这一年一年的。</p>
+<p>两个小时后，他回了自己这条。他说 Nano Banana 3 现已上线，欢迎新老用户体验，并附上 Labnana.com。这次的新功能图层拆分、8K 分辨率等正在开发中，很快上线。</p>
+<p>来源：<a href="https://x.com/oran_ge/status/2130459010075943097" rel="noopener noreferrer">还是不如 GPT 2.6</a> · <a href="https://x.com/oran_ge/status/2130492706598400153" rel="noopener noreferrer">Labnana 已上线</a></p>
+<h4>Gorden Sun <a href="https://x.com/Gorden_Sun" rel="noopener noreferrer">@Gorden_Sun</a></h4>
+<p>Gorden Sun 说，AI 做 2D 游戏最后的门槛是人物动画，被 Banana 3 解决了。他就是一句话想试试，没想到 Neon 加 Nano Banana 3 真给做好了。之前他试过各种方案，都没有满意的。</p>
+<p>他觉得类似 DNF、龙之皇冠、刀塔传奇、塔防小游戏，甚至换装类的奇迹暖暖，都能做了。他也补了一句，这只是个一句话 Demo，用来证明 Banana 3 可以做好 2D 人物动画。制作游戏还需要其他方面，不是说好玩的游戏可以一句话做出来。</p>
+<p>来源：<a href="https://x.com/Gorden_Sun/status/2130555232119849156" rel="noopener noreferrer">2D 人物动画</a></p>
+<h2>第一笔 iOS 收入，和新交出来的工具</h2>
+<h4>向阳乔木 <a href="https://x.com/vista8" rel="noopener noreferrer">@vista8</a></h4>
+<p>向阳乔木今天记下苹果 iOS 产品的第一笔收入，5.94 美元，来自美区的 Subcast 应用。</p>
+<p>Rockshot 也加了新功能。晃一晃就能中转寄存文件，类似 Dropover。他还加了拼图、标注、翻译、压缩的快捷入口，说很符合操作直觉。</p>
+<p>来源：<a href="https://x.com/vista8/status/2130500338797191564" rel="noopener noreferrer">第一笔收入 5.94 美元</a> · <a href="https://x.com/vista8/status/2130489932754075851" rel="noopener noreferrer">Rockshot 晃一晃寄存</a> · <a href="https://x.com/vista8/status/2130490883602882986" rel="noopener noreferrer">Rockshot 下载</a></p>
+<h4>向阳乔木 <a href="https://x.com/vista8" rel="noopener noreferrer">@vista8</a></h4>
+<p>向阳乔木凌晨整理了两段访谈。Devin CEO Scott Wu 说，当 AI 让劳动力端极大丰富，稀缺性就转移到资本端。Devin 员工中 500 人里有 140 个创过业，靠收购找到这种创始人气质的员工。问题不在 AI 价值不足，而在如何衡量产出，因为 CFO 们发现自己无法追踪从 AI 中获得的生产力。</p>
+<p>Instinct CEO 辛恩则说，Instinct 的头号卖点不是能做什么，而是用起来的感觉。用户想复制一个邮箱地址，它就把邮箱地址单独拆成一条消息。辛恩还说，消费者已经非常厌倦去学习下一个 AI 产品。</p>
+<p>来源：<a href="https://x.com/vista8/status/2130334425061982231" rel="noopener noreferrer">Devin CEO 访谈</a> · <a href="https://x.com/vista8/status/2130336602576859380" rel="noopener noreferrer">Instinct CEO 访谈</a></p>
+<h4>Orange AI <a href="https://x.com/oran_ge" rel="noopener noreferrer">@oran_ge</a></h4>
+<p>Orange AI 读完苏世民的书，记住了四句话。富裕使人具备判断的独立性，如果要参与政治，金钱会确保你的独立性，所以先竭尽所能去赚钱。一个 deal 成交的关键是降低对方的决策成本，直接给出确定的 offer，让对方做选择题。做大事和做小事所需要的时间和投入是一样的，所以尽可能做大的事情。雇佣 10 分的人才，他们不只是打工的，他们会积极主动地发现问题和解决问题。</p>
+<p>来源：<a href="https://x.com/oran_ge/status/2130454239780696533" rel="noopener noreferrer">苏世民的四句话</a></p>
+<h4>Yihui <a href="https://x.com/yihui_indie" rel="noopener noreferrer">@yihui_indie</a></h4>
+<p>Yihui 今天上线了 Motion Skill 套件。他说再见剪映、AE、DaVinci，近一个月默默迭代，干废了 3 个 Claude Max 账号。</p>
+<p>Motion Skill 有 16 种风格、500 多个 Motion 画面。只需给到脚本，AI 自动帮你匹配生成画面。口播、商单、产品宣传片，他说你的 Agent 都能轻松搞定。</p>
+<p>来源：<a href="https://x.com/yihui_indie/status/2130560415746883632" rel="noopener noreferrer">Motion Skill 上线</a></p>
+<h4>低空飞行 <a href="https://x.com/localhost_4173" rel="noopener noreferrer">@localhost_4173</a></h4>
+<p>低空飞行发布了新项目 MotionScript。用 TSX 生成视频，是一个零依赖的 CLI，不需要安装 Node.js、Go 或者 ffmpeg，基于 MyGo 原生渲染。</p>
+<p>来源：<a href="https://x.com/localhost_4173/status/2130617279641780687" rel="noopener noreferrer">MotionScript</a></p>
+<h2>阿里收拢企业 AI，Theta 开始学模型权重</h2>
+<h4>思维怪怪 <a href="https://x.com/0xLogicrw" rel="noopener noreferrer">@0xLogicrw</a></h4>
+<p>思维怪怪转述了阿里巴巴集团 CEO 吴泳铭的全员信。阿里在核心 AI 业务群 ATH 下成立企业 AI 事业部，整合千问办公、钉钉、Qoder 和瓴羊四个团队及其企业级软件产品。新事业部由陈宇森整体统筹，丁宇和朋新宇向陈宇森汇报。</p>
+<p>这四块业务原本各管一摊。千问办公主打企业办公 Agent，钉钉是企业协同平台，Qoder 侧重 AI 编程，瓴羊聚焦企业数据智能。今年 7 月阿里成立千问办公事业部时，只从 Qoder 拆出了桌面工具 QoderWork。不到半年，办公、协同、编程和企业数据四条 B 端线被收进了同一套架构。</p>
+<p>吴泳铭在信中说，软件之间的边界加速消融，企业级工作流正被多智能体协同全面重构。思维怪怪写道，眼下办公 Agent 普遍卡在企业付费落地，拉进瓴羊并组建技术服务团队，是为了补齐大客户交付与渠道短板。</p>
+<p>来源：<a href="https://x.com/0xLogicrw/status/2130516895808020913" rel="noopener noreferrer">阿里企业 AI 事业部</a></p>
+<h4>Max For AI <a href="https://x.com/MaxForAI" rel="noopener noreferrer">@MaxForAI</a></h4>
+<p>Max For AI 说，第一个能生成模型的模型来了。Weight Space Labs 发布了 Theta，一个专门学习其他神经网络权重的基础模型。</p>
+<p>他们从 Hugging Face 的 320 多万个模型中筛选出 5 万个，覆盖 2345 种架构、55 类任务，训练集大约 1700 亿 Weight Tokens。Theta 有 0.2B、1B 和 3B 三个版本。</p>
+<p>过去训练大模型，用的是人类生产的文本、图片、视频和代码。Theta 的训练数据，是其他 AI 模型训练完成后的权重。它试图把不同的神经网络映射到一个统一的、可微分的潜在空间，再从这个空间解码出有实际功能的模型权重。Max 觉得，这有点类似 Stable Diffusion 在潜在空间里生成和编辑图片，只不过被生成和编辑的对象变成了神经网络本身。</p>
+<p>他也留了余地。这项研究目前距离替代大规模模型训练还很远。但他觉得，如果这些权重本身也能成为下一代 AI 的训练数据，人类过去训练出来的每一个模型，都有可能成为可以被复用的知识资产。</p>
+<p>来源：<a href="https://x.com/MaxForAI/status/2130469081065415040" rel="noopener noreferrer">Theta 学的是模型权重</a></p>
+<h4>思维怪怪 <a href="https://x.com/0xLogicrw" rel="noopener noreferrer">@0xLogicrw</a></h4>
+<p>密码学这条线今天又往前走了一步。思维怪怪说，Anthropic 12 月 8 日更新使用政策，并扩充网络安全护栏，正式禁止用户使用 Claude 开发新的或改进的加密破解方法，也不得用来求解主流加密所依赖的底层数学难题。</p>
+<p>新护栏已在 Claude Opus 5.5、Fable 5.2 和 Mythos 5.2 上线。Anthropic 估算，这会影响 Opus 5.5 不到 0.006% 的会话。给应用接入加密、排查弱随机种子或过时加密套件，仍可正常进行。Anthropic 也承认，自动化护栏可能误伤合规工作。</p>
+<p>三天前，Anthropic 与 OpenAI 刚联合证实，两家未发布模型在测试中各自发现了互联网常用加密的底层数学弱点。</p>
+<p>来源：<a href="https://x.com/0xLogicrw/status/2130506403991482466" rel="noopener noreferrer">禁止用 Claude 破解加密</a></p>
+<h2>小工具</h2>
+<p><strong>Nano Banana 3</strong>：Google 发布的图像模型，可以只改图里的一个物体、拆图层、出透明背景，API 新增 8K 输出，价格和上一代相同。</p>
+<p><a href="https://deepmind.google/models/nano-banana/nano-banana-3/" rel="noopener noreferrer">https://deepmind.google/models/nano-banana/nano-banana-3/</a>
+<a href="https://x.com/op7418/status/2130349507137482899" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Rockshot</strong>：向阳乔木的工具，今天加上晃一晃中转寄存文件，以及拼图、标注、翻译、压缩的快捷入口。</p>
+<p><a href="https://rockshot.qiaomu.ai/" rel="noopener noreferrer">https://rockshot.qiaomu.ai/</a>
+<a href="https://x.com/vista8/status/2130489932754075851" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Motion Skill</strong>：Yihui 上线的视频特效套件，16 种风格、500 多个 Motion 画面，给到脚本后由 AI 匹配生成画面。</p>
+<p><a href="https://skillry.dev/motion-skill" rel="noopener noreferrer">https://skillry.dev/motion-skill</a>
+<a href="https://x.com/yihui_indie/status/2130560415746883632" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>MotionScript</strong>：低空飞行的新项目，用 TSX 生成视频，零依赖的 CLI，不需要安装 Node.js、Go 或者 ffmpeg。</p>
+<p><a href="https://github.com/egoist/motionscript" rel="noopener noreferrer">https://github.com/egoist/motionscript</a>
+<a href="https://x.com/localhost_4173/status/2130617279641780687" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Theta</strong>：Weight Space Labs 发布的基础模型，直接学习其他神经网络的权重，有 0.2B、1B 和 3B 三个版本。</p>
+<p><a href="https://weightspacelabs.ai/theta/" rel="noopener noreferrer">https://weightspacelabs.ai/theta/</a>
+<a href="https://x.com/MaxForAI/status/2130469081065415040" rel="noopener noreferrer">发现者原帖</a></p>
+<h2>本期相关原帖</h2>
+<ul>
+<li><a href="https://x.com/op7418/status/2130341213752770814">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/op7418/status/2130349507137482899">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/op7418/status/2130350661913194774">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/turingou/status/2130364875293782046">郭宇 guoyu.eth @turingou</a></li>
+<li><a href="https://x.com/dotey/status/2130369392919900410">宝玉 @dotey</a></li>
+<li><a href="https://x.com/lxfater/status/2130483984110952572">铁锤人 @lxfater</a></li>
+<li><a href="https://x.com/lxfater/status/2130556396458459542">铁锤人 @lxfater</a></li>
+<li><a href="https://x.com/oran_ge/status/2130459010075943097">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/oran_ge/status/2130492706598400153">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/Gorden_Sun/status/2130555232119849156">Gorden Sun @Gorden_Sun</a></li>
+<li><a href="https://x.com/vista8/status/2130500338797191564">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2130489932754075851">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2130490883602882986">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2130334425061982231">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2130336602576859380">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/oran_ge/status/2130454239780696533">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/yihui_indie/status/2130560415746883632">Yihui @yihui_indie</a></li>
+<li><a href="https://x.com/localhost_4173/status/2130617279641780687">低空飞行 @localhost_4173</a></li>
+<li><a href="https://x.com/0xLogicrw/status/2130516895808020913">思维怪怪 @0xLogicrw</a></li>
+<li><a href="https://x.com/MaxForAI/status/2130469081065415040">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/0xLogicrw/status/2130506403991482466">思维怪怪 @0xLogicrw</a></li>
+</ul>
+<p>这是中文圈日刊，不是对单一英文原文的改写。</p>]]></description>
+      <content:encoded><![CDATA[<p><em>谷歌发布图像模型 Nano Banana 3，主打只改图里的一个物体、拆图层和透明背景。歸藏和郭宇夸它的可控性，Orange AI 说还是不如 GPT 2.6。同一天，向阳乔木记下苹果 iOS 产品的第一笔收入，5.94 美元，来自美区的 Subcast。</em></p>
+<p>谷歌今天发布了图像模型 Nano Banana 3。歸藏说，这一代在图像的可控性上提升很大，可以点选或用提示词把物体单独隔出来，精确控制颜色和字体，还能直接输出透明 PNG 和可以编辑的 SVG 图层。</p>
+<p>郭宇看得更直接。他说太牛太离谱了，这个在过去就是 Photoshop 一样的东西。</p>
+<p>Orange AI 不买账。他说谷歌到底在干嘛，Nano Banana 3 还是不如 GPT 2.6。</p>
+<p>同一天，向阳乔木记下自己苹果 iOS 产品的第一笔收入，5.94 美元，来自美区的 Subcast。</p>
+<h2>一张图能拆开改，也有人说还是不如 GPT</h2>
+<h4>歸藏(guizang.ai) <a href="https://x.com/op7418" rel="noopener noreferrer">@op7418</a></h4>
+<p>北京时间刚过零点半，歸藏先说 Nano Banana 3 已经向部分 Gemini app 用户推出，感觉肯定是今晚发布了。</p>
+<p>过了半小时，他说正式发布了。这次的新版本在图像的可控性上有了非常大的提升。支持通过点选或者提示词隔离物体，支持颜色和字体的精确控制，支持直接输出透明 PNG，支持直接输出可以编辑的 SVG 图层。而且 SVG 拖动的时候，还会根据背景图片的纹理进行变化。</p>
+<p>他又补了一句，在 Gemini APP、flow、antigravity、Notebooklm 上都能使用。</p>
+<p>来源：<a href="https://x.com/op7418/status/2130341213752770814" rel="noopener noreferrer">部分用户已能用</a> · <a href="https://x.com/op7418/status/2130349507137482899" rel="noopener noreferrer">正式发布</a> · <a href="https://x.com/op7418/status/2130350661913194774" rel="noopener noreferrer">可用入口</a></p>
+<h4>郭宇 guoyu.eth <a href="https://x.com/turingou" rel="noopener noreferrer">@turingou</a></h4>
+<p>郭宇引用了 Google DeepMind 的发布，只写了一句：太牛太离谱了！这个在过去就是 Photoshop 一样的东西。</p>
+<p>来源：<a href="https://x.com/turingou/status/2130364875293782046" rel="noopener noreferrer">过去就是 Photoshop</a></p>
+<h4>宝玉 <a href="https://x.com/dotey" rel="noopener noreferrer">@dotey</a></h4>
+<p>宝玉把这一代的规格整理得很全。Google 说 Nano Banana 3 是自家最好、最精准的图像模型，这一代主攻改图：点一下画面里的某个东西就能单独改，其余部分不动。</p>
+<p>用 AI 改图，常见的麻烦是改一处、乱一片。Nano Banana 3 能认出画面里的每个物体，点一下、圈一下或用文字描述，就能只改那一个。它还能把一张图拆成背景、物体、文字几层，被挡住的部分自动补全。API 文档写的是一次拆 3 到 6 层。颜色可以直接给十六进制色号，字体可以点名。透明背景也能直接出。在 API 和 Google Flow 里，还能输出 SVG，里面的文字可以继续改。</p>
+<p>Gemini App 里 18 岁以上用户都能用，免费用户也有，只是额度更少。App 里最高出 2K，而且只给 Pro 和 Ultra 用户。官方推文说的放大到 8K，是 API 里的能力。</p>
+<p>开发者接口型号是 gemini-nano-banana-3，没有免费层。价格和上一代 Nano Banana 2.1 一样：1K 图约 0.034 美元一张，2K 约 0.05 美元，4K 约 0.11 美元，新增的 8K 约 0.34 美元一张，批量模式半价。原生输出是 1K 和 2K，4K、8K 是放大出来的。</p>
+<p>Google 自己的对比里，拆图层、精准修改、人物一致性，Nano Banana 3 领先 OpenAI 的 GPT-Image-2.5 Sunburst。颜色控制和字体控制是 OpenAI 略高。画风转换这一项，它还不如上一代 2.1。宝玉提醒，这些评测是 Google 自己做的，对比对象也不是 11 月发布的 GPT-Image-2.6。</p>
+<p>来源：<a href="https://x.com/dotey/status/2130369392919900410" rel="noopener noreferrer">Nano Banana 3 规格与对比</a></p>
+<h4>铁锤人 <a href="https://x.com/lxfater" rel="noopener noreferrer">@lxfater</a></h4>
+<p>铁锤人上午说，Google 今天发了 Nano Banana 3，真正让他觉得有意思的，是它终于能拆图层改图。AI 画图好看现在不稀奇，但吐出来往往是一张死图。海报里想换个标题、挪一下产品，重新跑一次，人物长相和光影全跟着变。</p>
+<p>他说这次可以把整张图拆开单独改。点一下、涂一笔或者说句话，只动那一个物体。透明背景也能直接出。在 Google Flow 和 API 里，甚至能导出能改字的 SVG。</p>
+<p>下午他又补了一句。上午刚夸完能出 SVG，看完一篇 14 题实测，他直接笑出声。网页上敲键盘确实能换文案，结果点导出，解压出来只有一张原图 PNG。不过干活这块他仍觉得够硬：8K 长卷、指定换色和自动拆层。写实和中文日常，他还是觉得 GPT 稳。</p>
+<p>来源：<a href="https://x.com/lxfater/status/2130483984110952572" rel="noopener noreferrer">终于能拆图层</a> · <a href="https://x.com/lxfater/status/2130556396458459542" rel="noopener noreferrer">导出只有一张 PNG</a></p>
+<h4>Orange AI <a href="https://x.com/oran_ge" rel="noopener noreferrer">@oran_ge</a></h4>
+<p>Orange AI 早上写了三句：谷歌到底在干嘛，Nano Banana 3 还是不如 GPT 2.6，这一年一年的。</p>
+<p>两个小时后，他回了自己这条。他说 Nano Banana 3 现已上线，欢迎新老用户体验，并附上 Labnana.com。这次的新功能图层拆分、8K 分辨率等正在开发中，很快上线。</p>
+<p>来源：<a href="https://x.com/oran_ge/status/2130459010075943097" rel="noopener noreferrer">还是不如 GPT 2.6</a> · <a href="https://x.com/oran_ge/status/2130492706598400153" rel="noopener noreferrer">Labnana 已上线</a></p>
+<h4>Gorden Sun <a href="https://x.com/Gorden_Sun" rel="noopener noreferrer">@Gorden_Sun</a></h4>
+<p>Gorden Sun 说，AI 做 2D 游戏最后的门槛是人物动画，被 Banana 3 解决了。他就是一句话想试试，没想到 Neon 加 Nano Banana 3 真给做好了。之前他试过各种方案，都没有满意的。</p>
+<p>他觉得类似 DNF、龙之皇冠、刀塔传奇、塔防小游戏，甚至换装类的奇迹暖暖，都能做了。他也补了一句，这只是个一句话 Demo，用来证明 Banana 3 可以做好 2D 人物动画。制作游戏还需要其他方面，不是说好玩的游戏可以一句话做出来。</p>
+<p>来源：<a href="https://x.com/Gorden_Sun/status/2130555232119849156" rel="noopener noreferrer">2D 人物动画</a></p>
+<h2>第一笔 iOS 收入，和新交出来的工具</h2>
+<h4>向阳乔木 <a href="https://x.com/vista8" rel="noopener noreferrer">@vista8</a></h4>
+<p>向阳乔木今天记下苹果 iOS 产品的第一笔收入，5.94 美元，来自美区的 Subcast 应用。</p>
+<p>Rockshot 也加了新功能。晃一晃就能中转寄存文件，类似 Dropover。他还加了拼图、标注、翻译、压缩的快捷入口，说很符合操作直觉。</p>
+<p>来源：<a href="https://x.com/vista8/status/2130500338797191564" rel="noopener noreferrer">第一笔收入 5.94 美元</a> · <a href="https://x.com/vista8/status/2130489932754075851" rel="noopener noreferrer">Rockshot 晃一晃寄存</a> · <a href="https://x.com/vista8/status/2130490883602882986" rel="noopener noreferrer">Rockshot 下载</a></p>
+<h4>向阳乔木 <a href="https://x.com/vista8" rel="noopener noreferrer">@vista8</a></h4>
+<p>向阳乔木凌晨整理了两段访谈。Devin CEO Scott Wu 说，当 AI 让劳动力端极大丰富，稀缺性就转移到资本端。Devin 员工中 500 人里有 140 个创过业，靠收购找到这种创始人气质的员工。问题不在 AI 价值不足，而在如何衡量产出，因为 CFO 们发现自己无法追踪从 AI 中获得的生产力。</p>
+<p>Instinct CEO 辛恩则说，Instinct 的头号卖点不是能做什么，而是用起来的感觉。用户想复制一个邮箱地址，它就把邮箱地址单独拆成一条消息。辛恩还说，消费者已经非常厌倦去学习下一个 AI 产品。</p>
+<p>来源：<a href="https://x.com/vista8/status/2130334425061982231" rel="noopener noreferrer">Devin CEO 访谈</a> · <a href="https://x.com/vista8/status/2130336602576859380" rel="noopener noreferrer">Instinct CEO 访谈</a></p>
+<h4>Orange AI <a href="https://x.com/oran_ge" rel="noopener noreferrer">@oran_ge</a></h4>
+<p>Orange AI 读完苏世民的书，记住了四句话。富裕使人具备判断的独立性，如果要参与政治，金钱会确保你的独立性，所以先竭尽所能去赚钱。一个 deal 成交的关键是降低对方的决策成本，直接给出确定的 offer，让对方做选择题。做大事和做小事所需要的时间和投入是一样的，所以尽可能做大的事情。雇佣 10 分的人才，他们不只是打工的，他们会积极主动地发现问题和解决问题。</p>
+<p>来源：<a href="https://x.com/oran_ge/status/2130454239780696533" rel="noopener noreferrer">苏世民的四句话</a></p>
+<h4>Yihui <a href="https://x.com/yihui_indie" rel="noopener noreferrer">@yihui_indie</a></h4>
+<p>Yihui 今天上线了 Motion Skill 套件。他说再见剪映、AE、DaVinci，近一个月默默迭代，干废了 3 个 Claude Max 账号。</p>
+<p>Motion Skill 有 16 种风格、500 多个 Motion 画面。只需给到脚本，AI 自动帮你匹配生成画面。口播、商单、产品宣传片，他说你的 Agent 都能轻松搞定。</p>
+<p>来源：<a href="https://x.com/yihui_indie/status/2130560415746883632" rel="noopener noreferrer">Motion Skill 上线</a></p>
+<h4>低空飞行 <a href="https://x.com/localhost_4173" rel="noopener noreferrer">@localhost_4173</a></h4>
+<p>低空飞行发布了新项目 MotionScript。用 TSX 生成视频，是一个零依赖的 CLI，不需要安装 Node.js、Go 或者 ffmpeg，基于 MyGo 原生渲染。</p>
+<p>来源：<a href="https://x.com/localhost_4173/status/2130617279641780687" rel="noopener noreferrer">MotionScript</a></p>
+<h2>阿里收拢企业 AI，Theta 开始学模型权重</h2>
+<h4>思维怪怪 <a href="https://x.com/0xLogicrw" rel="noopener noreferrer">@0xLogicrw</a></h4>
+<p>思维怪怪转述了阿里巴巴集团 CEO 吴泳铭的全员信。阿里在核心 AI 业务群 ATH 下成立企业 AI 事业部，整合千问办公、钉钉、Qoder 和瓴羊四个团队及其企业级软件产品。新事业部由陈宇森整体统筹，丁宇和朋新宇向陈宇森汇报。</p>
+<p>这四块业务原本各管一摊。千问办公主打企业办公 Agent，钉钉是企业协同平台，Qoder 侧重 AI 编程，瓴羊聚焦企业数据智能。今年 7 月阿里成立千问办公事业部时，只从 Qoder 拆出了桌面工具 QoderWork。不到半年，办公、协同、编程和企业数据四条 B 端线被收进了同一套架构。</p>
+<p>吴泳铭在信中说，软件之间的边界加速消融，企业级工作流正被多智能体协同全面重构。思维怪怪写道，眼下办公 Agent 普遍卡在企业付费落地，拉进瓴羊并组建技术服务团队，是为了补齐大客户交付与渠道短板。</p>
+<p>来源：<a href="https://x.com/0xLogicrw/status/2130516895808020913" rel="noopener noreferrer">阿里企业 AI 事业部</a></p>
+<h4>Max For AI <a href="https://x.com/MaxForAI" rel="noopener noreferrer">@MaxForAI</a></h4>
+<p>Max For AI 说，第一个能生成模型的模型来了。Weight Space Labs 发布了 Theta，一个专门学习其他神经网络权重的基础模型。</p>
+<p>他们从 Hugging Face 的 320 多万个模型中筛选出 5 万个，覆盖 2345 种架构、55 类任务，训练集大约 1700 亿 Weight Tokens。Theta 有 0.2B、1B 和 3B 三个版本。</p>
+<p>过去训练大模型，用的是人类生产的文本、图片、视频和代码。Theta 的训练数据，是其他 AI 模型训练完成后的权重。它试图把不同的神经网络映射到一个统一的、可微分的潜在空间，再从这个空间解码出有实际功能的模型权重。Max 觉得，这有点类似 Stable Diffusion 在潜在空间里生成和编辑图片，只不过被生成和编辑的对象变成了神经网络本身。</p>
+<p>他也留了余地。这项研究目前距离替代大规模模型训练还很远。但他觉得，如果这些权重本身也能成为下一代 AI 的训练数据，人类过去训练出来的每一个模型，都有可能成为可以被复用的知识资产。</p>
+<p>来源：<a href="https://x.com/MaxForAI/status/2130469081065415040" rel="noopener noreferrer">Theta 学的是模型权重</a></p>
+<h4>思维怪怪 <a href="https://x.com/0xLogicrw" rel="noopener noreferrer">@0xLogicrw</a></h4>
+<p>密码学这条线今天又往前走了一步。思维怪怪说，Anthropic 12 月 8 日更新使用政策，并扩充网络安全护栏，正式禁止用户使用 Claude 开发新的或改进的加密破解方法，也不得用来求解主流加密所依赖的底层数学难题。</p>
+<p>新护栏已在 Claude Opus 5.5、Fable 5.2 和 Mythos 5.2 上线。Anthropic 估算，这会影响 Opus 5.5 不到 0.006% 的会话。给应用接入加密、排查弱随机种子或过时加密套件，仍可正常进行。Anthropic 也承认，自动化护栏可能误伤合规工作。</p>
+<p>三天前，Anthropic 与 OpenAI 刚联合证实，两家未发布模型在测试中各自发现了互联网常用加密的底层数学弱点。</p>
+<p>来源：<a href="https://x.com/0xLogicrw/status/2130506403991482466" rel="noopener noreferrer">禁止用 Claude 破解加密</a></p>
+<h2>小工具</h2>
+<p><strong>Nano Banana 3</strong>：Google 发布的图像模型，可以只改图里的一个物体、拆图层、出透明背景，API 新增 8K 输出，价格和上一代相同。</p>
+<p><a href="https://deepmind.google/models/nano-banana/nano-banana-3/" rel="noopener noreferrer">https://deepmind.google/models/nano-banana/nano-banana-3/</a>
+<a href="https://x.com/op7418/status/2130349507137482899" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Rockshot</strong>：向阳乔木的工具，今天加上晃一晃中转寄存文件，以及拼图、标注、翻译、压缩的快捷入口。</p>
+<p><a href="https://rockshot.qiaomu.ai/" rel="noopener noreferrer">https://rockshot.qiaomu.ai/</a>
+<a href="https://x.com/vista8/status/2130489932754075851" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Motion Skill</strong>：Yihui 上线的视频特效套件，16 种风格、500 多个 Motion 画面，给到脚本后由 AI 匹配生成画面。</p>
+<p><a href="https://skillry.dev/motion-skill" rel="noopener noreferrer">https://skillry.dev/motion-skill</a>
+<a href="https://x.com/yihui_indie/status/2130560415746883632" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>MotionScript</strong>：低空飞行的新项目，用 TSX 生成视频，零依赖的 CLI，不需要安装 Node.js、Go 或者 ffmpeg。</p>
+<p><a href="https://github.com/egoist/motionscript" rel="noopener noreferrer">https://github.com/egoist/motionscript</a>
+<a href="https://x.com/localhost_4173/status/2130617279641780687" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Theta</strong>：Weight Space Labs 发布的基础模型，直接学习其他神经网络的权重，有 0.2B、1B 和 3B 三个版本。</p>
+<p><a href="https://weightspacelabs.ai/theta/" rel="noopener noreferrer">https://weightspacelabs.ai/theta/</a>
+<a href="https://x.com/MaxForAI/status/2130469081065415040" rel="noopener noreferrer">发现者原帖</a></p>
+<h2>本期相关原帖</h2>
+<ul>
+<li><a href="https://x.com/op7418/status/2130341213752770814">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/op7418/status/2130349507137482899">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/op7418/status/2130350661913194774">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/turingou/status/2130364875293782046">郭宇 guoyu.eth @turingou</a></li>
+<li><a href="https://x.com/dotey/status/2130369392919900410">宝玉 @dotey</a></li>
+<li><a href="https://x.com/lxfater/status/2130483984110952572">铁锤人 @lxfater</a></li>
+<li><a href="https://x.com/lxfater/status/2130556396458459542">铁锤人 @lxfater</a></li>
+<li><a href="https://x.com/oran_ge/status/2130459010075943097">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/oran_ge/status/2130492706598400153">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/Gorden_Sun/status/2130555232119849156">Gorden Sun @Gorden_Sun</a></li>
+<li><a href="https://x.com/vista8/status/2130500338797191564">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2130489932754075851">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2130490883602882986">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2130334425061982231">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2130336602576859380">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/oran_ge/status/2130454239780696533">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/yihui_indie/status/2130560415746883632">Yihui @yihui_indie</a></li>
+<li><a href="https://x.com/localhost_4173/status/2130617279641780687">低空飞行 @localhost_4173</a></li>
+<li><a href="https://x.com/0xLogicrw/status/2130516895808020913">思维怪怪 @0xLogicrw</a></li>
+<li><a href="https://x.com/MaxForAI/status/2130469081065415040">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/0xLogicrw/status/2130506403991482466">思维怪怪 @0xLogicrw</a></li>
+</ul>
+<p>这是中文圈日刊，不是对单一英文原文的改写。</p>]]></content:encoded>
+    </item>
     <item>
       <title>阿里放出 HappyWan，字节的即梦也把它摆上了首页</title>
       <link>https://xnews.qiaomu.ai/zh/zh-circle-2026-12-08</link>
