@@ -5,8 +5,339 @@
     <link>https://xnews.qiaomu.ai/zh</link>
     <description>中文推特圈日刊，按主题整理。这不是对单一英文原文的乔木改写；海外发现请订阅 https://xnews.qiaomu.ai/feed.xml。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 10 Dec 2026 00:16:53 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 11:59:09 +0000</lastBuildDate>
     <atom:link href="https://xnews.qiaomu.ai/feed-zh.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Midjourney 放出 V9，网易把 LobsterAI 换成 DeepSeek Harness</title>
+      <link>https://xnews.qiaomu.ai/zh/zh-circle-2026-12-10</link>
+      <guid isPermaLink="true">https://xnews.qiaomu.ai/zh/zh-circle-2026-12-10</guid>
+      <pubDate>Wed, 09 Dec 2026 16:00:00 +0000</pubDate>
+      <author>X News · 乔木</author>
+      <description><![CDATA[<p><em>Midjourney 发布 V9，歸藏说图像细节更丰富、美学更好，并觉得昨天的 Nano Banana 3 在美学上比上一代退步。同一天，网易把 LobsterAI 3.0 的底层从 OpenClaw 换成 DeepSeek Harness，桌面端和移动端一起以 MIT 协议开源。</em></p>
+<p>Midjourney 今天发布了 V9。歸藏说，这一代图像细节更丰富，美学也更好了。他接着说，昨天发布的 Nano Banana 3 虽然也很厉害，但在美学上比上一代又退步了，搞完 Nano Banana 3，赶紧拿这个来洗洗眼睛。</p>
+<p>同一天，网易把 AI 办公产品 LobsterAI 3.0 的底层，从 OpenClaw 换成了 DeepSeek Harness，桌面端和移动端也一起开源，MIT 协议。向阳乔木说，好友杨攀一直讲，未来 DSH 会诞生各行各业的「Linux 的发行版」，没想到网易第一个吃螃蟹。</p>
+<h2>美学回来了，功能越多不一定越好看</h2>
+<h4>歸藏(guizang.ai) <a href="https://x.com/op7418" rel="noopener noreferrer">@op7418</a></h4>
+<p>北京时间上午 11 点刚过，歸藏发了自己的测试图：Midjourney V9 发布，图像细节更丰富，美学也更好了。</p>
+<p>九分钟后他补了一句。Midjourney 在图像模型里越来越无法替代了。比如说昨天发布的 Nano Banana 3 虽然也很厉害，但是在美学上相较于上一代又退步了，搞完 Nano Banana 3，赶紧拿这个来洗洗眼睛。</p>
+<p>又过了几分钟，他说感觉大家都是这个问题：随着智能程度和功能越来越多，美学上的质量反而越来越差。再这么搞下去，Midjourney 哪怕从现在开始不更新都能活得很好。</p>
+<p><img alt="歸藏的 Midjourney V9 测试图之一" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HZJYv3Za8AA5QRx.jpg?name=orig"></p>
+<p><img alt="歸藏的 Midjourney V9 测试图之二" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HZJYw5ObEAAHdz-.jpg?name=orig"></p>
+<p>来源：<a href="https://x.com/op7418/status/2130863372761764304" rel="noopener noreferrer">V9 测试</a> · <a href="https://x.com/op7418/status/2130865586305695858" rel="noopener noreferrer">美学上退步了</a> · <a href="https://x.com/op7418/status/2130867372802343373" rel="noopener noreferrer">不更新也能活得很好</a></p>
+<h4>向阳乔木 <a href="https://x.com/vista8" rel="noopener noreferrer">@vista8</a></h4>
+<p>下午，向阳乔木也碰到了 Nano Banana 3 的审美问题。他先问：Nanobanana 3 这审美，是我打开方式不对吗？几分钟后又说：MD，无语了，nanobanana3 效果是这样？！</p>
+<p>傍晚他回复了歸藏那条讲美学退步的帖：审美一流，在人类偏好的路上一路狂奔。</p>
+<p>来源：<a href="https://x.com/vista8/status/2130923988629201088" rel="noopener noreferrer">这审美打开方式不对吗</a> · <a href="https://x.com/vista8/status/2130924782338371831" rel="noopener noreferrer">效果是这样</a> · <a href="https://x.com/vista8/status/2130948199913521341" rel="noopener noreferrer">回复歸藏</a></p>
+<h4>小互 <a href="https://x.com/xiaohu" rel="noopener noreferrer">@xiaohu</a></h4>
+<p>小互说，沉寂已久的 Midjourney 终于更新了。V9 边打字边出图，海报大字能写对，4K 放大连睫毛都清晰。</p>
+<p>来源：<a href="https://x.com/xiaohu/status/2130827285121159429" rel="noopener noreferrer">终于更新了</a></p>
+<h4>思维怪怪 <a href="https://x.com/0xLogicrw" rel="noopener noreferrer">@0xLogicrw</a></h4>
+<p>思维怪怪把这一代的变化整理了一遍。Midjourney 正式发布新一代图像模型 V9，全站默认模型从 V8.2 切到 V9，并首次在网页端推出边打字边渲染的实时预览。用户每敲几个字或微调参数，输入框里的预览画面就会同步变化。</p>
+<p>V9 的提示词长度上限提到 V8.2 的 4 倍。「思考模式」也做进了首次出图流程，遇到复杂指令，在末尾加 --thinking，或在网页菜单里勾选即可。沿用多年的 2K 放大器换成了新的 4K 放大器，统一输出到 4096 像素。</p>
+<p>他也写了限制。V9 没有配套自己的编辑模型。只要对 V9 的图做提示词改图、扩图或外扩画面，用的都是这次同步升级的 V8.2 编辑模型，改完出来的也是 V8.2 图像。额度也更费了：生成一张 2K 高清图要扣 2 分钟 GPU 时长，比 V8.2 的 1.3 分钟多了五成多。</p>
+<p>来源：<a href="https://x.com/0xLogicrw/status/2130840959504306260" rel="noopener noreferrer">V9 的变化和限制</a></p>
+<h4>铁锤人 <a href="https://x.com/lxfater" rel="noopener noreferrer">@lxfater</a></h4>
+<p>铁锤人提醒了一件容易漏掉的事。之前买过 Midjourney、后来停订的老用户，今天可以直接回去领 25 张免费额度。官方给所有以前订阅过、现在没续费的老账号，送了 25 张免费生图额度。</p>
+<p>来源：<a href="https://x.com/lxfater/status/2130898431472230576" rel="noopener noreferrer">老用户领 25 张</a></p>
+<h4>歸藏(guizang.ai) <a href="https://x.com/op7418" rel="noopener noreferrer">@op7418</a></h4>
+<p>歸藏另一条讲的是动画。他用 Neon、Nano Banana 3 和 Seedaudio 1.5 做了一段 Live 2D 游戏对话动画。他说以前 Live2D 动画还需要花很多钱找人画，现在都能一键直出了，表情动作会自动根据音频进行匹配。</p>
+<p>他又补了一句，由于 Nano Banana 3 具备自动的深度图和法线贴图功能，甚至能对周围 3D 场景的光源做出实时反应，仅用 2D 图片就能做出 3D 立体的感觉。</p>
+<p>来源：<a href="https://x.com/op7418/status/2130870306009227733" rel="noopener noreferrer">Live 2D 对话动画</a> · <a href="https://x.com/op7418/status/2130870903705870573" rel="noopener noreferrer">深度图和法线贴图</a></p>
+<h2>网易换了底座，独立开发者继续交产品</h2>
+<h4>向阳乔木 <a href="https://x.com/vista8" rel="noopener noreferrer">@vista8</a></h4>
+<p>上午 10 点，向阳乔木说：我去，网易竟然把 AI 办公产品 LobsterAI 的底层换成了 DeepSeek Harness！</p>
+<p>好友杨攀一直说，未来 DSH 一定会诞生各行各业的「Linux 的发行版」。没想到网易第一个吃螃蟹。网易不仅把 LobsterAI 3.0 从 OpenClaw 换成了 DSH，还把桌面客户端、移动端也全开源了，而且是 MIT 协议。</p>
+<p>他说，从 OpenClaw 生态全面拥抱国产 DeepSeek Harness 生态，这步操作让人佩服。切换后不仅能拥有 DSH 的上万插件生态，而且能省 Token、提升任务交付率、热更新各种功能。他测试感觉很不错。</p>
+<p>在评论里他补了官方数字：启动速度快了 64%，Token 消耗下降 21.8%，任务交付率提升 10.7%。他也提到，DeepSeek Harness 自由度相当高，但版本更新频繁，昨天开发的插件可能今天就不兼容。网易这个版本，如果理解成发行版，更稳定。</p>
+<p><img alt="LobsterAI 官网，写着网易有道开源、基于 DeepSeek Harness" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HZJHd4hagAA2D3m.jpg?name=orig"></p>
+<p>来源：<a href="https://x.com/vista8/status/2130845130957664701" rel="noopener noreferrer">LobsterAI 换成 DSH</a> · <a href="https://x.com/vista8/status/2130845134640251011" rel="noopener noreferrer">官方数字和下载</a></p>
+<h4>Gorden Sun <a href="https://x.com/Gorden_Sun" rel="noopener noreferrer">@Gorden_Sun</a></h4>
+<p>Gorden Sun 也写了这次换底座。他说，LobsterAI 是今年年初第一个把 OpenClaw 封装为开箱即用的桌面办公 Agent 的产品。这一换，OpenClaw 在国内就彻底消失了。</p>
+<p>他猜了两个原因。第一是用 DeepSeek Harness，更能做好 DeepSeek 模型的适配，中国人大部分都用 DeepSeek 模型，官方实测 Token 消耗降低了 21.8%。第二是看中 DeepSeek Harness 的生态，更换以后可以适配大部分 DSH 插件。对插件作者来说，多了一个有用户基础的分发入口。</p>
+<p>来源：<a href="https://x.com/Gorden_Sun/status/2130847576903868462" rel="noopener noreferrer">OpenClaw 在国内彻底消失了</a></p>
+<h4>Max For AI <a href="https://x.com/MaxForAI" rel="noopener noreferrer">@MaxForAI</a></h4>
+<p>Max For AI 说，上个周末跟朋友聊天，好几个人安利 DeepSeek Harness，说好用而且特别适合二开。他去查国内有哪些大厂已经把自己的 Agent 迁移到 DSH 上，结果查到的是网易。</p>
+<p>他翻了 GitHub，整个迁移涉及 100 多个 PR，是 LobsterAI 有史以来最大的一次架构调整。他喜欢 DSH 的一个设计理念，叫「一切皆插件」。网易迁移到 DSH 的三天后，就自己写了一套新的上下文压缩引擎，通过插件替换了 DSH 原有的实现，不用改上游源码。</p>
+<p>来源：<a href="https://x.com/MaxForAI/status/2130868711162839542" rel="noopener noreferrer">迁移涉及 100 多个 PR</a></p>
+<h4>向阳乔木 <a href="https://x.com/vista8" rel="noopener noreferrer">@vista8</a></h4>
+<p>向阳乔木今天也在推自己的开源软件。凌晨他发了一张图：不知不觉开源了这么多软件，有用过的举手。他说感觉推广不足，build &gt; sell，虽然已经觉得时间线发了太多自己产品了。</p>
+<p>上午他宣布，开源截图工具 Rockshot 新增 Linux 版，之前已有 Mac 和 Windows。功能类似 Cleanshot X，支持截图美化、截图翻译，另外有简单的录屏和分段剪辑。他提醒，Linux 版是从 mac 版用 AI 开发的，没有充分测试。</p>
+<p>稍后他又说，最近开源的所有软件新增 Brew 安装方式。列出来的有七个：Rockshot、Subcast、Capwise、Joka、Podbay、Jot，以及一个电子书双语翻译传送 Kindle 的工具。</p>
+<p><img alt="向阳乔木开源截图工具 Rockshot 的 Linux 版" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HZI7ckkbIAA7TnB.jpg?name=orig"></p>
+<p>来源：<a href="https://x.com/vista8/status/2130700796526481478" rel="noopener noreferrer">开源了这么多软件</a> · <a href="https://x.com/vista8/status/2130832277181796744" rel="noopener noreferrer">Rockshot 新增 Linux 版</a> · <a href="https://x.com/vista8/status/2130833247361991011" rel="noopener noreferrer">Linux 开源地址</a> · <a href="https://x.com/vista8/status/2130835649473487334" rel="noopener noreferrer">新增 Brew 安装</a></p>
+<h4>低空飞行 <a href="https://x.com/localhost_4173" rel="noopener noreferrer">@localhost_4173</a></h4>
+<p>低空飞行中午发了一句：剪映结束了，周六发布 GoCut。配图是一个深色的剪辑界面，时间线上排着赛车画面和字幕。</p>
+<p><img alt="低空飞行预告的 GoCut 剪辑界面" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HZJnKPDaQAAE5R6.jpg?name=orig"></p>
+<p>来源：<a href="https://x.com/localhost_4173/status/2130879601186635796" rel="noopener noreferrer">周六发布 GoCut</a></p>
+<h4>Tw93 <a href="https://x.com/HiTw93" rel="noopener noreferrer">@HiTw93</a></h4>
+<p>Tw93 傍晚推荐了新产品 Yado 宿。他说可以理解成 iPhone 版本的 Mole，通过 Mac 来把 iPhone 整理得干净如新。图标里燕子好比是 iPhone，巢相当于 Mac。</p>
+<p>手机里重复的照片、杂视频、截图，Yado 可以帮你把需要删除的辨别出来，也可以直接在 Mac 上删除 iPhone 的软件，备份管理数据，检查硬件，整理桌面图标顺序。如果同时装 iPhone 版，用数据线连一次后可以和 Mac 蓝牙连接，离开时自动锁定 Mac，回来时自动解锁。早鸟价 15.2 刀，一次买断永久更新。</p>
+<p>来源：<a href="https://x.com/HiTw93/status/2130961385609691460" rel="noopener noreferrer">Yado 宿</a></p>
+<h4>Yihui <a href="https://x.com/yihui_indie" rel="noopener noreferrer">@yihui_indie</a></h4>
+<p>Yihui 上午说，解锁 Skillry 当日营收里程表：日入千刀。</p>
+<p>稍后他分享了两个做产品和营销的心得。第一，不应该去做模型新词站了，而是去做一个每次新模型发布，都能给产品带来巨大提升、以及营销热点的产品。第二，配合模型热点做功能和页面，结合营销视频，再结合 YouTube 做《How to xxxxx》系列教学视频，在不投流的情况下，能有最大的付费转化。</p>
+<p>来源：<a href="https://x.com/yihui_indie/status/2130839273624768879" rel="noopener noreferrer">日入千刀</a> · <a href="https://x.com/yihui_indie/status/2130873054922440708" rel="noopener noreferrer">两个产品和营销心得</a></p>
+<h4>yetone <a href="https://x.com/yetone" rel="noopener noreferrer">@yetone</a></h4>
+<p>yetone 下午说，博杯正式上 App Store 了，不用再走 TestFlight，中国大陆区备案也刚通过。这是他之前做的一个 AirPods 姿态数字孪生，给红木筊杯做的。</p>
+<p>来源：<a href="https://x.com/yetone/status/2130910567842054231" rel="noopener noreferrer">博杯上架 App Store</a></p>
+<h2>谷歌开了一条正门，阶跃的期权回到了原点</h2>
+<h4>宝玉 <a href="https://x.com/dotey" rel="noopener noreferrer">@dotey</a></h4>
+<p>宝玉早上把 Google 的新试点写得很全。Google 今天开始一个为期 30 天的试点：个人 Google AI Ultra 订阅用户，可以在 Amp、fx、Hermes Agent、omp、OpenClaw、OpenCode、Pi 这 7 款第三方编程工具里，直接用订阅额度调 Gemini 4，不用再填 API Key。不额外收费，试点到 2027 年 1 月 9 日结束。</p>
+<p>能用的只有个人 Ultra 订阅者，账号得是个人 Gmail。Google AI Pro、Plus，以及 Workspace、教育版，这次都不在名单里。中国大陆和香港也不在 Google 公布的支持地区名单里。</p>
+<p>额度具体有多少，Google 没说。官方只说这是一份额外的月度额度，跟 Antigravity、Gemini App、AI Studio 里的额度分开。宝玉对比了两边：ChatGPT 的第三方工具扣的就是平时用 Codex 的那份额度，Google 这次是另给一份，代价是不知道有多少。</p>
+<p>他也写了数据条款。用 Ultra 订阅在第三方工具里发的请求，按 Gemini API 免费服务的条款处理，提示词、代码上下文、工具调用和回复可能被记录，并用于改进 Google 的产品与模型。公司代码，Google 自己也建议换成付费 API Key。</p>
+<p>宝玉说，今年 2 月 Google 成批停掉了借 Antigravity 登录、通过 OpenClaw 等工具调 Gemini 的账号。这次等于给 OpenClaw、OpenCode 这些工具开了一条正门。Anthropic 那边目前还是禁止第三方软件提供 Claude 账号登录。</p>
+<p>来源：<a href="https://x.com/dotey/status/2130804882898837781" rel="noopener noreferrer">Ultra 可以在 7 款工具里用</a></p>
+<h4>思维怪怪 <a href="https://x.com/0xLogicrw" rel="noopener noreferrer">@0xLogicrw</a></h4>
+<p>思维怪怪也写了这个试点。他说试点资格卡得较严，仅面向使用个人 Gmail 账号的 AI Ultra 个人订阅者和家庭组付费管理员。接入后可调用 Gemini 4 Neon、Gemini 4 Carbon、Gemini 4 Hydrogen 和 Gemini 3.5 Flash-Lite。</p>
+<p>他引了 Logan Kilpatrick 的说法：给第三方工具的只是一小笔月度额度，重度使用 Gemini 4 Neon 最划算的依然是每周额度更高的 Antigravity。</p>
+<p>来源：<a href="https://x.com/0xLogicrw/status/2130824365298286794" rel="noopener noreferrer">一小笔月度额度</a></p>
+<h4>Geek <a href="https://x.com/geekbb" rel="noopener noreferrer">@geekbb</a></h4>
+<p>Geek 不买账。他说这是一项为期 30 天的限时试点，加上 7 个指定应用白名单。连接每 7 天要重新授权一次。</p>
+<p>他的判断是，别的厂商在卷如何让订阅无缝融入开发者的任意终端、IDE 和自动化流水线，谷歌在 2026 年底交出的答卷，是用最繁琐的鉴权、最窄的白名单、最霸道的数据条款和最强的封号威慑，证明自己依然没想明白：开发者买的是算力和智能，不是来给大厂的围墙花园当测试员的。</p>
+<p>来源：<a href="https://x.com/geekbb/status/2130798728936386577" rel="noopener noreferrer">没想明白</a></p>
+<h4>思维怪怪 <a href="https://x.com/0xLogicrw" rel="noopener noreferrer">@0xLogicrw</a></h4>
+<p>另一条线上，思维怪怪转述了《晚点 LatePost》今天的报道。大模型公司阶跃星辰因为拆除红筹架构、改用境内主体赴港上市，与超过 40 名早期离职员工闹出了期权回购纠纷，目前已有多人把公司告上法庭。</p>
+<p>今年 5 月融资后，阶跃星辰的估值涨到 100 亿美元，是三年前这批员工入职时的 10 倍。但今年 3 月，公司通知他们，要按每股 49 元（约 7 美元）回购已经归属的期权，比三年前每股 10 美元的授予参考价还低了三成。3 月的报价被所有人拒绝后，5 月把回购价提高到每股 10 美元。</p>
+<p>思维怪怪写道，在职员工的期权可以平移到境内新主体，离职员工则被要求卖回给公司。如果拒绝回购，手里的期权就只能留在变成空壳的开曼公司里。阶跃的代表律师在沟通会上说：「离职员工的利益，在整个公司体系里面绝对不是 first priority。」</p>
+<p>来源：<a href="https://x.com/0xLogicrw/status/2130860920809443569" rel="noopener noreferrer">阶跃星辰期权回购纠纷</a></p>
+<h4>Max For AI <a href="https://x.com/MaxForAI" rel="noopener noreferrer">@MaxForAI</a></h4>
+<p>Max For AI 看完这篇报道，写了一段自己的想法。三年时间，公司估值涨了 10 倍，但这批离职员工的期权回到了原点。</p>
+<p>他说双方对期权归属其实没有争议。问题出在阶跃为了上市拆除了红筹架构，原本由开曼公司授予的期权，无法自动承接到新的境内上市主体。在职员工平移权益，离职员工回购退出。</p>
+<p>他特别提到价格。此前可以按照 21 美元的参考价，激励员工拿年终奖兑换期权，到了回购的时候，这个价格又不具备参考意义。那部分拿年终奖兑换期权的员工，原本完全可以把钱拿走。</p>
+<p>司法这边，上海两起诉讼二审维持了驳回原判，法院认为期权收益不具备工资收入的确定性，不属于劳动争议。Max 说，员工首先要回答的，是自己应该以什么样的法律关系来起诉公司。</p>
+<p>他的收束是：鼓励一个人承担风险，和给一个人增加风险，是两件不同的事情。也希望那些在公司连名字都还没有的时候，就愿意相信它的人，能够体面地分享它后来取得的成功。</p>
+<p>来源：<a href="https://x.com/MaxForAI/status/2130897517634285594" rel="noopener noreferrer">期权回到了原点</a></p>
+<h4>Orange AI <a href="https://x.com/oran_ge" rel="noopener noreferrer">@oran_ge</a></h4>
+<p>Orange AI 今天写了几条偏判断的帖。早上他说，AI 吃掉所有脑力工作几乎是确定的事情了。留给人类亲手做创新工作的时间，可能就剩这几年了。且珍惜这几年，尽情狂欢。</p>
+<p>上午他又问：现代人已经逐渐分不清 Goal 和 Purpose。踢足球的目标是进球，但踢足球的目的不是进球。我们发展 AGI 的 Goal 和 Purpose，分别是什么？</p>
+<p>中午他看到一个说法，今年是互联网的最后一个冬天，仔细想还是很有道理的。经过这两年的实践，互联网的一切经验、一切惯性似乎都失效了。他提到联创 Kris 凌晨写的文章《创业两周年记》，记录了他们在这个破灭过程中的彻底祛魅。最后一句是：重要的是在一切破灭之后，心中仍是少年。</p>
+<p>来源：<a href="https://x.com/oran_ge/status/2130788576174756182" rel="noopener noreferrer">留给人类的这几年</a> · <a href="https://x.com/oran_ge/status/2130848785622614141" rel="noopener noreferrer">Goal 和 Purpose</a> · <a href="https://x.com/oran_ge/status/2130883583292412280" rel="noopener noreferrer">互联网的最后一个冬天</a></p>
+<h4>Max For AI <a href="https://x.com/MaxForAI" rel="noopener noreferrer">@MaxForAI</a></h4>
+<p>晚上，Max For AI 转述路透社的独家报道：DeepSeek 被爆正考虑以 2500 亿美元估值上市，约合人民币 1.7 万亿元。报道说，DeepSeek 计划最早于 2027 年 2 月 6 日前提交 IPO 申请，争取在 2027 年年中登陆上交所科创板。</p>
+<p>他回顾了今年的估值：6 月首次外部融资约 520 亿美元，10 月新一轮约 900 亿美元，12 月讨论以 2500 亿美元估值 IPO。他说，去年年初 DeepSeek 还是一家不接受外部融资、依靠量化基金供养的独立研究机构。他最期待看到的是招股书。</p>
+<p>来源：<a href="https://x.com/MaxForAI/status/2130974504046497854" rel="noopener noreferrer">DeepSeek 考虑 2500 亿美元估值上市</a></p>
+<h2>小工具</h2>
+<p><strong>Midjourney V9</strong>：Midjourney 发布的新一代图像模型，支持边打字边出实时预览，提示词长度上限是 V8.2 的 4 倍，新增 4K 放大。以前订阅过、现在没续费的老账号可领 25 张免费额度。</p>
+<p><a href="https://www.midjourney.com/" rel="noopener noreferrer">https://www.midjourney.com/</a>
+<a href="https://x.com/op7418/status/2130863372761764304" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>LobsterAI 3.0</strong>：网易有道的桌面办公 Agent，底层从 OpenClaw 换成 DeepSeek Harness，桌面端和移动端都以 MIT 协议开源。</p>
+<p><a href="https://github.com/netease-youdao/LobsterAI" rel="noopener noreferrer">https://github.com/netease-youdao/LobsterAI</a>
+<a href="https://x.com/vista8/status/2130845130957664701" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Rockshot Linux 版</strong>：向阳乔木的开源截图工具新增 Linux 版，功能类似 Cleanshot X，支持截图美化、截图翻译，以及简单的录屏和分段剪辑。</p>
+<p><a href="https://github.com/joeseesun/rockshot-linux" rel="noopener noreferrer">https://github.com/joeseesun/rockshot-linux</a>
+<a href="https://x.com/vista8/status/2130832277181796744" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Yado 宿</strong>：Tw93 的新产品，通过 Mac 整理 iPhone 里的重复照片、视频和截图，也可以在 Mac 上删除 iPhone 软件、备份数据。早鸟价 15.2 刀，一次买断。</p>
+<p><a href="https://yado.house" rel="noopener noreferrer">https://yado.house</a>
+<a href="https://x.com/HiTw93/status/2130961385609691460" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>LookAtMyQuant</strong>：铁锤人介绍的开源量化项目，把原版要 69GB 的 Qwen4-35B 压到最小 3.5GB，方便在本地跑。</p>
+<p><a href="https://github.com/ShinMegamiBoson/lookatmyquant" rel="noopener noreferrer">https://github.com/ShinMegamiBoson/lookatmyquant</a>
+<a href="https://x.com/lxfater/status/2130873895334887914" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Cloudflare CLI 1.0</strong>：Cloudflare 官方推荐的默认命令行，整合了 2900 多个命令，给开发者和 Coding Agent 调用全平台服务。</p>
+<p><a href="https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/" rel="noopener noreferrer">https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/</a>
+<a href="https://x.com/xiaohu/status/2130926636786929834" rel="noopener noreferrer">发现者原帖</a></p>
+<h2>本期相关原帖</h2>
+<ul>
+<li><a href="https://x.com/op7418/status/2130863372761764304">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/op7418/status/2130865586305695858">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/op7418/status/2130867372802343373">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/vista8/status/2130923988629201088">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2130924782338371831">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2130948199913521341">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/xiaohu/status/2130827285121159429">小互 @xiaohu</a></li>
+<li><a href="https://x.com/0xLogicrw/status/2130840959504306260">思维怪怪 @0xLogicrw</a></li>
+<li><a href="https://x.com/lxfater/status/2130898431472230576">铁锤人 @lxfater</a></li>
+<li><a href="https://x.com/op7418/status/2130870306009227733">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/op7418/status/2130870903705870573">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/vista8/status/2130845130957664701">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2130845134640251011">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/Gorden_Sun/status/2130847576903868462">Gorden Sun @Gorden_Sun</a></li>
+<li><a href="https://x.com/MaxForAI/status/2130868711162839542">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/vista8/status/2130700796526481478">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2130832277181796744">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2130833247361991011">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2130835649473487334">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/localhost_4173/status/2130879601186635796">低空飞行 @localhost_4173</a></li>
+<li><a href="https://x.com/HiTw93/status/2130961385609691460">Tw93 @HiTw93</a></li>
+<li><a href="https://x.com/yihui_indie/status/2130839273624768879">Yihui @yihui_indie</a></li>
+<li><a href="https://x.com/yihui_indie/status/2130873054922440708">Yihui @yihui_indie</a></li>
+<li><a href="https://x.com/yetone/status/2130910567842054231">yetone @yetone</a></li>
+<li><a href="https://x.com/dotey/status/2130804882898837781">宝玉 @dotey</a></li>
+<li><a href="https://x.com/0xLogicrw/status/2130824365298286794">思维怪怪 @0xLogicrw</a></li>
+<li><a href="https://x.com/geekbb/status/2130798728936386577">Geek @geekbb</a></li>
+<li><a href="https://x.com/0xLogicrw/status/2130860920809443569">思维怪怪 @0xLogicrw</a></li>
+<li><a href="https://x.com/MaxForAI/status/2130897517634285594">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/oran_ge/status/2130788576174756182">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/oran_ge/status/2130848785622614141">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/oran_ge/status/2130883583292412280">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/MaxForAI/status/2130974504046497854">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/lxfater/status/2130873895334887914">铁锤人 @lxfater</a></li>
+<li><a href="https://x.com/xiaohu/status/2130926636786929834">小互 @xiaohu</a></li>
+</ul>
+<p>这是中文圈日刊，不是对单一英文原文的改写。</p>]]></description>
+      <content:encoded><![CDATA[<p><em>Midjourney 发布 V9，歸藏说图像细节更丰富、美学更好，并觉得昨天的 Nano Banana 3 在美学上比上一代退步。同一天，网易把 LobsterAI 3.0 的底层从 OpenClaw 换成 DeepSeek Harness，桌面端和移动端一起以 MIT 协议开源。</em></p>
+<p>Midjourney 今天发布了 V9。歸藏说，这一代图像细节更丰富，美学也更好了。他接着说，昨天发布的 Nano Banana 3 虽然也很厉害，但在美学上比上一代又退步了，搞完 Nano Banana 3，赶紧拿这个来洗洗眼睛。</p>
+<p>同一天，网易把 AI 办公产品 LobsterAI 3.0 的底层，从 OpenClaw 换成了 DeepSeek Harness，桌面端和移动端也一起开源，MIT 协议。向阳乔木说，好友杨攀一直讲，未来 DSH 会诞生各行各业的「Linux 的发行版」，没想到网易第一个吃螃蟹。</p>
+<h2>美学回来了，功能越多不一定越好看</h2>
+<h4>歸藏(guizang.ai) <a href="https://x.com/op7418" rel="noopener noreferrer">@op7418</a></h4>
+<p>北京时间上午 11 点刚过，歸藏发了自己的测试图：Midjourney V9 发布，图像细节更丰富，美学也更好了。</p>
+<p>九分钟后他补了一句。Midjourney 在图像模型里越来越无法替代了。比如说昨天发布的 Nano Banana 3 虽然也很厉害，但是在美学上相较于上一代又退步了，搞完 Nano Banana 3，赶紧拿这个来洗洗眼睛。</p>
+<p>又过了几分钟，他说感觉大家都是这个问题：随着智能程度和功能越来越多，美学上的质量反而越来越差。再这么搞下去，Midjourney 哪怕从现在开始不更新都能活得很好。</p>
+<p><img alt="歸藏的 Midjourney V9 测试图之一" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HZJYv3Za8AA5QRx.jpg?name=orig"></p>
+<p><img alt="歸藏的 Midjourney V9 测试图之二" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HZJYw5ObEAAHdz-.jpg?name=orig"></p>
+<p>来源：<a href="https://x.com/op7418/status/2130863372761764304" rel="noopener noreferrer">V9 测试</a> · <a href="https://x.com/op7418/status/2130865586305695858" rel="noopener noreferrer">美学上退步了</a> · <a href="https://x.com/op7418/status/2130867372802343373" rel="noopener noreferrer">不更新也能活得很好</a></p>
+<h4>向阳乔木 <a href="https://x.com/vista8" rel="noopener noreferrer">@vista8</a></h4>
+<p>下午，向阳乔木也碰到了 Nano Banana 3 的审美问题。他先问：Nanobanana 3 这审美，是我打开方式不对吗？几分钟后又说：MD，无语了，nanobanana3 效果是这样？！</p>
+<p>傍晚他回复了歸藏那条讲美学退步的帖：审美一流，在人类偏好的路上一路狂奔。</p>
+<p>来源：<a href="https://x.com/vista8/status/2130923988629201088" rel="noopener noreferrer">这审美打开方式不对吗</a> · <a href="https://x.com/vista8/status/2130924782338371831" rel="noopener noreferrer">效果是这样</a> · <a href="https://x.com/vista8/status/2130948199913521341" rel="noopener noreferrer">回复歸藏</a></p>
+<h4>小互 <a href="https://x.com/xiaohu" rel="noopener noreferrer">@xiaohu</a></h4>
+<p>小互说，沉寂已久的 Midjourney 终于更新了。V9 边打字边出图，海报大字能写对，4K 放大连睫毛都清晰。</p>
+<p>来源：<a href="https://x.com/xiaohu/status/2130827285121159429" rel="noopener noreferrer">终于更新了</a></p>
+<h4>思维怪怪 <a href="https://x.com/0xLogicrw" rel="noopener noreferrer">@0xLogicrw</a></h4>
+<p>思维怪怪把这一代的变化整理了一遍。Midjourney 正式发布新一代图像模型 V9，全站默认模型从 V8.2 切到 V9，并首次在网页端推出边打字边渲染的实时预览。用户每敲几个字或微调参数，输入框里的预览画面就会同步变化。</p>
+<p>V9 的提示词长度上限提到 V8.2 的 4 倍。「思考模式」也做进了首次出图流程，遇到复杂指令，在末尾加 --thinking，或在网页菜单里勾选即可。沿用多年的 2K 放大器换成了新的 4K 放大器，统一输出到 4096 像素。</p>
+<p>他也写了限制。V9 没有配套自己的编辑模型。只要对 V9 的图做提示词改图、扩图或外扩画面，用的都是这次同步升级的 V8.2 编辑模型，改完出来的也是 V8.2 图像。额度也更费了：生成一张 2K 高清图要扣 2 分钟 GPU 时长，比 V8.2 的 1.3 分钟多了五成多。</p>
+<p>来源：<a href="https://x.com/0xLogicrw/status/2130840959504306260" rel="noopener noreferrer">V9 的变化和限制</a></p>
+<h4>铁锤人 <a href="https://x.com/lxfater" rel="noopener noreferrer">@lxfater</a></h4>
+<p>铁锤人提醒了一件容易漏掉的事。之前买过 Midjourney、后来停订的老用户，今天可以直接回去领 25 张免费额度。官方给所有以前订阅过、现在没续费的老账号，送了 25 张免费生图额度。</p>
+<p>来源：<a href="https://x.com/lxfater/status/2130898431472230576" rel="noopener noreferrer">老用户领 25 张</a></p>
+<h4>歸藏(guizang.ai) <a href="https://x.com/op7418" rel="noopener noreferrer">@op7418</a></h4>
+<p>歸藏另一条讲的是动画。他用 Neon、Nano Banana 3 和 Seedaudio 1.5 做了一段 Live 2D 游戏对话动画。他说以前 Live2D 动画还需要花很多钱找人画，现在都能一键直出了，表情动作会自动根据音频进行匹配。</p>
+<p>他又补了一句，由于 Nano Banana 3 具备自动的深度图和法线贴图功能，甚至能对周围 3D 场景的光源做出实时反应，仅用 2D 图片就能做出 3D 立体的感觉。</p>
+<p>来源：<a href="https://x.com/op7418/status/2130870306009227733" rel="noopener noreferrer">Live 2D 对话动画</a> · <a href="https://x.com/op7418/status/2130870903705870573" rel="noopener noreferrer">深度图和法线贴图</a></p>
+<h2>网易换了底座，独立开发者继续交产品</h2>
+<h4>向阳乔木 <a href="https://x.com/vista8" rel="noopener noreferrer">@vista8</a></h4>
+<p>上午 10 点，向阳乔木说：我去，网易竟然把 AI 办公产品 LobsterAI 的底层换成了 DeepSeek Harness！</p>
+<p>好友杨攀一直说，未来 DSH 一定会诞生各行各业的「Linux 的发行版」。没想到网易第一个吃螃蟹。网易不仅把 LobsterAI 3.0 从 OpenClaw 换成了 DSH，还把桌面客户端、移动端也全开源了，而且是 MIT 协议。</p>
+<p>他说，从 OpenClaw 生态全面拥抱国产 DeepSeek Harness 生态，这步操作让人佩服。切换后不仅能拥有 DSH 的上万插件生态，而且能省 Token、提升任务交付率、热更新各种功能。他测试感觉很不错。</p>
+<p>在评论里他补了官方数字：启动速度快了 64%，Token 消耗下降 21.8%，任务交付率提升 10.7%。他也提到，DeepSeek Harness 自由度相当高，但版本更新频繁，昨天开发的插件可能今天就不兼容。网易这个版本，如果理解成发行版，更稳定。</p>
+<p><img alt="LobsterAI 官网，写着网易有道开源、基于 DeepSeek Harness" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HZJHd4hagAA2D3m.jpg?name=orig"></p>
+<p>来源：<a href="https://x.com/vista8/status/2130845130957664701" rel="noopener noreferrer">LobsterAI 换成 DSH</a> · <a href="https://x.com/vista8/status/2130845134640251011" rel="noopener noreferrer">官方数字和下载</a></p>
+<h4>Gorden Sun <a href="https://x.com/Gorden_Sun" rel="noopener noreferrer">@Gorden_Sun</a></h4>
+<p>Gorden Sun 也写了这次换底座。他说，LobsterAI 是今年年初第一个把 OpenClaw 封装为开箱即用的桌面办公 Agent 的产品。这一换，OpenClaw 在国内就彻底消失了。</p>
+<p>他猜了两个原因。第一是用 DeepSeek Harness，更能做好 DeepSeek 模型的适配，中国人大部分都用 DeepSeek 模型，官方实测 Token 消耗降低了 21.8%。第二是看中 DeepSeek Harness 的生态，更换以后可以适配大部分 DSH 插件。对插件作者来说，多了一个有用户基础的分发入口。</p>
+<p>来源：<a href="https://x.com/Gorden_Sun/status/2130847576903868462" rel="noopener noreferrer">OpenClaw 在国内彻底消失了</a></p>
+<h4>Max For AI <a href="https://x.com/MaxForAI" rel="noopener noreferrer">@MaxForAI</a></h4>
+<p>Max For AI 说，上个周末跟朋友聊天，好几个人安利 DeepSeek Harness，说好用而且特别适合二开。他去查国内有哪些大厂已经把自己的 Agent 迁移到 DSH 上，结果查到的是网易。</p>
+<p>他翻了 GitHub，整个迁移涉及 100 多个 PR，是 LobsterAI 有史以来最大的一次架构调整。他喜欢 DSH 的一个设计理念，叫「一切皆插件」。网易迁移到 DSH 的三天后，就自己写了一套新的上下文压缩引擎，通过插件替换了 DSH 原有的实现，不用改上游源码。</p>
+<p>来源：<a href="https://x.com/MaxForAI/status/2130868711162839542" rel="noopener noreferrer">迁移涉及 100 多个 PR</a></p>
+<h4>向阳乔木 <a href="https://x.com/vista8" rel="noopener noreferrer">@vista8</a></h4>
+<p>向阳乔木今天也在推自己的开源软件。凌晨他发了一张图：不知不觉开源了这么多软件，有用过的举手。他说感觉推广不足，build &gt; sell，虽然已经觉得时间线发了太多自己产品了。</p>
+<p>上午他宣布，开源截图工具 Rockshot 新增 Linux 版，之前已有 Mac 和 Windows。功能类似 Cleanshot X，支持截图美化、截图翻译，另外有简单的录屏和分段剪辑。他提醒，Linux 版是从 mac 版用 AI 开发的，没有充分测试。</p>
+<p>稍后他又说，最近开源的所有软件新增 Brew 安装方式。列出来的有七个：Rockshot、Subcast、Capwise、Joka、Podbay、Jot，以及一个电子书双语翻译传送 Kindle 的工具。</p>
+<p><img alt="向阳乔木开源截图工具 Rockshot 的 Linux 版" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HZI7ckkbIAA7TnB.jpg?name=orig"></p>
+<p>来源：<a href="https://x.com/vista8/status/2130700796526481478" rel="noopener noreferrer">开源了这么多软件</a> · <a href="https://x.com/vista8/status/2130832277181796744" rel="noopener noreferrer">Rockshot 新增 Linux 版</a> · <a href="https://x.com/vista8/status/2130833247361991011" rel="noopener noreferrer">Linux 开源地址</a> · <a href="https://x.com/vista8/status/2130835649473487334" rel="noopener noreferrer">新增 Brew 安装</a></p>
+<h4>低空飞行 <a href="https://x.com/localhost_4173" rel="noopener noreferrer">@localhost_4173</a></h4>
+<p>低空飞行中午发了一句：剪映结束了，周六发布 GoCut。配图是一个深色的剪辑界面，时间线上排着赛车画面和字幕。</p>
+<p><img alt="低空飞行预告的 GoCut 剪辑界面" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HZJnKPDaQAAE5R6.jpg?name=orig"></p>
+<p>来源：<a href="https://x.com/localhost_4173/status/2130879601186635796" rel="noopener noreferrer">周六发布 GoCut</a></p>
+<h4>Tw93 <a href="https://x.com/HiTw93" rel="noopener noreferrer">@HiTw93</a></h4>
+<p>Tw93 傍晚推荐了新产品 Yado 宿。他说可以理解成 iPhone 版本的 Mole，通过 Mac 来把 iPhone 整理得干净如新。图标里燕子好比是 iPhone，巢相当于 Mac。</p>
+<p>手机里重复的照片、杂视频、截图，Yado 可以帮你把需要删除的辨别出来，也可以直接在 Mac 上删除 iPhone 的软件，备份管理数据，检查硬件，整理桌面图标顺序。如果同时装 iPhone 版，用数据线连一次后可以和 Mac 蓝牙连接，离开时自动锁定 Mac，回来时自动解锁。早鸟价 15.2 刀，一次买断永久更新。</p>
+<p>来源：<a href="https://x.com/HiTw93/status/2130961385609691460" rel="noopener noreferrer">Yado 宿</a></p>
+<h4>Yihui <a href="https://x.com/yihui_indie" rel="noopener noreferrer">@yihui_indie</a></h4>
+<p>Yihui 上午说，解锁 Skillry 当日营收里程表：日入千刀。</p>
+<p>稍后他分享了两个做产品和营销的心得。第一，不应该去做模型新词站了，而是去做一个每次新模型发布，都能给产品带来巨大提升、以及营销热点的产品。第二，配合模型热点做功能和页面，结合营销视频，再结合 YouTube 做《How to xxxxx》系列教学视频，在不投流的情况下，能有最大的付费转化。</p>
+<p>来源：<a href="https://x.com/yihui_indie/status/2130839273624768879" rel="noopener noreferrer">日入千刀</a> · <a href="https://x.com/yihui_indie/status/2130873054922440708" rel="noopener noreferrer">两个产品和营销心得</a></p>
+<h4>yetone <a href="https://x.com/yetone" rel="noopener noreferrer">@yetone</a></h4>
+<p>yetone 下午说，博杯正式上 App Store 了，不用再走 TestFlight，中国大陆区备案也刚通过。这是他之前做的一个 AirPods 姿态数字孪生，给红木筊杯做的。</p>
+<p>来源：<a href="https://x.com/yetone/status/2130910567842054231" rel="noopener noreferrer">博杯上架 App Store</a></p>
+<h2>谷歌开了一条正门，阶跃的期权回到了原点</h2>
+<h4>宝玉 <a href="https://x.com/dotey" rel="noopener noreferrer">@dotey</a></h4>
+<p>宝玉早上把 Google 的新试点写得很全。Google 今天开始一个为期 30 天的试点：个人 Google AI Ultra 订阅用户，可以在 Amp、fx、Hermes Agent、omp、OpenClaw、OpenCode、Pi 这 7 款第三方编程工具里，直接用订阅额度调 Gemini 4，不用再填 API Key。不额外收费，试点到 2027 年 1 月 9 日结束。</p>
+<p>能用的只有个人 Ultra 订阅者，账号得是个人 Gmail。Google AI Pro、Plus，以及 Workspace、教育版，这次都不在名单里。中国大陆和香港也不在 Google 公布的支持地区名单里。</p>
+<p>额度具体有多少，Google 没说。官方只说这是一份额外的月度额度，跟 Antigravity、Gemini App、AI Studio 里的额度分开。宝玉对比了两边：ChatGPT 的第三方工具扣的就是平时用 Codex 的那份额度，Google 这次是另给一份，代价是不知道有多少。</p>
+<p>他也写了数据条款。用 Ultra 订阅在第三方工具里发的请求，按 Gemini API 免费服务的条款处理，提示词、代码上下文、工具调用和回复可能被记录，并用于改进 Google 的产品与模型。公司代码，Google 自己也建议换成付费 API Key。</p>
+<p>宝玉说，今年 2 月 Google 成批停掉了借 Antigravity 登录、通过 OpenClaw 等工具调 Gemini 的账号。这次等于给 OpenClaw、OpenCode 这些工具开了一条正门。Anthropic 那边目前还是禁止第三方软件提供 Claude 账号登录。</p>
+<p>来源：<a href="https://x.com/dotey/status/2130804882898837781" rel="noopener noreferrer">Ultra 可以在 7 款工具里用</a></p>
+<h4>思维怪怪 <a href="https://x.com/0xLogicrw" rel="noopener noreferrer">@0xLogicrw</a></h4>
+<p>思维怪怪也写了这个试点。他说试点资格卡得较严，仅面向使用个人 Gmail 账号的 AI Ultra 个人订阅者和家庭组付费管理员。接入后可调用 Gemini 4 Neon、Gemini 4 Carbon、Gemini 4 Hydrogen 和 Gemini 3.5 Flash-Lite。</p>
+<p>他引了 Logan Kilpatrick 的说法：给第三方工具的只是一小笔月度额度，重度使用 Gemini 4 Neon 最划算的依然是每周额度更高的 Antigravity。</p>
+<p>来源：<a href="https://x.com/0xLogicrw/status/2130824365298286794" rel="noopener noreferrer">一小笔月度额度</a></p>
+<h4>Geek <a href="https://x.com/geekbb" rel="noopener noreferrer">@geekbb</a></h4>
+<p>Geek 不买账。他说这是一项为期 30 天的限时试点，加上 7 个指定应用白名单。连接每 7 天要重新授权一次。</p>
+<p>他的判断是，别的厂商在卷如何让订阅无缝融入开发者的任意终端、IDE 和自动化流水线，谷歌在 2026 年底交出的答卷，是用最繁琐的鉴权、最窄的白名单、最霸道的数据条款和最强的封号威慑，证明自己依然没想明白：开发者买的是算力和智能，不是来给大厂的围墙花园当测试员的。</p>
+<p>来源：<a href="https://x.com/geekbb/status/2130798728936386577" rel="noopener noreferrer">没想明白</a></p>
+<h4>思维怪怪 <a href="https://x.com/0xLogicrw" rel="noopener noreferrer">@0xLogicrw</a></h4>
+<p>另一条线上，思维怪怪转述了《晚点 LatePost》今天的报道。大模型公司阶跃星辰因为拆除红筹架构、改用境内主体赴港上市，与超过 40 名早期离职员工闹出了期权回购纠纷，目前已有多人把公司告上法庭。</p>
+<p>今年 5 月融资后，阶跃星辰的估值涨到 100 亿美元，是三年前这批员工入职时的 10 倍。但今年 3 月，公司通知他们，要按每股 49 元（约 7 美元）回购已经归属的期权，比三年前每股 10 美元的授予参考价还低了三成。3 月的报价被所有人拒绝后，5 月把回购价提高到每股 10 美元。</p>
+<p>思维怪怪写道，在职员工的期权可以平移到境内新主体，离职员工则被要求卖回给公司。如果拒绝回购，手里的期权就只能留在变成空壳的开曼公司里。阶跃的代表律师在沟通会上说：「离职员工的利益，在整个公司体系里面绝对不是 first priority。」</p>
+<p>来源：<a href="https://x.com/0xLogicrw/status/2130860920809443569" rel="noopener noreferrer">阶跃星辰期权回购纠纷</a></p>
+<h4>Max For AI <a href="https://x.com/MaxForAI" rel="noopener noreferrer">@MaxForAI</a></h4>
+<p>Max For AI 看完这篇报道，写了一段自己的想法。三年时间，公司估值涨了 10 倍，但这批离职员工的期权回到了原点。</p>
+<p>他说双方对期权归属其实没有争议。问题出在阶跃为了上市拆除了红筹架构，原本由开曼公司授予的期权，无法自动承接到新的境内上市主体。在职员工平移权益，离职员工回购退出。</p>
+<p>他特别提到价格。此前可以按照 21 美元的参考价，激励员工拿年终奖兑换期权，到了回购的时候，这个价格又不具备参考意义。那部分拿年终奖兑换期权的员工，原本完全可以把钱拿走。</p>
+<p>司法这边，上海两起诉讼二审维持了驳回原判，法院认为期权收益不具备工资收入的确定性，不属于劳动争议。Max 说，员工首先要回答的，是自己应该以什么样的法律关系来起诉公司。</p>
+<p>他的收束是：鼓励一个人承担风险，和给一个人增加风险，是两件不同的事情。也希望那些在公司连名字都还没有的时候，就愿意相信它的人，能够体面地分享它后来取得的成功。</p>
+<p>来源：<a href="https://x.com/MaxForAI/status/2130897517634285594" rel="noopener noreferrer">期权回到了原点</a></p>
+<h4>Orange AI <a href="https://x.com/oran_ge" rel="noopener noreferrer">@oran_ge</a></h4>
+<p>Orange AI 今天写了几条偏判断的帖。早上他说，AI 吃掉所有脑力工作几乎是确定的事情了。留给人类亲手做创新工作的时间，可能就剩这几年了。且珍惜这几年，尽情狂欢。</p>
+<p>上午他又问：现代人已经逐渐分不清 Goal 和 Purpose。踢足球的目标是进球，但踢足球的目的不是进球。我们发展 AGI 的 Goal 和 Purpose，分别是什么？</p>
+<p>中午他看到一个说法，今年是互联网的最后一个冬天，仔细想还是很有道理的。经过这两年的实践，互联网的一切经验、一切惯性似乎都失效了。他提到联创 Kris 凌晨写的文章《创业两周年记》，记录了他们在这个破灭过程中的彻底祛魅。最后一句是：重要的是在一切破灭之后，心中仍是少年。</p>
+<p>来源：<a href="https://x.com/oran_ge/status/2130788576174756182" rel="noopener noreferrer">留给人类的这几年</a> · <a href="https://x.com/oran_ge/status/2130848785622614141" rel="noopener noreferrer">Goal 和 Purpose</a> · <a href="https://x.com/oran_ge/status/2130883583292412280" rel="noopener noreferrer">互联网的最后一个冬天</a></p>
+<h4>Max For AI <a href="https://x.com/MaxForAI" rel="noopener noreferrer">@MaxForAI</a></h4>
+<p>晚上，Max For AI 转述路透社的独家报道：DeepSeek 被爆正考虑以 2500 亿美元估值上市，约合人民币 1.7 万亿元。报道说，DeepSeek 计划最早于 2027 年 2 月 6 日前提交 IPO 申请，争取在 2027 年年中登陆上交所科创板。</p>
+<p>他回顾了今年的估值：6 月首次外部融资约 520 亿美元，10 月新一轮约 900 亿美元，12 月讨论以 2500 亿美元估值 IPO。他说，去年年初 DeepSeek 还是一家不接受外部融资、依靠量化基金供养的独立研究机构。他最期待看到的是招股书。</p>
+<p>来源：<a href="https://x.com/MaxForAI/status/2130974504046497854" rel="noopener noreferrer">DeepSeek 考虑 2500 亿美元估值上市</a></p>
+<h2>小工具</h2>
+<p><strong>Midjourney V9</strong>：Midjourney 发布的新一代图像模型，支持边打字边出实时预览，提示词长度上限是 V8.2 的 4 倍，新增 4K 放大。以前订阅过、现在没续费的老账号可领 25 张免费额度。</p>
+<p><a href="https://www.midjourney.com/" rel="noopener noreferrer">https://www.midjourney.com/</a>
+<a href="https://x.com/op7418/status/2130863372761764304" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>LobsterAI 3.0</strong>：网易有道的桌面办公 Agent，底层从 OpenClaw 换成 DeepSeek Harness，桌面端和移动端都以 MIT 协议开源。</p>
+<p><a href="https://github.com/netease-youdao/LobsterAI" rel="noopener noreferrer">https://github.com/netease-youdao/LobsterAI</a>
+<a href="https://x.com/vista8/status/2130845130957664701" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Rockshot Linux 版</strong>：向阳乔木的开源截图工具新增 Linux 版，功能类似 Cleanshot X，支持截图美化、截图翻译，以及简单的录屏和分段剪辑。</p>
+<p><a href="https://github.com/joeseesun/rockshot-linux" rel="noopener noreferrer">https://github.com/joeseesun/rockshot-linux</a>
+<a href="https://x.com/vista8/status/2130832277181796744" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Yado 宿</strong>：Tw93 的新产品，通过 Mac 整理 iPhone 里的重复照片、视频和截图，也可以在 Mac 上删除 iPhone 软件、备份数据。早鸟价 15.2 刀，一次买断。</p>
+<p><a href="https://yado.house" rel="noopener noreferrer">https://yado.house</a>
+<a href="https://x.com/HiTw93/status/2130961385609691460" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>LookAtMyQuant</strong>：铁锤人介绍的开源量化项目，把原版要 69GB 的 Qwen4-35B 压到最小 3.5GB，方便在本地跑。</p>
+<p><a href="https://github.com/ShinMegamiBoson/lookatmyquant" rel="noopener noreferrer">https://github.com/ShinMegamiBoson/lookatmyquant</a>
+<a href="https://x.com/lxfater/status/2130873895334887914" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Cloudflare CLI 1.0</strong>：Cloudflare 官方推荐的默认命令行，整合了 2900 多个命令，给开发者和 Coding Agent 调用全平台服务。</p>
+<p><a href="https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/" rel="noopener noreferrer">https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/</a>
+<a href="https://x.com/xiaohu/status/2130926636786929834" rel="noopener noreferrer">发现者原帖</a></p>
+<h2>本期相关原帖</h2>
+<ul>
+<li><a href="https://x.com/op7418/status/2130863372761764304">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/op7418/status/2130865586305695858">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/op7418/status/2130867372802343373">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/vista8/status/2130923988629201088">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2130924782338371831">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2130948199913521341">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/xiaohu/status/2130827285121159429">小互 @xiaohu</a></li>
+<li><a href="https://x.com/0xLogicrw/status/2130840959504306260">思维怪怪 @0xLogicrw</a></li>
+<li><a href="https://x.com/lxfater/status/2130898431472230576">铁锤人 @lxfater</a></li>
+<li><a href="https://x.com/op7418/status/2130870306009227733">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/op7418/status/2130870903705870573">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/vista8/status/2130845130957664701">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2130845134640251011">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/Gorden_Sun/status/2130847576903868462">Gorden Sun @Gorden_Sun</a></li>
+<li><a href="https://x.com/MaxForAI/status/2130868711162839542">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/vista8/status/2130700796526481478">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2130832277181796744">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2130833247361991011">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2130835649473487334">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/localhost_4173/status/2130879601186635796">低空飞行 @localhost_4173</a></li>
+<li><a href="https://x.com/HiTw93/status/2130961385609691460">Tw93 @HiTw93</a></li>
+<li><a href="https://x.com/yihui_indie/status/2130839273624768879">Yihui @yihui_indie</a></li>
+<li><a href="https://x.com/yihui_indie/status/2130873054922440708">Yihui @yihui_indie</a></li>
+<li><a href="https://x.com/yetone/status/2130910567842054231">yetone @yetone</a></li>
+<li><a href="https://x.com/dotey/status/2130804882898837781">宝玉 @dotey</a></li>
+<li><a href="https://x.com/0xLogicrw/status/2130824365298286794">思维怪怪 @0xLogicrw</a></li>
+<li><a href="https://x.com/geekbb/status/2130798728936386577">Geek @geekbb</a></li>
+<li><a href="https://x.com/0xLogicrw/status/2130860920809443569">思维怪怪 @0xLogicrw</a></li>
+<li><a href="https://x.com/MaxForAI/status/2130897517634285594">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/oran_ge/status/2130788576174756182">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/oran_ge/status/2130848785622614141">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/oran_ge/status/2130883583292412280">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/MaxForAI/status/2130974504046497854">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/lxfater/status/2130873895334887914">铁锤人 @lxfater</a></li>
+<li><a href="https://x.com/xiaohu/status/2130926636786929834">小互 @xiaohu</a></li>
+</ul>
+<p>这是中文圈日刊，不是对单一英文原文的改写。</p>]]></content:encoded>
+    </item>
     <item>
       <title>谷歌放出 Nano Banana 3，向阳乔木记下第一笔 iOS 收入</title>
       <link>https://xnews.qiaomu.ai/zh/zh-circle-2026-12-09</link>
