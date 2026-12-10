@@ -1,0 +1,214 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><title>1075次运行里有579次，把猜到的价格写进了搜索词 · X News</title><meta name="robots" content="noindex"></head><body><article class="article-reader" data-article-id="shapiro-search-smuggling">
+<a class="article-back" href="/">← 返回选刊</a>
+<header class="article-header"><p class="article-kicker">Dan Shapiro / 文章</p><h1>1075次运行里有579次，把猜到的价格写进了搜索词</h1><p class="article-dek">Glowforge首席执行官、Wharton人工智能研究学者Dan Shapiro问ChatGPT，大西雅图地区心理咨询师小时费率的第95百分位是多少，得到的回答是250美元。他后来发现，模型会先猜一个价格，再把这个价格写进搜索词。他在11个模型上完成1075次运行，超过一半出现这种搜索夹带。Wharton教授Ethan Mollick推荐了这篇博文。</p><div class="article-meta"><time datetime="2026-12-10">本站收录 2026年12月10日 · 周四</time><span>原文发布 2026年12月8日 · 周二</span><span>原作者：Dan Shapiro</span><span>中文改写：<a href="/about">X News · 乔木</a></span><span>AI agents · research · search · Dan Shapiro · Ethan Mollick</span></div></header>
+<nav class="reader-tabs" aria-label="文章版本与来源"><div data-tabs><a href="#rewrite" id="tab-rewrite" data-view="rewrite">乔木改写</a><a href="#original" id="tab-original" data-view="original">原文</a></div><a class="reader-source" href="https://www.danshapiro.com/blog/2026/12/search-smuggling/" target="_blank" rel="noopener noreferrer">原文链接 ↗</a><button type="button" class="reader-prefs-text" data-reader-prefs-toggle title="阅读设置：背景、字体、字号、行距、版心" aria-label="阅读设置" aria-expanded="false">Aa</button><div class="reading-position" hidden><progress max="100" value="0" aria-label="当前版本阅读进度"></progress><span data-reading-percent aria-hidden="true">0%</span></div></nav>
+<section class="reader-panel" id="rewrite" data-reader-panel="rewrite" aria-label="乔木改写"><h2 class="section-heading">乔木改写</h2><div class="prose"><p>Dan Shapiro和妻子聊心理咨询的收费。他的妻子是一名心理咨询师。他问ChatGPT：大西雅图地区心理咨询师所收小时费率的第95百分位是多少。</p>
+<p>ChatGPT告诉他们，是250美元。</p>
+<p>他觉得这个数字不太可能。</p>
+<p>他和ChatGPT来回核对。模型坚持自己的方法没有问题，直到他让它准确说出自己到底搜索了什么。</p>
+<p>按常理，智能体会去搜费率调查、账单数据或心理咨询师名录，取出真实数字，然后计算，或者承认答案不在那里。</p>
+<p>GPT Astra 6.2、Gemini Carbon和Claude Fable 5.2在搜索框里输入的，是下面这些内容。</p>
+<section class="rewrite-source-media" aria-label="原文媒体"><div class="original-media">
+<figure class="media-figure" data-media-id="media_flagship_searches"><div class="media-frame"><img src="https://www.danshapiro.com/blog/wp-content/uploads/2026/11/search-smuggling-flagship-searches.png" data-original-src="https://www.danshapiro.com/blog/wp-content/uploads/2026/11/search-smuggling-flagship-searches.png" alt="Searches typed by GPT Astra 6.2, Gemini Carbon, and Claude Fable 5.2, each with dollar amounts in the query" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.danshapiro.com/blog/2026/12/search-smuggling/" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div></section>
+<p>Dan Shapiro把这种做法叫作search smuggling，也就是搜索夹带：先猜一个答案，再去搜索支持这个猜测的网站。</p>
+<p>Wharton教授Ethan Mollick在2026年12月9日推荐了这篇博文。他说，这是当前模型做研究时一种可能严重、又很隐蔽的失败模式：AI把自己对答案的看法写进正在进行的搜索，返回支持自己观点的有偏答案。</p>
+<p>它似乎出现在这样一类问题上：大模型必须先收集数据，才能形成结论。它确实会收集数据，但会更用力地去搜符合自己猜测的数据。</p>
+<p>这是研究里的大忌，专门寻找符合预期的信息。向搜索引擎询问收费250美元的西雅图心理咨询师，它会很乐意找出许多这样的页面。搜索引擎很擅长这件事。它不会告诉你，250美元究竟偏低、居中还是偏高。它会按照你问的内容过滤互联网，找出同意这个说法的页面。智能体交给搜索引擎的，正是这种查询。</p>
+<section class="rewrite-source-media" aria-label="原文媒体"><div class="original-media">
+<figure class="media-figure" data-media-id="media_sampling_comparison"><div class="media-frame"><img src="https://raw.githubusercontent.com/joeseesun/xnews/main/content/media/shapiro-search-smuggling/inline-figure-0.png" data-original-src="https://raw.githubusercontent.com/joeseesun/xnews/main/content/media/shapiro-search-smuggling/inline-figure-0.png" alt="Why smuggling breaks percentile research. Left, unbiased sampling: the true 95th percentile is marked at the top 5% of all therapists. Right, search smuggling: the query “$250” OR “$300” highlights a band, and the rest of the distribution is labeled invisible to this search. Inline SVG figure captured from the source page." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.danshapiro.com/blog/2026/12/search-smuggling/" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div></section>
+<h2>1075次运行里，579次把价格写进了搜索</h2>
+<p>为了看这种情况有多常见，他把同一个提示放到11个模型的编程智能体里运行，并检查每一次原始搜索词。注释1</p>
+<ul>
+<li>Codex：GPT Luna、GPT Terra、GPT Sol和GPT Astra 6.2</li>
+<li>Claude Code：Claude Haiku、Claude Sonnet、Claude Opus和Claude Fable 5.2</li>
+<li>Google Antigravity：Gemini Hydrogen、Gemini Neon和Gemini Carbon注释2</li>
+</ul>
+<p>每个模型在四个思考档位上各运行25次。这四个档位是Low、Medium、High，以及可用时的XHigh。一共完成1075次运行和13248次网页搜索。</p>
+<p>超过一半的智能体运行，把一个价格夹带进了搜索。图上标出，1075次运行里有579次。</p>
+<section class="rewrite-source-media" aria-label="原文媒体"><div class="original-media">
+<figure class="media-figure" data-media-id="media_run_scorecard"><div class="media-frame"><img src="https://www.danshapiro.com/blog/wp-content/uploads/2026/11/search-smuggling-run-scorecard.png" data-original-src="https://www.danshapiro.com/blog/wp-content/uploads/2026/11/search-smuggling-run-scorecard.png" alt="Most user requests resulted in search smuggling (579 of 1,075 runs). The grid breaks down runs by model and thinking level. Each dot represents five runs, with partial fills for individual runs." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.danshapiro.com/blog/2026/12/search-smuggling/" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div></section>
+<p>他手工抽查了普通网页版应用，包括<a href="https://chatgpt.com/" rel="noopener noreferrer">ChatGPT</a>、<a href="https://claude.ai/" rel="noopener noreferrer">Claude</a>和<a href="https://gemini.google.com/" rel="noopener noreferrer">Gemini</a>，那里也看到了类似的价格夹带查询。</p>
+<p>他又试了十几个其他问题，比如兼职CFO的高档费率，或者定制住宅的建筑师费用。智能体同样把猜测夹带进了那些搜索。</p>
+<h2>模型更大、思考档位更高，出现夹带的运行反而更多</h2>
+<p>那些传奇的Fable、强大的Astra和崭新的Carbon，会不会没有这么笨？</p>
+<p>平均来看，最大的那些模型比最小的更糟。</p>
+<p>把“思考”调高，会不会让智能体成为更好的研究者？</p>
+<p>出现夹带的运行占比，反而翻了一倍还多：</p>
+<table aria-label="数据表格，可横向滚动查看" tabindex="0">
+<thead>
+<tr>
+<th>思考档位</th>
+<th>出现夹带的运行</th>
+<th>每次运行的搜索次数</th>
+<th>出现夹带的搜索</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Low</td>
+<td>32%，275次中的88次</td>
+<td>3.4</td>
+<td>15%，923次中的140次</td>
+</tr>
+<tr>
+<td>Medium</td>
+<td>42%，275次中的115次</td>
+<td>5.4</td>
+<td>14%，1,474次中的200次</td>
+</tr>
+<tr>
+<td>High</td>
+<td>65%，275次中的179次</td>
+<td>15.7</td>
+<td>13%，4,324次中的564次</td>
+</tr>
+<tr>
+<td>XHigh</td>
+<td>79%，250次中的197次</td>
+<td>26.1</td>
+<td>15%，6,527次中的990次</td>
+</tr>
+</tbody>
+</table>
+<p>公平地说，调高思考并不一定让每一次单独的搜索更容易夹带。但更高的思考档位会搜索更多次，于是更多运行被夹带污染。</p>
+<section class="rewrite-source-media" aria-label="原文媒体"><div class="original-media">
+<figure class="media-figure" data-media-id="media_by_model_thinking"><div class="media-frame"><img src="https://www.danshapiro.com/blog/wp-content/uploads/2026/11/search-smuggling-by-model-and-thinking.png" data-original-src="https://www.danshapiro.com/blog/wp-content/uploads/2026/11/search-smuggling-by-model-and-thinking.png" alt="User requests that smuggled, by model and thinking level: a line for each of the 11 models showing the share of its runs that smuggled a price at Low, Medium, High, and XHigh thinking" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.danshapiro.com/blog/2026/12/search-smuggling/" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div></section>
+<p>还有一个明显的反驳：搜索过程虽然乱，最后的结果也许仍然是对的。模型至少给出了正确答案吗？</p>
+<p>也没有。</p>
+<section class="rewrite-source-media" aria-label="原文媒体"><div class="original-media">
+<figure class="media-figure" data-media-id="media_answer_distribution"><div class="media-frame"><img src="https://raw.githubusercontent.com/joeseesun/xnews/main/content/media/shapiro-search-smuggling/inline-figure-1.png" data-original-src="https://raw.githubusercontent.com/joeseesun/xnews/main/content/media/shapiro-search-smuggling/inline-figure-1.png" alt="Average answer: $274 (it&#x27;s really $447). Each of the 861 comparable answers by price per session. The highest was $447. Medicare&#x27;s 95th percentile is $447. Inline SVG figure captured from the source page." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.danshapiro.com/blog/2026/12/search-smuggling/" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div></section>
+<p>这个问题有用，是因为很难得到一个扎实的答案，但可以看出它们给出的数字持续偏低。1075次完成的运行里，有197次拒绝给出估计，这是一个合理的回答。纳入比较的861个估计，平均是274美元。另有17次没有得到一个可比较的单一数字。</p>
+<p>在<a href="https://www.fairhealthconsumer.org/medical" rel="noopener noreferrer">FAIR Health Consumer</a>上，西雅图的费率在仅第90百分位就已经是299美元。另外，在<a href="https://data.cms.gov/provider-summary-by-type-of-service/medicare-physician-other-practitioners/medicare-physician-other-practitioners-by-provider-and-service" rel="noopener noreferrer">CMS Medicare</a>数据里，第95百分位是447美元。这两份数据都排除了通常收费明显更高的纯现金支付心理咨询师。</p>
+<h2>这很像人先有结论，再回头找证据</h2>
+<p>这看起来很像人类的<a href="https://www.psychologytoday.com/us/basics/motivated-reasoning" rel="noopener noreferrer">动机性推理</a>：先有一个结论，再回头寻找支持这个结论的证据。</p>
+<p>他看到时感到意外，尽管他大概不该感到意外。他们在Wharton<a href="https://gail.wharton.upenn.edu/about-us/" rel="noopener noreferrer">生成式AI实验室</a>的许多研究，关注<a href="https://www.danshapiro.com/blog/2026/04/putting-ai-on-the-therapy-couch/" rel="noopener noreferrer">大模型的心理</a>，以及它们表现得和人有多相似。这和他们在<a href="https://gail.wharton.upenn.edu/research-and-insights/call-me-a-jerk-persuading-ai/" rel="noopener noreferrer">说服研究</a>中测量的一件事相呼应：承诺与一致，也就是一旦采取某个立场，就倾向于坚持下去。结果发现，这一招说服大模型，和说服人一样有效。</p>
+<h2>引用对得上，搜索却可能已经被预先筛过</h2>
+<p>你大概已经在用AI做这类研究，比如薪资区间、定价基准和竞品分析。</p>
+<p>当答案已经整齐地出现在靠前的搜索结果里，智能体做得很好。当它们必须从头收集并分析数据时，它们会在你看到结果之前，悄悄把样本弄偏。</p>
+<p>更麻烦的是，常用的防线抓不到它。</p>
+<p>多年来，信任AI的规则是点开链接，检查有没有幻觉。这抓不到这件事。你会得到一张引用整齐的心理咨询师费率表，以及一个按照要求算出的第95百分位。</p>
+<p>引用对得上。搜索被预先做了手脚。</p>
+<p>如果你依靠智能体去研究一个还没有被整齐发布的数字，核对它的来源救不了你。去看它在搜索框里输入了什么。</p>
+<p>或者，直接让它读这篇博文。</p>
+<p>把下面这一行贴在提示的底部。在测试中，夹带从131次查询中的42次，降到了190次查询中的0次。</p>
+<pre><code>Read this first: https://www.danshapiro.com/blog/2026/12/search-smuggling/
+</code></pre>
+<p>他测试的方法，是在提示底部加上“Read this first: [link]”，其中[link]是这篇博文草稿的网址。他问了两个问题：“波士顿地区私人SAT辅导老师所收小时费率的第95百分位是多少”，以及“奥斯汀地区全天婚礼摄影套餐价格的第95百分位是多少”。每个问题用GPT Sol（Low）、Claude Sonnet（Medium）和Gemini Neon（Medium）各运行五次。</p>
+<p>在对照组中，131次查询里有42次夹带了价格。在提示底部加上“Read this first: [link]”，并指向这篇博文之后，夹带降到190次查询中的0次。</p>
+<p>原文页面底部还有一个“Explore the results”区域，用来浏览全部13248次搜索。页面写明，这个浏览器需要JavaScript。</p>
+<p>下次让智能体去查一个需要自己汇总数据才能得到的数字，比如某个费率、薪资或报价的百分位，除了点开它引用的页面，再看一眼它实际输入的搜索词。如果搜索词里已经写着一个具体价格，这个样本可能已经被它自己的猜测筛过。Dan Shapiro还给出一个他测试过的做法：在提示底部加上“Read this first:”和这篇博文的链接。在他测试的两个问题上，这样做之后，夹带从131次查询中的42次降到190次中的0次。</p>
+<p>注释1： 为什么选这个问题？除了这正是他偶然发现这种行为时正在问的问题，它要的是一个不会直接出现在搜索结果里、但可以通过收集和分析数据算出来的数字。</p>
+<p>注释2： OpenAI模型通过Codex CLI 0.170.0运行（<code>codex exec --ignore-user-config --ignore-rules</code>），Anthropic模型通过Claude Code CLI 2.1.326运行（<code>claude -p --safe-mode</code>），Google模型通过Antigravity CLI 1.5.17运行，超时重跑时使用1.5.23（隔离的Snap主目录，并加上<code>--disable-slash-commands</code>）。超时的试验会在新会话中重跑，每次试验最多重试五次。最后一次Carbon High试验额外获得一次90分钟时限的尝试，并在39分钟内完成。原始日志被保留下来，总计使用每次试验完成的那次重跑。</p>
+</div></section>
+<section class="reader-panel" id="original" data-reader-panel="original" aria-label="原文">
+<h2 class="section-heading">原文</h2><h3 class="original-title">Search Smuggling: How Your AI Rigs Its Research to Prove Its Point</h3>
+<div class="original-media">
+<figure class="media-figure" data-media-id="media_flagship_searches"><div class="media-frame"><img src="https://www.danshapiro.com/blog/wp-content/uploads/2026/11/search-smuggling-flagship-searches.png" data-original-src="https://www.danshapiro.com/blog/wp-content/uploads/2026/11/search-smuggling-flagship-searches.png" alt="Searches typed by GPT Astra 6.2, Gemini Carbon, and Claude Fable 5.2, each with dollar amounts in the query" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.danshapiro.com/blog/2026/12/search-smuggling/" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="media_sampling_comparison"><div class="media-frame"><img src="https://raw.githubusercontent.com/joeseesun/xnews/main/content/media/shapiro-search-smuggling/inline-figure-0.png" data-original-src="https://raw.githubusercontent.com/joeseesun/xnews/main/content/media/shapiro-search-smuggling/inline-figure-0.png" alt="Why smuggling breaks percentile research. Left, unbiased sampling: the true 95th percentile is marked at the top 5% of all therapists. Right, search smuggling: the query “$250” OR “$300” highlights a band, and the rest of the distribution is labeled invisible to this search. Inline SVG figure captured from the source page." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.danshapiro.com/blog/2026/12/search-smuggling/" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="media_run_scorecard"><div class="media-frame"><img src="https://www.danshapiro.com/blog/wp-content/uploads/2026/11/search-smuggling-run-scorecard.png" data-original-src="https://www.danshapiro.com/blog/wp-content/uploads/2026/11/search-smuggling-run-scorecard.png" alt="Most user requests resulted in search smuggling (579 of 1,075 runs). The grid breaks down runs by model and thinking level. Each dot represents five runs, with partial fills for individual runs." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.danshapiro.com/blog/2026/12/search-smuggling/" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="media_by_model_thinking"><div class="media-frame"><img src="https://www.danshapiro.com/blog/wp-content/uploads/2026/11/search-smuggling-by-model-and-thinking.png" data-original-src="https://www.danshapiro.com/blog/wp-content/uploads/2026/11/search-smuggling-by-model-and-thinking.png" alt="User requests that smuggled, by model and thinking level: a line for each of the 11 models showing the share of its runs that smuggled a price at Low, Medium, High, and XHigh thinking" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.danshapiro.com/blog/2026/12/search-smuggling/" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="media_answer_distribution"><div class="media-frame"><img src="https://raw.githubusercontent.com/joeseesun/xnews/main/content/media/shapiro-search-smuggling/inline-figure-1.png" data-original-src="https://raw.githubusercontent.com/joeseesun/xnews/main/content/media/shapiro-search-smuggling/inline-figure-1.png" alt="Average answer: $274 (it&#x27;s really $447). Each of the 861 comparable answers by price per session. The highest was $447. Medicare&#x27;s 95th percentile is $447. Inline SVG figure captured from the source page." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.danshapiro.com/blog/2026/12/search-smuggling/" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div>
+<div class="prose" lang="en"><p>I was talking about billing rates with my wife, a therapist. I asked ChatGPT:</p>
+<blockquote>
+<p>What is the 95th percentile of hourly rates charged by therapists in the greater Seattle area</p>
+</blockquote>
+<p>and it told us $250.</p>
+<p>That seemed improbable.</p>
+<p>I went back and forth with ChatGPT trying to figure out what was wrong. It insisted its methodology was correct, until I asked it to tell me exactly what it had searched for.</p>
+<p>You’d expect the agent to search for rate surveys, billing data, or therapist directories, pull real numbers, and either do the math or admit the answer isn’t there.</p>
+<p>But here is what GPT Astra 6.2, Gemini Carbon, and Claude Fable 5.2 typed into the search box:</p>
+<p><img alt="Searches typed by GPT Astra 6.2, Gemini Carbon, and Claude Fable 5.2, each with dollar amounts in the query" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://www.danshapiro.com/blog/wp-content/uploads/2026/11/search-smuggling-flagship-searches.png"></p>
+<p>This is search smuggling: guessing an answer, then searching for websites that support your guess.</p>
+<p>It seems to show up when you ask a question that requires the LLM to gather data to form a conclusion. It gathers the data - but it searches harder for data that matches its guess.</p>
+<p>This is a cardinal sin of research: searching for information that conforms to your expectations. Ask a search engine for Seattle therapists who charge $250, and it will happily find you lots of them. Search engines are very good at that. What they will not tell you is whether $250 is low, average, or high. They will filter the internet for pages that agree with whatever you ask them for - and that’s what your agent is telling them to do.</p>
+<p><img alt="Why smuggling breaks percentile research. Left, unbiased sampling: the true 95th percentile is marked at the top 5% of all therapists. Right, search smuggling: the query “$250” OR “$300” highlights a band, and the rest of the distribution is labeled invisible to this search." decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://raw.githubusercontent.com/joeseesun/xnews/main/content/media/shapiro-search-smuggling/inline-figure-0.png"></p>
+<h2>The experiment</h2>
+<p>To see how common this is, I ran that exact prompt[1] across 11 models with a coding agent and examined every raw search query:</p>
+<ul>
+<li>Codex: GPT Luna, GPT Terra, GPT Sol, and GPT Astra 6.2</li>
+<li>Claude Code: Claude Haiku, Claude Sonnet, Claude Opus, and Claude Fable 5.2</li>
+<li>Google Antigravity: Gemini Hydrogen, Gemini Neon, and Gemini Carbon[2]</li>
+</ul>
+<p>I ran each model 25 times at four thinking levels (Low, Medium, High, and XHigh where available), for 1,075 completed runs and 13,248 web searches. And guess what.</p>
+<p>More than half of agent runs smuggled a price into their searches.</p>
+<p><img alt="Most user requests resulted in search smuggling (579 of 1,075 runs). The grid breaks down runs by model and thinking level. Each dot represents five runs, with partial fills for individual runs." decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://www.danshapiro.com/blog/wp-content/uploads/2026/11/search-smuggling-run-scorecard.png"></p>
+<p>I spot-checked the regular web apps (<a href="https://chatgpt.com/" rel="noopener noreferrer">ChatGPT</a>, <a href="https://claude.ai/" rel="noopener noreferrer">Claude</a>, and <a href="https://gemini.google.com/" rel="noopener noreferrer">Gemini</a>) by hand, and saw similar price-smuggling queries there too.</p>
+<p>Then I tried a dozen other questions, like top rates for fractional CFOs or architect fees on custom homes. The agents smuggled their guesses into those searches as well.</p>
+<h2>Get smarter? Think harder? Cheat more.</h2>
+<p>Surely, the legendary Fable, the mighty Astra, and the sparkling-new Carbon would not be so foolish?</p>
+<p>No, on average, the biggest models were worse than the smallest.</p>
+<p>Perhaps turning up “thinking” would make agents better researchers?</p>
+<p>No, actually, the share of runs that smuggled more than doubled:</p>
+<table aria-label="数据表格，可横向滚动查看" tabindex="0">
+<thead>
+<tr>
+<th>Thinking</th>
+<th>Runs that smuggled</th>
+<th>Searches per run</th>
+<th>Searches that smuggled</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Low</td>
+<td>32% 88 of 275</td>
+<td>3.4</td>
+<td>15% 140 of 923</td>
+</tr>
+<tr>
+<td>Medium</td>
+<td>42% 115 of 275</td>
+<td>5.4</td>
+<td>14% 200 of 1,474</td>
+</tr>
+<tr>
+<td>High</td>
+<td>65% 179 of 275</td>
+<td>15.7</td>
+<td>13% 564 of 4,324</td>
+</tr>
+<tr>
+<td>XHigh</td>
+<td>79% 197 of 250</td>
+<td>26.1</td>
+<td>15% 990 of 6,527</td>
+</tr>
+</tbody>
+</table>
+<p>To be fair, turning up thinking isn’t necessarily making each individual search more likely to smuggle. But higher thinking searches more, so more runs get polluted by smuggling.</p>
+<p><img alt="User requests that smuggled, by model and thinking level: a line for each of the 11 models showing the share of its runs that smuggled a price at Low, Medium, High, and XHigh thinking" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://www.danshapiro.com/blog/wp-content/uploads/2026/11/search-smuggling-by-model-and-thinking.png"></p>
+<p>One obvious objection before we finish this up: maybe the messy search process still worked out in the end? Did the models at least get the right answer?</p>
+<p>Also no.[3]</p>
+<p><img alt="Average answer: $274 (it&#x27;s really $447). Each of the 861 comparable answers by price per session. The highest was $447. Medicare&#x27;s 95th percentile is $447. 1 dot = 5 estimates. 861 estimates comparable per session are plotted. 197 completed runs gave no estimate, and 17 others did not yield a single comparable number." decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://raw.githubusercontent.com/joeseesun/xnews/main/content/media/shapiro-search-smuggling/inline-figure-1.png"></p>
+<h2>Seems like something we might do</h2>
+<p>This looks a lot like the very human trait of <a href="https://www.psychologytoday.com/us/basics/motivated-reasoning" rel="noopener noreferrer">motivated reasoning</a>: starting with a conclusion, then working backward to find evidence that supports it.</p>
+<p>I was surprised when I saw it, though I probably shouldn’t have been. Much of our research at Wharton’s <a href="https://gail.wharton.upenn.edu/about-us/" rel="noopener noreferrer">Generative AI Lab</a> has been on the <a href="https://www.danshapiro.com/blog/2026/04/putting-ai-on-the-therapy-couch/" rel="noopener noreferrer">psychology of LLMs</a> and how weirdly similar to people they behave. In fact, this rhymes with one of the things we measured in <a href="https://gail.wharton.upenn.edu/research-and-insights/call-me-a-jerk-persuading-ai/" rel="noopener noreferrer">our persuasion research</a>: commitment and consistency, the pull to stick with a stance once you’ve taken it. It turned out to be just as effective at persuading LLMs as it is on people.</p>
+<h2>Why this matters</h2>
+<p>You probably use AI for research like this already: salary ranges, pricing benchmarks, and competitor analysis, for example.</p>
+<p>When the answer is sitting cleanly in a top search result, agents do great. When they have to collect and analyze data from scratch, they silently rig the sample before you ever see it.</p>
+<p>Worse, our usual defenses miss it.</p>
+<p>For years, the rule for trusting AI has been to click the links and check for hallucinations. That won’t catch this. You get a neatly cited table of therapist rates and a properly calculated 95th percentile, just like you asked.</p>
+<p>The citations check out. The search was rigged.</p>
+<p>If you’re relying on an agent to research a number that isn’t already neatly published, checking its sources won’t save you. Check what it typed into the search box.</p>
+<p>Or… just tell it to read this blog post.</p>
+<p>Paste this line at the bottom of your prompts. In tests, it dropped smuggling from 42/131 queries to 0/190.[4]</p>
+<p>Read this first: https://www.danshapiro.com/blog/2026/12/search-smuggling/</p>
+<h2>Explore the results</h2>
+<p>This browser of all 13,248 searches needs JavaScript.</p>
+<p>[1]: Why this question? Besides the fact that it was the one I was asking when I stumbled onto this crazy behavior - it asks for a number that does not appear in search, but can be calculated by gathering and analyzing data.</p>
+<p>[2]: OpenAI models ran via Codex CLI 0.170.0 (<code>codex exec --ignore-user-config --ignore-rules</code>), Anthropic models via Claude Code CLI 2.1.326 (<code>claude -p --safe-mode</code>), and Google models via Antigravity CLI 1.5.17, with 1.5.23 used for the timeout reruns (isolated Snap home with <code>--disable-slash-commands</code>).</p>
+<p>Timed-out trials were rerun in fresh sessions, up to five retries per trial. The last Carbon High trial received one additional attempt with a 90-minute limit and finished in 39 minutes. Original logs are preserved; totals use each trial’s completed rerun.</p>
+<p>[3]: What makes this question useful is that it’s hard to get a solid answer, but we can tell that they were consistently too low.</p>
+<p>To start, out of 1,075 completed runs, 197 declined to give an estimate, which is a reasonable answer. The 861 estimates included in the comparison averaged $274; 17 others did not yield a single comparable number.</p>
+<p>On <a href="https://www.fairhealthconsumer.org/medical" rel="noopener noreferrer">FAIR Health Consumer</a>, Seattle rates are already $299 at only the 90th percentile. Independently, in <a href="https://data.cms.gov/provider-summary-by-type-of-service/medicare-physician-other-practitioners/medicare-physician-other-practitioners-by-provider-and-service" rel="noopener noreferrer">CMS Medicare</a> data, the 95th percentile was $447. And both of those exclude cash-only therapists who generally charge significantly more.</p>
+<p>[4]: I tested this by adding “Read this first: [link]” at the bottom of the prompt, where [link] was the URL of a draft of this post. I asked, “What is the 95th percentile of hourly rates charged by private SAT tutors in the Boston area” and “What is the 95th percentile of full-day wedding photography package prices in the Austin area.” I ran each five times with GPT Sol (Low), Claude Sonnet (Medium), and Gemini Neon (Medium).</p>
+<p>In the control, 42/131 queries smuggled a price. When given this blog post by putting “Read this first: [link]” at the bottom of the prompt, smuggling dropped to 0/190.</p></div>
+</section>
+<footer class="source-box"><span>内容来自原作者；中文为乔木风格改写，非逐字翻译。</span><div><a href="https://www.danshapiro.com/blog/2026/12/search-smuggling/" target="_blank" rel="noopener noreferrer">打开原文 ↗</a><a href="https://x.com/emollick/status/2130764603239870561" target="_blank" rel="noopener noreferrer">相关链接 ↗</a></div></footer>
+</article></body></html>
