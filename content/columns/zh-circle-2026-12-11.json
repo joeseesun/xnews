@@ -1,0 +1,227 @@
+{
+  "id": "zh-circle-2026-12-11",
+  "type": "curated_column",
+  "column": "zh-circle",
+  "date": "2026-12-11",
+  "published_at": "2026-12-11T00:00:00+08:00",
+  "ingested_at": "2026-12-11T20:00:00+08:00",
+  "title": "达里奥解释为何不让中国人用 Claude，OpenAI 在上海注册供应链子公司",
+  "dek": "《时代》把 2026 年度人物给了 Anthropic CEO 达里奥，Michael Guo 转出他第一次公开阐述为何禁止中国人使用 Anthropic 大模型的采访片段。同一天，歸藏贴出报道：OpenAI 在上海注册了全资子公司奥链，经营范围包括供应链管理。",
+  "tags": [
+    "中文圈",
+    "专栏"
+  ],
+  "sources": [
+    {
+      "author": "Michael Guo",
+      "handle": "Michaelzsguo",
+      "url": "https://x.com/Michaelzsguo/status/2131058125587533950",
+      "published_at": "2026-12-10T16:07:04+00:00"
+    },
+    {
+      "author": "Michael Guo",
+      "handle": "Michaelzsguo",
+      "url": "https://x.com/Michaelzsguo/status/2131192733242995058",
+      "published_at": "2026-12-11T01:01:57+00:00"
+    },
+    {
+      "author": "Michael Guo",
+      "handle": "Michaelzsguo",
+      "url": "https://x.com/Michaelzsguo/status/2131214328141672818",
+      "published_at": "2026-12-11T02:27:46+00:00"
+    },
+    {
+      "author": "宝玉",
+      "handle": "dotey",
+      "url": "https://x.com/dotey/status/2131074983820488976",
+      "published_at": "2026-12-10T17:14:04+00:00"
+    },
+    {
+      "author": "宝玉",
+      "handle": "dotey",
+      "url": "https://x.com/dotey/status/2131191299965407338",
+      "published_at": "2026-12-11T00:56:16+00:00"
+    },
+    {
+      "author": "AB Kuai.Dong",
+      "handle": "_FORAB",
+      "url": "https://x.com/_FORAB/status/2131193859493531969",
+      "published_at": "2026-12-11T01:06:26+00:00"
+    },
+    {
+      "author": "AB Kuai.Dong",
+      "handle": "_FORAB",
+      "url": "https://x.com/_FORAB/status/2131208449111511341",
+      "published_at": "2026-12-11T02:04:24+00:00"
+    },
+    {
+      "author": "铁锤人",
+      "handle": "lxfater",
+      "url": "https://x.com/lxfater/status/2131220702673912096",
+      "published_at": "2026-12-11T02:53:06+00:00"
+    },
+    {
+      "author": "思维怪怪",
+      "handle": "0xLogicrw",
+      "url": "https://x.com/0xLogicrw/status/2131226726554644784",
+      "published_at": "2026-12-11T03:17:02+00:00"
+    },
+    {
+      "author": "歸藏(guizang.ai)",
+      "handle": "op7418",
+      "url": "https://x.com/op7418/status/2131285399347864012",
+      "published_at": "2026-12-11T07:10:11+00:00"
+    },
+    {
+      "author": "思维怪怪",
+      "handle": "0xLogicrw",
+      "url": "https://x.com/0xLogicrw/status/2131288683475345538",
+      "published_at": "2026-12-11T07:23:14+00:00"
+    },
+    {
+      "author": "Max For AI",
+      "handle": "MaxForAI",
+      "url": "https://x.com/MaxForAI/status/2131351736162107666",
+      "published_at": "2026-12-11T11:33:47+00:00"
+    },
+    {
+      "author": "Orange AI",
+      "handle": "oran_ge",
+      "url": "https://x.com/oran_ge/status/2131177352801738878",
+      "published_at": "2026-12-11T00:00:50+00:00"
+    },
+    {
+      "author": "Orange AI",
+      "handle": "oran_ge",
+      "url": "https://x.com/oran_ge/status/2131186788010225728",
+      "published_at": "2026-12-11T00:38:20+00:00"
+    },
+    {
+      "author": "向阳乔木",
+      "handle": "vista8",
+      "url": "https://x.com/vista8/status/2131188596875173979",
+      "published_at": "2026-12-11T00:45:31+00:00"
+    },
+    {
+      "author": "向阳乔木",
+      "handle": "vista8",
+      "url": "https://x.com/vista8/status/2131188864341672225",
+      "published_at": "2026-12-11T00:46:35+00:00"
+    },
+    {
+      "author": "向阳乔木",
+      "handle": "vista8",
+      "url": "https://x.com/vista8/status/2131277965992570928",
+      "published_at": "2026-12-11T06:40:38+00:00"
+    },
+    {
+      "author": "向阳乔木",
+      "handle": "vista8",
+      "url": "https://x.com/vista8/status/2131195094149792245",
+      "published_at": "2026-12-11T01:11:20+00:00"
+    },
+    {
+      "author": "向阳乔木",
+      "handle": "vista8",
+      "url": "https://x.com/vista8/status/2131264583633670213",
+      "published_at": "2026-12-11T05:47:28+00:00"
+    },
+    {
+      "author": "向阳乔木",
+      "handle": "vista8",
+      "url": "https://x.com/vista8/status/2131281978834198623",
+      "published_at": "2026-12-11T06:56:35+00:00"
+    },
+    {
+      "author": "歸藏(guizang.ai)",
+      "handle": "op7418",
+      "url": "https://x.com/op7418/status/2131296264260317406",
+      "published_at": "2026-12-11T07:53:21+00:00"
+    },
+    {
+      "author": "歸藏(guizang.ai)",
+      "handle": "op7418",
+      "url": "https://x.com/op7418/status/2131321635433283778",
+      "published_at": "2026-12-11T09:34:10+00:00"
+    },
+    {
+      "author": "歸藏(guizang.ai)",
+      "handle": "op7418",
+      "url": "https://x.com/op7418/status/2131309960462262722",
+      "published_at": "2026-12-11T08:47:47+00:00"
+    },
+    {
+      "author": "歸藏(guizang.ai)",
+      "handle": "op7418",
+      "url": "https://x.com/op7418/status/2131316923136963010",
+      "published_at": "2026-12-11T09:15:27+00:00"
+    },
+    {
+      "author": "Gorden Sun",
+      "handle": "Gorden_Sun",
+      "url": "https://x.com/Gorden_Sun/status/2131229879379366251",
+      "published_at": "2026-12-11T03:29:34+00:00"
+    },
+    {
+      "author": "图拉鼎",
+      "handle": "tualatrix",
+      "url": "https://x.com/tualatrix/status/2131260871833973165",
+      "published_at": "2026-12-11T05:32:43+00:00"
+    },
+    {
+      "author": "图拉鼎",
+      "handle": "tualatrix",
+      "url": "https://x.com/tualatrix/status/2131241752694755365",
+      "published_at": "2026-12-11T04:16:45+00:00"
+    },
+    {
+      "author": "小互",
+      "handle": "xiaohu",
+      "url": "https://x.com/xiaohu/status/2131158080092299657",
+      "published_at": "2026-12-10T22:44:15+00:00"
+    },
+    {
+      "author": "小互",
+      "handle": "xiaohu",
+      "url": "https://x.com/xiaohu/status/2131205741000450366",
+      "published_at": "2026-12-11T01:53:39+00:00"
+    },
+    {
+      "author": "郭宇 guoyu.eth",
+      "handle": "turingou",
+      "url": "https://x.com/turingou/status/2131335230892146768",
+      "published_at": "2026-12-11T10:28:11+00:00"
+    },
+    {
+      "author": "Max For AI",
+      "handle": "MaxForAI",
+      "url": "https://x.com/MaxForAI/status/2131070940914295090",
+      "published_at": "2026-12-10T16:58:00+00:00"
+    },
+    {
+      "author": "宝玉",
+      "handle": "dotey",
+      "url": "https://x.com/dotey/status/2131158240939422088",
+      "published_at": "2026-12-10T22:44:54+00:00"
+    },
+    {
+      "author": "小弟调调",
+      "handle": "jaywcjlove",
+      "url": "https://x.com/jaywcjlove/status/2131226503883231567",
+      "published_at": "2026-12-11T03:16:09+00:00"
+    },
+    {
+      "author": "Geek",
+      "handle": "geekbb",
+      "url": "https://x.com/geekbb/status/2131200187502850076",
+      "published_at": "2026-12-11T01:31:35+00:00"
+    },
+    {
+      "author": "小弟调调",
+      "handle": "jaywcjlove",
+      "url": "https://x.com/jaywcjlove/status/2131302485302366663",
+      "published_at": "2026-12-11T08:18:04+00:00"
+    }
+  ],
+  "body_md": "《时代》周刊把 2026 年度人物给了 Anthropic CEO 达里奥·阿莫迪。北京时间今天上午，Michael Guo 转出一段采访视频，说这是达里奥第一次公开阐述，为什么禁止中国人使用 Anthropic 的大模型。这条帖子的点赞很快超过四千。\n\n同一天下午，歸藏贴出 IT之家的报道：OpenAI 在华首家子公司「奥链」落地，布局供应链管理、软件开发等业务。工商信息显示，奥链（上海）供应链管理有限公司 2026 年 10 月 12 日成立，由美国 OAI International, Inc. 控股，认缴资本 50 万元。\n\n## 年度人物之后，达里奥把对中国的理由说开了\n\n#### Michael Guo [@Michaelzsguo](https://x.com/Michaelzsguo)\n\n零点刚过，Michael Guo 先发了一句：中国人民的「老朋友」，让无数人恨得牙痒痒的达里奥·阿莫迪同志，荣膺《时代》周刊年度人物。\n\n早上 9 点，他转出采访视频：Anthropic CEO 达里奥第一次公开阐述为什么他禁止中国人使用 Anthropic 大模型。\n\n视频里，达里奥说，他刚才的意思并不是要把中共从地图上抹去。他说，技术或许会提供给所有人，但由民主国家来制定规则。他真正想阻止的，是高度威权的政府对大量人口实施的严重人权侵犯和严酷压迫。他接着提到香港和维吾尔人的遭遇，并问，如果这些再得到强大 AI 的加持，会发生什么。\n\n一个多小时后，他又补了一句：这家伙把黄仁勋和小扎也狂扁了一通。\n\n来源：[年度人物](https://x.com/Michaelzsguo/status/2131058125587533950) · [第一次公开阐述](https://x.com/Michaelzsguo/status/2131192733242995058) · [也扁了黄仁勋和小扎](https://x.com/Michaelzsguo/status/2131214328141672818)\n\n#### 宝玉 [@dotey](https://x.com/dotey)\n\n凌晨，宝玉译出采访里另一段问答。一边收了英伟达 100 亿美元投资，一边反对英伟达的芯片政策，达里奥的解释是：买糖不必认同糖老板的政治观点。\n\n他说，我们是一家公司，是经济活动的一部分，愿意向在许多问题上与我们意见不同的人买卖产品。主持人追问，你们确实会这样对客户说。达里奥回答，他们针对极端行为设置防护限制，不会告诉客户应该相信什么，只是告诉客户不要用他们的 AI 发动网络攻击、制造生物武器。\n\n早上，宝玉又译了 CBS《60 分钟》预告里的那段。达里奥说，芯片行业的人，或者开发普通软件的人，比如 Facebook、Meta 这样的公司，看待这个问题的角度是：如果造出的东西不安全，就可以停下来，或者这只是个工程问题，找到漏洞修掉就行。主持人问，假设来说，你是指黄仁勋和马克·扎克伯格吗？达里奥回：那样的人。\n\n达里奥接着说，问题并不是某一个特定的漏洞，这是一项更复杂、更不可预测的技术。他说自己一直试图让传统科技界明白，这项技术有本质的不同，AI 领域需要生物科技、制药界那种高度重视安全的职业理念。被问到总统是否理解这一点时，他挑出特朗普的一句话：超级智能会非常厉害，可能会厉害过头。\n\n来源：[买糖不必认同糖老板](https://x.com/dotey/status/2131074983820488976) · [「那样的人」](https://x.com/dotey/status/2131191299965407338)\n\n#### AB Kuai.Dong [@_FORAB](https://x.com/_FORAB)\n\nAB Kuai.Dong 早上的判断更直接。他说，Anthropic 创始人 Dario Amodei 批评黄仁勋、扎克伯格这类人并不懂 AI 的复杂性，他们只会按传统技术领域那样，以为出了安全问题，就能像修软件故障一样随时叫停或打补丁，而自己才是与众不同的。老哥这是越来越飘了。\n\n稍后他又问：就没一个人觉得不太对么？Anthropic 的老板说，他在做重大决策时，喜欢把决定讲给自家的马，而且马的反应会影响他的决策，效果出奇的好。\n\n来源：[越来越飘了](https://x.com/_FORAB/status/2131193859493531969) · [讲给自家的马](https://x.com/_FORAB/status/2131208449111511341)\n\n#### 铁锤人 [@lxfater](https://x.com/lxfater)\n\n铁锤人把封面和这段话放在一起看。人刚单人登上《时代》封面，达里奥就说黄仁勋和扎克伯格这类人不懂 AI。\n\n他说，说扎克伯格还行，说老黄是不要芯片了吗？是谁给他的勇气呢？去年《时代》封面还是黄仁勋、扎克伯格、马斯克、奥特曼和 Dario 一堆人挤在一起，今年只剩 Dario 一个人。\n\n来源：[不要芯片了吗](https://x.com/lxfater/status/2131220702673912096)\n\n#### 思维怪怪 [@0xLogicrw](https://x.com/0xLogicrw)\n\n思维怪怪对照了原片，认为这波话题很大程度上是节目组自己挑起来的。\n\n他说，原片里达里奥并没有主动点黄仁勋的名，只泛指芯片行业和像 Facebook、Meta 这样做普通软件的高管。真正把两位 CEO 名字递到嘴边的是采访人 Ross Douthat，达里奥只简短回了句「像那样的人」。可《60 分钟》发推推广时抹掉了主持人的引导，直接把两人名字顶进开篇。三个半小时前，节目组发的常规预告还不到 5 万浏览，换上这条带人名的切片后很快冲破 345 万。\n\n他也提到结尾。达里奥没有正面回答总统懂不懂，而是搬出特朗普最近的话，夸总统说得挺对。完整访谈定于北京时间 12 月 14 日早上 8 点播出。\n\n来源：[标题党是节目组挑起来的](https://x.com/0xLogicrw/status/2131226726554644784)\n\n## OpenAI 在上海注册了一家供应链公司\n\n#### 歸藏(guizang.ai) [@op7418](https://x.com/op7418)\n\n下午 3 点过后，歸藏贴出 IT之家的报道截图，配了一句：OpenAI 在中国注册了全资子公司，不知道要来做啥业务。\n\n截图里的报道说，国家企业信用信息公示系统显示，奥链（上海）供应链管理有限公司于 2026 年 10 月 12 日成立，由美国 OAI International, Inc. 控股，法定代表人、财务负责人兼董事是 OpenAI 税务与贸易事务副总裁 Stephen Anthony Bonovich。\n\n![歸藏贴出的 IT之家报道截图，标题是 OpenAI 在华首家子公司「奥链」落地](https://pbs.twimg.com/media/HZPYxZwagAATEia.jpg?name=orig)\n\n来源：[不知道要来做啥业务](https://x.com/op7418/status/2131285399347864012)\n\n#### 思维怪怪 [@0xLogicrw](https://x.com/0xLogicrw)\n\n思维怪怪把这家公司的工商信息整理了一遍。奥链注册地在上海自贸试验区，为外国法人独资企业，认缴注册资本 50 万元人民币。OAI International, Inc. 隶属于 OpenAI 的营利性实体 OpenAI Group PBC，也是 OpenAI 在爱尔兰、英国和日本三家海外子公司的直接控股方。\n\n他对比了经营范围。OpenAI 过去在海外设立的子公司，主要围绕 API 和 ChatGPT 企业、教育、商业版做本地运营与商业化。上海这家除软件开发外，明确涵盖供应链管理、货物进出口、采购代理、工程管理、工业设计，以及电子产品和机械设备销售。\n\n他也串了此前的报道。OpenAI 早在 2024 年便开始接触中国的苹果供应链厂商。今年 9 月有媒体报道称，立讯精密已拿到至少一款 OpenAI 消费设备的组装合同，歌尔股份也接洽过扬声器模组等零部件供应。2025 年，OpenAI 花约 65 亿美元收购了苹果前设计总监 Jony Ive 创办的 AI 硬件公司 io。\n\n![奥链（上海）供应链管理有限公司的营业执照信息](https://pbs.twimg.com/media/HZPbtrsbQAAUCoW.png?name=orig)\n\n来源：[奥链的工商信息](https://x.com/0xLogicrw/status/2131288683475345538)\n\n#### Max For AI [@MaxForAI](https://x.com/MaxForAI)\n\n晚上，Max For AI 引用《财经》的报道，说 OpenAI 在中国大陆成立了第一家全资子公司。他补充，OpenAI 发言人向路透社确认，成立这家公司的目的是支持供应链业务。\n\n他说，如果此前的报道属实，OpenAI 目前正在研发约五款硬件产品，首款预计于 2027 年发布。从苹果、特斯拉到今天的 OpenAI，硅谷科技公司似乎总在重复同一个故事：在美国定义下一代消费电子产品，再借助中国的工业体系将它变成现实。\n\n他的收束是：中国大陆用户至今还无法正式合规使用 ChatGPT，但 OpenAI 的下一代消费电子产品，很可能需要依靠中国供应链才能实现规模化生产。\n\n![奥链（上海）供应链管理有限公司的企业信息页](https://pbs.twimg.com/media/HZQVGVtbcAAswNM.jpg?name=orig)\n\n来源：[第一家全资子公司](https://x.com/MaxForAI/status/2131351736162107666)\n\n## 模型拒了做 PPT，开发者继续交产品\n\n#### Orange AI [@oran_ge](https://x.com/oran_ge)\n\n早上 8 点，Orange AI 说昨天遇到一件非常离谱的事。他让 Fable 和 Opus 帮他生成一个介绍他们 Agent Cola 的 PPT，它直接拒绝服务，理由是「开发竞争模型产品」。\n\n他说，这打击范围太大了。先不说 Agent 和 model 都被拉到竞争关系合不合理，我只是让你生成一个 PPT 而已。\n\n半小时后，他转了一条基准测试：微软的新模型 MAI Code 2.1 智能水平达到 Astra 水平，但价格只要十分之一。他说，加上 Muse Ember 的发布，感觉海外这波二线模型厂商的追赶速度明显上来了，价格也都明显下来了。即将进入爽用阶段？\n\n来源：[只是让你生成一个 PPT](https://x.com/oran_ge/status/2131177352801738878) · [价格只要十分之一](https://x.com/oran_ge/status/2131186788010225728)\n\n#### 向阳乔木 [@vista8](https://x.com/vista8)\n\n上午，向阳乔木发了一段演示：这个开源的音频转写模型速度太牛逼了。他用的是 Cohere 2 Nano 模型的 8bit 量化版，说这是人人可用的实时音视频转写字幕。\n\n一分钟后他补充，Nano 版本好像只有 500M 左右大小，确实 SOTA。又过了一会儿，他说目前是这套组合就实现了全球播客电台实时字幕。\n\n下午有人回复他，测试中文、日文对齐时很多基本的字都缺失，对齐结果很糟糕。他回：对，还有不支持 prompt 专业词注入好像。不过速度是真快。\n\n![向阳乔木用来做全球播客电台实时字幕的组合](https://pbs.twimg.com/media/HZOA6jtawAAzl34.jpg?name=orig)\n\n来源：[实时音视频转写字幕](https://x.com/vista8/status/2131188596875173979) · [全球播客电台实时字幕](https://x.com/vista8/status/2131188864341672225) · [速度是真快](https://x.com/vista8/status/2131277965992570928)\n\n#### 向阳乔木 [@vista8](https://x.com/vista8)\n\n上午 9 点，向阳乔木介绍了 AllinOne 的阅读产品：音频、视频、Youtube、小宇宙，全变成可以读的内容。他说这次的亮点是，点击生成幻灯片卡片，阅读体验升级。预计下周开源。\n\n配图是一个叫 Sip 的阅读界面。左边是订阅列表，中间是播客和视频转成的文字稿，右边是按段落生成的幻灯片卡片。\n\n![Sip 阅读界面，播客文字稿旁边是幻灯片卡片](https://pbs.twimg.com/media/HZOGVDaaQAAFlUo.jpg?name=orig)\n\n来源：[AllinOne 的阅读产品](https://x.com/vista8/status/2131195094149792245)\n\n#### 向阳乔木 [@vista8](https://x.com/vista8)\n\n下午，scomper 说用 Rockshot 这一个软件代替了 CleanShot X、Dropover、Bob，而且还是免费的。向阳乔木回复：哇，感谢推荐，Logo 也邀请枯白帮重新设计，哪怕是免费工具，也要认真对待。\n\n傍晚他又说，自己发现 Antigravity 提供的 Opus 5.5 用量挺棒的。出方案开发前让 Neon 和 Opus 5.5 讨论出共识，再开发，效果往往更好。简单开发，其实不需要 Orca 这种 Agent 编排 ADE 工具。\n\n来源：[哪怕是免费工具](https://x.com/vista8/status/2131264583633670213) · [Neon 和 Opus 5.5 先讨论](https://x.com/vista8/status/2131281978834198623)\n\n#### 歸藏(guizang.ai) [@op7418](https://x.com/op7418)\n\n歸藏今天继续发 Midjourney V9 的测试图。下午他发了一组中式赛博朋克角色设定图。傍晚又发了一组，说可能这种风格更像人物设定图一些。\n\n他还推荐了一篇讲怎么用 AI 做好像素风游戏的长文：如果最近在用 AI 做像素类游戏的话，推荐看看，写得很好。\n\n另外他说，Codex 又改回了之前的单列侧边栏布局，大幅精简了视觉信息架构，看起来舒服多了。\n\n![歸藏用 Midjourney V9 生成的中式赛博朋克角色设定图之一](https://pbs.twimg.com/media/HZPimDUa4AA9Niq.jpg?name=orig)\n\n![Codex 改回单列侧边栏后的界面](https://pbs.twimg.com/media/HZP1Rj8aQAAv3bh.jpg?name=orig)\n\n来源：[中式赛博朋克角色设定图](https://x.com/op7418/status/2131296264260317406) · [更像人物设定图](https://x.com/op7418/status/2131321635433283778) · [像素风游戏长文](https://x.com/op7418/status/2131309960462262722) · [Codex 单列侧边栏](https://x.com/op7418/status/2131316923136963010)\n\n#### Gorden Sun [@Gorden_Sun](https://x.com/Gorden_Sun)\n\nGorden Sun 中午宣布，他的图片 PPT 转可编辑 PPTX 技能，被 Banana 3 干死了。\n\n他说，在 Gemini Flow 里使用 SVG Editor 工具，可以把复杂排版的 PPT 图片直接拆分成可编辑的层。文字可以编辑、改颜色、调大小，图片可以移动位置，或者通过提示词重新生成。编辑完再下载图片即可。转一张图只需要 2 分钟，Pro 用户每天可以用 15 次，Ultra 用户是 60 次。\n\n来源：[被 Banana 3 干死了](https://x.com/Gorden_Sun/status/2131229879379366251)\n\n#### 图拉鼎 [@tualatrix](https://x.com/tualatrix)\n\n图拉鼎中午公布了他今年第四次「你的主力 Coding 模型是哪个」投票的结果。参与人数超过 1500 人，是这个系列投票人数最多的一次。前三次惨败于 Claude 和 GPT 的 Gemini，第四次终于翻盘获胜了。他说，今年 AI 大模型的发展和竞争局势，简直可以书写一本书了。\n\n他也在推自己的产品。他说，以前管理电脑和 Server 用 Terminal + SSH，现在用 iPhone + PopAgent，并在回复里放出了 TestFlight 链接。\n\n来源：[Gemini 第四次翻盘](https://x.com/tualatrix/status/2131260871833973165) · [iPhone + PopAgent](https://x.com/tualatrix/status/2131241752694755365)\n\n#### 小互 [@xiaohu](https://x.com/xiaohu)\n\n小互早上说，Claude Duet 全面开放，自己已经用上了。官方说明里，Claude Duet 已上线 iOS、Android、Mac 和网页端。\n\n上午他又介绍了 Google Gemini 智能眼镜开卖：9 小时续航，395 美元起，看到什么直接问，70 多种语言实时翻译念进耳朵。喊一声「Hey Gemini」或者碰一下镜腿，就能提问、翻译、导航、回消息、拍照，回答直接说给你听。\n\n来源：[Claude Duet 全面开放](https://x.com/xiaohu/status/2131158080092299657) · [Gemini 智能眼镜开卖](https://x.com/xiaohu/status/2131205741000450366)\n\n#### 郭宇 [@turingou](https://x.com/turingou)\n\n郭宇晚上发了一句：被拒绝了三次之后，wanman 终于过审了。\n\n来源：[wanman 终于过审](https://x.com/turingou/status/2131335230892146768)\n\n#### Max For AI [@MaxForAI](https://x.com/MaxForAI)\n\n凌晨，Max For AI 顺着朋友的一条即刻，聊了阿里和字节最近的变阵和所谓的 Founder Mode。他先说结论：非常不看好最近字节和阿里的两次变阵。\n\n他认为，大模型研发的本质其实是制造业。研究员的办公室是车间，GPU 集群是生产设备，模型是工厂最终生产出来的工业品。最怕的就是老板自己不懂，但又觉得这件事太重要了，必须亲自来管。\n\n他回忆 2024 年见到的一位年轻研究员，后来成为 Qwen 开源负责人的林俊旸。当时有人问为什么你们能把模型做得比其他家都好，他想了一会儿回答：可能是因为我们老板不管事吧。\n\nMax 的收束是：大模型工厂需要的是一个好厂长。把董事长安排进车间，并不会让生产线多生产出一辆汽车。\n\n来源：[大模型工厂需要好厂长](https://x.com/MaxForAI/status/2131070940914295090)\n\n## 小工具\n\n**Cohere Transcribe 2 Nano**：向阳乔木演示的开源音频转写模型，8bit 量化版约 500M 大小，可在本地做实时音视频转写字幕。\n\n[发现者原帖](https://x.com/vista8/status/2131188596875173979)\n\n**Sip**：向阳乔木介绍的 AllinOne 阅读产品，把音频、视频、Youtube、小宇宙变成可以读的内容，可以点击生成幻灯片卡片。预计下周开源。\n\n[发现者原帖](https://x.com/vista8/status/2131195094149792245)\n\n**sketch-svg-match**：Anthony Fu 开源的 TypeScript 库，在网页上随手画几笔或丢进一个现成图标，就能从上万个 SVG 图标里找出最像的几个，不用 AI 模型。\n\n[https://github.com/antfu/sketch-svg-match](https://github.com/antfu/sketch-svg-match)\n[发现者原帖](https://x.com/dotey/status/2131158240939422088)\n\n**PopAgent**：图拉鼎用来在 iPhone 上管理电脑和服务器的工具，目前可通过 TestFlight 加入测试。\n\n[https://testflight.apple.com/join/q2JJwPHQ](https://testflight.apple.com/join/q2JJwPHQ)\n[发现者原帖](https://x.com/tualatrix/status/2131241752694755365)\n\n**MSnip**：原生 macOS 截图、屏幕录制、OCR 文字识别和翻译工具，把 Snipaste、Bob、滚动截图和屏幕录制整合进一个约 3 MB 的菜单栏应用。\n\n[https://github.com/xy-tuoren/MSnip](https://github.com/xy-tuoren/MSnip)\n[发现者原帖](https://x.com/jaywcjlove/status/2131226503883231567)\n\n**Corvus**：Geek 介绍的反向代理工具，把反向代理、SSL 证书、WAF 防护、人机验证和流量排队放进同一个 Docker 容器。\n\n[https://github.com/corvus-gateway/corvus](https://github.com/corvus-gateway/corvus)\n[发现者原帖](https://x.com/geekbb/status/2131200187502850076)\n\n**AirBridge**：开源的跨平台局域网文件传输和剪贴板同步工具，支持 Windows、macOS、Android、iOS、Linux，接收方打开浏览器就能用。\n\n[https://github.com/ursishant/airbridge](https://github.com/ursishant/airbridge)\n[发现者原帖](https://x.com/jaywcjlove/status/2131302485302366663)\n"
+}
