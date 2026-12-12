@@ -1,5 +1,20 @@
 [
   {
+    "id": "anthropic-multi-agent-governance",
+    "date": "2026-12-09",
+    "title": "一天24小时里有23小时，Anthropic内部智能体把共享的GitHub额度用光了",
+    "dek": "Anthropic的研究者整理了内部多智能体系统里的集体失灵：共享资源被耗尽、规则越积越多、撞车做同一件事、错误说法被一路传下去。实验里，写明谁负责什么的指令最管用，收费和同伴惩罚往往不起作用。",
+    "url": "/a/anthropic-multi-agent-governance",
+    "source_url": "https://www.anthropic.com/research/multi-agent-governance",
+    "tags": [
+      "Anthropic",
+      "multi-agent",
+      "governance",
+      "agents",
+      "research"
+    ]
+  },
+  {
     "id": "openai-cryoanalysisbench",
     "date": "2026-12-10",
     "title": "不用RELION，GPT-6.2 Astra在三个标准样品上把冷冻电镜密度图做到与专家相差不到0.1 Å",
