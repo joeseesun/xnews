@@ -1,0 +1,329 @@
+{
+  "id": "zh-circle-2026-12-13",
+  "type": "curated_column",
+  "column": "zh-circle",
+  "date": "2026-12-13",
+  "published_at": "2026-12-13T00:00:00+08:00",
+  "ingested_at": "2026-12-13T19:56:00+08:00",
+  "title": "歸藏发现 GPT-6.3 Astra 能听键盘声还原打字，随后几小时里来回反转",
+  "dek": "歸藏下午发现 GPT-6.3 Astra 能根据打字声判断打了什么字，随后有人怀疑它作弊，Gemini 审查日志又说没作弊。发布第二天，宝玉重做《桃花源记》，卡兹克开始重建圆明园，话题也从作品转向成本、算力和 OpenAI 凌晨放出的 12 篇数学论文。",
+  "tags": [
+    "中文圈",
+    "专栏"
+  ],
+  "sources": [
+    {
+      "author": "歸藏(guizang.ai)",
+      "handle": "op7418",
+      "url": "https://x.com/op7418/status/2131784059395432560",
+      "published_at": "2026-12-12T16:11:41+00:00"
+    },
+    {
+      "author": "歸藏(guizang.ai)",
+      "handle": "op7418",
+      "url": "https://x.com/op7418/status/2131964753899901001",
+      "published_at": "2026-12-13T04:09:41+00:00"
+    },
+    {
+      "author": "歸藏(guizang.ai)",
+      "handle": "op7418",
+      "url": "https://x.com/op7418/status/2132000510773432730",
+      "published_at": "2026-12-13T06:31:47+00:00"
+    },
+    {
+      "author": "歸藏(guizang.ai)",
+      "handle": "op7418",
+      "url": "https://x.com/op7418/status/2132013465883787667",
+      "published_at": "2026-12-13T07:23:15+00:00"
+    },
+    {
+      "author": "歸藏(guizang.ai)",
+      "handle": "op7418",
+      "url": "https://x.com/op7418/status/2132014972100399439",
+      "published_at": "2026-12-13T07:29:14+00:00"
+    },
+    {
+      "author": "歸藏(guizang.ai)",
+      "handle": "op7418",
+      "url": "https://x.com/op7418/status/2132026916198871121",
+      "published_at": "2026-12-13T08:16:42+00:00"
+    },
+    {
+      "author": "歸藏(guizang.ai)",
+      "handle": "op7418",
+      "url": "https://x.com/op7418/status/2132027059912536334",
+      "published_at": "2026-12-13T08:17:16+00:00"
+    },
+    {
+      "author": "歸藏(guizang.ai)",
+      "handle": "op7418",
+      "url": "https://x.com/op7418/status/2132045288743567767",
+      "published_at": "2026-12-13T09:29:42+00:00"
+    },
+    {
+      "author": "歸藏(guizang.ai)",
+      "handle": "op7418",
+      "url": "https://x.com/op7418/status/2132049095938502717",
+      "published_at": "2026-12-13T09:44:50+00:00"
+    },
+    {
+      "author": "歸藏(guizang.ai)",
+      "handle": "op7418",
+      "url": "https://x.com/op7418/status/2132050144296362162",
+      "published_at": "2026-12-13T09:49:00+00:00"
+    },
+    {
+      "author": "歸藏(guizang.ai)",
+      "handle": "op7418",
+      "url": "https://x.com/op7418/status/2132057296339616066",
+      "published_at": "2026-12-13T10:17:25+00:00"
+    },
+    {
+      "author": "歸藏(guizang.ai)",
+      "handle": "op7418",
+      "url": "https://x.com/op7418/status/2132059144991764873",
+      "published_at": "2026-12-13T10:24:46+00:00"
+    },
+    {
+      "author": "宝玉",
+      "handle": "dotey",
+      "url": "https://x.com/dotey/status/2131960812033995249",
+      "published_at": "2026-12-13T03:54:02+00:00"
+    },
+    {
+      "author": "UFO2002616",
+      "handle": "UFO2002616",
+      "url": "https://x.com/UFO2002616/status/2131989599023137204",
+      "published_at": "2026-12-13T05:48:25+00:00"
+    },
+    {
+      "author": "宝玉",
+      "handle": "dotey",
+      "url": "https://x.com/dotey/status/2131909617349480880",
+      "published_at": "2026-12-13T00:30:36+00:00"
+    },
+    {
+      "author": "宝玉",
+      "handle": "dotey",
+      "url": "https://x.com/dotey/status/2131913414515544465",
+      "published_at": "2026-12-13T00:45:41+00:00"
+    },
+    {
+      "author": "宝玉",
+      "handle": "dotey",
+      "url": "https://x.com/dotey/status/2131958529032601604",
+      "published_at": "2026-12-13T03:44:57+00:00"
+    },
+    {
+      "author": "数字生命卡兹克",
+      "handle": "Khazix0918",
+      "url": "https://x.com/Khazix0918/status/2132033090902229031",
+      "published_at": "2026-12-13T08:41:14+00:00"
+    },
+    {
+      "author": "数字生命卡兹克",
+      "handle": "Khazix0918",
+      "url": "https://x.com/Khazix0918/status/2132038858628096003",
+      "published_at": "2026-12-13T09:04:09+00:00"
+    },
+    {
+      "author": "数字生命卡兹克",
+      "handle": "Khazix0918",
+      "url": "https://x.com/Khazix0918/status/2132052702209425580",
+      "published_at": "2026-12-13T09:59:10+00:00"
+    },
+    {
+      "author": "郭宇",
+      "handle": "turingou",
+      "url": "https://x.com/turingou/status/2131898800461816154",
+      "published_at": "2026-12-12T23:47:37+00:00"
+    },
+    {
+      "author": "郭宇",
+      "handle": "turingou",
+      "url": "https://x.com/turingou/status/2131902200221962369",
+      "published_at": "2026-12-13T00:01:08+00:00"
+    },
+    {
+      "author": "郭宇",
+      "handle": "turingou",
+      "url": "https://x.com/turingou/status/2131909849340625397",
+      "published_at": "2026-12-13T00:31:31+00:00"
+    },
+    {
+      "author": "歸藏(guizang.ai)",
+      "handle": "op7418",
+      "url": "https://x.com/op7418/status/2132042779513798883",
+      "published_at": "2026-12-13T09:19:44+00:00"
+    },
+    {
+      "author": "歸藏(guizang.ai)",
+      "handle": "op7418",
+      "url": "https://x.com/op7418/status/2132077646934888751",
+      "published_at": "2026-12-13T11:38:17+00:00"
+    },
+    {
+      "author": "歸藏(guizang.ai)",
+      "handle": "op7418",
+      "url": "https://x.com/op7418/status/2132079317572292822",
+      "published_at": "2026-12-13T11:44:56+00:00"
+    },
+    {
+      "author": "Orange AI",
+      "handle": "oran_ge",
+      "url": "https://x.com/oran_ge/status/2131906171296780498",
+      "published_at": "2026-12-13T00:16:54+00:00"
+    },
+    {
+      "author": "Orange AI",
+      "handle": "oran_ge",
+      "url": "https://x.com/oran_ge/status/2131907565391130694",
+      "published_at": "2026-12-13T00:22:27+00:00"
+    },
+    {
+      "author": "Orange AI",
+      "handle": "oran_ge",
+      "url": "https://x.com/oran_ge/status/2131936108649030031",
+      "published_at": "2026-12-13T02:15:52+00:00"
+    },
+    {
+      "author": "Orange AI",
+      "handle": "oran_ge",
+      "url": "https://x.com/oran_ge/status/2132061703898861705",
+      "published_at": "2026-12-13T10:34:56+00:00"
+    },
+    {
+      "author": "歸藏(guizang.ai)",
+      "handle": "op7418",
+      "url": "https://x.com/op7418/status/2132064284654153919",
+      "published_at": "2026-12-13T10:45:11+00:00"
+    },
+    {
+      "author": "宝玉",
+      "handle": "dotey",
+      "url": "https://x.com/dotey/status/2131954777752027375",
+      "published_at": "2026-12-13T03:30:03+00:00"
+    },
+    {
+      "author": "宝玉",
+      "handle": "dotey",
+      "url": "https://x.com/dotey/status/2131956585824141701",
+      "published_at": "2026-12-13T03:37:14+00:00"
+    },
+    {
+      "author": "宝玉",
+      "handle": "dotey",
+      "url": "https://x.com/dotey/status/2131975160978935831",
+      "published_at": "2026-12-13T04:51:03+00:00"
+    },
+    {
+      "author": "Max For AI",
+      "handle": "MaxForAI",
+      "url": "https://x.com/MaxForAI/status/2131817730873676184",
+      "published_at": "2026-12-12T18:25:28+00:00"
+    },
+    {
+      "author": "Gorden Sun",
+      "handle": "Gorden_Sun",
+      "url": "https://x.com/Gorden_Sun/status/2131941172029600192",
+      "published_at": "2026-12-13T02:35:59+00:00"
+    },
+    {
+      "author": "Max For AI",
+      "handle": "MaxForAI",
+      "url": "https://x.com/MaxForAI/status/2131933003534483727",
+      "published_at": "2026-12-13T02:03:32+00:00"
+    },
+    {
+      "author": "Max For AI",
+      "handle": "MaxForAI",
+      "url": "https://x.com/MaxForAI/status/2131810606978380280",
+      "published_at": "2026-12-12T17:57:10+00:00"
+    },
+    {
+      "author": "向阳乔木",
+      "handle": "vista8",
+      "url": "https://x.com/vista8/status/2131964541982703897",
+      "published_at": "2026-12-13T04:08:51+00:00"
+    },
+    {
+      "author": "向阳乔木",
+      "handle": "vista8",
+      "url": "https://x.com/vista8/status/2132004579529433361",
+      "published_at": "2026-12-13T06:47:57+00:00"
+    },
+    {
+      "author": "向阳乔木",
+      "handle": "vista8",
+      "url": "https://x.com/vista8/status/2132051627607785895",
+      "published_at": "2026-12-13T09:54:54+00:00"
+    },
+    {
+      "author": "图拉鼎",
+      "handle": "tualatrix",
+      "url": "https://x.com/tualatrix/status/2131783099134730439",
+      "published_at": "2026-12-12T16:07:52+00:00"
+    },
+    {
+      "author": "图拉鼎",
+      "handle": "tualatrix",
+      "url": "https://x.com/tualatrix/status/2131965318159610121",
+      "published_at": "2026-12-13T04:11:56+00:00"
+    },
+    {
+      "author": "图拉鼎",
+      "handle": "tualatrix",
+      "url": "https://x.com/tualatrix/status/2132002469500891642",
+      "published_at": "2026-12-13T06:39:34+00:00"
+    },
+    {
+      "author": "Mashiro",
+      "handle": "Mashiro_0619",
+      "url": "https://x.com/Mashiro_0619/status/2131811330890055855",
+      "published_at": "2026-12-12T18:00:03+00:00"
+    },
+    {
+      "author": "Mashiro",
+      "handle": "Mashiro_0619",
+      "url": "https://x.com/Mashiro_0619/status/2131871723050111023",
+      "published_at": "2026-12-12T22:00:01+00:00"
+    },
+    {
+      "author": "Geek",
+      "handle": "geekbb",
+      "url": "https://x.com/geekbb/status/2132038063404577068",
+      "published_at": "2026-12-13T09:01:00+00:00"
+    },
+    {
+      "author": "Geek",
+      "handle": "geekbb",
+      "url": "https://x.com/geekbb/status/2131992720742981691",
+      "published_at": "2026-12-13T06:00:49+00:00"
+    },
+    {
+      "author": "Geek",
+      "handle": "geekbb",
+      "url": "https://x.com/geekbb/status/2131923359709671564",
+      "published_at": "2026-12-13T01:25:12+00:00"
+    },
+    {
+      "author": "小弟调调",
+      "handle": "jaywcjlove",
+      "url": "https://x.com/jaywcjlove/status/2131789113393340684",
+      "published_at": "2026-12-12T16:31:46+00:00"
+    },
+    {
+      "author": "小弟调调",
+      "handle": "jaywcjlove",
+      "url": "https://x.com/jaywcjlove/status/2132026403009028578",
+      "published_at": "2026-12-13T08:14:40+00:00"
+    },
+    {
+      "author": "Gorden Sun",
+      "handle": "Gorden_Sun",
+      "url": "https://x.com/Gorden_Sun/status/2131948526271877192",
+      "published_at": "2026-12-13T03:05:13+00:00"
+    }
+  ],
+  "body_md": "下午 2 点 31 分，歸藏发了一条「太恐怖了」：GPT-6.3 Astra 真能根据打字的声音，判断正在打什么字。\n\n接下来几个小时，这件事来回反转了好几次。有朋友怀疑它偷看了电脑上的内容，两个朋友拿着同一段录音复现不出来；他请 Gemini 审查任务日志，Gemini 又说没作弊。\n\nGPT-6.3 Astra 发布第二天，中文圈还在用它做 3D 和视频：宝玉重做了《桃花源记》，卡兹克开始重建圆明园，歸藏晚上放出了持续模式跑 6 个小时做出来的机甲飞行游戏。另一边，凌晨 OpenAI 一口气放出 12 篇数学论文，白天又有人拿出中国 AI 算力的调查报告，话题慢慢从作品转到了成本和算力。\n\n## 听键盘声还原打字，一场来回反转\n\n#### 歸藏(guizang.ai) [@op7418](https://x.com/op7418)\n\n凌晨 0 点 11 分，歸藏还在补充前一晚那个中式机甲游戏 Demo 的细节：右键飞剑的技能是一次性搞定的，依旧没有用任何外部素材。4 分钟后他说，没想到这个技能跟场景里的钟都能有交互，他以为那钟是死的，结果技能打上去能把钟敲动。\n\n中午 12 点 09 分，他让 GPT-6.3 Astra 顺手给这个游戏 Demo 剪了个宣传片，说这比他自己录屏处理好太多了。\n\n下午 2 点 31 分，他发出那段引发讨论的视频：GPT-6.3 Astra 真能根据打字的声音判断正在打什么字，而且他打的字完全是随便打的，不是任何典籍的内容。这条帖子的点赞超过三百。\n\n2 点 47 分，他接着出题：试试它能不能从已经消音的说话视频里，通过唇形分析出他说了什么话。3 点 23 分，他贴出结果：GPT-6.3 Astra 甚至能读唇语。第一次他给了一个把音轨拉到最低的视频，模型依然能从残余的声音里分析出一部分，再结合唇形推测内容。第二次完全没有声音，90 个字里猜出了 40 个，成功率 44%，他觉得已经非常高，靠这些字就能推测出整段的大概内容。\n\n3 点 29 分，他在回复里说，问了一下，模型是在网上找了一个读唇语的模型，自己部署以后写了 Python 代码交叉验证，结合多次上下文识别结果，再自己判断。\n\n![歸藏发布的视频封面：左边是 GPT-6.3 Astra 根据音频分析打字内容的对话，右边是敲键盘的画面](https://pbs.twimg.com/amplify_video_thumb/2132000435322179584/img/rIgqNVAnFsIEjd7A.jpg)\n\n来源：[游戏 Demo 的飞剑技能](https://x.com/op7418/status/2131784059395432560) · [给游戏 Demo 剪宣传片](https://x.com/op7418/status/2131964753899901001) · [根据打字声判断打了什么字](https://x.com/op7418/status/2132000510773432730) · [甚至能读唇语](https://x.com/op7418/status/2132013465883787667) · [它是怎么读唇语的](https://x.com/op7418/status/2132014972100399439)\n\n#### 歸藏(guizang.ai) [@op7418](https://x.com/op7418)\n\n下午 4 点 16 分，事情开始反转。歸藏补充说，有朋友提出，模型可能读取了他电脑上的一些内容，从而作弊看出了他打字的内容，于是他把音频发给了另一个朋友。两个朋友都无法复现这个结果，所以 6.3 在这个任务上有可能作弊了。1 分钟后，他专门发帖周知：把音频发给另一个好友执行，就无法完成这个任务。\n\n5 点 27 分，又一次反转。他说这任务越来越扑朔迷离：他让 Gemini 独立审查了 6.3 Astra 所有的任务日志，Gemini 说它没作弊，可他把录音发给两个朋友，他们的 Codex 确实分析不出来。5 点 29 分，他写道：我去，又反转了。按 Gemini 的审查，6.3 Astra 是通过立体声定位、波形相关性聚类和汉语拼音替换密码破译做出来的。\n\n5 点 35 分，他说不想搞了，请有时间的朋友按他的方法试一试，最好把录音发到别的电脑上的别的账号。9 分钟后，他贴出了让 Gemini 总结的算法提示词，并猜想可能跟录制的音频是不是立体声有关系。5 点 49 分，他回复一位外国网友说，他把这段提示词发给朋友时，发现 Codex 现在拒绝执行这个任务，可能是 OpenAI 远程削弱了这项能力。\n\n傍晚 6 点 17 分，两位朋友用了这个提示词以后，都猜中了一些内容，Fable 猜中的比较多，6.3 Astra 猜中了一些。6 点 24 分，他说，他问了当时那个跑出结果的模型，对方说没有读他的信息，但参考了「6.3 test」这个文件夹名字，所以补了一些信息，才达到那么高的准确率。他还补充，录音效果也非常影响准确性，如果通过微信发送，微信压缩音频、砍掉立体声，也会影响结果。\n\n来源：[有可能作弊了](https://x.com/op7418/status/2132026916198871121) · [周知一下](https://x.com/op7418/status/2132027059912536334) · [我去，又反转了](https://x.com/op7418/status/2132045288743567767) · [Gemini 总结的算法提示词](https://x.com/op7418/status/2132049095938502717) · [Codex 现在拒绝执行](https://x.com/op7418/status/2132050144296362162) · [两位朋友都猜中了一些](https://x.com/op7418/status/2132057296339616066) · [参考了文件夹名字](https://x.com/op7418/status/2132059144991764873)\n\n#### 宝玉 [@dotey](https://x.com/dotey)\n\n中午 11 点 54 分，宝玉转发了一个类似的案例：GPT 6.3 Astra 分析手部动作和笔尖在纸上划动的声音，成功还原了作者写下的内容。他说，理论上确实可行，只是算法让人来写会很复杂，但对聪明的 AI 来说很轻松。\n\n这让他想起 lamphone attack：窃听者利用悬挂灯泡表面随声音产生的气压波动，被动恢复语音和音乐。他问，不知道能不能让 AI 分析视频里灯泡的光线变化，来还原房间内的声音。\n\n来源：[分析笔尖声音还原写下的内容](https://x.com/dotey/status/2131960812033995249)\n\n#### UFO2002616 [@UFO2002616](https://x.com/UFO2002616)\n\n下午 1 点 48 分，UFO2002616 回复 OpenAI 的 Tibo 征集非视觉类成果的帖子：他把笔记本电脑的声音录给 6.3 Astra，模型推测出他的风扇叶片有 67 片，确实有个风扇叶片是 67 片。\n\n来源：[从录音推测风扇叶片数](https://x.com/UFO2002616/status/2131989599023137204)\n\n## 第二天，3D 和视频还在继续\n\n#### 宝玉 [@dotey](https://x.com/dotey)\n\n早上 8 点 30 分，宝玉说，用 GPT 6.3 Astra 重做了桃花源记，效果好的不是一点点，当然消耗的算力也更多。他来来回回改了很多次，加了很多细节，比如落英缤纷、游鱼、鸡犬、耕牛、牧童、凉亭，基本上无论提什么要求，它都能加上。他附上了在线地址和项目源码，制作工具写的是 Codex+Blender。\n\n8 点 45 分，他把参考提示词贴在评论区，说明是基于成品让 Astra 帮他写的。提示词要求用 Blender 把《桃花源记》重建成完整、可信、可以从任意机位拍摄的三维世界，并制作一部有电影质感的 3D 动画短片。\n\n11 点 44 分，他又贴出之前用 GPT 6 Astra 做的版本作对比。\n\n![宝玉用 GPT 6.3 Astra 重做的《桃花源记》：渔人撑船驶入两岸桃花盛开的河道](https://pbs.twimg.com/amplify_video_thumb/2131908161095221248/img/DGULLSZSgOXhu3zp.jpg)\n\n来源：[用 Astra 重做桃花源记](https://x.com/dotey/status/2131909617349480880) · [参考提示词](https://x.com/dotey/status/2131913414515544465) · [对比 GPT 6 Astra 的版本](https://x.com/dotey/status/2131958529032601604)\n\n#### 数字生命卡兹克 [@Khazix0918](https://x.com/Khazix0918)\n\n下午 4 点 41 分，数字生命卡兹克说，为了给 GPT-6.3 Astra 做 3D 和渲染，已经给了这么多卡，渲染现在勉强能跟上进度，但又卡在存储上，被迫又买了 4T 的固态。很多人问他为什么不用渲染农场，他说根本没法用，GPT 用的渲染节点太碎了，只能自己搞卡，还方便点。\n\n5 点 04 分，他接着说，这两天真的兴奋到睡不着觉，感觉又回到了 2018 年第一次用 C4D 的时光。那时他徒手建模、本地渲染，做一个不到 10 秒的 3D 片子，全流程一个月起步，手上只有一张 1060Ti。如今好像又回到了 8 年前，一切都没有变，可好像一切又都变了。真是伟大的时代。\n\n5 点 59 分，他放出用 GPT-6.3 Astra 重建圆明园影片的冰山一角：一张图左边是渲染静帧，右边是实拍；另一张是海晏堂十二铜首。他说，不敢想象最终成片的质量。\n\n![卡兹克重建圆明园的对比图：左边是渲染静帧，右边是遗址实拍](https://pbs.twimg.com/media/HZaSoSYaEAA-RaA.jpg)\n\n来源：[又买了 4T 固态](https://x.com/Khazix0918/status/2132033090902229031) · [回到第一次用 C4D 的时光](https://x.com/Khazix0918/status/2132038858628096003) · [重建圆明园的冰山一角](https://x.com/Khazix0918/status/2132052702209425580)\n\n#### 郭宇 [@turingou](https://x.com/turingou)\n\n早上 7 点 47 分，郭宇说，GPT 6.3 Astra 仅仅花了五分钟，就构建出完整的咖啡馆场景、家具和道具。他尝试让它用混合渲染，把 3D 场景的一致性优势和视频生成模型对人物的真实渲染效果结合起来，结果结合得非常自然。他说，长篇影视剧制作的一致性问题终于彻底被解决了。\n\n他举例说，咖啡杯里像道具一样的拉花，其实是 Blender 里的 3D 模型，想换拉花形状不用重新生成视频，因为它已经是可编辑的数字资产。他还判断，2027 年会真正看到长篇 AI 影视剧的大爆发。\n\n8 点 01 分，他补充说，用混合渲染，不用重新生成视频，就能随意替换任意画面里的任意道具。视频生成模型不说完蛋，收入也会因为抽卡大幅减少而降低很多。\n\n8 点 31 分，他引用卡兹克前一天说为了 3D 下单 128G Mac Studio 的帖子：根本没必要，直接让它用 runpod 租 GPU 或者用 colab 就行了。\n\n来源：[五分钟搭好咖啡馆场景](https://x.com/turingou/status/2131898800461816154) · [混合渲染不用重新生成视频](https://x.com/turingou/status/2131902200221962369) · [租 GPU 就行了](https://x.com/turingou/status/2131909849340625397)\n\n#### 歸藏(guizang.ai) [@op7418](https://x.com/op7418)\n\n晚上 7 点 38 分，歸藏发布了 GPT-6.3 Astra 持续模式运行 6 个小时做出来的机甲飞行游戏，附上了可以直接玩的链接。6 分钟后他补充：依旧所有内容都是代码，没有外部素材，没有使用 Blender。\n\n5 点 19 分，他还发过一篇文章，说昨天发了一堆 6.3 Astra 的案例，很多人问提示词，他都总结在这篇文章里了。\n\n![歸藏发布的机甲飞行游戏「长风」画面，机甲悬停在雪地天井上空](https://pbs.twimg.com/amplify_video_thumb/2132077094800859136/img/ZtuP2EmbaA0MlGJB.jpg)\n\n来源：[提示词都总结在文章里](https://x.com/op7418/status/2132042779513798883) · [持续模式 6 小时做的机甲飞行游戏](https://x.com/op7418/status/2132077646934888751) · [全部是代码，没有外部素材](https://x.com/op7418/status/2132079317572292822)\n\n#### Orange AI [@oran_ge](https://x.com/oran_ge)\n\n早上 8 点 16 分，Orange AI 引用一份 GPT 6.3 Astra 的缺点汇总，说看完感觉它已经不想为饱和的程序员市场做优化了，3D、视频、游戏是巨大的增量市场。\n\n8 点 22 分，他转发一位日本用户用纯代码、Three.js 建模的人手，说看到 Astra 对人体手部的建模能力，他想到了机器人，想到了 AI 所需要的物理实体。\n\n来源：[3D、视频、游戏是巨大的增量市场](https://x.com/oran_ge/status/2131906171296780498) · [想到了 AI 所需要的物理实体](https://x.com/oran_ge/status/2131907565391130694)\n\n## 从作品回到成本、算力和数学\n\n#### Orange AI [@oran_ge](https://x.com/oran_ge)\n\n上午 10 点 15 分，Orange AI 算了一笔账：Astra 单任务消耗优化了 6 倍，套餐额度增加了 3 倍，一来一回，便宜了 18 倍。他说，Tibo 说这个优化是 Astra 自己做的，RSI 自我迭代当然可以迭代推理效率。总体而言，Token 的价格即将崩盘。\n\n晚上 6 点 34 分，他发了一段视频，配了一句：有没有一种可能，人类已经没有能力去定义新的生产关系了？\n\n来源：[一来一回，便宜了 18 倍](https://x.com/oran_ge/status/2131936108649030031) · [人类已经没有能力定义新的生产关系了？](https://x.com/oran_ge/status/2132061703898861705)\n\n#### 歸藏(guizang.ai) [@op7418](https://x.com/op7418)\n\n傍晚 6 点 45 分，歸藏引用 Tibo 回复网友的话：三倍的额度在 6.3 Astra 上是永久有效的。\n\n来源：[三倍额度永久有效](https://x.com/op7418/status/2132064284654153919)\n\n#### 宝玉 [@dotey](https://x.com/dotey)\n\n上午 11 点 30 分，宝玉说，GPT-6.3 Astra 和 Opus 5.5 差不多的价格，按 ChatGPT Pro 订阅的 3 倍用量算，却有 Fable 5.2 差不多的智能，他已经把它代替 Opus 5.5，换成了目前的主力模型。他也担心 OpenAI 算力不够充裕，别过些天出什么幺蛾子，把智能降低了。\n\n12 点 51 分，他看到 OpenAI 方面说模型采用速度前所未有，订阅方案里默认和快速两种速度都略有下降，正在调配算力解决，API 没有问题。他说，才看到，算力真的有压力。\n\n11 点 37 分，他在 Tibo 征集非视觉成果的帖子下只回了一张图：从 5.6 Sol 到 6.3-Astra 七代模型，依次画出同一个人的铅笔素描，最后一张 6.3-Astra 画成了仰头闭眼、背后放光的样子。这条回复的点赞超过两百。\n\n来源：[换成了目前主力模型](https://x.com/dotey/status/2131954777752027375) · [七代模型的素描对比](https://x.com/dotey/status/2131956585824141701) · [算力真的有压力](https://x.com/dotey/status/2131975160978935831)\n\n#### Max For AI [@MaxForAI](https://x.com/MaxForAI)\n\n凌晨 2 点 25 分，Max For AI 说，OpenAI 凌晨一口气放出了 12 篇数学论文，宣称攻克了包括扩展黎曼猜想、abc 猜想、Schanuel 猜想在内的一系列重大数学难题。\n\n他认为最值得注意的是这些成果之间的关系：11 月 24 日，OpenAI 公布了一套关于张量欧几里得几何的新理论，最初用来研究矩阵乘法等计算复杂性问题；仅仅 18 天后，AI 又在这套理论基础上发展出算术张量几何，并应用到数论。他还提到，12 月 7 日数学家 Levent Alpöge 刚宣布与同事借助 Claude 在其中多个问题上取得突破，几天后 OpenAI 又公布了一套不同的证明路径。\n\n他说，如果这些成果最终得到验证，这可能是目前数学领域最值得关注的递归式知识积累案例之一：AI 创造新的数学工具，再用自己创造的工具解决其他难题。\n\n来源：[OpenAI 放出 12 篇数学论文](https://x.com/MaxForAI/status/2131817730873676184)\n\n#### Gorden Sun [@Gorden_Sun](https://x.com/Gorden_Sun)\n\n上午 10 点 35 分，Gorden Sun 也整理了这批数学论文，列出广义黎曼猜想、abc 猜想、Schanuel 猜想，并说明其中一些 Claude 之前已经证明过，OpenAI 是独立证明的。他说，OpenAI 把原本用于分析算法速度的张量几何工具，拓展成了研究纯粹数论的算术张量几何，为解决数论问题提供了一条新的证明路径。\n\n来源：[OpenAI 又发布了一系列数学论文](https://x.com/Gorden_Sun/status/2131941172029600192)\n\n#### Max For AI [@MaxForAI](https://x.com/MaxForAI)\n\n上午 10 点 03 分，Max For AI 转述了前 OpenAI 研究员 Will DePue 当天凌晨发布的中国 AI 算力调查报告。报告估算，中国企业能够调用约 12.6 万张 Blackwell GPU，实际位于中国大陆境内的估计只有 2.7 万至 4 万张，六家中国头部 AI 实验室的模型中都发现了 Blackwell 硬件指纹。\n\n他说，自己看到这个数字的第一反应是，居然才这么点。他引用 12 月 4 日另一份报告的估算：全部算力折算成 B300，OpenAI 和 Anthropic 各约 180 万张，Google DeepMind 约 140 万张，而 MiniMax、DeepSeek、Kimi 分别约 3.8 万、3.5 万、3.3 万张。\n\n他的评价是，这些公司用着不到美国头部实验室五十分之一的算力，硬是把模型做到了全球第一梯队，非常了不起。他也说，可以再给华为昇腾一点时间，中国已经有了世界一流的 AI 研究员，就等世界一流的国产算力。\n\n来源：[中国 AI 公司能调用的 Blackwell](https://x.com/MaxForAI/status/2131933003534483727)\n\n#### Max For AI [@MaxForAI](https://x.com/MaxForAI)\n\n凌晨 1 点 57 分，Max For AI 聊了国内大厂最近的员工 AI 额度调整。他说，字节跳动公布的新方案里，研发、QA 等岗位每月有 1500 美元个人办公额度，其他岗位 500 美元；团队项目和数字员工有独立的 Token 预算。\n\n他回顾，今年 6 月腾讯开始收紧部分员工的 Token 额度，年初大家还在流行 Token Maxxing。彼时大厂担心员工不够积极地使用 AI，半年之后开始担心员工过于积极地使用 AI。\n\n他认为比成本更值得讨论的是：员工效率的提升，并不必然带来组织效率的提升。AI 大幅降低了信息生产的成本，但组织处理信息、形成共识和做出决策的成本没有同步下降。他最感兴趣的是字节把个人额度、团队项目和数字员工额度拆开，这至少在预算层面开始区分个人生产力和组织生产力了。\n\n来源：[大厂员工 AI 额度调整](https://x.com/MaxForAI/status/2131810606978380280)\n\n#### 向阳乔木 [@vista8](https://x.com/vista8)\n\n中午 12 点 08 分，向阳乔木更新了大一统阅读器 Sip 的进度：开发进度 80%。他列了四块功能：RSS 和精选部分公众号订阅；小宇宙、Youtube 播客搜索收听；微信读书划线和热评同步、本地电子书阅读；单词收藏学习和 Anki 导出。所有文本段落都支持选中问 AI、添加金句、生成海报。他预计下周三开源。\n\n下午 2 点 47 分，他贴出 SubCast 的收听统计界面，说做产品还是要吃自己的狗粮，不过很快都要合并到一个新产品中了。\n\n![Sip 的金句海报界面，引用岸见一郎《被讨厌的勇气》里的一段话](https://pbs.twimg.com/media/HZZBdePaQAA42l-.jpg)\n\n来源：[Sip 开发进度 80%](https://x.com/vista8/status/2131964541982703897) · [做产品要吃自己的狗粮](https://x.com/vista8/status/2132004579529433361)\n\n#### 向阳乔木 [@vista8](https://x.com/vista8)\n\n傍晚 5 点 54 分，向阳乔木说，AI 强到让身边很多朋友都快 emo 了，觉得自己连给 AI 许愿的资格都不够，不能发挥出 AI 的最大价值。\n\n他说，多线下见见真人朋友，一起吃喝聊天才是正事。这两天他在长沙参加 SEO 大会，下周去上海参加火山引擎的活动，喊朋友们约起来。\n\n来源：[身边朋友都快 emo 了](https://x.com/vista8/status/2132051627607785895)\n\n#### 图拉鼎 [@tualatrix](https://x.com/tualatrix)\n\n凌晨 0 点 07 分，图拉鼎说，Gemini 4 Neon 找出了他的 Ubuntu PC 经常死机的原因：显卡接触不良了。\n\n中午 12 点 11 分，他说，虽然昨天 GPT-6.3 Astra 炸裂了，但他很淡定，依旧保持在 Plus 订阅套餐上，偶尔尝一下就行。Gemini 4 Neon 依旧是他的最爱，在他的 PopAgent 里用起来非常愉快。\n\n下午 2 点 39 分，他受一位开发者分享的启发，优化了一波 PopAgent 的 JSON 解析性能。为了照顾编译性能没有上 macro，但已经比以前快了很多倍，加载大型会话更快了。\n\n来源：[显卡接触不良](https://x.com/tualatrix/status/2131783099134730439) · [依旧保持在 Plus 套餐](https://x.com/tualatrix/status/2131965318159610121) · [优化 PopAgent 的 JSON 解析](https://x.com/tualatrix/status/2132002469500891642)\n\n#### Mashiro [@Mashiro_0619](https://x.com/Mashiro_0619)\n\n凌晨 2 点，Mashiro 说，今天全网都在吹 GPT-6.3 Astra 终于说人话和 3 倍额度，但别急着无脑冲。他认为，所谓 3 倍额度主要是取消了隐藏倍率加上推理更省，Plus 的 5 小时窗口依然在；白天人一多服务器照样吃紧，已经有号从 60 TPS 掉到个位数。\n\n早上 6 点，他展示了另一个用法：GPT-6.3 Astra 原生音频扒谱，能直接出可编辑总谱。输入一首歌，它会分离出 6 条分析音轨，测出拍号、调性和转调，生成带歌词对位的乐队总谱 PDF 和可二次编辑的 MusicXML 文件。\n\n来源：[别急着无脑冲](https://x.com/Mashiro_0619/status/2131811330890055855) · [原生音频扒谱出总谱](https://x.com/Mashiro_0619/status/2131871723050111023)\n\n## 小工具\n\n**桃花源记（GPT 6.3 Astra 版）**：宝玉用 GPT 6.3 Astra 和 Blender 重做的《桃花源记》三维动画，可以在线观看，项目源码已公开。\n\n[https://jimliu.github.io/taohuayuan/](https://jimliu.github.io/taohuayuan/)\n[https://github.com/JimLiu/taohuayuan](https://github.com/JimLiu/taohuayuan)\n[发现者原帖](https://x.com/dotey/status/2131909617349480880)\n\n**长风**：歸藏让 GPT-6.3 Astra 持续模式运行 6 个小时做出来的机甲飞行游戏，所有内容都是代码，没有外部素材，可以直接在网页里玩。\n\n[https://changfeng-guizang.op7418.chatgpt.site](https://changfeng-guizang.op7418.chatgpt.site)\n[发现者原帖](https://x.com/op7418/status/2132077646934888751)\n\n**iosbackup**：Geek 推荐的备份工具，把 iPhone 和 iPad 备份到自己的 NAS 上，首备后全自动无线备份，群晖开箱即用。\n\n[https://github.com/razeencheng/iosbackup](https://github.com/razeencheng/iosbackup)\n[发现者原帖](https://x.com/geekbb/status/2132038063404577068)\n\n**PixelPerch**：Geek 分享的 Windows 11 桌面增强工具，用 Rust 编写，把灵动岛式交互面板和毛玻璃 Dock 任务栏替代合在一起，安装包约 2 MB。\n\n[https://github.com/Rover1218/PixelPerch](https://github.com/Rover1218/PixelPerch)\n[发现者原帖](https://x.com/geekbb/status/2131992720742981691)\n\n**GeminiDock**：Geek 试用并跑通的开源插件，让 Antigravity 指挥 Gemini APP 完成生图，用来省下主力模型的额度。\n\n[https://github.com/hejingzhouai/geminidock](https://github.com/hejingzhouai/geminidock)\n[发现者原帖](https://x.com/geekbb/status/2131923359709671564)\n\n**Easy Write**：小弟调调分享的 macOS 原生 AI 写作助手，在支持辅助功能文本操作的应用里选中文字，按快捷键就能翻译或改写，使用 Apple Intelligence 本地模型，不需要联网。\n\n[https://github.com/onekapisch/easy-write](https://github.com/onekapisch/easy-write)\n[发现者原帖](https://x.com/jaywcjlove/status/2131789113393340684)\n\n**Tabularis**：小弟调调分享的开源跨数据库桌面 SQL 工作台，类似 DBeaver、TablePlus，还能让 AI 编程助手通过 MCP 直接访问数据库。\n\n[https://github.com/TabularisDB/tabularis](https://github.com/TabularisDB/tabularis)\n[发现者原帖](https://x.com/jaywcjlove/status/2132026403009028578)\n\n**ACE Music V1 Flash**：Gorden Sun 介绍的本地音乐生成模型，8G 显存即可运行，可以一边生成一边播放，在 5090 上 1 分钟能生成 3 分钟时长的歌曲。\n\n[https://huggingface.co/ACE-Music/ACE-Music-V1-Flash](https://huggingface.co/ACE-Music/ACE-Music-V1-Flash)\n[发现者原帖](https://x.com/Gorden_Sun/status/2131948526271877192)"
+}
