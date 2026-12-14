@@ -1,0 +1,215 @@
+{
+  "id": "simonw-astra-video-3d",
+  "date": "2026-12-13",
+  "published_at": "2026-12-13T22:16:51+00:00",
+  "ingested_at": "2026-12-14T08:16:44+08:00",
+  "source": {
+    "type": "web",
+    "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+    "author": "Simon Willison",
+    "handle": "simonw",
+    "title_en": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+    "related_url": "https://x.com/simonw/status/2132238660703842669"
+  },
+  "title": "Sora停掉之后，Astra用六张图和一套C++引擎做出了30秒动画",
+  "dek": "Simon Willison拆开GPT-6.3 Astra做的一段动画，发现它先生成六张三联图，再用专门写的C++代码做动画、配音、配乐和字幕；他也记下了游戏画风雷同和鸮鹦鹉脸部脱节这些毛病。",
+  "tags": [
+    "GPT-6.3 Astra",
+    "video",
+    "3D",
+    "Blender",
+    "Simon Willison",
+    "OpenAI"
+  ],
+  "original": {
+    "lang": "en",
+    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+    "markdown_base_url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+    "text_md": "# GPT-6.3 Astra is a beast at video creation and 3D modeling\n\n13th December 2026\n\nIt's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's [new GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/) is its talent for 2D and 3D animation and modeling.\n\nI'll share some of my own experiments and dig into how it achieved these results.\n\n#### 2D animated AI mega-slop\n\nMatthew Berman [shared his result](https://twitter.com/matthewberman/status/2131483662709592168) for the prompt \"Make the most AI-slop video you possibly can\". I couldn't resist trying that exact prompt myself.\n\nI ran it using the ChatGPT iOS app, in a fresh \"Work\" session using GPT-6.3 Astra Ultra. Here's the resulting abomination:\n\n[Video](https://static.simonwillison.net/static/2026/slop-video.mp4)\n\nAstra evidently has a masterful understanding of the slop aesthetic. From the reasoning trace:\n\n> The kitten got zero likes on his birthday and cried hard enough to flood Dubai. I’ve got the opening shots, and I’m bringing in a pelican on a bicycle for the rescue.\n\nOpenAI retired their video generation model, Sora, [earlier this year](https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation). So how did Astra create this animated video?\n\nUnsurprisingly, the answer is code, combined with their static image generation model.\n\nAstra started out by using the `image_gen` tool to create several reference images. Annoyingly, that tool doesn't expose the exact version of the underlying image model, but I expect it's [ChatGPT Images 2.6](https://openai.com/index/introducing-images-2-6/), which was released on November 4th.\n\nHere's one of those reference images:\n\n![A pelican pedals through water, then shows a phone to a crying kitten on a raft. In the third panel, the kitten beams through tears and holds up a glowing red badge with a white heart and the number 1.](https://static.simonwillison.net/static/2026/triptych.jpg)\n\nI extracted the prompts it sent to the image generator into [this markdown file](https://github.com/simonw/zero-likes/blob/main/Zero-Likes-prompts.md). Some highlights:\n\n> Almost offensively sentimental hyper-real CGI, detailed, over-saturated orange and teal, blown-out golden rim lights, huge round wet glassy innocent eyes with multiple specular highlights. Pure kitsch, unreal engine maximalism, award winning viral social media slop. [...]\n>\n> Rescuer is an anthropomorphic white pelican with a long orange gular pouch and beak on a professional bodybuilder's spectacularly jacked physique with white feathers, wearing a bright red tank top and gold chain. Comically muscular, extremely heroic.\n\nWhy a pelican on a bicycle? For a moment I thought it might have learned about [my benchmark](https://simonwillison.net/tags/pelican-riding-a-bicycle/) from the model weights, but it turned out the ChatGPT memory feature had injected notes about pelicans on bicycles (and an alarmingly long list of other pieces of personal context) invisibly into the conversation without me asking it to. I continue [to dislike this feature](https://simonwillison.net/2025/May/21/chatgpt-new-memory/).\n\nWhen I asked why it had picked a pelican, it said:\n\n> It was a deliberate Easter egg for you. I know from previous conversations that **a pelican riding a bicycle** is your signature AI image-generation benchmark.\n>\n> Making him a ridiculously muscular single father of 47 who cycles across a flooded Dubai seemed like the natural evolution of that benchmark.\n\nAstra has a dry sense of humor which I am rather enjoying.\n\n#### But let's talk about the code\n\nIn Astra's [own words](https://gist.github.com/simonw/52dba1b614081fcad5763a1a738cd7c6):\n\n> I generated six images, then wrote a custom animation engine in C++ specifically for this 30-second video.\n\nAstra is the first model I've used which seems keen to use C++!\n\nI had it provide me a zip file with all of the build scripts, which I've [pushed to this GitHub repository](https://github.com/simonw/zero-likes). It used 1,635 lines of C++, 660 of Python, and 158 of JavaScript.\n\nThere are some neat tricks in there.\n\nThe video is crafted from six generated images ([0](https://github.com/simonw/zero-likes/blob/main/render/0.png), [1](https://github.com/simonw/zero-likes/blob/main/render/1.png), [2](https://github.com/simonw/zero-likes/blob/main/render/2.png), [3](https://github.com/simonw/zero-likes/blob/main/render/3.png), [4](https://github.com/simonw/zero-likes/blob/main/render/4.png), [5](https://github.com/simonw/zero-likes/blob/main/render/5.png)), each of which is a triptych (the model's own term) of three panels, as seen above.\n\nThe C++ code then animates them. [tears.h](https://github.com/simonw/zero-likes/blob/e73f43fb6e965c35ea1dc71b767d479785b93286/tears.h) is a fluid simulation engine for the tears (there are a lot of tears in this video). [money.h](https://github.com/simonw/zero-likes/blob/e73f43fb6e965c35ea1dc71b767d479785b93286/money.h) generates rotating coins and fluttering bank notes entirely in code. [cycling.h](https://github.com/simonw/zero-likes/blob/e73f43fb6e965c35ea1dc71b767d479785b93286/cycling.h) extracts and then deforms the leg parts of a pelican image to make it appear like it's cycling.\n\nWhen I asked how it worked, Astra built me this explainer video showing how each of the animated scenes is constructed:\n\n[Video](https://static.simonwillison.net/static/2026/Zero-Likes-breakdown.mp4)\n\nThe audio narration was created using [CMU's Flite](https://github.com/festvox/flite) speech synthesis engine, driven [by Python ctypes in speech.py](https://github.com/simonw/zero-likes/blob/e73f43fb6e965c35ea1dc71b767d479785b93286/speech.py).\n\nThe musical score is composed using Python, with [FluidSynth](https://github.com/fluidsynth/fluidsynth) (again via `ctypes`) and the [TimGM6mb.sf2](https://timbrechbill.com/saxguru/Timidity.php) sound font providing the instruments.\n\nThe captions are rendered [by this type.js Node script](https://github.com/simonw/zero-likes/blob/main/type.js), using `OpenSans-ExtraBold.ttf` and `NotoColorEmoji.ttf`. Here's the list of captions:\n\n```\nconst captions=[\n [0,0,925,'THIS KITTEN','🥺'],[0,2,1010,'GOT 0 LIKES','💔','red'],[0,5,1005,'ON HIS BIRTHDAY','😭'],\n [1,0,915,'HE CRIED','😭','blue'],[1,2,919,'SO HARD...','😭'],\n [2,0,928,'HIS TEARS','💦','blue'],[2,2,929,'FLOODED',null],[2,3,932,'DUBAI','😱','red'],\n [3,0,982,'THE RICH','💸','green'],[3,2,982,'ESCAPED',null],[3,3,982,'ON PRIVATE',null],[3,5,982,'BANANAS','🍌'],\n [4,0,853,'BUT THIS',null],[4,2,855,'PELICAN','😳'],[4,3,941,'A SINGLE DAD',null],[4,6,932,'OF 47','🤯'],\n [5,0,939,'PEDALED',null],[5,1,956,'6,000 MILES','🔥','green',[1,3]],[5,4,937,'THROUGH THE TEARS','💦','blue'],\n [6,0,973,'JUST TO',null],[6,2,974,'GIVE HIM...',null],[7,0,99,'ONE LIKE','❤️'],\n [8,0,922,'20 YEARS LATER',null],[9,0,886,'THAT KITTEN',null],[9,2,900,'BECAME...','👑'],\n [10,0,1081,'THE CEO','💰','green'],[10,4,1081,'OF WATER','💧','blue'],\n [11,0,913,'EVERY TIME',null],[11,2,913,'YOU SCROLL','📱'],[12,0,945,'HE FIRES','🔥','red'],[12,2,949,'A DOLPHIN','💔'],\n [13,0,840,'TYPE “AMEN”','🙏','green'],[13,2,880,'TO SAVE GARY','😭']\n];\n```\n\nThere are a lot of component parts to all of this!\n\nI used \"Ultra\" mode for the video, and most of my experiments so far with GPT-6.3 Astra - both in ChatGPT Work and in Codex - have used Ultra mode. I'm on the $200/month OpenAI plan and I am finding that the 3x usage allowance for 6.3 compared to 6.2 means defaulting to Ultra is still staying well within my credit budget.\n\n#### Game projects come with a clear aesthetic\n\nI decided to let it loose on [my Battle Drones RTS project](https://simonwillison.net/2026/Oct/20/battledrones/), which was mainly assembled by Claude Opus 5.5. I fired up Codex and said:\n\n> `In ~/dev/battledrones start your own worktree branch and be ambitious and wildly creative in improving this game - make it much more fun and give the graphics a significant upgrade too`\n\nI haven't merged the branch into main yet, but you can see what it came up with [on the PR](https://github.com/simonw/battledrones/pull/51) or [via this Cloudflare Pages preview](https://d98c2ba2-battledrones.simonw.workers.dev/).\n\nIt's definitely got more of a sense of \"fun\" now - it added a weird Afterglow \"arcade mode\" where you control an individual Goliath, and applied a number of different graphical upgrades - my favorite is the new tire tracks left by the tanks.\n\nIt also redesigned the launch screen to look like this:\n\n![A towering blue robot and the bold, slanted Battle Drones logo fill the left side against a fiery orange sky. A yellow “Play Skirmish” button stands out on the dark menu on the right.](https://static.simonwillison.net/static/2026/battle-drones-astra.jpg)\n\nThen David Cramer [shared this image](https://x.com/zeeg/status/2131913871875281297) of his game project, also by Astra, saying \"I've seen a half dozen that look like this today\":\n\n![The bold, slanted Riftfront logo sits above a dark menu with a yellow “Quick Play” button on the left. On the right, an armored figure in a flowing red scarf overlooks a canyon at sunset.](https://static.simonwillison.net/static/2026/riftfront.jpeg)\n\nIt turns out Astra has a very obvious preferred aesthetic for game projects, which really stands out once you've seen a few examples.\n\n#### Does it Blend?\n\nI love [trying these models with Blender](https://til.simonwillison.net/llms/blender-coding-agents-macos), so I fired up a fresh Codex session and prompted:\n\n> `You have Blender on this machine. Use it to create a short extremely realistic 3D video of a kakapo parrot - research online for reference images first`\n\nI was impressed by the initial frame - really great feathers! - but when I clicked \"play\", the face started moving in a way that didn't seem to connect with the body.\n\n[Video](https://static.simonwillison.net/static/2026/Kakapo-largest.mp4)\n\nI opened up the Blender file it had created (130MB! presumably because of all those feathers) and found that it had only bothered with the areas of the bird that would be in the shot:\n\n![In Blender, the kākāpō’s dense olive-brown feathers stop abruptly above a smooth, dark underside with no legs or feet. Gray ferns and tree trunks surround the bird.](https://static.simonwillison.net/static/2026/kakapo-blender.jpg)\n\nI expect I could get a better result if I encouraged Astra to find some videos of Kākāpō and use its video analysis abilities for extra inspiration.\n\n#### And some stuff other people have built\n\nTwitter is *flooded* with impressive GPT-6.3 Astra 3D projects right now. Here are a few that caught my eye, imported (by Astra driving a browser in Codex) from my Twitter bookmarks:\n\n[![An upside-down view of a domed glasshouse in the garden](https://static.simonwillison.net/static/2026/astra-3d/victornunez-2132140748183109859.jpg)](https://twitter.com/victornunez/status/2132140748183109859)\n\n**A 184-acre garden with 38,219 trees in Three.js**\n\nVictor E. Nunez ([@victornunez](https://twitter.com/victornunez)) · [December 13, 2026 on Twitter](https://twitter.com/victornunez/status/2132140748183109859)\n\n[![Swimmers in the pools beneath the glass roof of San Francisco’s Sutro Baths](https://static.simonwillison.net/static/2026/astra-3d/sharifshameem-2131470229683548483.jpg)](https://twitter.com/sharifshameem/status/2131470229683548483)\n\n**San Francisco’s Sutro Baths recreated in Blender**\n\nSharif Shameem ([@sharifshameem](https://twitter.com/sharifshameem)) · [December 11, 2026 on Twitter](https://twitter.com/sharifshameem/status/2131470229683548483)\n\n[![Light shafts crossing a ruined indoor pool with peeling tiles and abandoned equipment](https://static.simonwillison.net/static/2026/astra-3d/Dimillian-2131676822584844724-1.jpg)](https://twitter.com/Dimillian/status/2131676822584844724)\n\n**An abandoned swimming pool you can [explore in your browser](https://afterlight-piscine-des-ormes.openai.chatgpt.site)**\n\nThomas Ricouard ([@Dimillian](https://twitter.com/Dimillian)) · [December 12, 2026 on Twitter](https://twitter.com/Dimillian/status/2131676819099361417)\n\n[![Waves crashing between Gothic towers and a glowing rose window](https://static.simonwillison.net/static/2026/astra-3d/emollick-2131606595498893821.jpg)](https://twitter.com/emollick/status/2131606595498893821)\n\n**An infinite city of neo-Gothic towers in a stormy ocean**\n\nEthan Mollick ([@emollick](https://twitter.com/emollick)) · [December 11, 2026 on Twitter](https://twitter.com/emollick/status/2131606595498893821)\n\n[![The illuminated towers of the Sagrada Família above Barcelona at dusk](https://static.simonwillison.net/static/2026/astra-3d/krishnerkar-2131877531280347304.jpg)](https://twitter.com/krishnerkar/status/2131877531280347304)\n\n**A time-lapse of the Sagrada Família’s 144-year construction**\n\nkrish ([@krishnerkar](https://twitter.com/krishnerkar)) · [December 12, 2026 on Twitter](https://twitter.com/krishnerkar/status/2131877531280347304)\n\n[![Multicolored balls bouncing through a spiral of glowing polygonal rings](https://static.simonwillison.net/static/2026/astra-3d/goodside-2131894788362486042.jpg)](https://twitter.com/goodside/status/2131894788362486042)\n\n**From five bouncing balls to a 3D neon maze**\n\nRiley Goodside ([@goodside](https://twitter.com/goodside)) · [December 12, 2026 on Twitter](https://twitter.com/goodside/status/2131894788362486042)\n\n[![Matt Webb showing the Around the World music video in his browser](https://static.simonwillison.net/static/2026/astra-3d/genmon-2132089244768464967.jpg)](https://twitter.com/genmon/status/2132089244768464967)\n\n**A [voice-controlled version](https://t.co/9Ulxot1pLK) of Daft Punk’s “Around the World”**\n\nMatt Webb ([@genmon](https://twitter.com/genmon)) · [December 13, 2026 on Twitter](https://twitter.com/genmon/status/2132089244768464967)\n\n[![A gray tabby cat walking across a kitchen floor](https://static.simonwillison.net/static/2026/astra-3d/gabrielchua-2131479019971555620.jpg)](https://twitter.com/gabrielchua/status/2131479019971555620)\n\n**A cat knocking a glass of water off a table**\n\nGabriel Chua ([@gabrielchua](https://twitter.com/gabrielchua)) · [December 11, 2026 on Twitter](https://twitter.com/gabrielchua/status/2131479019971555620)\n\nTags: [3d](https://simonwillison.net/tags/3d), [ai](https://simonwillison.net/tags/ai), [openai](https://simonwillison.net/tags/openai), [generative-ai](https://simonwillison.net/tags/generative-ai), [llms](https://simonwillison.net/tags/llms), [blender](https://simonwillison.net/tags/blender), [slop](https://simonwillison.net/tags/slop), [gpt](https://simonwillison.net/tags/gpt)\n",
+    "media": [
+      {
+        "id": "media_slop_video",
+        "type": "video",
+        "url": "https://static.simonwillison.net/static/2026/slop-video.mp4",
+        "poster": "https://static.simonwillison.net/static/2026/slop-video.jpg"
+      },
+      {
+        "id": "media_triptych",
+        "type": "image",
+        "url": "https://static.simonwillison.net/static/2026/triptych.jpg",
+        "alt": "A pelican pedals through water, then shows a phone to a crying kitten on a raft. In the third panel, the kitten beams through tears and holds up a glowing red badge with a white heart and the number 1."
+      },
+      {
+        "id": "media_breakdown_video",
+        "type": "video",
+        "url": "https://static.simonwillison.net/static/2026/Zero-Likes-breakdown.mp4",
+        "poster": "https://static.simonwillison.net/static/2026/Zero-Likes-breakdown.jpg"
+      },
+      {
+        "id": "media_battle_drones",
+        "type": "image",
+        "url": "https://static.simonwillison.net/static/2026/battle-drones-astra.jpg",
+        "alt": "A towering blue robot and the bold, slanted Battle Drones logo fill the left side against a fiery orange sky. A yellow “Play Skirmish” button stands out on the dark menu on the right."
+      },
+      {
+        "id": "media_riftfront",
+        "type": "image",
+        "url": "https://static.simonwillison.net/static/2026/riftfront.jpeg",
+        "alt": "The bold, slanted Riftfront logo sits above a dark menu with a yellow “Quick Play” button on the left. On the right, an armored figure in a flowing red scarf overlooks a canyon at sunset."
+      },
+      {
+        "id": "media_kakapo_video",
+        "type": "video",
+        "url": "https://static.simonwillison.net/static/2026/Kakapo-largest.mp4",
+        "poster": "https://static.simonwillison.net/static/2026/Kakapo-largest.jpg"
+      },
+      {
+        "id": "media_kakapo_blender",
+        "type": "image",
+        "url": "https://static.simonwillison.net/static/2026/kakapo-blender.jpg",
+        "alt": "In Blender, the kākāpō’s dense olive-brown feathers stop abruptly above a smooth, dark underside with no legs or feet. Gray ferns and tree trunks surround the bird."
+      },
+      {
+        "id": "media_gallery_victornunez",
+        "type": "image",
+        "url": "https://static.simonwillison.net/static/2026/astra-3d/victornunez-2132140748183109859.jpg",
+        "alt": "An upside-down view of a domed glasshouse in the garden"
+      },
+      {
+        "id": "media_gallery_sharifshameem",
+        "type": "image",
+        "url": "https://static.simonwillison.net/static/2026/astra-3d/sharifshameem-2131470229683548483.jpg",
+        "alt": "Swimmers in the pools beneath the glass roof of San Francisco’s Sutro Baths"
+      },
+      {
+        "id": "media_gallery_dimillian",
+        "type": "image",
+        "url": "https://static.simonwillison.net/static/2026/astra-3d/Dimillian-2131676822584844724-1.jpg",
+        "alt": "Light shafts crossing a ruined indoor pool with peeling tiles and abandoned equipment"
+      },
+      {
+        "id": "media_gallery_emollick",
+        "type": "image",
+        "url": "https://static.simonwillison.net/static/2026/astra-3d/emollick-2131606595498893821.jpg",
+        "alt": "Waves crashing between Gothic towers and a glowing rose window"
+      },
+      {
+        "id": "media_gallery_krishnerkar",
+        "type": "image",
+        "url": "https://static.simonwillison.net/static/2026/astra-3d/krishnerkar-2131877531280347304.jpg",
+        "alt": "The illuminated towers of the Sagrada Família above Barcelona at dusk"
+      },
+      {
+        "id": "media_gallery_goodside",
+        "type": "image",
+        "url": "https://static.simonwillison.net/static/2026/astra-3d/goodside-2131894788362486042.jpg",
+        "alt": "Multicolored balls bouncing through a spiral of glowing polygonal rings"
+      },
+      {
+        "id": "media_gallery_genmon",
+        "type": "image",
+        "url": "https://static.simonwillison.net/static/2026/astra-3d/genmon-2132089244768464967.jpg",
+        "alt": "Matt Webb showing the Around the World music video in his browser"
+      },
+      {
+        "id": "media_gallery_gabrielchua",
+        "type": "image",
+        "url": "https://static.simonwillison.net/static/2026/astra-3d/gabrielchua-2131479019971555620.jpg",
+        "alt": "A gray tabby cat walking across a kitchen floor"
+      }
+    ]
+  },
+  "body_md": "GPT-6.3 Astra公开可用大约48小时后，它最抢眼的本事之一已经显出来了：二维和三维动画，以及三维建模。更有意思的是它怎么做出来的。OpenAI今年早些时候已经停掉了自家的视频生成模型Sora，Astra交出的一段30秒动画，靠的是生成图片，再写代码把图片动起来。\n\n这是开发者Simon Willison在2026年12月13日发表在个人博客上的文章，他当天也在X账号@simonw上贴出了链接。他分享了自己的几次试验，并拆解了Astra的做法。文中的判断是他的个人观察，他贴出的作品也来自其他人的公开分享。\n\n## 一句提示词，做出一段“AI泔水”视频\n\nMatthew Berman分享过他对一句提示词的结果：“Make the most AI-slop video you possibly can”，意思是尽可能做出最典型的AI泔水视频。Willison忍不住用了同一句提示词。\n\n他在ChatGPT iOS应用里新开了一个“Work”会话，用的是GPT-6.3 Astra Ultra。下面就是做出来的东西，他管它叫abomination，意思是丑得离谱的东西。\n\nAstra显然非常懂这种泔水审美。它的推理记录里写道：小猫生日那天一个赞都没拿到，哭得太狠，眼泪淹了迪拜；开场镜头已经有了，它要拉一只骑自行车的鹈鹕来救场。\n\nOpenAI今年早些时候停掉了视频生成模型Sora，那Astra是怎么做出这段动画的？\n\nWillison说，答案并不意外：靠代码，加上OpenAI的静态图像生成模型。\n\nAstra先用`image_gen`工具生成了几张参考图。这个工具不显示底层图像模型的具体版本，让他有点烦恼，不过他估计是11月4日发布的ChatGPT Images 2.6。\n\n下面是其中一张参考图。\n\n他把Astra发给图像生成器的提示词整理进了一个Markdown文件。其中几句大意是：几乎令人反感的煽情超写实CGI，细腻、过饱和的橙青色调，过曝的金色轮廓光，巨大、圆润、湿漉漉、像玻璃一样无辜的眼睛，带多重高光；纯粹的媚俗，虚幻引擎式的极繁，屡获大奖的病毒式社交媒体泔水。另一句描述救场者：一只拟人化的白色鹈鹕，喉囊和喙是长长的橙色，身体却是职业健美运动员那种夸张的肌肉块，身上长着白羽毛，穿亮红色背心，戴金链子；滑稽地壮硕，滑稽地英勇。\n\n为什么偏偏是一只骑自行车的鹈鹕？Willison一度以为，模型是从权重里学到了他那个“鹈鹕骑自行车”基准测试。后来发现，是ChatGPT的记忆功能在他没有要求的情况下，悄悄把关于骑自行车鹈鹕的笔记塞进了对话，还有一长串多得让他警觉的其他个人信息。他一直不喜欢这个功能。\n\n他问Astra为什么选了鹈鹕，Astra回答：这是专门为他准备的彩蛋，它从之前的对话里知道，“鹈鹕骑自行车”是他标志性的AI图像生成基准测试；让鹈鹕变成一个荒唐壮硕、独自抚养47个孩子的单亲爸爸，骑车穿越被淹的迪拜，看起来就是这个基准测试的自然进化。\n\nWillison说，他挺享受Astra这种冷幽默。\n\n## 六张三联图，一套专门写的C++动画引擎\n\n用Astra自己的话说：它生成了六张图片，然后专门为这支30秒视频用C++写了一个定制动画引擎。\n\nWillison说，Astra是他用过的第一个看起来很乐意用C++的模型。\n\n他让Astra把所有构建脚本打包成zip给他，并推送到了一个GitHub仓库。里面有1,635行C++、660行Python和158行JavaScript。\n\n里面有一些巧妙的做法。\n\n视频由六张生成图拼成，每张都是三联图，也就是三个画格，模型自己用的词是triptych，前面那张参考图就是这样。\n\n然后由C++代码让它们动起来。`tears.h`是一个模拟眼泪的流体引擎，这支视频里眼泪很多。`money.h`完全用代码生成旋转的硬币和飘动的钞票。`cycling.h`从鹈鹕图片里提取腿部，再让这部分变形，看起来就像在蹬车。\n\nWillison问它是怎么做到的，Astra给他做了一段讲解视频，展示每个动画场景是怎么搭起来的。\n\n音频旁白用的是卡内基梅隆大学的Flite语音合成引擎，由`speech.py`通过Python的ctypes调用。\n\n配乐用Python编写，乐器声音来自FluidSynth（同样通过`ctypes`调用）和TimGM6mb.sf2音色库。\n\n字幕由一个Node脚本`type.js`渲染，用到`OpenSans-ExtraBold.ttf`和`NotoColorEmoji.ttf`两种字体。下面是字幕列表：\n\n```\nconst captions=[\n [0,0,925,'THIS KITTEN','🥺'],[0,2,1010,'GOT 0 LIKES','💔','red'],[0,5,1005,'ON HIS BIRTHDAY','😭'],\n [1,0,915,'HE CRIED','😭','blue'],[1,2,919,'SO HARD...','😭'],\n [2,0,928,'HIS TEARS','💦','blue'],[2,2,929,'FLOODED',null],[2,3,932,'DUBAI','😱','red'],\n [3,0,982,'THE RICH','💸','green'],[3,2,982,'ESCAPED',null],[3,3,982,'ON PRIVATE',null],[3,5,982,'BANANAS','🍌'],\n [4,0,853,'BUT THIS',null],[4,2,855,'PELICAN','😳'],[4,3,941,'A SINGLE DAD',null],[4,6,932,'OF 47','🤯'],\n [5,0,939,'PEDALED',null],[5,1,956,'6,000 MILES','🔥','green',[1,3]],[5,4,937,'THROUGH THE TEARS','💦','blue'],\n [6,0,973,'JUST TO',null],[6,2,974,'GIVE HIM...',null],[7,0,99,'ONE LIKE','❤️'],\n [8,0,922,'20 YEARS LATER',null],[9,0,886,'THAT KITTEN',null],[9,2,900,'BECAME...','👑'],\n [10,0,1081,'THE CEO','💰','green'],[10,4,1081,'OF WATER','💧','blue'],\n [11,0,913,'EVERY TIME',null],[11,2,913,'YOU SCROLL','📱'],[12,0,945,'HE FIRES','🔥','red'],[12,2,949,'A DOLPHIN','💔'],\n [13,0,840,'TYPE “AMEN”','🙏','green'],[13,2,880,'TO SAVE GARY','😭']\n];\n```\n\n他说，这一切由很多组成部分拼起来。\n\n这段视频他用的是“Ultra”模式。到目前为止，他用GPT-6.3 Astra做的大多数试验，无论在ChatGPT Work还是Codex里，都用的Ultra模式。他订阅的是每月200美元的OpenAI套餐，发现6.3的用量额度是6.2的3倍，所以默认用Ultra，仍然远在他的额度预算之内。\n\n## 游戏项目里，Astra有一套很明显的偏好画风\n\nWillison决定放手让它改自己的Battle Drones即时战略游戏项目，这个项目主要由Claude Opus 5.5搭起来。他打开Codex，说：\n\n> 在~/dev/battledrones里开一个你自己的worktree分支，大胆、天马行空地改进这个游戏，让它好玩得多，图形也要大幅升级\n\n这个分支他还没有合并进main，不过可以在PR里，或者通过一个Cloudflare Pages预览看到结果。\n\n游戏确实更有“好玩”的感觉了。它加了一个古怪的Afterglow“街机模式”，玩家在里面操控一台单独的Goliath；还做了几处图形升级，他最喜欢的是坦克新留下的履带印。\n\n它还把启动画面重新设计成了这样：\n\n接着，David Cramer分享了他自己游戏项目的一张图，同样出自Astra，并说“我今天已经见过五六个长这样的了”：\n\n原来，Astra在游戏项目上有一套非常明显的偏好画风，多看几个例子就会很突出。\n\n## 让它用Blender做鸮鹦鹉，羽毛很好，脸却和身体脱节\n\nWillison喜欢拿这些模型试Blender，于是新开了一个Codex会话，提示：\n\n> 这台机器上有Blender。用它做一段简短、极其逼真的鸮鹦鹉三维视频，先上网查参考图\n\n他对第一帧印象不错，羽毛真的很好。可一点“播放”，脸开始动，看起来却和身体连不上。\n\n他打开它创建的Blender文件，文件有130MB，他推测是因为那些羽毛。他发现，Astra只认真做了镜头里会出现的鸟身部位。\n\n他估计，如果鼓励Astra去找一些鸮鹦鹉的视频，再用它的视频分析能力获取更多灵感，结果可能会更好。\n\n## 别人用Astra做的三维作品\n\nWillison说，推特上现在满是令人印象深刻的GPT-6.3 Astra三维项目。下面几个是他留意到的，由Astra在Codex里操作浏览器，从他的推特书签里导入。\n\n每一项都写着作品说明、原作者、账号和发布日期：Victor E. Nunez（@victornunez）12月13日发布的Three.js作品，一座184英亩、有38,219棵树的花园；Sharif Shameem（@sharifshameem）12月11日发布的作品，在Blender里重建旧金山的Sutro Baths；Thomas Ricouard（@Dimillian）12月12日发布的作品，一座可以在浏览器里探索的废弃泳池；Ethan Mollick（@emollick）12月11日发布的作品，暴风雨海洋中一座由新哥特式塔楼组成的无限城市；krish（@krishnerkar）12月12日发布的作品，圣家堂144年建造过程的延时动画；Riley Goodside（@goodside）12月12日发布的作品，从五个弹跳的球到一座三维霓虹迷宫；Matt Webb（@genmon）12月13日发布的作品，一个可用语音控制的Daft Punk《Around the World》版本；Gabriel Chua（@gabrielchua）12月11日发布的作品，一只猫把桌上的一杯水打翻。\n\n如果也想让模型做动画或三维场景，Willison这次的拆解提供了一个可以照着用的核对办法：先看模型生成了哪些参考图，再打开它交出的代码和工程文件，看动作是怎么做出来的，以及镜头以外的部分有没有认真做。他自己的试验里，讲解视频、构建脚本和Blender文件都能拿来这样核对。\n",
+  "rewrite_media": [
+    {
+      "media_id": "media_slop_video",
+      "placement": "after_paragraph",
+      "after_md": "他在ChatGPT iOS应用里新开了一个“Work”会话，用的是GPT-6.3 Astra Ultra。下面就是做出来的东西，他管它叫abomination，意思是丑得离谱的东西。",
+      "evidence": "source_position_verified"
+    },
+    {
+      "media_id": "media_triptych",
+      "placement": "after_paragraph",
+      "after_md": "下面是其中一张参考图。",
+      "evidence": "source_position_verified"
+    },
+    {
+      "media_id": "media_breakdown_video",
+      "placement": "after_paragraph",
+      "after_md": "Willison问它是怎么做到的，Astra给他做了一段讲解视频，展示每个动画场景是怎么搭起来的。",
+      "evidence": "source_position_verified"
+    },
+    {
+      "media_id": "media_battle_drones",
+      "placement": "after_paragraph",
+      "after_md": "它还把启动画面重新设计成了这样：",
+      "evidence": "source_position_verified"
+    },
+    {
+      "media_id": "media_riftfront",
+      "placement": "after_paragraph",
+      "after_md": "接着，David Cramer分享了他自己游戏项目的一张图，同样出自Astra，并说“我今天已经见过五六个长这样的了”：",
+      "evidence": "source_position_verified"
+    },
+    {
+      "media_id": "media_kakapo_video",
+      "placement": "after_paragraph",
+      "after_md": "他对第一帧印象不错，羽毛真的很好。可一点“播放”，脸开始动，看起来却和身体连不上。",
+      "evidence": "source_position_verified"
+    },
+    {
+      "media_id": "media_kakapo_blender",
+      "placement": "after_paragraph",
+      "after_md": "他打开它创建的Blender文件，文件有130MB，他推测是因为那些羽毛。他发现，Astra只认真做了镜头里会出现的鸟身部位。",
+      "evidence": "source_position_verified"
+    },
+    {
+      "media_id": "media_gallery_victornunez",
+      "placement": "after_paragraph",
+      "after_md": "每一项都写着作品说明、原作者、账号和发布日期：Victor E. Nunez（@victornunez）12月13日发布的Three.js作品，一座184英亩、有38,219棵树的花园；Sharif Shameem（@sharifshameem）12月11日发布的作品，在Blender里重建旧金山的Sutro Baths；Thomas Ricouard（@Dimillian）12月12日发布的作品，一座可以在浏览器里探索的废弃泳池；Ethan Mollick（@emollick）12月11日发布的作品，暴风雨海洋中一座由新哥特式塔楼组成的无限城市；krish（@krishnerkar）12月12日发布的作品，圣家堂144年建造过程的延时动画；Riley Goodside（@goodside）12月12日发布的作品，从五个弹跳的球到一座三维霓虹迷宫；Matt Webb（@genmon）12月13日发布的作品，一个可用语音控制的Daft Punk《Around the World》版本；Gabriel Chua（@gabrielchua）12月11日发布的作品，一只猫把桌上的一杯水打翻。",
+      "evidence": "source_position_verified"
+    },
+    {
+      "media_id": "media_gallery_sharifshameem",
+      "placement": "after_paragraph",
+      "after_md": "每一项都写着作品说明、原作者、账号和发布日期：Victor E. Nunez（@victornunez）12月13日发布的Three.js作品，一座184英亩、有38,219棵树的花园；Sharif Shameem（@sharifshameem）12月11日发布的作品，在Blender里重建旧金山的Sutro Baths；Thomas Ricouard（@Dimillian）12月12日发布的作品，一座可以在浏览器里探索的废弃泳池；Ethan Mollick（@emollick）12月11日发布的作品，暴风雨海洋中一座由新哥特式塔楼组成的无限城市；krish（@krishnerkar）12月12日发布的作品，圣家堂144年建造过程的延时动画；Riley Goodside（@goodside）12月12日发布的作品，从五个弹跳的球到一座三维霓虹迷宫；Matt Webb（@genmon）12月13日发布的作品，一个可用语音控制的Daft Punk《Around the World》版本；Gabriel Chua（@gabrielchua）12月11日发布的作品，一只猫把桌上的一杯水打翻。",
+      "evidence": "source_position_verified"
+    },
+    {
+      "media_id": "media_gallery_dimillian",
+      "placement": "after_paragraph",
+      "after_md": "每一项都写着作品说明、原作者、账号和发布日期：Victor E. Nunez（@victornunez）12月13日发布的Three.js作品，一座184英亩、有38,219棵树的花园；Sharif Shameem（@sharifshameem）12月11日发布的作品，在Blender里重建旧金山的Sutro Baths；Thomas Ricouard（@Dimillian）12月12日发布的作品，一座可以在浏览器里探索的废弃泳池；Ethan Mollick（@emollick）12月11日发布的作品，暴风雨海洋中一座由新哥特式塔楼组成的无限城市；krish（@krishnerkar）12月12日发布的作品，圣家堂144年建造过程的延时动画；Riley Goodside（@goodside）12月12日发布的作品，从五个弹跳的球到一座三维霓虹迷宫；Matt Webb（@genmon）12月13日发布的作品，一个可用语音控制的Daft Punk《Around the World》版本；Gabriel Chua（@gabrielchua）12月11日发布的作品，一只猫把桌上的一杯水打翻。",
+      "evidence": "source_position_verified"
+    },
+    {
+      "media_id": "media_gallery_emollick",
+      "placement": "after_paragraph",
+      "after_md": "每一项都写着作品说明、原作者、账号和发布日期：Victor E. Nunez（@victornunez）12月13日发布的Three.js作品，一座184英亩、有38,219棵树的花园；Sharif Shameem（@sharifshameem）12月11日发布的作品，在Blender里重建旧金山的Sutro Baths；Thomas Ricouard（@Dimillian）12月12日发布的作品，一座可以在浏览器里探索的废弃泳池；Ethan Mollick（@emollick）12月11日发布的作品，暴风雨海洋中一座由新哥特式塔楼组成的无限城市；krish（@krishnerkar）12月12日发布的作品，圣家堂144年建造过程的延时动画；Riley Goodside（@goodside）12月12日发布的作品，从五个弹跳的球到一座三维霓虹迷宫；Matt Webb（@genmon）12月13日发布的作品，一个可用语音控制的Daft Punk《Around the World》版本；Gabriel Chua（@gabrielchua）12月11日发布的作品，一只猫把桌上的一杯水打翻。",
+      "evidence": "source_position_verified"
+    },
+    {
+      "media_id": "media_gallery_krishnerkar",
+      "placement": "after_paragraph",
+      "after_md": "每一项都写着作品说明、原作者、账号和发布日期：Victor E. Nunez（@victornunez）12月13日发布的Three.js作品，一座184英亩、有38,219棵树的花园；Sharif Shameem（@sharifshameem）12月11日发布的作品，在Blender里重建旧金山的Sutro Baths；Thomas Ricouard（@Dimillian）12月12日发布的作品，一座可以在浏览器里探索的废弃泳池；Ethan Mollick（@emollick）12月11日发布的作品，暴风雨海洋中一座由新哥特式塔楼组成的无限城市；krish（@krishnerkar）12月12日发布的作品，圣家堂144年建造过程的延时动画；Riley Goodside（@goodside）12月12日发布的作品，从五个弹跳的球到一座三维霓虹迷宫；Matt Webb（@genmon）12月13日发布的作品，一个可用语音控制的Daft Punk《Around the World》版本；Gabriel Chua（@gabrielchua）12月11日发布的作品，一只猫把桌上的一杯水打翻。",
+      "evidence": "source_position_verified"
+    },
+    {
+      "media_id": "media_gallery_goodside",
+      "placement": "after_paragraph",
+      "after_md": "每一项都写着作品说明、原作者、账号和发布日期：Victor E. Nunez（@victornunez）12月13日发布的Three.js作品，一座184英亩、有38,219棵树的花园；Sharif Shameem（@sharifshameem）12月11日发布的作品，在Blender里重建旧金山的Sutro Baths；Thomas Ricouard（@Dimillian）12月12日发布的作品，一座可以在浏览器里探索的废弃泳池；Ethan Mollick（@emollick）12月11日发布的作品，暴风雨海洋中一座由新哥特式塔楼组成的无限城市；krish（@krishnerkar）12月12日发布的作品，圣家堂144年建造过程的延时动画；Riley Goodside（@goodside）12月12日发布的作品，从五个弹跳的球到一座三维霓虹迷宫；Matt Webb（@genmon）12月13日发布的作品，一个可用语音控制的Daft Punk《Around the World》版本；Gabriel Chua（@gabrielchua）12月11日发布的作品，一只猫把桌上的一杯水打翻。",
+      "evidence": "source_position_verified"
+    },
+    {
+      "media_id": "media_gallery_genmon",
+      "placement": "after_paragraph",
+      "after_md": "每一项都写着作品说明、原作者、账号和发布日期：Victor E. Nunez（@victornunez）12月13日发布的Three.js作品，一座184英亩、有38,219棵树的花园；Sharif Shameem（@sharifshameem）12月11日发布的作品，在Blender里重建旧金山的Sutro Baths；Thomas Ricouard（@Dimillian）12月12日发布的作品，一座可以在浏览器里探索的废弃泳池；Ethan Mollick（@emollick）12月11日发布的作品，暴风雨海洋中一座由新哥特式塔楼组成的无限城市；krish（@krishnerkar）12月12日发布的作品，圣家堂144年建造过程的延时动画；Riley Goodside（@goodside）12月12日发布的作品，从五个弹跳的球到一座三维霓虹迷宫；Matt Webb（@genmon）12月13日发布的作品，一个可用语音控制的Daft Punk《Around the World》版本；Gabriel Chua（@gabrielchua）12月11日发布的作品，一只猫把桌上的一杯水打翻。",
+      "evidence": "source_position_verified"
+    },
+    {
+      "media_id": "media_gallery_gabrielchua",
+      "placement": "after_paragraph",
+      "after_md": "每一项都写着作品说明、原作者、账号和发布日期：Victor E. Nunez（@victornunez）12月13日发布的Three.js作品，一座184英亩、有38,219棵树的花园；Sharif Shameem（@sharifshameem）12月11日发布的作品，在Blender里重建旧金山的Sutro Baths；Thomas Ricouard（@Dimillian）12月12日发布的作品，一座可以在浏览器里探索的废弃泳池；Ethan Mollick（@emollick）12月11日发布的作品，暴风雨海洋中一座由新哥特式塔楼组成的无限城市；krish（@krishnerkar）12月12日发布的作品，圣家堂144年建造过程的延时动画；Riley Goodside（@goodside）12月12日发布的作品，从五个弹跳的球到一座三维霓虹迷宫；Matt Webb（@genmon）12月13日发布的作品，一个可用语音控制的Daft Punk《Around the World》版本；Gabriel Chua（@gabrielchua）12月11日发布的作品，一只猫把桌上的一杯水打翻。",
+      "evidence": "source_position_verified"
+    }
+  ]
+}

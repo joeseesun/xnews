@@ -1,5 +1,21 @@
 [
   {
+    "id": "simonw-astra-video-3d",
+    "date": "2026-12-13",
+    "title": "Sora停掉之后，Astra用六张图和一套C++引擎做出了30秒动画",
+    "dek": "Simon Willison拆开GPT-6.3 Astra做的一段动画，发现它先生成六张三联图，再用专门写的C++代码做动画、配音、配乐和字幕；他也记下了游戏画风雷同和鸮鹦鹉脸部脱节这些毛病。",
+    "url": "/a/simonw-astra-video-3d",
+    "source_url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+    "tags": [
+      "GPT-6.3 Astra",
+      "video",
+      "3D",
+      "Blender",
+      "Simon Willison",
+      "OpenAI"
+    ]
+  },
+  {
     "id": "anthropic-acceleration-ai-capabilities",
     "date": "2026-12-10",
     "title": "219种情景里，多数显示AI能力指数会在2028年底前超过300",
