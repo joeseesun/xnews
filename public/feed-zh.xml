@@ -5,8 +5,407 @@
     <link>https://xnews.qiaomu.ai/zh</link>
     <description>中文推特圈日刊，按主题整理。这不是对单一英文原文的乔木改写；海外发现请订阅 https://xnews.qiaomu.ai/feed.xml。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 14 Dec 2026 00:16:52 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 12:03:16 +0000</lastBuildDate>
     <atom:link href="https://xnews.qiaomu.ai/feed-zh.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>卡兹克用 GPT-6.3 Astra 复原圆明园，上了微博热搜第一</title>
+      <link>https://xnews.qiaomu.ai/zh/zh-circle-2026-12-14</link>
+      <guid isPermaLink="true">https://xnews.qiaomu.ai/zh/zh-circle-2026-12-14</guid>
+      <pubDate>Sun, 13 Dec 2026 16:00:00 +0000</pubDate>
+      <author>X News · 乔木</author>
+      <description><![CDATA[<p><em>卡兹克早上连发太空电梯、圆明园和加上人物的《清明上河图》，下午说圆明园上了微博热搜第一。随后 dontbesilent 批评用最强模型做视频是缺乏想象力，Orange AI 回了一句「无意义的奇观」，小互则认为这是品味和认知的差异。同一天，歸藏继续打磨机甲游戏，向阳乔木给 Rockshot 换了新 Logo，浙大博士生宣布「彻底解决 JEPA」。</em></p>
+<p>早上 8 点 45 分，数字生命卡兹克放出了用 GPT-6.3 Astra 复原的圆明园：24 小时，30 亿 Token，参考了 300 多份历史资料，92.5 秒，原生 4K。</p>
+<p>下午 3 点 19 分，他说自己「造了一条微博热搜第一」。</p>
+<p>同一天早上，他还发了《流浪地球2》太空电梯和加上人物后的《清明上河图》。三部作品把时间线又推回了 3D，也把一个问题推到了台前：这些作品到底算不算创作。</p>
+<p>另一边，歸藏在继续打磨他的机甲飞行游戏，向阳乔木给开源截图工具 Rockshot 换了新 Logo，Orange AI 发长文讲了 Cola 2.0 的方向。傍晚前后，浙大博士生宣布「彻底解决 JEPA」，DeepSeek-V4.1-Flash-1214 也在晚上线了。</p>
+<h2>卡兹克的三部作品，和一场关于创作的争论</h2>
+<h4>数字生命卡兹克 <a href="https://x.com/Khazix0918" rel="noopener noreferrer">@Khazix0918</a></h4>
+<p>早上 7 点 50 分，数字生命卡兹克先发了《流浪地球2》的太空电梯：24 小时，14 亿 Token，150 秒，3600 帧，原生 4K，一镜到底，从地面穿过云层一直到空间站。他说所有画面都是 GPT-6.3 Astra 通过代码搭建的三维世界。</p>
+<p>8 点 45 分，他放出圆明园。视频从今天的断壁残垣开始，让时间倒流，看大水法重新喷涌，看海晏堂前的十二生肖喷水报时，走进皇帝的书房，再飞越福海。</p>
+<p>9 点 16 分，是重建后的《清明上河图》：24 小时，15 亿 Token，60 秒，375 个角色。上一版清明上河图里没有人，这次补上了虹桥上的人群、刚出笼的包子和落入掌心的铜钱。</p>
+<p>9 点 49 分，他发了一篇长文，讲这三天的过程。为了更好发挥 Astra 的建模和渲染能力，他买了一台 128G 内存的 M5 Max，配了 4T 外接固态，又把家里的 5080、云上租的两台 5090，以及 Colab 上的 Pro 6000 和 L4 组成 6 卡渲染矩阵。他也承认，人物这类有机建模仍是 Astra 的短板，有些手和面部即使经过他的干预也不尽人意。</p>
+<p>他在文章里最看重的一点是：这三个案例里，视频只是副产品，Astra 真正交付的是三套完整的 Blender 工程，可以随意换机位，可以让汴京下雪，也可以导入虚幻引擎做成游戏。</p>
+<p>中午 12 点 17 分，有人问他，以前说过 AI 只能做出 80 分的东西，用完 6.3A 之后这个判断还成立吗。他回复说，这些东西在真正的影视从业者面前也只是垃圾，他自己做得很开心，也在学习；他依然认为 AI 只能做出 80 分，他可以勉强发挥到 85 分，但观众想消费的依然是 100 分的内容，所以依然需要真正的专业者。</p>
+<p><img alt="卡兹克圆明园视频的开场画面：阴沉天空下，西洋楼一带的石雕残迹散落在荒草中" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/amplify_video_thumb/2132274300627615744/img/VoMjQD9BuK2ekEMx.jpg"></p>
+<p>来源：<a href="https://x.com/Khazix0918/status/2132261867829821913" rel="noopener noreferrer">太空电梯</a> · <a href="https://x.com/Khazix0918/status/2132275712455540912" rel="noopener noreferrer">复原圆明园</a> · <a href="https://x.com/Khazix0918/status/2132283582483996773" rel="noopener noreferrer">重建清明上河图</a> · <a href="https://x.com/Khazix0918/status/2132291944424558742" rel="noopener noreferrer">三天过程的长文</a> · <a href="https://x.com/Khazix0918/status/2132329229555831278" rel="noopener noreferrer">AI 只能做出 80 分吗</a> · <a href="https://x.com/Khazix0918/status/2132374793999790576" rel="noopener noreferrer">上了微博热搜第一</a></p>
+<h4>宝玉 <a href="https://x.com/dotey" rel="noopener noreferrer">@dotey</a></h4>
+<p>早上 8 点 57 分，宝玉转发圆明园视频，说这是目前看到的质量最好的一个 AI 复刻版圆明园。</p>
+<p>来源：<a href="https://x.com/dotey/status/2132278807499600013" rel="noopener noreferrer">目前看到的质量最好的一个</a></p>
+<h4>星川 ✨ StarFlow <a href="https://x.com/star_flow_ai" rel="noopener noreferrer">@star_flow_ai</a></h4>
+<p>下午 2 点 07 分，星川说，圆明园终于补上了大家记忆里缺了 166 年的模样，用最冰冷的代码替人类重现消逝的文明，大概就是 AI 至今最浪漫的事。</p>
+<p>傍晚 6 点 30 分，他看完卡兹克的文章，好奇三个项目一共花了多少钱，把文章里提到的硬件、会员订阅和云端算力交给 AI 算账。他的概括是：1 台 Mac Studio、24 小时、3 个项目、4 TB 外接硬盘、消耗 59 亿 Token。算下来，他说最大的赢家竟然是苹果。</p>
+<p>来源：<a href="https://x.com/star_flow_ai/status/2132356684165313001" rel="noopener noreferrer">补上缺了 166 年的模样</a> · <a href="https://x.com/star_flow_ai/status/2132422851219300519" rel="noopener noreferrer">三个项目花了多少钱</a></p>
+<h4>宝玉 <a href="https://x.com/dotey" rel="noopener noreferrer">@dotey</a></h4>
+<p>早上 9 点 28 分，宝玉说，「GPT-6.3 5分钟搓出王者荣耀」居然上了微博热搜，这是在骗不懂 AI 编程的人。他的推算是：《王者荣耀》客户端加后台的代码量得有几百万行，就算模型一秒输出上百个词，不思考、不改错光打字，敲完也要好几天，多 agent 并行也不可能 5 分钟。</p>
+<p>来源：<a href="https://x.com/dotey/status/2132286488104566805" rel="noopener noreferrer">5 分钟搓出王者荣耀</a></p>
+<h4>星川 ✨ StarFlow <a href="https://x.com/star_flow_ai" rel="noopener noreferrer">@star_flow_ai</a></h4>
+<p>晚上 7 点 21 分，星川也说了这件事：猎豹移动傅盛用 GPT-6.3-Astra 5 分钟做了个《王者荣耀》，上了微博热搜。他认为这种演示拿去唬人还行，真放进开发里，5 分钟连对接一个登录页都够呛。</p>
+<p>来源：<a href="https://x.com/star_flow_ai/status/2132435683193057398" rel="noopener noreferrer">傅盛 5 分钟做王者荣耀</a></p>
+<h4>dontbesilent <a href="https://x.com/dontbesilent" rel="noopener noreferrer">@dontbesilent</a></h4>
+<p>傍晚 6 点 13 分，dontbesilent 说，最近又在各大平台刷到了 100 条用 GPT 6.3 Astra 一键做视频的视频。他说句得罪人的话，用「最强」模型做视频是缺乏想象力的表现。</p>
+<p>他认为，少数个体的效率被拉到极致，企业却完全没有把 AI 用起来；AI 的生产力要经过企业和商业模式才能变成收入，而大家大面积忽略了「Agent、组织、市场」这条路径，只在社交媒体上展示模型的产出。他写道，当真正强大的武器来临时，我们没有用武器去作战，反而是给武器拍了 1000 张写真。他想看见人的努力和价值，而不是复制粘贴 AI 的输出。</p>
+<p>来源：<a href="https://x.com/dontbesilent/status/2132418601067962602" rel="noopener noreferrer">用最强模型做视频是缺乏想象力</a></p>
+<h4>Orange AI <a href="https://x.com/oran_ge" rel="noopener noreferrer">@oran_ge</a></h4>
+<p>傍晚 6 点 41 分，Orange AI 在这条帖子下回复：「AI 强，不是人强」「无意义的奇观」。</p>
+<p>下午 4 点 42 分，他引用黑箱之外那条用 2D 像素切片堆出倾转旋翼炮艇的视频说，还有人说 Astra 只是 3D 强，显然不是，这模型就是视频和游戏的 AGI。</p>
+<p>来源：<a href="https://x.com/oran_ge/status/2132425746820043196" rel="noopener noreferrer">AI 强，不是人强</a> · <a href="https://x.com/oran_ge/status/2132395790626865273" rel="noopener noreferrer">视频和游戏的 AGI</a></p>
+<h4>小互 <a href="https://x.com/xiaohu" rel="noopener noreferrer">@xiaohu</a></h4>
+<p>下午 5 点 28 分，小互引用了凌晨那条批评 Astra 演示空洞、认为多数人只适合当消费者的帖子。他说，这就是品味和认知的差异，并没有什么问题：当你突然做出超出自己认知的东西时会觉得非常震撼，而在这个专业领域的人眼里，可能会觉得不值一提。他认为应该学会兼容，能真的动手的人已经赢了 99% 的人，尤其在 AI 时代，万一搞出名堂了呢。</p>
+<p>来源：<a href="https://x.com/xiaohu/status/2132407400254865612" rel="noopener noreferrer">品味和认知差异</a></p>
+<h4>Ding <a href="https://x.com/dingyi" rel="noopener noreferrer">@dingyi</a></h4>
+<p>早上 9 点 47 分，Ding 回应「为什么每个新模型出来，都会有人花好几天做一个最后没人玩的游戏」。他说倒没什么，很多人坚持做了一年，每次新模型发布都发很多评测，小红书粉丝从几千涨到几万，这才是目的，做游戏只是手段。</p>
+<p>来源：<a href="https://x.com/dingyi/status/2132291344265789666" rel="noopener noreferrer">做游戏只是手段</a></p>
+<h4>yetone <a href="https://x.com/yetone" rel="noopener noreferrer">@yetone</a></h4>
+<p>下午 3 点 56 分，yetone 引用黑箱之外那条视频，只写了一句：太牛逼了，看哭了。</p>
+<p>来源：<a href="https://x.com/yetone/status/2132384291464392823" rel="noopener noreferrer">看哭了</a></p>
+<h2>游戏继续打磨，开发者交出自己的工具</h2>
+<h4>歸藏(guizang.ai) <a href="https://x.com/op7418" rel="noopener noreferrer">@op7418</a></h4>
+<p>凌晨 0 点 56 分，歸藏说，6.3 Astra 做的无限地图机甲飞行游戏更新了机甲自定义功能，可以在原推里体验。</p>
+<p>上午 10 点 41 分，他说，Codex 通过一小时的持续模式，把这个游戏优化到了 1.4M 以下，还适配了移动端。</p>
+<p>中午 12 点 57 分，他分享了一个小技巧：很多朋友用 Codex 做了网页或游戏，不知道怎么分享给朋友。其实 OpenAI 自带线上部署服务，只要跟 Codex 说用 sites 功能部署就可以了。</p>
+<p>下午 2 点 05 分，他在回复里提到，这个游戏在抖音已经有 40 万播放。下午 5 点 29 分，他说没想到这玩意在 Threads 能一万赞。</p>
+<p><img alt="歸藏的机甲飞行游戏「长风」：金红色机甲张开翅膀，飞向远处的高塔和群山" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/amplify_video_thumb/2132157505996500992/img/dWwiE6LrQ8xH2oIA.jpg"></p>
+<p>来源：<a href="https://x.com/op7418/status/2132157642479141165" rel="noopener noreferrer">机甲自定义功能已更新</a> · <a href="https://x.com/op7418/status/2132304924201648321" rel="noopener noreferrer">优化到 1.4M 以下</a> · <a href="https://x.com/op7418/status/2132339160094830789" rel="noopener noreferrer">用 sites 功能部署</a> · <a href="https://x.com/op7418/status/2132407674591719470" rel="noopener noreferrer">Threads 上一万赞</a></p>
+<h4>向阳乔木 <a href="https://x.com/vista8" rel="noopener noreferrer">@vista8</a></h4>
+<p>早上 9 点 49 分，向阳乔木感谢枯白为开源截图软件 Rockshot 设计了新 Logo。枯白一次出了好几个方案，他选了一个很「Rock」的图标，备选图标都变成了成就解锁。他也感谢铁柱等朋友贡献的 PR 和 Bug 修复。下载地址放在评论区，是 rockshot.qiaomu.ai，他还提到有个小彩蛋，可以解锁经典像素风 Logo。</p>
+<p>来源：<a href="https://x.com/vista8/status/2132291816326348838" rel="noopener noreferrer">Rockshot 新 Logo</a> · <a href="https://x.com/vista8/status/2132292132664991847" rel="noopener noreferrer">Rockshot 下载地址</a></p>
+<h4>向阳乔木 <a href="https://x.com/vista8" rel="noopener noreferrer">@vista8</a></h4>
+<p>上午 11 点 24 分，向阳乔木说，没想到大家都有强烈的整合阅读诉求，一个群满 200 人了，再开个新群。</p>
+<p>下午 4 点 06 分，他分享了最近体验下来效率和效果平衡最好的开发组合：在 Gemini 中选择 Orchestrator，模型选 Gemini 4 Carbon High；需要炫酷的 3D 和前端效果时，才用 6.3 Astra。</p>
+<p>下午 4 点 19 分，他给了一个小技巧：AI agent 没运行完又要合上 Mac 笔记本时，不用装第三方工具，在终端输入 <code>sudo pmset -a disablesleep 1</code>，合上笔记本也不断网，程序继续运行。他后来在回复里补充，以前用咖啡因，新电脑没装，才发现一行指令就行。</p>
+<p><img alt="向阳乔木分享的「Sip 内测群 2」微信群二维码" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HZeBztobsAAQbE0.jpg"></p>
+<p>来源：<a href="https://x.com/vista8/status/2132315681765106169" rel="noopener noreferrer">整合阅读群满 200 人</a> · <a href="https://x.com/vista8/status/2132386652924629272" rel="noopener noreferrer">效率与效果平衡最好的开发组合</a> · <a href="https://x.com/vista8/status/2132389956446515260" rel="noopener noreferrer">合上 Mac 也不休眠</a></p>
+<h4>Orange AI <a href="https://x.com/oran_ge" rel="noopener noreferrer">@oran_ge</a></h4>
+<p>早上 8 点 21 分，Orange AI 发了一篇长文《Cola 2.0：与你共同成长的 AI 伙伴》。</p>
+<p>他回顾，从 4 月的 0.1 内测，到夏天的 1.0，再到冬天的 2.0，团队走过一段弯路。到了下半年，他和身边朋友越来越强烈地感受到一种虚无感：模型越来越强，Agent 产品越来越多，广告都在宣传用了某个 Agent 能替代几个员工。秋天他和 Kris 停下来重新思考为什么做这家公司。他们的判断是，AI 是放大器，只有人自己足够强大和丰富，放大出来的东西才有价值。</p>
+<p>所以 Cola 2.0 的方向是，不做冰冷的效率工具，而是为对自我提升还有渴望的人做一项个人成长服务。文章介绍了五个模块：重写成日常对话风格的聊天、刻意做成弱记忆以便专注一件事的项目、包含「心迹」和「洞见」的全新「看见」板块、记录共同轨迹的「时间长河」，以及收拢生成能力和技能库、并带有付费用户社区的「探索」。他说，这个社区每个人每天只能发一条内容，不追求日活，只想服务好核心的一万个人。</p>
+<p>来源：<a href="https://x.com/oran_ge/status/2132269786088526144" rel="noopener noreferrer">Cola 2.0 长文</a></p>
+<h4>宝玉 <a href="https://x.com/dotey" rel="noopener noreferrer">@dotey</a></h4>
+<p>中午 12 点 27 分，宝玉回答朋友问他用什么 ADE（Agentic Development Environment）：他不用，觉得没太有必要。他用得最多的是 Claude App 和 Codex App，有时配合 Cursor 和 GitHub Copilot。</p>
+<p>复杂一点的任务，他会让 Fable 5.2 和 GPT 6.3 Astra 各做一个方案，通常 Fable 做得更好，再基于好的那个方案提意见，把另一个方案交给它查漏补缺。如果执行的是 Fable，他通常会加一句，让它负责编排设计和验收，具体执行交给 opus subagent，这样能省一点成本。跨 Session 交接时，他会复制 Codex 的 deeplink，或者让 Agent 自己写一份 Handoff 文档。</p>
+<p>来源：<a href="https://x.com/dotey/status/2132331712168210781" rel="noopener noreferrer">我不用 ADE</a></p>
+<h4>小弟调调 <a href="https://x.com/jaywcjlove" rel="noopener noreferrer">@jaywcjlove</a></h4>
+<p>中午 12 点 26 分，小弟调调引用一条评论：有人说自己 15 分钟就用 AI 做出了功能更高级的版本，为什么还要花 9 美元买原作者的应用。他说，这就是他不发布什么新应用、只开发自己用得上的应用的原因。</p>
+<p>下午 1 点 48 分，他接着说，从 1 月份起就不做挣钱的应用了，感觉小应用要完蛋，只能做复刻成本高的大应用。12 个月过去，他只发布了一个新应用，以前是一两个月一个。这一年里有好几个人直接告诉他，复刻了他的应用并开源了。</p>
+<p>来源：<a href="https://x.com/jaywcjlove/status/2132331416331620394" rel="noopener noreferrer">只开发自己用得上的应用</a> · <a href="https://x.com/jaywcjlove/status/2132351978835689543" rel="noopener noreferrer">12 个月只发布一个新应用</a></p>
+<h4>图拉鼎 <a href="https://x.com/tualatrix" rel="noopener noreferrer">@tualatrix</a></h4>
+<p>上午 10 点 48 分，图拉鼎宣布开源 PopAgent 背后的 JSON 基础库 PopJSON。他说这是一个纯 Swift 实现、可用于生产环境的库，比 swift-yyjson 还快，支持直接替换的 Codable，并且针对 JSONL 格式做了优化。</p>
+<p>上午 11 点 39 分，他在回复里说，顺手开个源。</p>
+<p>来源：<a href="https://x.com/tualatrix/status/2132306667547365462" rel="noopener noreferrer">开源 PopJSON</a></p>
+<h4>铁锤人 <a href="https://x.com/lxfater" rel="noopener noreferrer">@lxfater</a></h4>
+<p>下午 2 点 15 分，铁锤人提醒，Google 的 Antigravity 最近爆出一个 bug，有人的新 Mac 硬盘寿命直接掉了 20%。原因是 Antigravity 后台写日志时不往末尾追加，而是每次把整份日志从头覆盖一遍，而且每秒检查一次输出，单个日志也没有大小上限。</p>
+<p>他说，论坛里有人的日志涨到 1.7 GB，46 个多小时写出了 210 TB。他也查了自己的电脑，12 月 10 号写出过一条 148 MB 的大日志，最新版实测还没修。他附上了社区做的临时防护插件和一个只读排查的提示词。早上 8 点 49 分，星川也提醒大家赶紧自查。</p>
+<p>来源：<a href="https://x.com/lxfater/status/2132358682536972541" rel="noopener noreferrer">Antigravity 写日志损耗 SSD</a> · <a href="https://x.com/star_flow_ai/status/2132276635160178920" rel="noopener noreferrer">星川提醒自查</a></p>
+<h4>宝玉 <a href="https://x.com/dotey" rel="noopener noreferrer">@dotey</a></h4>
+<p>早上 8 点 25 分，宝玉推荐了开源毛笔字体「马善政毛笔楷书」。这是书法家马善政书写、上海钟齐字库制作、由 Google Fonts 收录的字体，采用 SIL OFL 1.1 协议，输入简体中文就能排出横竖厚实、撇捺舒展的传统毛笔字。</p>
+<p>来源：<a href="https://x.com/dotey/status/2132270752741142837" rel="noopener noreferrer">马善政毛笔楷书</a></p>
+<h4>铁锤人 <a href="https://x.com/lxfater" rel="noopener noreferrer">@lxfater</a></h4>
+<p>中午 12 点 55 分，铁锤人说，他照着宝玉分享的提示词，用 GPT-6.3 Astra 跑了不到一小时，把 60 秒的 3D 清明上河图渲了出来。本地 Mac 扛不住高画质渲染，他想起谷歌会员账户里还有 3000 多个 Colab 算力单元，就用 google-colab-cli 把本地 Blender 工程接到云端 L4 显卡，还封了一个自动续跑的 Skill。</p>
+<p>来源：<a href="https://x.com/lxfater/status/2132338781021761722" rel="noopener noreferrer">用 Colab 云端显卡渲染清明上河图</a></p>
+<h4>Jason Lee <a href="https://x.com/huacnlee" rel="noopener noreferrer">@huacnlee</a></h4>
+<p>傍晚 6 点 36 分，Jason Lee 宣布 GPUI Kit 1.0 发布。他在中文长文里回顾：两年半，3,486 个 commit，316 位贡献者，37 个版本，GitHub 上有 932 个项目依赖它，22,400 个 Star。</p>
+<p>起因是 2024 年初 Longbridge 的桌面客户端还是 Electron 做的，团队想做真正原生的客户端。调研了 Tauri、Qt、Flutter 等方案后，他选了当时还很粗糙的 Zed GPUI，第一个 commit 是一个 Button，第二天开始写 Input。他详细讲了输入框的难点，比如一段文字同时有 UTF-8 字节、UTF-16 和用户看到的字符三种位置，还有中文输入法的处理。</p>
+<p>来源：<a href="https://x.com/huacnlee/status/2132424540043329768" rel="noopener noreferrer">GPUI Kit 1.0 发布</a></p>
+<h2>宣称解决 JEPA，DeepSeek 晚上线新版本</h2>
+<h4>Max For AI <a href="https://x.com/MaxForAI" rel="noopener noreferrer">@MaxForAI</a></h4>
+<p>下午 3 点 22 分，Max For AI 说，这条推文在他的各个研究者群里都传遍了。前一天晚上，浙大博一学生孙俊涵发推宣布自己已经彻底解决了 JEPA，一个新的多模态时代即将到来，而且会开源。Yann LeCun 本人也在评论区留了个眼睛表情。</p>
+<p>据他转述，孙俊涵当天在群里说，已经实现了 Scaling，不同模态之间可以彼此促进学习，并认为自己实现的 JEPA 比 LeCun 当初设想的更深刻。他给论文起名《真正的智能》。有群友提醒这么大的说法可能赌上学术生涯，他回答：「我不敢拿我的学术生涯开玩笑。」</p>
+<p>Max For AI 也提醒，目前还没有论文、代码和实验数据，谁也不知道他做到了什么程度。但如果 JEPA 真能有效 Scaling，多模态乃至世界模型的技术路线都可能被重新审视。</p>
+<p>来源：<a href="https://x.com/MaxForAI/status/2132375681342578918" rel="noopener noreferrer">浙大博士生宣布解决 JEPA</a></p>
+<h4>思维怪怪 <a href="https://x.com/0xLogicrw" rel="noopener noreferrer">@0xLogicrw</a></h4>
+<p>下午 5 点 17 分，思维怪怪补充，孙俊涵发帖约 40 分钟后，在回复网友时又说，真正的 AI 革命将至，大语言模型确实走错了路。当时原帖已有超过 80 万次浏览。</p>
+<p>来源：<a href="https://x.com/0xLogicrw/status/2132404536551878939" rel="noopener noreferrer">原帖超过 80 万次浏览</a></p>
+<h4>Gorden Sun <a href="https://x.com/Gorden_Sun" rel="noopener noreferrer">@Gorden_Sun</a></h4>
+<p>晚上 7 点 49 分，Gorden Sun 发帖：DeepSeek-V4.1-Flash-1214 上线了。</p>
+<p>下午 2 点 17 分，他写了一段对未来的推想：2028 年 Anthropic 很可能达到 AGI，再过两年，美国会突然出现通用量子计算机、室温超导、定制化癌症疫苗、寿命延长、可控核聚变等技术，中国会晚一年左右。他认为专利会失去作用，因为 AGI 会把一项技术所有的实现路径都申请专利；财富会越来越集中，劳动的价值趋近于零。</p>
+<p>来源：<a href="https://x.com/Gorden_Sun/status/2132442747911217503" rel="noopener noreferrer">DeepSeek-V4.1-Flash-1214 上线</a> · <a href="https://x.com/Gorden_Sun/status/2132359245895246115" rel="noopener noreferrer">对 2028 年之后的推想</a></p>
+<h4>思维怪怪 <a href="https://x.com/0xLogicrw" rel="noopener noreferrer">@0xLogicrw</a></h4>
+<p>下午 5 点 41 分，思维怪怪说，MiniMax 宣布把 DeepSeek 的开源轻量模型 DeepSeek V4.1 Flash 纳入全部订阅套餐，用户在 MiniMax Code 里不用另配 API Key 就能选用。官方借此推动「旗舰规划、轻量执行」的分工。</p>
+<p>傍晚 6 点 10 分，他分析，乍一看 DeepSeek 有点亏，模型和引擎都开源了，客流被友商分走。但换个角度，MiniMax 自己出卡部署，反倒替 DeepSeek 扛了一部分推理成本。他认为 DeepSeek 真正吃亏的地方，是拿不到这批外部调用的真实交互数据。</p>
+<p>来源：<a href="https://x.com/0xLogicrw/status/2132410707287183587" rel="noopener noreferrer">MiniMax 订阅接入 DeepSeek Flash</a> · <a href="https://x.com/0xLogicrw/status/2132417821837824123" rel="noopener noreferrer">DeepSeek 到底亏不亏</a></p>
+<h4>雪踏乌云 <a href="https://x.com/Pluvio9yte" rel="noopener noreferrer">@Pluvio9yte</a></h4>
+<p>上午 11 点，雪踏乌云问：如果你每个月要烧掉 1000 亿 Token，你还会只用一家大模型吗？</p>
+<p>他提到，陶哲轩录视频拆解 Anthropic 的数学论文时，碰到难啃的推导打开了 Kimi K3.1 Pro，主要因为 Kimi 愿意公开思维链。他翻了 12 月的三份海外报告：OpenRouter 上 Kimi 拿下 14% 的编程收入，全球第二，仅次于 Claude；Menlo 调研发现，美国企业每花 100 美元用开源模型，就有 89 美元流向中国模型；Vercel 的超级大客户花在闭源三巨头上的预算占比从 92% 降到了 58%。他认为，越舍得花钱的用户越倾向于同时用好几家模型，大模型「赢家通吃」的剧本可能要改写。</p>
+<p>来源：<a href="https://x.com/Pluvio9yte/status/2132309699903229963" rel="noopener noreferrer">大模型的钱正在流向谁</a></p>
+<h4>宝玉 <a href="https://x.com/dotey" rel="noopener noreferrer">@dotey</a></h4>
+<p>早上 6 点 02 分，宝玉转述 OpenAI 的说法：GPT-6.3 Astra 的 3 倍用量是永久的，和推理强度无关，可以放心用 Ultra 高强度推理。</p>
+<p>上午 10 点 10 分，他说，今天 GPT-6.3 Astra 的 Token 消耗速度明显快了很多，跟 GPT-6.2 差不多了。</p>
+<p>上午 11 点 35 分，他引用 SemiAnalysis 的测试：GPT-6.3 Astra 的可用额度确实是早期 Astra 模型的 3 倍，体感上不如 Opus 5.5 耐用，是因为单价更高。</p>
+<p>来源：<a href="https://x.com/dotey/status/2132234695421137274" rel="noopener noreferrer">3 倍用量是永久的</a> · <a href="https://x.com/dotey/status/2132297107822526774" rel="noopener noreferrer">消耗速度明显变快</a> · <a href="https://x.com/dotey/status/2132318592372818343" rel="noopener noreferrer">SemiAnalysis 测到 3 倍</a></p>
+<h2>小工具</h2>
+<p><strong>Rockshot</strong>：向阳乔木的免费开源截图、录屏、标注和剪贴板工具，支持 macOS、Windows 和 Linux，今天换了枯白设计的新 Logo。</p>
+<p><a href="https://rockshot.qiaomu.ai/" rel="noopener noreferrer">https://rockshot.qiaomu.ai/</a>
+<a href="https://x.com/vista8/status/2132292132664991847" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>PopJSON</strong>：图拉鼎开源的纯 Swift JSON 基础库，比 swift-yyjson 还快，支持直接替换的 Codable，针对 JSONL 做了优化。</p>
+<p><a href="https://x.com/tualatrix/status/2132306667547365462" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>GPUI Kit</strong>：Jason Lee 和 Longbridge 团队基于 Zed GPUI 做的 Rust 界面组件库，今天发布 1.0。</p>
+<p><a href="https://gpui-kit.com" rel="noopener noreferrer">https://gpui-kit.com</a>
+<a href="https://github.com/longbridge/gpui-kit" rel="noopener noreferrer">https://github.com/longbridge/gpui-kit</a>
+<a href="https://x.com/huacnlee/status/2132424540043329768" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>antigravity-ssd-guard</strong>：铁锤人推荐的社区临时防护插件，提前拦住 Antigravity 后台大日志和无限搜索，避免异常写入损耗 SSD。</p>
+<p><a href="https://github.com/eric-rolph/antigravity-ssd-guard" rel="noopener noreferrer">https://github.com/eric-rolph/antigravity-ssd-guard</a>
+<a href="https://x.com/lxfater/status/2132358682536972541" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>马善政毛笔楷书</strong>：宝玉推荐的开源毛笔字体，由 Google Fonts 收录，采用 SIL OFL 1.1 协议。</p>
+<p><a href="https://x.com/dotey/status/2132270752741142837" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>TailRemote</strong>：Geek 发现、小弟调调分享的基于 Tailscale 的轻量远程桌面工具，被控端原生主机程序约 0.5 MB，可以在浏览器里查看和控制另一台电脑。</p>
+<p><a href="https://github.com/LewisOrton/tailremote" rel="noopener noreferrer">https://github.com/LewisOrton/tailremote</a>
+<a href="https://x.com/jaywcjlove/status/2132159361971896788" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>ArcMD</strong>：星川介绍的 Markdown 编辑器，把 Arc 浏览器的界面和交互搬了过来，有竖向侧边栏、多彩独立空间，支持所见即所得、双链笔记和多维表格。</p>
+<p><a href="https://github.com/Ciao1019/ArcMD" rel="noopener noreferrer">https://github.com/Ciao1019/ArcMD</a>
+<a href="https://x.com/star_flow_ai/status/2132390887984341374" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>cloud-lab</strong>：Geek 推荐的项目，把一整套电影级体积云拆成几十 KB 的静态模块塞进浏览器。</p>
+<p><a href="https://github.com/lovisdotio/cloud-lab" rel="noopener noreferrer">https://github.com/lovisdotio/cloud-lab</a>
+<a href="https://x.com/geekbb/status/2132355912019157335" rel="noopener noreferrer">发现者原帖</a></p>
+<h2>本期相关原帖</h2>
+<ul>
+<li><a href="https://x.com/Khazix0918/status/2132261867829821913">数字生命卡兹克 @Khazix0918</a></li>
+<li><a href="https://x.com/Khazix0918/status/2132275712455540912">数字生命卡兹克 @Khazix0918</a></li>
+<li><a href="https://x.com/Khazix0918/status/2132283582483996773">数字生命卡兹克 @Khazix0918</a></li>
+<li><a href="https://x.com/Khazix0918/status/2132291944424558742">数字生命卡兹克 @Khazix0918</a></li>
+<li><a href="https://x.com/Khazix0918/status/2132329229555831278">数字生命卡兹克 @Khazix0918</a></li>
+<li><a href="https://x.com/Khazix0918/status/2132374793999790576">数字生命卡兹克 @Khazix0918</a></li>
+<li><a href="https://x.com/dotey/status/2132278807499600013">宝玉 @dotey</a></li>
+<li><a href="https://x.com/star_flow_ai/status/2132356684165313001">星川 ✨ StarFlow @star_flow_ai</a></li>
+<li><a href="https://x.com/star_flow_ai/status/2132422851219300519">星川 ✨ StarFlow @star_flow_ai</a></li>
+<li><a href="https://x.com/dotey/status/2132286488104566805">宝玉 @dotey</a></li>
+<li><a href="https://x.com/star_flow_ai/status/2132435683193057398">星川 ✨ StarFlow @star_flow_ai</a></li>
+<li><a href="https://x.com/dontbesilent/status/2132418601067962602">dontbesilent @dontbesilent</a></li>
+<li><a href="https://x.com/oran_ge/status/2132425746820043196">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/oran_ge/status/2132395790626865273">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/xiaohu/status/2132407400254865612">小互 @xiaohu</a></li>
+<li><a href="https://x.com/dingyi/status/2132291344265789666">Ding @dingyi</a></li>
+<li><a href="https://x.com/yetone/status/2132384291464392823">yetone @yetone</a></li>
+<li><a href="https://x.com/op7418/status/2132157642479141165">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/op7418/status/2132304924201648321">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/op7418/status/2132339160094830789">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/op7418/status/2132407674591719470">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/vista8/status/2132291816326348838">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2132292132664991847">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2132315681765106169">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2132386652924629272">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2132389956446515260">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/oran_ge/status/2132269786088526144">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/dotey/status/2132331712168210781">宝玉 @dotey</a></li>
+<li><a href="https://x.com/jaywcjlove/status/2132331416331620394">小弟调调 @jaywcjlove</a></li>
+<li><a href="https://x.com/jaywcjlove/status/2132351978835689543">小弟调调 @jaywcjlove</a></li>
+<li><a href="https://x.com/tualatrix/status/2132306667547365462">图拉鼎 @tualatrix</a></li>
+<li><a href="https://x.com/lxfater/status/2132358682536972541">铁锤人 @lxfater</a></li>
+<li><a href="https://x.com/star_flow_ai/status/2132276635160178920">星川 ✨ StarFlow @star_flow_ai</a></li>
+<li><a href="https://x.com/dotey/status/2132270752741142837">宝玉 @dotey</a></li>
+<li><a href="https://x.com/lxfater/status/2132338781021761722">铁锤人 @lxfater</a></li>
+<li><a href="https://x.com/huacnlee/status/2132424540043329768">Jason Lee @huacnlee</a></li>
+<li><a href="https://x.com/MaxForAI/status/2132375681342578918">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/0xLogicrw/status/2132404536551878939">思维怪怪 @0xLogicrw</a></li>
+<li><a href="https://x.com/Gorden_Sun/status/2132442747911217503">Gorden Sun @Gorden_Sun</a></li>
+<li><a href="https://x.com/Gorden_Sun/status/2132359245895246115">Gorden Sun @Gorden_Sun</a></li>
+<li><a href="https://x.com/0xLogicrw/status/2132410707287183587">思维怪怪 @0xLogicrw</a></li>
+<li><a href="https://x.com/0xLogicrw/status/2132417821837824123">思维怪怪 @0xLogicrw</a></li>
+<li><a href="https://x.com/Pluvio9yte/status/2132309699903229963">雪踏乌云 @Pluvio9yte</a></li>
+<li><a href="https://x.com/dotey/status/2132234695421137274">宝玉 @dotey</a></li>
+<li><a href="https://x.com/dotey/status/2132297107822526774">宝玉 @dotey</a></li>
+<li><a href="https://x.com/dotey/status/2132318592372818343">宝玉 @dotey</a></li>
+<li><a href="https://x.com/jaywcjlove/status/2132159361971896788">小弟调调 @jaywcjlove</a></li>
+<li><a href="https://x.com/star_flow_ai/status/2132390887984341374">星川 ✨ StarFlow @star_flow_ai</a></li>
+<li><a href="https://x.com/geekbb/status/2132355912019157335">Geek @geekbb</a></li>
+</ul>
+<p>这是中文圈日刊，不是对单一英文原文的改写。</p>]]></description>
+      <content:encoded><![CDATA[<p><em>卡兹克早上连发太空电梯、圆明园和加上人物的《清明上河图》，下午说圆明园上了微博热搜第一。随后 dontbesilent 批评用最强模型做视频是缺乏想象力，Orange AI 回了一句「无意义的奇观」，小互则认为这是品味和认知的差异。同一天，歸藏继续打磨机甲游戏，向阳乔木给 Rockshot 换了新 Logo，浙大博士生宣布「彻底解决 JEPA」。</em></p>
+<p>早上 8 点 45 分，数字生命卡兹克放出了用 GPT-6.3 Astra 复原的圆明园：24 小时，30 亿 Token，参考了 300 多份历史资料，92.5 秒，原生 4K。</p>
+<p>下午 3 点 19 分，他说自己「造了一条微博热搜第一」。</p>
+<p>同一天早上，他还发了《流浪地球2》太空电梯和加上人物后的《清明上河图》。三部作品把时间线又推回了 3D，也把一个问题推到了台前：这些作品到底算不算创作。</p>
+<p>另一边，歸藏在继续打磨他的机甲飞行游戏，向阳乔木给开源截图工具 Rockshot 换了新 Logo，Orange AI 发长文讲了 Cola 2.0 的方向。傍晚前后，浙大博士生宣布「彻底解决 JEPA」，DeepSeek-V4.1-Flash-1214 也在晚上线了。</p>
+<h2>卡兹克的三部作品，和一场关于创作的争论</h2>
+<h4>数字生命卡兹克 <a href="https://x.com/Khazix0918" rel="noopener noreferrer">@Khazix0918</a></h4>
+<p>早上 7 点 50 分，数字生命卡兹克先发了《流浪地球2》的太空电梯：24 小时，14 亿 Token，150 秒，3600 帧，原生 4K，一镜到底，从地面穿过云层一直到空间站。他说所有画面都是 GPT-6.3 Astra 通过代码搭建的三维世界。</p>
+<p>8 点 45 分，他放出圆明园。视频从今天的断壁残垣开始，让时间倒流，看大水法重新喷涌，看海晏堂前的十二生肖喷水报时，走进皇帝的书房，再飞越福海。</p>
+<p>9 点 16 分，是重建后的《清明上河图》：24 小时，15 亿 Token，60 秒，375 个角色。上一版清明上河图里没有人，这次补上了虹桥上的人群、刚出笼的包子和落入掌心的铜钱。</p>
+<p>9 点 49 分，他发了一篇长文，讲这三天的过程。为了更好发挥 Astra 的建模和渲染能力，他买了一台 128G 内存的 M5 Max，配了 4T 外接固态，又把家里的 5080、云上租的两台 5090，以及 Colab 上的 Pro 6000 和 L4 组成 6 卡渲染矩阵。他也承认，人物这类有机建模仍是 Astra 的短板，有些手和面部即使经过他的干预也不尽人意。</p>
+<p>他在文章里最看重的一点是：这三个案例里，视频只是副产品，Astra 真正交付的是三套完整的 Blender 工程，可以随意换机位，可以让汴京下雪，也可以导入虚幻引擎做成游戏。</p>
+<p>中午 12 点 17 分，有人问他，以前说过 AI 只能做出 80 分的东西，用完 6.3A 之后这个判断还成立吗。他回复说，这些东西在真正的影视从业者面前也只是垃圾，他自己做得很开心，也在学习；他依然认为 AI 只能做出 80 分，他可以勉强发挥到 85 分，但观众想消费的依然是 100 分的内容，所以依然需要真正的专业者。</p>
+<p><img alt="卡兹克圆明园视频的开场画面：阴沉天空下，西洋楼一带的石雕残迹散落在荒草中" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/amplify_video_thumb/2132274300627615744/img/VoMjQD9BuK2ekEMx.jpg"></p>
+<p>来源：<a href="https://x.com/Khazix0918/status/2132261867829821913" rel="noopener noreferrer">太空电梯</a> · <a href="https://x.com/Khazix0918/status/2132275712455540912" rel="noopener noreferrer">复原圆明园</a> · <a href="https://x.com/Khazix0918/status/2132283582483996773" rel="noopener noreferrer">重建清明上河图</a> · <a href="https://x.com/Khazix0918/status/2132291944424558742" rel="noopener noreferrer">三天过程的长文</a> · <a href="https://x.com/Khazix0918/status/2132329229555831278" rel="noopener noreferrer">AI 只能做出 80 分吗</a> · <a href="https://x.com/Khazix0918/status/2132374793999790576" rel="noopener noreferrer">上了微博热搜第一</a></p>
+<h4>宝玉 <a href="https://x.com/dotey" rel="noopener noreferrer">@dotey</a></h4>
+<p>早上 8 点 57 分，宝玉转发圆明园视频，说这是目前看到的质量最好的一个 AI 复刻版圆明园。</p>
+<p>来源：<a href="https://x.com/dotey/status/2132278807499600013" rel="noopener noreferrer">目前看到的质量最好的一个</a></p>
+<h4>星川 ✨ StarFlow <a href="https://x.com/star_flow_ai" rel="noopener noreferrer">@star_flow_ai</a></h4>
+<p>下午 2 点 07 分，星川说，圆明园终于补上了大家记忆里缺了 166 年的模样，用最冰冷的代码替人类重现消逝的文明，大概就是 AI 至今最浪漫的事。</p>
+<p>傍晚 6 点 30 分，他看完卡兹克的文章，好奇三个项目一共花了多少钱，把文章里提到的硬件、会员订阅和云端算力交给 AI 算账。他的概括是：1 台 Mac Studio、24 小时、3 个项目、4 TB 外接硬盘、消耗 59 亿 Token。算下来，他说最大的赢家竟然是苹果。</p>
+<p>来源：<a href="https://x.com/star_flow_ai/status/2132356684165313001" rel="noopener noreferrer">补上缺了 166 年的模样</a> · <a href="https://x.com/star_flow_ai/status/2132422851219300519" rel="noopener noreferrer">三个项目花了多少钱</a></p>
+<h4>宝玉 <a href="https://x.com/dotey" rel="noopener noreferrer">@dotey</a></h4>
+<p>早上 9 点 28 分，宝玉说，「GPT-6.3 5分钟搓出王者荣耀」居然上了微博热搜，这是在骗不懂 AI 编程的人。他的推算是：《王者荣耀》客户端加后台的代码量得有几百万行，就算模型一秒输出上百个词，不思考、不改错光打字，敲完也要好几天，多 agent 并行也不可能 5 分钟。</p>
+<p>来源：<a href="https://x.com/dotey/status/2132286488104566805" rel="noopener noreferrer">5 分钟搓出王者荣耀</a></p>
+<h4>星川 ✨ StarFlow <a href="https://x.com/star_flow_ai" rel="noopener noreferrer">@star_flow_ai</a></h4>
+<p>晚上 7 点 21 分，星川也说了这件事：猎豹移动傅盛用 GPT-6.3-Astra 5 分钟做了个《王者荣耀》，上了微博热搜。他认为这种演示拿去唬人还行，真放进开发里，5 分钟连对接一个登录页都够呛。</p>
+<p>来源：<a href="https://x.com/star_flow_ai/status/2132435683193057398" rel="noopener noreferrer">傅盛 5 分钟做王者荣耀</a></p>
+<h4>dontbesilent <a href="https://x.com/dontbesilent" rel="noopener noreferrer">@dontbesilent</a></h4>
+<p>傍晚 6 点 13 分，dontbesilent 说，最近又在各大平台刷到了 100 条用 GPT 6.3 Astra 一键做视频的视频。他说句得罪人的话，用「最强」模型做视频是缺乏想象力的表现。</p>
+<p>他认为，少数个体的效率被拉到极致，企业却完全没有把 AI 用起来；AI 的生产力要经过企业和商业模式才能变成收入，而大家大面积忽略了「Agent、组织、市场」这条路径，只在社交媒体上展示模型的产出。他写道，当真正强大的武器来临时，我们没有用武器去作战，反而是给武器拍了 1000 张写真。他想看见人的努力和价值，而不是复制粘贴 AI 的输出。</p>
+<p>来源：<a href="https://x.com/dontbesilent/status/2132418601067962602" rel="noopener noreferrer">用最强模型做视频是缺乏想象力</a></p>
+<h4>Orange AI <a href="https://x.com/oran_ge" rel="noopener noreferrer">@oran_ge</a></h4>
+<p>傍晚 6 点 41 分，Orange AI 在这条帖子下回复：「AI 强，不是人强」「无意义的奇观」。</p>
+<p>下午 4 点 42 分，他引用黑箱之外那条用 2D 像素切片堆出倾转旋翼炮艇的视频说，还有人说 Astra 只是 3D 强，显然不是，这模型就是视频和游戏的 AGI。</p>
+<p>来源：<a href="https://x.com/oran_ge/status/2132425746820043196" rel="noopener noreferrer">AI 强，不是人强</a> · <a href="https://x.com/oran_ge/status/2132395790626865273" rel="noopener noreferrer">视频和游戏的 AGI</a></p>
+<h4>小互 <a href="https://x.com/xiaohu" rel="noopener noreferrer">@xiaohu</a></h4>
+<p>下午 5 点 28 分，小互引用了凌晨那条批评 Astra 演示空洞、认为多数人只适合当消费者的帖子。他说，这就是品味和认知的差异，并没有什么问题：当你突然做出超出自己认知的东西时会觉得非常震撼，而在这个专业领域的人眼里，可能会觉得不值一提。他认为应该学会兼容，能真的动手的人已经赢了 99% 的人，尤其在 AI 时代，万一搞出名堂了呢。</p>
+<p>来源：<a href="https://x.com/xiaohu/status/2132407400254865612" rel="noopener noreferrer">品味和认知差异</a></p>
+<h4>Ding <a href="https://x.com/dingyi" rel="noopener noreferrer">@dingyi</a></h4>
+<p>早上 9 点 47 分，Ding 回应「为什么每个新模型出来，都会有人花好几天做一个最后没人玩的游戏」。他说倒没什么，很多人坚持做了一年，每次新模型发布都发很多评测，小红书粉丝从几千涨到几万，这才是目的，做游戏只是手段。</p>
+<p>来源：<a href="https://x.com/dingyi/status/2132291344265789666" rel="noopener noreferrer">做游戏只是手段</a></p>
+<h4>yetone <a href="https://x.com/yetone" rel="noopener noreferrer">@yetone</a></h4>
+<p>下午 3 点 56 分，yetone 引用黑箱之外那条视频，只写了一句：太牛逼了，看哭了。</p>
+<p>来源：<a href="https://x.com/yetone/status/2132384291464392823" rel="noopener noreferrer">看哭了</a></p>
+<h2>游戏继续打磨，开发者交出自己的工具</h2>
+<h4>歸藏(guizang.ai) <a href="https://x.com/op7418" rel="noopener noreferrer">@op7418</a></h4>
+<p>凌晨 0 点 56 分，歸藏说，6.3 Astra 做的无限地图机甲飞行游戏更新了机甲自定义功能，可以在原推里体验。</p>
+<p>上午 10 点 41 分，他说，Codex 通过一小时的持续模式，把这个游戏优化到了 1.4M 以下，还适配了移动端。</p>
+<p>中午 12 点 57 分，他分享了一个小技巧：很多朋友用 Codex 做了网页或游戏，不知道怎么分享给朋友。其实 OpenAI 自带线上部署服务，只要跟 Codex 说用 sites 功能部署就可以了。</p>
+<p>下午 2 点 05 分，他在回复里提到，这个游戏在抖音已经有 40 万播放。下午 5 点 29 分，他说没想到这玩意在 Threads 能一万赞。</p>
+<p><img alt="歸藏的机甲飞行游戏「长风」：金红色机甲张开翅膀，飞向远处的高塔和群山" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/amplify_video_thumb/2132157505996500992/img/dWwiE6LrQ8xH2oIA.jpg"></p>
+<p>来源：<a href="https://x.com/op7418/status/2132157642479141165" rel="noopener noreferrer">机甲自定义功能已更新</a> · <a href="https://x.com/op7418/status/2132304924201648321" rel="noopener noreferrer">优化到 1.4M 以下</a> · <a href="https://x.com/op7418/status/2132339160094830789" rel="noopener noreferrer">用 sites 功能部署</a> · <a href="https://x.com/op7418/status/2132407674591719470" rel="noopener noreferrer">Threads 上一万赞</a></p>
+<h4>向阳乔木 <a href="https://x.com/vista8" rel="noopener noreferrer">@vista8</a></h4>
+<p>早上 9 点 49 分，向阳乔木感谢枯白为开源截图软件 Rockshot 设计了新 Logo。枯白一次出了好几个方案，他选了一个很「Rock」的图标，备选图标都变成了成就解锁。他也感谢铁柱等朋友贡献的 PR 和 Bug 修复。下载地址放在评论区，是 rockshot.qiaomu.ai，他还提到有个小彩蛋，可以解锁经典像素风 Logo。</p>
+<p>来源：<a href="https://x.com/vista8/status/2132291816326348838" rel="noopener noreferrer">Rockshot 新 Logo</a> · <a href="https://x.com/vista8/status/2132292132664991847" rel="noopener noreferrer">Rockshot 下载地址</a></p>
+<h4>向阳乔木 <a href="https://x.com/vista8" rel="noopener noreferrer">@vista8</a></h4>
+<p>上午 11 点 24 分，向阳乔木说，没想到大家都有强烈的整合阅读诉求，一个群满 200 人了，再开个新群。</p>
+<p>下午 4 点 06 分，他分享了最近体验下来效率和效果平衡最好的开发组合：在 Gemini 中选择 Orchestrator，模型选 Gemini 4 Carbon High；需要炫酷的 3D 和前端效果时，才用 6.3 Astra。</p>
+<p>下午 4 点 19 分，他给了一个小技巧：AI agent 没运行完又要合上 Mac 笔记本时，不用装第三方工具，在终端输入 <code>sudo pmset -a disablesleep 1</code>，合上笔记本也不断网，程序继续运行。他后来在回复里补充，以前用咖啡因，新电脑没装，才发现一行指令就行。</p>
+<p><img alt="向阳乔木分享的「Sip 内测群 2」微信群二维码" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HZeBztobsAAQbE0.jpg"></p>
+<p>来源：<a href="https://x.com/vista8/status/2132315681765106169" rel="noopener noreferrer">整合阅读群满 200 人</a> · <a href="https://x.com/vista8/status/2132386652924629272" rel="noopener noreferrer">效率与效果平衡最好的开发组合</a> · <a href="https://x.com/vista8/status/2132389956446515260" rel="noopener noreferrer">合上 Mac 也不休眠</a></p>
+<h4>Orange AI <a href="https://x.com/oran_ge" rel="noopener noreferrer">@oran_ge</a></h4>
+<p>早上 8 点 21 分，Orange AI 发了一篇长文《Cola 2.0：与你共同成长的 AI 伙伴》。</p>
+<p>他回顾，从 4 月的 0.1 内测，到夏天的 1.0，再到冬天的 2.0，团队走过一段弯路。到了下半年，他和身边朋友越来越强烈地感受到一种虚无感：模型越来越强，Agent 产品越来越多，广告都在宣传用了某个 Agent 能替代几个员工。秋天他和 Kris 停下来重新思考为什么做这家公司。他们的判断是，AI 是放大器，只有人自己足够强大和丰富，放大出来的东西才有价值。</p>
+<p>所以 Cola 2.0 的方向是，不做冰冷的效率工具，而是为对自我提升还有渴望的人做一项个人成长服务。文章介绍了五个模块：重写成日常对话风格的聊天、刻意做成弱记忆以便专注一件事的项目、包含「心迹」和「洞见」的全新「看见」板块、记录共同轨迹的「时间长河」，以及收拢生成能力和技能库、并带有付费用户社区的「探索」。他说，这个社区每个人每天只能发一条内容，不追求日活，只想服务好核心的一万个人。</p>
+<p>来源：<a href="https://x.com/oran_ge/status/2132269786088526144" rel="noopener noreferrer">Cola 2.0 长文</a></p>
+<h4>宝玉 <a href="https://x.com/dotey" rel="noopener noreferrer">@dotey</a></h4>
+<p>中午 12 点 27 分，宝玉回答朋友问他用什么 ADE（Agentic Development Environment）：他不用，觉得没太有必要。他用得最多的是 Claude App 和 Codex App，有时配合 Cursor 和 GitHub Copilot。</p>
+<p>复杂一点的任务，他会让 Fable 5.2 和 GPT 6.3 Astra 各做一个方案，通常 Fable 做得更好，再基于好的那个方案提意见，把另一个方案交给它查漏补缺。如果执行的是 Fable，他通常会加一句，让它负责编排设计和验收，具体执行交给 opus subagent，这样能省一点成本。跨 Session 交接时，他会复制 Codex 的 deeplink，或者让 Agent 自己写一份 Handoff 文档。</p>
+<p>来源：<a href="https://x.com/dotey/status/2132331712168210781" rel="noopener noreferrer">我不用 ADE</a></p>
+<h4>小弟调调 <a href="https://x.com/jaywcjlove" rel="noopener noreferrer">@jaywcjlove</a></h4>
+<p>中午 12 点 26 分，小弟调调引用一条评论：有人说自己 15 分钟就用 AI 做出了功能更高级的版本，为什么还要花 9 美元买原作者的应用。他说，这就是他不发布什么新应用、只开发自己用得上的应用的原因。</p>
+<p>下午 1 点 48 分，他接着说，从 1 月份起就不做挣钱的应用了，感觉小应用要完蛋，只能做复刻成本高的大应用。12 个月过去，他只发布了一个新应用，以前是一两个月一个。这一年里有好几个人直接告诉他，复刻了他的应用并开源了。</p>
+<p>来源：<a href="https://x.com/jaywcjlove/status/2132331416331620394" rel="noopener noreferrer">只开发自己用得上的应用</a> · <a href="https://x.com/jaywcjlove/status/2132351978835689543" rel="noopener noreferrer">12 个月只发布一个新应用</a></p>
+<h4>图拉鼎 <a href="https://x.com/tualatrix" rel="noopener noreferrer">@tualatrix</a></h4>
+<p>上午 10 点 48 分，图拉鼎宣布开源 PopAgent 背后的 JSON 基础库 PopJSON。他说这是一个纯 Swift 实现、可用于生产环境的库，比 swift-yyjson 还快，支持直接替换的 Codable，并且针对 JSONL 格式做了优化。</p>
+<p>上午 11 点 39 分，他在回复里说，顺手开个源。</p>
+<p>来源：<a href="https://x.com/tualatrix/status/2132306667547365462" rel="noopener noreferrer">开源 PopJSON</a></p>
+<h4>铁锤人 <a href="https://x.com/lxfater" rel="noopener noreferrer">@lxfater</a></h4>
+<p>下午 2 点 15 分，铁锤人提醒，Google 的 Antigravity 最近爆出一个 bug，有人的新 Mac 硬盘寿命直接掉了 20%。原因是 Antigravity 后台写日志时不往末尾追加，而是每次把整份日志从头覆盖一遍，而且每秒检查一次输出，单个日志也没有大小上限。</p>
+<p>他说，论坛里有人的日志涨到 1.7 GB，46 个多小时写出了 210 TB。他也查了自己的电脑，12 月 10 号写出过一条 148 MB 的大日志，最新版实测还没修。他附上了社区做的临时防护插件和一个只读排查的提示词。早上 8 点 49 分，星川也提醒大家赶紧自查。</p>
+<p>来源：<a href="https://x.com/lxfater/status/2132358682536972541" rel="noopener noreferrer">Antigravity 写日志损耗 SSD</a> · <a href="https://x.com/star_flow_ai/status/2132276635160178920" rel="noopener noreferrer">星川提醒自查</a></p>
+<h4>宝玉 <a href="https://x.com/dotey" rel="noopener noreferrer">@dotey</a></h4>
+<p>早上 8 点 25 分，宝玉推荐了开源毛笔字体「马善政毛笔楷书」。这是书法家马善政书写、上海钟齐字库制作、由 Google Fonts 收录的字体，采用 SIL OFL 1.1 协议，输入简体中文就能排出横竖厚实、撇捺舒展的传统毛笔字。</p>
+<p>来源：<a href="https://x.com/dotey/status/2132270752741142837" rel="noopener noreferrer">马善政毛笔楷书</a></p>
+<h4>铁锤人 <a href="https://x.com/lxfater" rel="noopener noreferrer">@lxfater</a></h4>
+<p>中午 12 点 55 分，铁锤人说，他照着宝玉分享的提示词，用 GPT-6.3 Astra 跑了不到一小时，把 60 秒的 3D 清明上河图渲了出来。本地 Mac 扛不住高画质渲染，他想起谷歌会员账户里还有 3000 多个 Colab 算力单元，就用 google-colab-cli 把本地 Blender 工程接到云端 L4 显卡，还封了一个自动续跑的 Skill。</p>
+<p>来源：<a href="https://x.com/lxfater/status/2132338781021761722" rel="noopener noreferrer">用 Colab 云端显卡渲染清明上河图</a></p>
+<h4>Jason Lee <a href="https://x.com/huacnlee" rel="noopener noreferrer">@huacnlee</a></h4>
+<p>傍晚 6 点 36 分，Jason Lee 宣布 GPUI Kit 1.0 发布。他在中文长文里回顾：两年半，3,486 个 commit，316 位贡献者，37 个版本，GitHub 上有 932 个项目依赖它，22,400 个 Star。</p>
+<p>起因是 2024 年初 Longbridge 的桌面客户端还是 Electron 做的，团队想做真正原生的客户端。调研了 Tauri、Qt、Flutter 等方案后，他选了当时还很粗糙的 Zed GPUI，第一个 commit 是一个 Button，第二天开始写 Input。他详细讲了输入框的难点，比如一段文字同时有 UTF-8 字节、UTF-16 和用户看到的字符三种位置，还有中文输入法的处理。</p>
+<p>来源：<a href="https://x.com/huacnlee/status/2132424540043329768" rel="noopener noreferrer">GPUI Kit 1.0 发布</a></p>
+<h2>宣称解决 JEPA，DeepSeek 晚上线新版本</h2>
+<h4>Max For AI <a href="https://x.com/MaxForAI" rel="noopener noreferrer">@MaxForAI</a></h4>
+<p>下午 3 点 22 分，Max For AI 说，这条推文在他的各个研究者群里都传遍了。前一天晚上，浙大博一学生孙俊涵发推宣布自己已经彻底解决了 JEPA，一个新的多模态时代即将到来，而且会开源。Yann LeCun 本人也在评论区留了个眼睛表情。</p>
+<p>据他转述，孙俊涵当天在群里说，已经实现了 Scaling，不同模态之间可以彼此促进学习，并认为自己实现的 JEPA 比 LeCun 当初设想的更深刻。他给论文起名《真正的智能》。有群友提醒这么大的说法可能赌上学术生涯，他回答：「我不敢拿我的学术生涯开玩笑。」</p>
+<p>Max For AI 也提醒，目前还没有论文、代码和实验数据，谁也不知道他做到了什么程度。但如果 JEPA 真能有效 Scaling，多模态乃至世界模型的技术路线都可能被重新审视。</p>
+<p>来源：<a href="https://x.com/MaxForAI/status/2132375681342578918" rel="noopener noreferrer">浙大博士生宣布解决 JEPA</a></p>
+<h4>思维怪怪 <a href="https://x.com/0xLogicrw" rel="noopener noreferrer">@0xLogicrw</a></h4>
+<p>下午 5 点 17 分，思维怪怪补充，孙俊涵发帖约 40 分钟后，在回复网友时又说，真正的 AI 革命将至，大语言模型确实走错了路。当时原帖已有超过 80 万次浏览。</p>
+<p>来源：<a href="https://x.com/0xLogicrw/status/2132404536551878939" rel="noopener noreferrer">原帖超过 80 万次浏览</a></p>
+<h4>Gorden Sun <a href="https://x.com/Gorden_Sun" rel="noopener noreferrer">@Gorden_Sun</a></h4>
+<p>晚上 7 点 49 分，Gorden Sun 发帖：DeepSeek-V4.1-Flash-1214 上线了。</p>
+<p>下午 2 点 17 分，他写了一段对未来的推想：2028 年 Anthropic 很可能达到 AGI，再过两年，美国会突然出现通用量子计算机、室温超导、定制化癌症疫苗、寿命延长、可控核聚变等技术，中国会晚一年左右。他认为专利会失去作用，因为 AGI 会把一项技术所有的实现路径都申请专利；财富会越来越集中，劳动的价值趋近于零。</p>
+<p>来源：<a href="https://x.com/Gorden_Sun/status/2132442747911217503" rel="noopener noreferrer">DeepSeek-V4.1-Flash-1214 上线</a> · <a href="https://x.com/Gorden_Sun/status/2132359245895246115" rel="noopener noreferrer">对 2028 年之后的推想</a></p>
+<h4>思维怪怪 <a href="https://x.com/0xLogicrw" rel="noopener noreferrer">@0xLogicrw</a></h4>
+<p>下午 5 点 41 分，思维怪怪说，MiniMax 宣布把 DeepSeek 的开源轻量模型 DeepSeek V4.1 Flash 纳入全部订阅套餐，用户在 MiniMax Code 里不用另配 API Key 就能选用。官方借此推动「旗舰规划、轻量执行」的分工。</p>
+<p>傍晚 6 点 10 分，他分析，乍一看 DeepSeek 有点亏，模型和引擎都开源了，客流被友商分走。但换个角度，MiniMax 自己出卡部署，反倒替 DeepSeek 扛了一部分推理成本。他认为 DeepSeek 真正吃亏的地方，是拿不到这批外部调用的真实交互数据。</p>
+<p>来源：<a href="https://x.com/0xLogicrw/status/2132410707287183587" rel="noopener noreferrer">MiniMax 订阅接入 DeepSeek Flash</a> · <a href="https://x.com/0xLogicrw/status/2132417821837824123" rel="noopener noreferrer">DeepSeek 到底亏不亏</a></p>
+<h4>雪踏乌云 <a href="https://x.com/Pluvio9yte" rel="noopener noreferrer">@Pluvio9yte</a></h4>
+<p>上午 11 点，雪踏乌云问：如果你每个月要烧掉 1000 亿 Token，你还会只用一家大模型吗？</p>
+<p>他提到，陶哲轩录视频拆解 Anthropic 的数学论文时，碰到难啃的推导打开了 Kimi K3.1 Pro，主要因为 Kimi 愿意公开思维链。他翻了 12 月的三份海外报告：OpenRouter 上 Kimi 拿下 14% 的编程收入，全球第二，仅次于 Claude；Menlo 调研发现，美国企业每花 100 美元用开源模型，就有 89 美元流向中国模型；Vercel 的超级大客户花在闭源三巨头上的预算占比从 92% 降到了 58%。他认为，越舍得花钱的用户越倾向于同时用好几家模型，大模型「赢家通吃」的剧本可能要改写。</p>
+<p>来源：<a href="https://x.com/Pluvio9yte/status/2132309699903229963" rel="noopener noreferrer">大模型的钱正在流向谁</a></p>
+<h4>宝玉 <a href="https://x.com/dotey" rel="noopener noreferrer">@dotey</a></h4>
+<p>早上 6 点 02 分，宝玉转述 OpenAI 的说法：GPT-6.3 Astra 的 3 倍用量是永久的，和推理强度无关，可以放心用 Ultra 高强度推理。</p>
+<p>上午 10 点 10 分，他说，今天 GPT-6.3 Astra 的 Token 消耗速度明显快了很多，跟 GPT-6.2 差不多了。</p>
+<p>上午 11 点 35 分，他引用 SemiAnalysis 的测试：GPT-6.3 Astra 的可用额度确实是早期 Astra 模型的 3 倍，体感上不如 Opus 5.5 耐用，是因为单价更高。</p>
+<p>来源：<a href="https://x.com/dotey/status/2132234695421137274" rel="noopener noreferrer">3 倍用量是永久的</a> · <a href="https://x.com/dotey/status/2132297107822526774" rel="noopener noreferrer">消耗速度明显变快</a> · <a href="https://x.com/dotey/status/2132318592372818343" rel="noopener noreferrer">SemiAnalysis 测到 3 倍</a></p>
+<h2>小工具</h2>
+<p><strong>Rockshot</strong>：向阳乔木的免费开源截图、录屏、标注和剪贴板工具，支持 macOS、Windows 和 Linux，今天换了枯白设计的新 Logo。</p>
+<p><a href="https://rockshot.qiaomu.ai/" rel="noopener noreferrer">https://rockshot.qiaomu.ai/</a>
+<a href="https://x.com/vista8/status/2132292132664991847" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>PopJSON</strong>：图拉鼎开源的纯 Swift JSON 基础库，比 swift-yyjson 还快，支持直接替换的 Codable，针对 JSONL 做了优化。</p>
+<p><a href="https://x.com/tualatrix/status/2132306667547365462" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>GPUI Kit</strong>：Jason Lee 和 Longbridge 团队基于 Zed GPUI 做的 Rust 界面组件库，今天发布 1.0。</p>
+<p><a href="https://gpui-kit.com" rel="noopener noreferrer">https://gpui-kit.com</a>
+<a href="https://github.com/longbridge/gpui-kit" rel="noopener noreferrer">https://github.com/longbridge/gpui-kit</a>
+<a href="https://x.com/huacnlee/status/2132424540043329768" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>antigravity-ssd-guard</strong>：铁锤人推荐的社区临时防护插件，提前拦住 Antigravity 后台大日志和无限搜索，避免异常写入损耗 SSD。</p>
+<p><a href="https://github.com/eric-rolph/antigravity-ssd-guard" rel="noopener noreferrer">https://github.com/eric-rolph/antigravity-ssd-guard</a>
+<a href="https://x.com/lxfater/status/2132358682536972541" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>马善政毛笔楷书</strong>：宝玉推荐的开源毛笔字体，由 Google Fonts 收录，采用 SIL OFL 1.1 协议。</p>
+<p><a href="https://x.com/dotey/status/2132270752741142837" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>TailRemote</strong>：Geek 发现、小弟调调分享的基于 Tailscale 的轻量远程桌面工具，被控端原生主机程序约 0.5 MB，可以在浏览器里查看和控制另一台电脑。</p>
+<p><a href="https://github.com/LewisOrton/tailremote" rel="noopener noreferrer">https://github.com/LewisOrton/tailremote</a>
+<a href="https://x.com/jaywcjlove/status/2132159361971896788" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>ArcMD</strong>：星川介绍的 Markdown 编辑器，把 Arc 浏览器的界面和交互搬了过来，有竖向侧边栏、多彩独立空间，支持所见即所得、双链笔记和多维表格。</p>
+<p><a href="https://github.com/Ciao1019/ArcMD" rel="noopener noreferrer">https://github.com/Ciao1019/ArcMD</a>
+<a href="https://x.com/star_flow_ai/status/2132390887984341374" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>cloud-lab</strong>：Geek 推荐的项目，把一整套电影级体积云拆成几十 KB 的静态模块塞进浏览器。</p>
+<p><a href="https://github.com/lovisdotio/cloud-lab" rel="noopener noreferrer">https://github.com/lovisdotio/cloud-lab</a>
+<a href="https://x.com/geekbb/status/2132355912019157335" rel="noopener noreferrer">发现者原帖</a></p>
+<h2>本期相关原帖</h2>
+<ul>
+<li><a href="https://x.com/Khazix0918/status/2132261867829821913">数字生命卡兹克 @Khazix0918</a></li>
+<li><a href="https://x.com/Khazix0918/status/2132275712455540912">数字生命卡兹克 @Khazix0918</a></li>
+<li><a href="https://x.com/Khazix0918/status/2132283582483996773">数字生命卡兹克 @Khazix0918</a></li>
+<li><a href="https://x.com/Khazix0918/status/2132291944424558742">数字生命卡兹克 @Khazix0918</a></li>
+<li><a href="https://x.com/Khazix0918/status/2132329229555831278">数字生命卡兹克 @Khazix0918</a></li>
+<li><a href="https://x.com/Khazix0918/status/2132374793999790576">数字生命卡兹克 @Khazix0918</a></li>
+<li><a href="https://x.com/dotey/status/2132278807499600013">宝玉 @dotey</a></li>
+<li><a href="https://x.com/star_flow_ai/status/2132356684165313001">星川 ✨ StarFlow @star_flow_ai</a></li>
+<li><a href="https://x.com/star_flow_ai/status/2132422851219300519">星川 ✨ StarFlow @star_flow_ai</a></li>
+<li><a href="https://x.com/dotey/status/2132286488104566805">宝玉 @dotey</a></li>
+<li><a href="https://x.com/star_flow_ai/status/2132435683193057398">星川 ✨ StarFlow @star_flow_ai</a></li>
+<li><a href="https://x.com/dontbesilent/status/2132418601067962602">dontbesilent @dontbesilent</a></li>
+<li><a href="https://x.com/oran_ge/status/2132425746820043196">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/oran_ge/status/2132395790626865273">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/xiaohu/status/2132407400254865612">小互 @xiaohu</a></li>
+<li><a href="https://x.com/dingyi/status/2132291344265789666">Ding @dingyi</a></li>
+<li><a href="https://x.com/yetone/status/2132384291464392823">yetone @yetone</a></li>
+<li><a href="https://x.com/op7418/status/2132157642479141165">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/op7418/status/2132304924201648321">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/op7418/status/2132339160094830789">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/op7418/status/2132407674591719470">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/vista8/status/2132291816326348838">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2132292132664991847">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2132315681765106169">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2132386652924629272">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2132389956446515260">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/oran_ge/status/2132269786088526144">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/dotey/status/2132331712168210781">宝玉 @dotey</a></li>
+<li><a href="https://x.com/jaywcjlove/status/2132331416331620394">小弟调调 @jaywcjlove</a></li>
+<li><a href="https://x.com/jaywcjlove/status/2132351978835689543">小弟调调 @jaywcjlove</a></li>
+<li><a href="https://x.com/tualatrix/status/2132306667547365462">图拉鼎 @tualatrix</a></li>
+<li><a href="https://x.com/lxfater/status/2132358682536972541">铁锤人 @lxfater</a></li>
+<li><a href="https://x.com/star_flow_ai/status/2132276635160178920">星川 ✨ StarFlow @star_flow_ai</a></li>
+<li><a href="https://x.com/dotey/status/2132270752741142837">宝玉 @dotey</a></li>
+<li><a href="https://x.com/lxfater/status/2132338781021761722">铁锤人 @lxfater</a></li>
+<li><a href="https://x.com/huacnlee/status/2132424540043329768">Jason Lee @huacnlee</a></li>
+<li><a href="https://x.com/MaxForAI/status/2132375681342578918">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/0xLogicrw/status/2132404536551878939">思维怪怪 @0xLogicrw</a></li>
+<li><a href="https://x.com/Gorden_Sun/status/2132442747911217503">Gorden Sun @Gorden_Sun</a></li>
+<li><a href="https://x.com/Gorden_Sun/status/2132359245895246115">Gorden Sun @Gorden_Sun</a></li>
+<li><a href="https://x.com/0xLogicrw/status/2132410707287183587">思维怪怪 @0xLogicrw</a></li>
+<li><a href="https://x.com/0xLogicrw/status/2132417821837824123">思维怪怪 @0xLogicrw</a></li>
+<li><a href="https://x.com/Pluvio9yte/status/2132309699903229963">雪踏乌云 @Pluvio9yte</a></li>
+<li><a href="https://x.com/dotey/status/2132234695421137274">宝玉 @dotey</a></li>
+<li><a href="https://x.com/dotey/status/2132297107822526774">宝玉 @dotey</a></li>
+<li><a href="https://x.com/dotey/status/2132318592372818343">宝玉 @dotey</a></li>
+<li><a href="https://x.com/jaywcjlove/status/2132159361971896788">小弟调调 @jaywcjlove</a></li>
+<li><a href="https://x.com/star_flow_ai/status/2132390887984341374">星川 ✨ StarFlow @star_flow_ai</a></li>
+<li><a href="https://x.com/geekbb/status/2132355912019157335">Geek @geekbb</a></li>
+</ul>
+<p>这是中文圈日刊，不是对单一英文原文的改写。</p>]]></content:encoded>
+    </item>
     <item>
       <title>歸藏发现 GPT-6.3 Astra 能听键盘声还原打字，随后几小时里来回反转</title>
       <link>https://xnews.qiaomu.ai/zh/zh-circle-2026-12-13</link>
