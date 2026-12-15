@@ -1,5 +1,21 @@
 [
   {
+    "id": "anthropic-your-thoughts-on-ai",
+    "date": "2026-12-10",
+    "title": "49万人谈AI：自己的经济账多数是赚的，身边人的账八成是亏的",
+    "dek": "Anthropic 访谈了 180 个国家的 490,074 人。高收入国家更想要安全的 AI，低收入国家更想用得上；说到自己，76% 的经济经历是 AI 帮了忙，说到身边人，82% 是受了损害。",
+    "url": "/a/anthropic-your-thoughts-on-ai",
+    "source_url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/",
+    "tags": [
+      "Anthropic",
+      "AI 与社会",
+      "调查",
+      "公众态度",
+      "工作",
+      "教育"
+    ]
+  },
+  {
     "id": "simonw-astra-video-3d",
     "date": "2026-12-13",
     "title": "Sora停掉之后，Astra用六张图和一套C++引擎做出了30秒动画",
