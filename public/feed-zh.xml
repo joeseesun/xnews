@@ -5,8 +5,329 @@
     <link>https://xnews.qiaomu.ai/zh</link>
     <description>中文推特圈日刊，按主题整理。这不是对单一英文原文的乔木改写；海外发现请订阅 https://xnews.qiaomu.ai/feed.xml。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 15 Dec 2026 00:30:29 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:02:16 +0000</lastBuildDate>
     <atom:link href="https://xnews.qiaomu.ai/feed-zh.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>OpenAI 发布 Skydive，中文圈开始用说话操作电脑</title>
+      <link>https://xnews.qiaomu.ai/zh/zh-circle-2026-12-15</link>
+      <guid isPermaLink="true">https://xnews.qiaomu.ai/zh/zh-circle-2026-12-15</guid>
+      <pubDate>Mon, 14 Dec 2026 16:00:00 +0000</pubDate>
+      <author>X News · 乔木</author>
+      <description><![CDATA[<p><em>凌晨 OpenAI 推出 Skydive，说话就能让 ChatGPT 操作 Mac。Orange AI 说「人类只管震惊瘫坐」，实测却没做到言出法随；歸藏让它帮忙玩游戏，觉得有点抽象；小互说自己做了三周的打电话控制电脑被它覆盖了。另一边，卡兹克写长文讲为什么喜欢 GPT-6.3 Astra，逸尘搭了一座天空之城，向阳乔木做出能订阅 X、即刻、微博账号的阅读软件，又发长文讲 TRAE 的 Agent Team。</em></p>
+<p>凌晨，OpenAI 在 ChatGPT 的 Mac 桌面版里推出了 Skydive。你说一句话，它就看着你的屏幕，替你点鼠标、敲键盘、切应用。</p>
+<p>中文圈从早上讨论到晚上。有人说这是过去一年最牛的一次产品更新，有人实测发现还没做到言出法随，也有人发现自己做了三周的同类东西，今天被它盖了过去。</p>
+<p>另一边，GPT-6.3 Astra 带来的创作热度还在延续。卡兹克写长文讲自己为什么这么喜欢这个模型，逸尘用它和 Meshy 搭了一座天空之城，Orange AI 用一句话生成了一条竖屏视频。向阳乔木凌晨做出一个能订阅 X、即刻、微博账号的阅读软件，中午又发长文讲 TRAE 的 Agent Team。</p>
+<h2>Skydive 来了，开口就能操作电脑</h2>
+<h4>宝玉 <a href="https://x.com/dotey" rel="noopener noreferrer">@dotey</a></h4>
+<p>凌晨 4 点 24 分，宝玉发了一篇很长的介绍。他解释，Skydive 有点像原来的 Live Chat 加 Computer Use：通过视频和你实时交互，同时操作你的电脑。你打字或直接说「把这页图表改成柱状图，图例挪到下面」，它就看着屏幕把活干完，你可以实时看着它做，随时插话改方向。</p>
+<p>他梳理了可用范围：目前只有 Mac 桌面版，Pro 用户和 ChatGPT Business 的高级席位能用，Plus 用不了。不额外收费，但很耗额度，整周额度全花在 Skydive 上，Pro 100 美元档只够 5 小时。</p>
+<p>他也讲了快在哪里。以前 AI 操作电脑是截图、发给模型、决定点哪、再截图看结果，每一步都在等；Skydive 把整个桌面画面当视频实时传给模型，语音也直接以音频流送进去，所以你话还没说完，它往往已经开始做第一步。他同时提醒，速度和测试数字都是 OpenAI 自测。</p>
+<p>早上 6 点 48 分，他转发了一个 Skydive 帮助残障人士操作电脑的案例，说 AI 就是应该更多地帮助人类。上午 11 点 32 分，他开玩笑列出了新的土豪标准：不用订阅账号只走 API，24 小时开着 Skydive 操作 Mac Studio Ultra，再加 Claude Code 和 Fable。</p>
+<p><img alt="宝玉介绍的 Skydive 演示画面：动画风格的房间里，一个角色站在书桌旁" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/amplify_video_thumb/2132571265282052096/img/ZDzOIwcFxbQITg1a.jpg"></p>
+<p>来源：<a href="https://x.com/dotey/status/2132572492434682273" rel="noopener noreferrer">Skydive 详解</a> · <a href="https://x.com/dotey/status/2132608578628268226" rel="noopener noreferrer">帮助残障人士的案例</a> · <a href="https://x.com/dotey/status/2132680137712054351" rel="noopener noreferrer">新的土豪标准</a></p>
+<h4>Orange AI <a href="https://x.com/oran_ge" rel="noopener noreferrer">@oran_ge</a></h4>
+<p>早上 6 点 42 分，Orange AI 说，OpenAI 发布了革命性的新产品 Skydive，能以比人类操作快 10 倍的速度操作你的电脑，官方的类比是「就像思考一样快」。</p>
+<p>他解释了技术上的变化：跳过了以前需要截图再传给模型的步骤，直接把整个电脑的视频流实时接入模型做 next token 推理，让你想到什么，立刻做到。他写道：「人类只管震惊瘫坐，AI 自己动就可以了。美好又吓人的世界。」</p>
+<p>早上 8 点 05 分，他贴出了自己的实测视频：不知道是不是还有 bug，实测 Skydive 并没有做到言出法随。</p>
+<p><img alt="Orange AI 实测 Skydive 的视频画面：一台蓝白配色、张开翅膀的机甲在云海上飞行" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/amplify_video_thumb/2132627952051593216/img/wJKp5ihwmDd-21Fa.jpg"></p>
+<p>来源：<a href="https://x.com/oran_ge/status/2132607192343982284" rel="noopener noreferrer">人类只管震惊瘫坐</a> · <a href="https://x.com/oran_ge/status/2132628132104745428" rel="noopener noreferrer">实测没有做到言出法随</a></p>
+<h4>歸藏(guizang.ai) <a href="https://x.com/op7418" rel="noopener noreferrer">@op7418</a></h4>
+<p>凌晨 0 点 39 分，歸藏引用 Sam Altman 那句「got some magic for you today」，问了一句：OpenAI 还有新东西？</p>
+<p>中午 12 点 56 分，他贴出一段视频：让 OpenAI 新出的 SkyDive 帮他玩游戏。他的评价是，有点抽象，给我整的血压高了。</p>
+<p><img alt="歸藏的视频封面：写着「让 Skydive 帮我打游戏」，画面里有像素风游戏场景、动漫角色和戴草帽的形象" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/amplify_video_thumb/2132700063009054720/img/7kfQkH77WrMKC9Wy.jpg"></p>
+<p>来源：<a href="https://x.com/op7418/status/2132515761642209704" rel="noopener noreferrer">OpenAI 还有新东西？</a> · <a href="https://x.com/op7418/status/2132701294515425760" rel="noopener noreferrer">让 SkyDive 帮我玩游戏</a></p>
+<h4>Max For AI <a href="https://x.com/MaxForAI" rel="noopener noreferrer">@MaxForAI</a></h4>
+<p>凌晨 3 点 26 分，Max For AI 看完 OpenAI 直播里的一个演示：一位原本只能用一根手指敲击键盘的残障人士，现在只需要说话，就可以操控整台电脑。他说自己突然觉得霍金走得太早了。霍金在生命最后几年只能依靠脸颊肌肉的微弱运动表达思想，如果他能活到今天，或许不再需要依赖肢体运动与世界交互。</p>
+<p>凌晨 5 点，他又分享了一段演示，称这是他从 2023 年以来见过的最棒的科技演示。视频里的 Steve 曾经非常喜欢视频剪辑，后来因为身体受伤无法继续使用键盘，这一次他通过 Skydive 完成了整套 Premiere 剪辑，剪完之后反复说：「I can edit now. 我又能剪片子了。」</p>
+<p><img alt="Max For AI 转发的演示画面：一位坐在轮椅上的女士在笔记本电脑前，屏幕下方有中文字幕" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HZhdFI-bIAApDxY.jpg"></p>
+<p>来源：<a href="https://x.com/MaxForAI/status/2132557903005659425" rel="noopener noreferrer">霍金没能活到 AI 时代</a> · <a href="https://x.com/MaxForAI/status/2132581442861637723" rel="noopener noreferrer">我又能剪片子了</a></p>
+<h4>Ding <a href="https://x.com/dingyi" rel="noopener noreferrer">@dingyi</a></h4>
+<p>凌晨 4 点 26 分，Ding 引用 OpenAI 的发布帖说，这对生活不能自理的残障人士和老年人非常友好，感觉应该在敬老院普及 AI。</p>
+<p>来源：<a href="https://x.com/dingyi/status/2132573067545350261" rel="noopener noreferrer">应该在敬老院普及 AI</a></p>
+<h4>小互 <a href="https://x.com/xiaohu" rel="noopener noreferrer">@xiaohu</a></h4>
+<p>早上 9 点 35 分，小互说，完了，我还没发布就被覆盖了。他介绍了 Skydive 开口就能操控整台 Mac、比人还快，同时说自己感觉自己做的东西操作速度和它差不多。</p>
+<p>下午 1 点 01 分，他贴出视频：我自己开发的打电话控制电脑，运行了三周了，今天被 OpenAI 的 Skydive 覆盖了。</p>
+<p>来源：<a href="https://x.com/xiaohu/status/2132650743752794114" rel="noopener noreferrer">还没发布就被覆盖了</a> · <a href="https://x.com/xiaohu/status/2132702479196541257" rel="noopener noreferrer">打电话控制电脑</a></p>
+<h4>yetone <a href="https://x.com/yetone" rel="noopener noreferrer">@yetone</a></h4>
+<p>下午 5 点 55 分，yetone 再次强调，Sky 这个团队的核心成员以前是在 Apple 做快捷指令 Shortcuts 的，所以 OpenAI 收购这个团队之后，真正在 all in Computer Use。</p>
+<p>他说，这也解答了他昨天晚上的疑问：为什么 OpenAI 这一年多以来的产品一直在把电脑当手机来用。在他看来，就是因为他们收购了一个很早就开始做 Computer Use 的团队。</p>
+<p>来源：<a href="https://x.com/yetone/status/2132776462126133535" rel="noopener noreferrer">Sky 团队和 Computer Use</a></p>
+<h2>Astra 还在带来创作，也有人重新想创作本身</h2>
+<h4>数字生命卡兹克 <a href="https://x.com/Khazix0918" rel="noopener noreferrer">@Khazix0918</a></h4>
+<p>中午 12 点 01 分，数字生命卡兹克发了一篇长文《聊聊为何我如此喜欢GPT-6.3 Astra。》。他说过去三天过得非常开心，久违地感受到了创作的乐趣，一个周末扔出了 3 个视频，还靠作品拿下了微博热搜第一。</p>
+<p>文章分几部分。第一部分讲新能力：他认为过去很长一段时间大模型发布越来越无聊，跑分涨几个点，能做的事却没有本质变化；而 Astra 的 3D 空间理解、视频理解和 Coding 能力合在一起，解锁了过去无法投入实际创作的事情。他写道，人类的想象力其实一直在被现实的生产成本审查。</p>
+<p>第二部分讲大模型通过代码继承人类几十年的数字工业积累。他把只交付一部影片，和交付一套完整三维工程做了区分：前者主要是消费品，后者还是可以持续生产的生产资料，换机位、改天气就能再拍一部，甚至导入游戏引擎做成游戏。</p>
+<p>第三部分讲市场与创造。过去生产成本高，作品要覆盖足够多的人才能成立；AI 把创作成本降低几个数量级后，最先获得解放的可能正是那些商业上不划算的小众需求。第四部分谈 AI Slop：他认为真正令人厌恶的地方之一，是把廉价的生产变成昂贵的公共注意力消耗。</p>
+<p>最后他说，两个月前他还困惑为什么能创造的东西越多、快乐越少，这次却重新获得了巨大的创作欲。圆明园还在迭代，他已经开始研究下一个地方：盛唐的长安。</p>
+<p>下午 1 点 25 分，他贴出公众号评论区里看到的一句话：「天才就是 1% 的灵感加 99% 的 Token」。他说，先生，时代真的变了。</p>
+<p>来源：<a href="https://x.com/Khazix0918/status/2132687416939204944" rel="noopener noreferrer">为何我如此喜欢 GPT-6.3 Astra</a> · <a href="https://x.com/Khazix0918/status/2132708501223047503" rel="noopener noreferrer">1% 的灵感加 99% 的 Token</a></p>
+<h4>逸尘 <a href="https://x.com/gengdaJ" rel="noopener noreferrer">@gengdaJ</a></h4>
+<p>下午 5 点 42 分，逸尘说，他用了 23 亿 Token、50 个小时，搭了 3229 个 3D 部件，用 GPT-6.3 Astra 和 Meshy 手搓了一座天空之城，拍了一部《天空之城·万灵巡游》，4K，8352 帧。</p>
+<p>他说自己一直很喜欢天空，Astra 刚出来时下达的第一个指令就是搭一座天空之城。片中公主骑着朱鹮穿越天空之城，越过 20 座浮岛、30 座桥和城中的 1125 个居民。后来他觉得天空之城不该只有人类，又用 Meshy 生成了神鹿、华服雪狐、神龙、花树等生物。他还做了一个互动版网页，可以顺着流光点亮莲灯，跟着神鹿飞上云海。</p>
+<p><img alt="逸尘《天空之城·万灵巡游》的画面：云海上的浮空城，城中有金色牌楼和层层屋宇" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/amplify_video_thumb/2132769454086098944/img/vqyxvhM8BpImy_nC.jpg"></p>
+<p>来源：<a href="https://x.com/gengdaJ/status/2132773288107782496" rel="noopener noreferrer">天空之城·万灵巡游</a> · <a href="https://wanling-sky.pages.dev/" rel="noopener noreferrer">互动版网页</a></p>
+<h4>Orange AI <a href="https://x.com/oran_ge" rel="noopener noreferrer">@oran_ge</a></h4>
+<p>下午 5 点 50 分，Orange AI 说，他问 Astra：「如果你是魔鬼，你会怎么毁掉一个年轻人？」一句话生成一个视频，他说，Astra 是视频模型没错吧？</p>
+<p>他把制作提示词也贴了出来：输入一个知乎热门问题，让它回答，再把这段对话原封不动做成竖屏视频，以提问开场，白底聊天气泡逐条出现，搭配简单的黑色线条小人动画，用 Seed Audio 配音，女生提问、男生回答，配轻柔的钢琴背景音乐。晚上 7 点 01 分，他在回复里补充，Astra 自带的 TTS 不行，Seed Audio 的 API 可以用 ListenHub 的。</p>
+<p><img alt="Orange AI 生成的竖屏视频画面：白底上一个黑色线条小人头顶冒出一个问号" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/amplify_video_thumb/2132775288786534400/img/JZDopOhP81qOjWnN.jpg"></p>
+<p>来源：<a href="https://x.com/oran_ge/status/2132775391508959742" rel="noopener noreferrer">一句话生成一个视频</a> · <a href="https://x.com/oran_ge/status/2132793239585669370" rel="noopener noreferrer">Seed Audio 配音</a></p>
+<h4>Orange AI <a href="https://x.com/oran_ge" rel="noopener noreferrer">@oran_ge</a></h4>
+<p>早上 7 点 08 分，Orange AI 比较了两个模型的作品：如果说 Astra 还是百花齐放的话，Kling 这个全都是同一个模板、同一种画风，在产品正式发布之前，观众已经看吐了。</p>
+<p>来源：<a href="https://x.com/oran_ge/status/2132613737375060204" rel="noopener noreferrer">同一个模板，同一种画风</a></p>
+<h4>歸藏(guizang.ai) <a href="https://x.com/op7418" rel="noopener noreferrer">@op7418</a></h4>
+<p>中午 12 点 06 分，歸藏说，试了一下可灵 4.5 Preview，风格化视频表现得确实不错。12 点 35 分，他又贴出可灵 4.5 Preview 做的神话版《水浒》，说这个效果更好。</p>
+<p><img alt="歸藏用可灵 4.5 Preview 做的神话版《水浒》画面：一条巨龙盘旋在翻涌的云雾和火焰之间" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/amplify_video_thumb/2132693456913072128/img/eH7XHfixXZnzvt4i.jpg"></p>
+<p>来源：<a href="https://x.com/op7418/status/2132688835054354440" rel="noopener noreferrer">风格化视频表现不错</a> · <a href="https://x.com/op7418/status/2132695916348051490" rel="noopener noreferrer">神话版《水浒》</a></p>
+<h4>向阳乔木 <a href="https://x.com/vista8" rel="noopener noreferrer">@vista8</a></h4>
+<p>晚上 7 点 49 分，向阳乔木说，Astra 6.3 做视频是新的流量风口，正反馈更强，离钱更近。他预感这会疯狂破圈，泥沙俱下。</p>
+<p>来源：<a href="https://x.com/vista8/status/2132805226361209102" rel="noopener noreferrer">新的流量风口</a></p>
+<h4>Frank Wang 玉伯 <a href="https://x.com/lifesinger" rel="noopener noreferrer">@lifesinger</a></h4>
+<p>下午 1 点 13 分，玉伯回顾了这一年。从年初的 Opus 4.6 到最近的 Astra 6.3，他以为 AI 能帮自己搞定写文章、做图片、做视频，疯狂产出了很多东西，社媒内容平均下来基本实现了日更，内心却总有点空空的。</p>
+<p>昨晚他临时起意，关掉所有 AI 工具，打开手机录音，录了一期播客，居然有一种酣畅淋漓感。他的反思是：AI 极大改变的是学习，比如上周末借助 AI，他很快把福柯的各种资料看完了；AI 并没有改变的是创作，点赞量高的帖子绝大部分以手写为主，AI 只辅助资料查找、学习和少量配图润色。</p>
+<p>他引用福柯 1983 年的文章《Self Writing 自我书写》：做笔记、写作的实质不是为了创作，而是通过书写本身形成一个人，成为自己。</p>
+<p>来源：<a href="https://x.com/lifesinger/status/2132705557547229505" rel="noopener noreferrer">关掉 AI 录了一期播客</a></p>
+<h2>自己做的工具，和一个人带一队 Agent</h2>
+<h4>向阳乔木 <a href="https://x.com/vista8" rel="noopener noreferrer">@vista8</a></h4>
+<p>凌晨 0 点 19 分，向阳乔木说，好像不小心让 AI 搞了一个黑科技出来。这个软件内置登录 X、即刻、微博等账号，登录后就能订阅这些平台上的账号；未来会用同一套架构拓展支持知乎、小红书等更多社交媒体。非中文内容会自动做双语对照翻译，还支持 AI 问答、收藏单词等。</p>
+<p>中午 12 点 21 分，他发了一张演示截图，配文：「一键订阅苍井空老师的所有频道...」。下午 1 点 04 分，有人问「你这个怎么玩，开源了吗」，他回复：预计明天开源。</p>
+<p><img alt="向阳乔木的阅读订阅软件界面：左侧是订阅源列表，右侧是中英双语对照的文章内容" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HZgyCpsaQAAtOjp.jpg"></p>
+<p>来源：<a href="https://x.com/vista8/status/2132510810413162566" rel="noopener noreferrer">内置登录就能订阅账号</a> · <a href="https://x.com/vista8/status/2132692510720053380" rel="noopener noreferrer">一键订阅所有频道</a> · <a href="https://x.com/vista8/status/2132703443584520633" rel="noopener noreferrer">预计明天开源</a></p>
+<h4>向阳乔木 <a href="https://x.com/vista8" rel="noopener noreferrer">@vista8</a></h4>
+<p>中午 12 点 08 分，向阳乔木发了一篇长文《TRAE 这个新功能，让我看到了未来的公司！》。有人在评论区问这是不是 TRAE 的广告，他回复说，标了付费合作。</p>
+<p>文章从他和姚老师合著的《AI 领导力》说起：未来一定是一个人带一堆 Agent 完成各种任务。他接着追问，如果公司里每个人都带着一堆 Agent，大家会怎么一起干活。TRAE 昨天发布的「Agent Team」，让他看到了这种协作方式的雏形。</p>
+<p>他拿自己正在开发的阅读学习软件 Sip（中文叫「细品」）做实验，用 Agent Team 重新设计官网。TRAE 自动创建了产品经理、交互设计师、前端开发和测试工程师四个 Agent 角色，不到 5 分钟，交互设计师 Agent 就给出了三个首页 Demo。他最感兴趣的是「真人带教」：可以把团队里厉害的设计师请来带教设计师 Agent，把设计规范和工作经验教给它，其他人随时调用。</p>
+<p>开发中遇到问题，由团队助理反馈给人确认，比如选哪个首页方案、最后要不要发布上线。因为 Agent Team 在云端沙箱运行，缺少服务器权限，它指导他配置了 GitHub Actions，代码推送到 main 就触发部署。之后他又让它把这套开发部署过程沉淀成一条 Agent Flow，方便下次复用。</p>
+<p>文章最后一句是：人和人讨论战略，Agent 和 Agent 沟通执行。</p>
+<p>来源：<a href="https://x.com/vista8/status/2132689169956888861" rel="noopener noreferrer">TRAE Agent Team 长文</a> · <a href="https://x.com/vista8/status/2132692222495846612" rel="noopener noreferrer">标了付费合作</a></p>
+<h4>歸藏(guizang.ai) <a href="https://x.com/op7418" rel="noopener noreferrer">@op7418</a></h4>
+<p>下午 4 点 52 分，歸藏引用 Claude 官方发布的手机桌面小组件功能，说没想到是 Claude 第一个做了这个功能。他记得去年楷杰第一次给他展示马卡龙的时候，他跟楷杰说过这个点子。</p>
+<p>来源：<a href="https://x.com/op7418/status/2132760816336379999" rel="noopener noreferrer">Claude 第一个做了这个功能</a></p>
+<h4>郭宇 guoyu.eth <a href="https://x.com/turingou" rel="noopener noreferrer">@turingou</a></h4>
+<p>凌晨 3 点 05 分，郭宇说，他觉得已经到了这个临界点：只需要一块 U 盘，所有计算设备、显示器都可以成为 SOTA 模型的一部分，操作系统已经不再必要。</p>
+<p>晚上 7 点 08 分，他给出了做出来的东西：只花了一天不到，用手机操作云端的 GPT 6.3 Astra，做了一个从 U 盘启动、不依赖任何操作系统内核的 AI 图形界面。你可以通过和 GPT 等模型聊天，不断实时修改字节码，从而控制所连接的图形界面；它可以实时做软件设计、渲染简单图表和 3D 游戏，遇到无法编解码的视频，还会自己联网去做视频编解码器来播放。</p>
+<p>他说，这不是一个操作系统，也不是累加在操作系统上的无数应用软件，它就是软件本身，而且可以跨平台运行在电视、安卓平板和任何操作系统的电脑上。目前只支持 x86-64，会在 1.0 版本正式开源。</p>
+<p><img alt="郭宇分享的手机截图：AI 生成 3D 场景的对话记录，提到模型文件 aios-0.9-realtime-zh.mvit" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HZk1w5oaMAEDTWT.jpg"></p>
+<p>来源：<a href="https://x.com/turingou/status/2132552644493562266" rel="noopener noreferrer">操作系统已经不再必要</a> · <a href="https://x.com/turingou/status/2132795021128778137" rel="noopener noreferrer">U 盘启动的 AI 图形界面</a></p>
+<h4>低空飞行 <a href="https://x.com/localhost_4173" rel="noopener noreferrer">@localhost_4173</a></h4>
+<p>早上 8 点 25 分，低空飞行宣布，他的游戏《再攀一米》已上线。游戏让你感受攀登珠峰最后一百米的刺激，他说难度堪比 Elden Ring，前十位登顶的用户会有惊喜大奖。</p>
+<p><img alt="《再攀一米》游戏画面：登山者沿着绳索攀爬雪山峭壁" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/amplify_video_thumb/2132526705957064704/img/2E4zxIqJBUmWtPrH.jpg"></p>
+<p>来源：<a href="https://x.com/localhost_4173/status/2132632982980530685" rel="noopener noreferrer">《再攀一米》已上线</a> · <a href="https://8848.egoist.dev" rel="noopener noreferrer">游戏地址</a></p>
+<h2>小工具</h2>
+<p><strong>理清需求 Skill</strong>：Orange AI 做的免费 Skill，针对 Astra 已经很强、卡点变成怎么把需求说清楚的情况，他说 80% 的时候可以解决模糊需求不清晰、提示词不会写的问题。</p>
+<p><a href="https://colaskill.com/zh/requirement-polish/" rel="noopener noreferrer">https://colaskill.com/zh/requirement-polish/</a>
+<a href="https://x.com/oran_ge/status/2132677255033987158" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Mote</strong>：逸尘开源的 Agent 记忆系统，适配 Codex、Claude Code、Antigravity，以及多 Agent 工具 Mira、Orca 和 T3 Code，这一版新增 Antigravity 记忆自动沉淀，索引速度提高 2 倍。</p>
+<p><a href="https://github.com/mcncarl/Mote" rel="noopener noreferrer">https://github.com/mcncarl/Mote</a>
+<a href="https://x.com/gengdaJ/status/2132752683132166594" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Orbit</strong>：Geek 推荐的 Windows 划词工具，用 Rust 原生重写并复用 WebView2，安装包从 122 MB 压到 4.6 MB，内置 8 种划词动作和 111 种语言翻译，支持本地 Ollama 和系统原生 OCR。</p>
+<p><a href="https://github.com/Yasine8710/orbit" rel="noopener noreferrer">https://github.com/Yasine8710/orbit</a>
+<a href="https://x.com/geekbb/status/2132648849638576468" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>hopsesh</strong>：小弟调调分享的 AI 编程会话迁移工具，支持 Claude Code、Codex 和 OpenCode，可以把一台电脑上的 AI 编程任务迁移到另一台电脑，甚至换一个 AI 编程工具或到云端继续。</p>
+<p><a href="https://github.com/roeehrl/hopsesh" rel="noopener noreferrer">https://github.com/roeehrl/hopsesh</a>
+<a href="https://x.com/jaywcjlove/status/2132507622180094197" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Tone UI</strong>：陈大黄打磨了一个月的 AI native 设计系统，覆盖组件、颜色、字体和间距，官网提供一键复制的提示词，让 AI 直接复用，目标是让 AI 做前端页面至少有个不丑的保底。</p>
+<p><a href="https://tonenote.chendahuang.com/" rel="noopener noreferrer">https://tonenote.chendahuang.com/</a>
+<a href="https://github.com/realchendahuang/tonenote" rel="noopener noreferrer">https://github.com/realchendahuang/tonenote</a>
+<a href="https://x.com/realchendahuang/status/2132669884391927874" rel="noopener noreferrer">发现者原帖</a></p>
+<h2>本期相关原帖</h2>
+<ul>
+<li><a href="https://x.com/dotey/status/2132572492434682273">宝玉 @dotey</a></li>
+<li><a href="https://x.com/dotey/status/2132608578628268226">宝玉 @dotey</a></li>
+<li><a href="https://x.com/dotey/status/2132680137712054351">宝玉 @dotey</a></li>
+<li><a href="https://x.com/oran_ge/status/2132607192343982284">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/oran_ge/status/2132628132104745428">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/op7418/status/2132515761642209704">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/op7418/status/2132701294515425760">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/MaxForAI/status/2132557903005659425">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/MaxForAI/status/2132581442861637723">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/dingyi/status/2132573067545350261">Ding @dingyi</a></li>
+<li><a href="https://x.com/xiaohu/status/2132650743752794114">小互 @xiaohu</a></li>
+<li><a href="https://x.com/xiaohu/status/2132702479196541257">小互 @xiaohu</a></li>
+<li><a href="https://x.com/yetone/status/2132776462126133535">yetone @yetone</a></li>
+<li><a href="https://x.com/Khazix0918/status/2132687416939204944">数字生命卡兹克 @Khazix0918</a></li>
+<li><a href="https://x.com/Khazix0918/status/2132708501223047503">数字生命卡兹克 @Khazix0918</a></li>
+<li><a href="https://x.com/gengdaJ/status/2132773288107782496">逸尘 @gengdaJ</a></li>
+<li><a href="https://x.com/oran_ge/status/2132775391508959742">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/oran_ge/status/2132793239585669370">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/oran_ge/status/2132613737375060204">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/op7418/status/2132688835054354440">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/op7418/status/2132695916348051490">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/vista8/status/2132805226361209102">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/lifesinger/status/2132705557547229505">Frank Wang 玉伯 @lifesinger</a></li>
+<li><a href="https://x.com/vista8/status/2132510810413162566">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2132692510720053380">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2132703443584520633">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2132689169956888861">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2132692222495846612">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/op7418/status/2132760816336379999">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/turingou/status/2132552644493562266">郭宇 guoyu.eth @turingou</a></li>
+<li><a href="https://x.com/turingou/status/2132795021128778137">郭宇 guoyu.eth @turingou</a></li>
+<li><a href="https://x.com/localhost_4173/status/2132632982980530685">低空飞行 @localhost_4173</a></li>
+<li><a href="https://x.com/oran_ge/status/2132677255033987158">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/gengdaJ/status/2132752683132166594">逸尘 @gengdaJ</a></li>
+<li><a href="https://x.com/geekbb/status/2132648849638576468">Geek @geekbb</a></li>
+<li><a href="https://x.com/jaywcjlove/status/2132507622180094197">小弟调调 @jaywcjlove</a></li>
+<li><a href="https://x.com/realchendahuang/status/2132669884391927874">陈大黄 @realchendahuang</a></li>
+</ul>
+<p>这是中文圈日刊，不是对单一英文原文的改写。</p>]]></description>
+      <content:encoded><![CDATA[<p><em>凌晨 OpenAI 推出 Skydive，说话就能让 ChatGPT 操作 Mac。Orange AI 说「人类只管震惊瘫坐」，实测却没做到言出法随；歸藏让它帮忙玩游戏，觉得有点抽象；小互说自己做了三周的打电话控制电脑被它覆盖了。另一边，卡兹克写长文讲为什么喜欢 GPT-6.3 Astra，逸尘搭了一座天空之城，向阳乔木做出能订阅 X、即刻、微博账号的阅读软件，又发长文讲 TRAE 的 Agent Team。</em></p>
+<p>凌晨，OpenAI 在 ChatGPT 的 Mac 桌面版里推出了 Skydive。你说一句话，它就看着你的屏幕，替你点鼠标、敲键盘、切应用。</p>
+<p>中文圈从早上讨论到晚上。有人说这是过去一年最牛的一次产品更新，有人实测发现还没做到言出法随，也有人发现自己做了三周的同类东西，今天被它盖了过去。</p>
+<p>另一边，GPT-6.3 Astra 带来的创作热度还在延续。卡兹克写长文讲自己为什么这么喜欢这个模型，逸尘用它和 Meshy 搭了一座天空之城，Orange AI 用一句话生成了一条竖屏视频。向阳乔木凌晨做出一个能订阅 X、即刻、微博账号的阅读软件，中午又发长文讲 TRAE 的 Agent Team。</p>
+<h2>Skydive 来了，开口就能操作电脑</h2>
+<h4>宝玉 <a href="https://x.com/dotey" rel="noopener noreferrer">@dotey</a></h4>
+<p>凌晨 4 点 24 分，宝玉发了一篇很长的介绍。他解释，Skydive 有点像原来的 Live Chat 加 Computer Use：通过视频和你实时交互，同时操作你的电脑。你打字或直接说「把这页图表改成柱状图，图例挪到下面」，它就看着屏幕把活干完，你可以实时看着它做，随时插话改方向。</p>
+<p>他梳理了可用范围：目前只有 Mac 桌面版，Pro 用户和 ChatGPT Business 的高级席位能用，Plus 用不了。不额外收费，但很耗额度，整周额度全花在 Skydive 上，Pro 100 美元档只够 5 小时。</p>
+<p>他也讲了快在哪里。以前 AI 操作电脑是截图、发给模型、决定点哪、再截图看结果，每一步都在等；Skydive 把整个桌面画面当视频实时传给模型，语音也直接以音频流送进去，所以你话还没说完，它往往已经开始做第一步。他同时提醒，速度和测试数字都是 OpenAI 自测。</p>
+<p>早上 6 点 48 分，他转发了一个 Skydive 帮助残障人士操作电脑的案例，说 AI 就是应该更多地帮助人类。上午 11 点 32 分，他开玩笑列出了新的土豪标准：不用订阅账号只走 API，24 小时开着 Skydive 操作 Mac Studio Ultra，再加 Claude Code 和 Fable。</p>
+<p><img alt="宝玉介绍的 Skydive 演示画面：动画风格的房间里，一个角色站在书桌旁" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/amplify_video_thumb/2132571265282052096/img/ZDzOIwcFxbQITg1a.jpg"></p>
+<p>来源：<a href="https://x.com/dotey/status/2132572492434682273" rel="noopener noreferrer">Skydive 详解</a> · <a href="https://x.com/dotey/status/2132608578628268226" rel="noopener noreferrer">帮助残障人士的案例</a> · <a href="https://x.com/dotey/status/2132680137712054351" rel="noopener noreferrer">新的土豪标准</a></p>
+<h4>Orange AI <a href="https://x.com/oran_ge" rel="noopener noreferrer">@oran_ge</a></h4>
+<p>早上 6 点 42 分，Orange AI 说，OpenAI 发布了革命性的新产品 Skydive，能以比人类操作快 10 倍的速度操作你的电脑，官方的类比是「就像思考一样快」。</p>
+<p>他解释了技术上的变化：跳过了以前需要截图再传给模型的步骤，直接把整个电脑的视频流实时接入模型做 next token 推理，让你想到什么，立刻做到。他写道：「人类只管震惊瘫坐，AI 自己动就可以了。美好又吓人的世界。」</p>
+<p>早上 8 点 05 分，他贴出了自己的实测视频：不知道是不是还有 bug，实测 Skydive 并没有做到言出法随。</p>
+<p><img alt="Orange AI 实测 Skydive 的视频画面：一台蓝白配色、张开翅膀的机甲在云海上飞行" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/amplify_video_thumb/2132627952051593216/img/wJKp5ihwmDd-21Fa.jpg"></p>
+<p>来源：<a href="https://x.com/oran_ge/status/2132607192343982284" rel="noopener noreferrer">人类只管震惊瘫坐</a> · <a href="https://x.com/oran_ge/status/2132628132104745428" rel="noopener noreferrer">实测没有做到言出法随</a></p>
+<h4>歸藏(guizang.ai) <a href="https://x.com/op7418" rel="noopener noreferrer">@op7418</a></h4>
+<p>凌晨 0 点 39 分，歸藏引用 Sam Altman 那句「got some magic for you today」，问了一句：OpenAI 还有新东西？</p>
+<p>中午 12 点 56 分，他贴出一段视频：让 OpenAI 新出的 SkyDive 帮他玩游戏。他的评价是，有点抽象，给我整的血压高了。</p>
+<p><img alt="歸藏的视频封面：写着「让 Skydive 帮我打游戏」，画面里有像素风游戏场景、动漫角色和戴草帽的形象" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/amplify_video_thumb/2132700063009054720/img/7kfQkH77WrMKC9Wy.jpg"></p>
+<p>来源：<a href="https://x.com/op7418/status/2132515761642209704" rel="noopener noreferrer">OpenAI 还有新东西？</a> · <a href="https://x.com/op7418/status/2132701294515425760" rel="noopener noreferrer">让 SkyDive 帮我玩游戏</a></p>
+<h4>Max For AI <a href="https://x.com/MaxForAI" rel="noopener noreferrer">@MaxForAI</a></h4>
+<p>凌晨 3 点 26 分，Max For AI 看完 OpenAI 直播里的一个演示：一位原本只能用一根手指敲击键盘的残障人士，现在只需要说话，就可以操控整台电脑。他说自己突然觉得霍金走得太早了。霍金在生命最后几年只能依靠脸颊肌肉的微弱运动表达思想，如果他能活到今天，或许不再需要依赖肢体运动与世界交互。</p>
+<p>凌晨 5 点，他又分享了一段演示，称这是他从 2023 年以来见过的最棒的科技演示。视频里的 Steve 曾经非常喜欢视频剪辑，后来因为身体受伤无法继续使用键盘，这一次他通过 Skydive 完成了整套 Premiere 剪辑，剪完之后反复说：「I can edit now. 我又能剪片子了。」</p>
+<p><img alt="Max For AI 转发的演示画面：一位坐在轮椅上的女士在笔记本电脑前，屏幕下方有中文字幕" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HZhdFI-bIAApDxY.jpg"></p>
+<p>来源：<a href="https://x.com/MaxForAI/status/2132557903005659425" rel="noopener noreferrer">霍金没能活到 AI 时代</a> · <a href="https://x.com/MaxForAI/status/2132581442861637723" rel="noopener noreferrer">我又能剪片子了</a></p>
+<h4>Ding <a href="https://x.com/dingyi" rel="noopener noreferrer">@dingyi</a></h4>
+<p>凌晨 4 点 26 分，Ding 引用 OpenAI 的发布帖说，这对生活不能自理的残障人士和老年人非常友好，感觉应该在敬老院普及 AI。</p>
+<p>来源：<a href="https://x.com/dingyi/status/2132573067545350261" rel="noopener noreferrer">应该在敬老院普及 AI</a></p>
+<h4>小互 <a href="https://x.com/xiaohu" rel="noopener noreferrer">@xiaohu</a></h4>
+<p>早上 9 点 35 分，小互说，完了，我还没发布就被覆盖了。他介绍了 Skydive 开口就能操控整台 Mac、比人还快，同时说自己感觉自己做的东西操作速度和它差不多。</p>
+<p>下午 1 点 01 分，他贴出视频：我自己开发的打电话控制电脑，运行了三周了，今天被 OpenAI 的 Skydive 覆盖了。</p>
+<p>来源：<a href="https://x.com/xiaohu/status/2132650743752794114" rel="noopener noreferrer">还没发布就被覆盖了</a> · <a href="https://x.com/xiaohu/status/2132702479196541257" rel="noopener noreferrer">打电话控制电脑</a></p>
+<h4>yetone <a href="https://x.com/yetone" rel="noopener noreferrer">@yetone</a></h4>
+<p>下午 5 点 55 分，yetone 再次强调，Sky 这个团队的核心成员以前是在 Apple 做快捷指令 Shortcuts 的，所以 OpenAI 收购这个团队之后，真正在 all in Computer Use。</p>
+<p>他说，这也解答了他昨天晚上的疑问：为什么 OpenAI 这一年多以来的产品一直在把电脑当手机来用。在他看来，就是因为他们收购了一个很早就开始做 Computer Use 的团队。</p>
+<p>来源：<a href="https://x.com/yetone/status/2132776462126133535" rel="noopener noreferrer">Sky 团队和 Computer Use</a></p>
+<h2>Astra 还在带来创作，也有人重新想创作本身</h2>
+<h4>数字生命卡兹克 <a href="https://x.com/Khazix0918" rel="noopener noreferrer">@Khazix0918</a></h4>
+<p>中午 12 点 01 分，数字生命卡兹克发了一篇长文《聊聊为何我如此喜欢GPT-6.3 Astra。》。他说过去三天过得非常开心，久违地感受到了创作的乐趣，一个周末扔出了 3 个视频，还靠作品拿下了微博热搜第一。</p>
+<p>文章分几部分。第一部分讲新能力：他认为过去很长一段时间大模型发布越来越无聊，跑分涨几个点，能做的事却没有本质变化；而 Astra 的 3D 空间理解、视频理解和 Coding 能力合在一起，解锁了过去无法投入实际创作的事情。他写道，人类的想象力其实一直在被现实的生产成本审查。</p>
+<p>第二部分讲大模型通过代码继承人类几十年的数字工业积累。他把只交付一部影片，和交付一套完整三维工程做了区分：前者主要是消费品，后者还是可以持续生产的生产资料，换机位、改天气就能再拍一部，甚至导入游戏引擎做成游戏。</p>
+<p>第三部分讲市场与创造。过去生产成本高，作品要覆盖足够多的人才能成立；AI 把创作成本降低几个数量级后，最先获得解放的可能正是那些商业上不划算的小众需求。第四部分谈 AI Slop：他认为真正令人厌恶的地方之一，是把廉价的生产变成昂贵的公共注意力消耗。</p>
+<p>最后他说，两个月前他还困惑为什么能创造的东西越多、快乐越少，这次却重新获得了巨大的创作欲。圆明园还在迭代，他已经开始研究下一个地方：盛唐的长安。</p>
+<p>下午 1 点 25 分，他贴出公众号评论区里看到的一句话：「天才就是 1% 的灵感加 99% 的 Token」。他说，先生，时代真的变了。</p>
+<p>来源：<a href="https://x.com/Khazix0918/status/2132687416939204944" rel="noopener noreferrer">为何我如此喜欢 GPT-6.3 Astra</a> · <a href="https://x.com/Khazix0918/status/2132708501223047503" rel="noopener noreferrer">1% 的灵感加 99% 的 Token</a></p>
+<h4>逸尘 <a href="https://x.com/gengdaJ" rel="noopener noreferrer">@gengdaJ</a></h4>
+<p>下午 5 点 42 分，逸尘说，他用了 23 亿 Token、50 个小时，搭了 3229 个 3D 部件，用 GPT-6.3 Astra 和 Meshy 手搓了一座天空之城，拍了一部《天空之城·万灵巡游》，4K，8352 帧。</p>
+<p>他说自己一直很喜欢天空，Astra 刚出来时下达的第一个指令就是搭一座天空之城。片中公主骑着朱鹮穿越天空之城，越过 20 座浮岛、30 座桥和城中的 1125 个居民。后来他觉得天空之城不该只有人类，又用 Meshy 生成了神鹿、华服雪狐、神龙、花树等生物。他还做了一个互动版网页，可以顺着流光点亮莲灯，跟着神鹿飞上云海。</p>
+<p><img alt="逸尘《天空之城·万灵巡游》的画面：云海上的浮空城，城中有金色牌楼和层层屋宇" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/amplify_video_thumb/2132769454086098944/img/vqyxvhM8BpImy_nC.jpg"></p>
+<p>来源：<a href="https://x.com/gengdaJ/status/2132773288107782496" rel="noopener noreferrer">天空之城·万灵巡游</a> · <a href="https://wanling-sky.pages.dev/" rel="noopener noreferrer">互动版网页</a></p>
+<h4>Orange AI <a href="https://x.com/oran_ge" rel="noopener noreferrer">@oran_ge</a></h4>
+<p>下午 5 点 50 分，Orange AI 说，他问 Astra：「如果你是魔鬼，你会怎么毁掉一个年轻人？」一句话生成一个视频，他说，Astra 是视频模型没错吧？</p>
+<p>他把制作提示词也贴了出来：输入一个知乎热门问题，让它回答，再把这段对话原封不动做成竖屏视频，以提问开场，白底聊天气泡逐条出现，搭配简单的黑色线条小人动画，用 Seed Audio 配音，女生提问、男生回答，配轻柔的钢琴背景音乐。晚上 7 点 01 分，他在回复里补充，Astra 自带的 TTS 不行，Seed Audio 的 API 可以用 ListenHub 的。</p>
+<p><img alt="Orange AI 生成的竖屏视频画面：白底上一个黑色线条小人头顶冒出一个问号" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/amplify_video_thumb/2132775288786534400/img/JZDopOhP81qOjWnN.jpg"></p>
+<p>来源：<a href="https://x.com/oran_ge/status/2132775391508959742" rel="noopener noreferrer">一句话生成一个视频</a> · <a href="https://x.com/oran_ge/status/2132793239585669370" rel="noopener noreferrer">Seed Audio 配音</a></p>
+<h4>Orange AI <a href="https://x.com/oran_ge" rel="noopener noreferrer">@oran_ge</a></h4>
+<p>早上 7 点 08 分，Orange AI 比较了两个模型的作品：如果说 Astra 还是百花齐放的话，Kling 这个全都是同一个模板、同一种画风，在产品正式发布之前，观众已经看吐了。</p>
+<p>来源：<a href="https://x.com/oran_ge/status/2132613737375060204" rel="noopener noreferrer">同一个模板，同一种画风</a></p>
+<h4>歸藏(guizang.ai) <a href="https://x.com/op7418" rel="noopener noreferrer">@op7418</a></h4>
+<p>中午 12 点 06 分，歸藏说，试了一下可灵 4.5 Preview，风格化视频表现得确实不错。12 点 35 分，他又贴出可灵 4.5 Preview 做的神话版《水浒》，说这个效果更好。</p>
+<p><img alt="歸藏用可灵 4.5 Preview 做的神话版《水浒》画面：一条巨龙盘旋在翻涌的云雾和火焰之间" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/amplify_video_thumb/2132693456913072128/img/eH7XHfixXZnzvt4i.jpg"></p>
+<p>来源：<a href="https://x.com/op7418/status/2132688835054354440" rel="noopener noreferrer">风格化视频表现不错</a> · <a href="https://x.com/op7418/status/2132695916348051490" rel="noopener noreferrer">神话版《水浒》</a></p>
+<h4>向阳乔木 <a href="https://x.com/vista8" rel="noopener noreferrer">@vista8</a></h4>
+<p>晚上 7 点 49 分，向阳乔木说，Astra 6.3 做视频是新的流量风口，正反馈更强，离钱更近。他预感这会疯狂破圈，泥沙俱下。</p>
+<p>来源：<a href="https://x.com/vista8/status/2132805226361209102" rel="noopener noreferrer">新的流量风口</a></p>
+<h4>Frank Wang 玉伯 <a href="https://x.com/lifesinger" rel="noopener noreferrer">@lifesinger</a></h4>
+<p>下午 1 点 13 分，玉伯回顾了这一年。从年初的 Opus 4.6 到最近的 Astra 6.3，他以为 AI 能帮自己搞定写文章、做图片、做视频，疯狂产出了很多东西，社媒内容平均下来基本实现了日更，内心却总有点空空的。</p>
+<p>昨晚他临时起意，关掉所有 AI 工具，打开手机录音，录了一期播客，居然有一种酣畅淋漓感。他的反思是：AI 极大改变的是学习，比如上周末借助 AI，他很快把福柯的各种资料看完了；AI 并没有改变的是创作，点赞量高的帖子绝大部分以手写为主，AI 只辅助资料查找、学习和少量配图润色。</p>
+<p>他引用福柯 1983 年的文章《Self Writing 自我书写》：做笔记、写作的实质不是为了创作，而是通过书写本身形成一个人，成为自己。</p>
+<p>来源：<a href="https://x.com/lifesinger/status/2132705557547229505" rel="noopener noreferrer">关掉 AI 录了一期播客</a></p>
+<h2>自己做的工具，和一个人带一队 Agent</h2>
+<h4>向阳乔木 <a href="https://x.com/vista8" rel="noopener noreferrer">@vista8</a></h4>
+<p>凌晨 0 点 19 分，向阳乔木说，好像不小心让 AI 搞了一个黑科技出来。这个软件内置登录 X、即刻、微博等账号，登录后就能订阅这些平台上的账号；未来会用同一套架构拓展支持知乎、小红书等更多社交媒体。非中文内容会自动做双语对照翻译，还支持 AI 问答、收藏单词等。</p>
+<p>中午 12 点 21 分，他发了一张演示截图，配文：「一键订阅苍井空老师的所有频道...」。下午 1 点 04 分，有人问「你这个怎么玩，开源了吗」，他回复：预计明天开源。</p>
+<p><img alt="向阳乔木的阅读订阅软件界面：左侧是订阅源列表，右侧是中英双语对照的文章内容" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HZgyCpsaQAAtOjp.jpg"></p>
+<p>来源：<a href="https://x.com/vista8/status/2132510810413162566" rel="noopener noreferrer">内置登录就能订阅账号</a> · <a href="https://x.com/vista8/status/2132692510720053380" rel="noopener noreferrer">一键订阅所有频道</a> · <a href="https://x.com/vista8/status/2132703443584520633" rel="noopener noreferrer">预计明天开源</a></p>
+<h4>向阳乔木 <a href="https://x.com/vista8" rel="noopener noreferrer">@vista8</a></h4>
+<p>中午 12 点 08 分，向阳乔木发了一篇长文《TRAE 这个新功能，让我看到了未来的公司！》。有人在评论区问这是不是 TRAE 的广告，他回复说，标了付费合作。</p>
+<p>文章从他和姚老师合著的《AI 领导力》说起：未来一定是一个人带一堆 Agent 完成各种任务。他接着追问，如果公司里每个人都带着一堆 Agent，大家会怎么一起干活。TRAE 昨天发布的「Agent Team」，让他看到了这种协作方式的雏形。</p>
+<p>他拿自己正在开发的阅读学习软件 Sip（中文叫「细品」）做实验，用 Agent Team 重新设计官网。TRAE 自动创建了产品经理、交互设计师、前端开发和测试工程师四个 Agent 角色，不到 5 分钟，交互设计师 Agent 就给出了三个首页 Demo。他最感兴趣的是「真人带教」：可以把团队里厉害的设计师请来带教设计师 Agent，把设计规范和工作经验教给它，其他人随时调用。</p>
+<p>开发中遇到问题，由团队助理反馈给人确认，比如选哪个首页方案、最后要不要发布上线。因为 Agent Team 在云端沙箱运行，缺少服务器权限，它指导他配置了 GitHub Actions，代码推送到 main 就触发部署。之后他又让它把这套开发部署过程沉淀成一条 Agent Flow，方便下次复用。</p>
+<p>文章最后一句是：人和人讨论战略，Agent 和 Agent 沟通执行。</p>
+<p>来源：<a href="https://x.com/vista8/status/2132689169956888861" rel="noopener noreferrer">TRAE Agent Team 长文</a> · <a href="https://x.com/vista8/status/2132692222495846612" rel="noopener noreferrer">标了付费合作</a></p>
+<h4>歸藏(guizang.ai) <a href="https://x.com/op7418" rel="noopener noreferrer">@op7418</a></h4>
+<p>下午 4 点 52 分，歸藏引用 Claude 官方发布的手机桌面小组件功能，说没想到是 Claude 第一个做了这个功能。他记得去年楷杰第一次给他展示马卡龙的时候，他跟楷杰说过这个点子。</p>
+<p>来源：<a href="https://x.com/op7418/status/2132760816336379999" rel="noopener noreferrer">Claude 第一个做了这个功能</a></p>
+<h4>郭宇 guoyu.eth <a href="https://x.com/turingou" rel="noopener noreferrer">@turingou</a></h4>
+<p>凌晨 3 点 05 分，郭宇说，他觉得已经到了这个临界点：只需要一块 U 盘，所有计算设备、显示器都可以成为 SOTA 模型的一部分，操作系统已经不再必要。</p>
+<p>晚上 7 点 08 分，他给出了做出来的东西：只花了一天不到，用手机操作云端的 GPT 6.3 Astra，做了一个从 U 盘启动、不依赖任何操作系统内核的 AI 图形界面。你可以通过和 GPT 等模型聊天，不断实时修改字节码，从而控制所连接的图形界面；它可以实时做软件设计、渲染简单图表和 3D 游戏，遇到无法编解码的视频，还会自己联网去做视频编解码器来播放。</p>
+<p>他说，这不是一个操作系统，也不是累加在操作系统上的无数应用软件，它就是软件本身，而且可以跨平台运行在电视、安卓平板和任何操作系统的电脑上。目前只支持 x86-64，会在 1.0 版本正式开源。</p>
+<p><img alt="郭宇分享的手机截图：AI 生成 3D 场景的对话记录，提到模型文件 aios-0.9-realtime-zh.mvit" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HZk1w5oaMAEDTWT.jpg"></p>
+<p>来源：<a href="https://x.com/turingou/status/2132552644493562266" rel="noopener noreferrer">操作系统已经不再必要</a> · <a href="https://x.com/turingou/status/2132795021128778137" rel="noopener noreferrer">U 盘启动的 AI 图形界面</a></p>
+<h4>低空飞行 <a href="https://x.com/localhost_4173" rel="noopener noreferrer">@localhost_4173</a></h4>
+<p>早上 8 点 25 分，低空飞行宣布，他的游戏《再攀一米》已上线。游戏让你感受攀登珠峰最后一百米的刺激，他说难度堪比 Elden Ring，前十位登顶的用户会有惊喜大奖。</p>
+<p><img alt="《再攀一米》游戏画面：登山者沿着绳索攀爬雪山峭壁" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/amplify_video_thumb/2132526705957064704/img/2E4zxIqJBUmWtPrH.jpg"></p>
+<p>来源：<a href="https://x.com/localhost_4173/status/2132632982980530685" rel="noopener noreferrer">《再攀一米》已上线</a> · <a href="https://8848.egoist.dev" rel="noopener noreferrer">游戏地址</a></p>
+<h2>小工具</h2>
+<p><strong>理清需求 Skill</strong>：Orange AI 做的免费 Skill，针对 Astra 已经很强、卡点变成怎么把需求说清楚的情况，他说 80% 的时候可以解决模糊需求不清晰、提示词不会写的问题。</p>
+<p><a href="https://colaskill.com/zh/requirement-polish/" rel="noopener noreferrer">https://colaskill.com/zh/requirement-polish/</a>
+<a href="https://x.com/oran_ge/status/2132677255033987158" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Mote</strong>：逸尘开源的 Agent 记忆系统，适配 Codex、Claude Code、Antigravity，以及多 Agent 工具 Mira、Orca 和 T3 Code，这一版新增 Antigravity 记忆自动沉淀，索引速度提高 2 倍。</p>
+<p><a href="https://github.com/mcncarl/Mote" rel="noopener noreferrer">https://github.com/mcncarl/Mote</a>
+<a href="https://x.com/gengdaJ/status/2132752683132166594" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Orbit</strong>：Geek 推荐的 Windows 划词工具，用 Rust 原生重写并复用 WebView2，安装包从 122 MB 压到 4.6 MB，内置 8 种划词动作和 111 种语言翻译，支持本地 Ollama 和系统原生 OCR。</p>
+<p><a href="https://github.com/Yasine8710/orbit" rel="noopener noreferrer">https://github.com/Yasine8710/orbit</a>
+<a href="https://x.com/geekbb/status/2132648849638576468" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>hopsesh</strong>：小弟调调分享的 AI 编程会话迁移工具，支持 Claude Code、Codex 和 OpenCode，可以把一台电脑上的 AI 编程任务迁移到另一台电脑，甚至换一个 AI 编程工具或到云端继续。</p>
+<p><a href="https://github.com/roeehrl/hopsesh" rel="noopener noreferrer">https://github.com/roeehrl/hopsesh</a>
+<a href="https://x.com/jaywcjlove/status/2132507622180094197" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Tone UI</strong>：陈大黄打磨了一个月的 AI native 设计系统，覆盖组件、颜色、字体和间距，官网提供一键复制的提示词，让 AI 直接复用，目标是让 AI 做前端页面至少有个不丑的保底。</p>
+<p><a href="https://tonenote.chendahuang.com/" rel="noopener noreferrer">https://tonenote.chendahuang.com/</a>
+<a href="https://github.com/realchendahuang/tonenote" rel="noopener noreferrer">https://github.com/realchendahuang/tonenote</a>
+<a href="https://x.com/realchendahuang/status/2132669884391927874" rel="noopener noreferrer">发现者原帖</a></p>
+<h2>本期相关原帖</h2>
+<ul>
+<li><a href="https://x.com/dotey/status/2132572492434682273">宝玉 @dotey</a></li>
+<li><a href="https://x.com/dotey/status/2132608578628268226">宝玉 @dotey</a></li>
+<li><a href="https://x.com/dotey/status/2132680137712054351">宝玉 @dotey</a></li>
+<li><a href="https://x.com/oran_ge/status/2132607192343982284">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/oran_ge/status/2132628132104745428">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/op7418/status/2132515761642209704">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/op7418/status/2132701294515425760">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/MaxForAI/status/2132557903005659425">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/MaxForAI/status/2132581442861637723">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/dingyi/status/2132573067545350261">Ding @dingyi</a></li>
+<li><a href="https://x.com/xiaohu/status/2132650743752794114">小互 @xiaohu</a></li>
+<li><a href="https://x.com/xiaohu/status/2132702479196541257">小互 @xiaohu</a></li>
+<li><a href="https://x.com/yetone/status/2132776462126133535">yetone @yetone</a></li>
+<li><a href="https://x.com/Khazix0918/status/2132687416939204944">数字生命卡兹克 @Khazix0918</a></li>
+<li><a href="https://x.com/Khazix0918/status/2132708501223047503">数字生命卡兹克 @Khazix0918</a></li>
+<li><a href="https://x.com/gengdaJ/status/2132773288107782496">逸尘 @gengdaJ</a></li>
+<li><a href="https://x.com/oran_ge/status/2132775391508959742">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/oran_ge/status/2132793239585669370">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/oran_ge/status/2132613737375060204">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/op7418/status/2132688835054354440">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/op7418/status/2132695916348051490">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/vista8/status/2132805226361209102">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/lifesinger/status/2132705557547229505">Frank Wang 玉伯 @lifesinger</a></li>
+<li><a href="https://x.com/vista8/status/2132510810413162566">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2132692510720053380">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2132703443584520633">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2132689169956888861">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2132692222495846612">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/op7418/status/2132760816336379999">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/turingou/status/2132552644493562266">郭宇 guoyu.eth @turingou</a></li>
+<li><a href="https://x.com/turingou/status/2132795021128778137">郭宇 guoyu.eth @turingou</a></li>
+<li><a href="https://x.com/localhost_4173/status/2132632982980530685">低空飞行 @localhost_4173</a></li>
+<li><a href="https://x.com/oran_ge/status/2132677255033987158">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/gengdaJ/status/2132752683132166594">逸尘 @gengdaJ</a></li>
+<li><a href="https://x.com/geekbb/status/2132648849638576468">Geek @geekbb</a></li>
+<li><a href="https://x.com/jaywcjlove/status/2132507622180094197">小弟调调 @jaywcjlove</a></li>
+<li><a href="https://x.com/realchendahuang/status/2132669884391927874">陈大黄 @realchendahuang</a></li>
+</ul>
+<p>这是中文圈日刊，不是对单一英文原文的改写。</p>]]></content:encoded>
+    </item>
     <item>
       <title>卡兹克用 GPT-6.3 Astra 复原圆明园，上了微博热搜第一</title>
       <link>https://xnews.qiaomu.ai/zh/zh-circle-2026-12-14</link>
