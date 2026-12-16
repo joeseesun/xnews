@@ -1,5 +1,20 @@
 [
   {
+    "id": "anthropic-scaling-agents",
+    "date": "2026-12-15",
+    "title": "到10月，Anthropic的智能体一个下午能完成的工作量，相当于它们3月整月的量",
+    "dek": "The Anthropic Institute统计了3月到10月内部智能体团队的工作：同一时刻约43,000个智能体在运行，员工约5,300人。报告提出团队扩展因子，衡量团队变大后能快多少，并提醒工作量增长不等于能力同步增长。",
+    "url": "/a/anthropic-scaling-agents",
+    "source_url": "https://www.anthropic.com/institute/scaling-agents",
+    "tags": [
+      "Anthropic",
+      "AI agents",
+      "multi-agent",
+      "AI research",
+      "scientific discovery"
+    ]
+  },
+  {
     "id": "anthropic-your-thoughts-on-ai",
     "date": "2026-12-10",
     "title": "49万人谈AI：自己的经济账多数是赚的，身边人的账八成是亏的",
