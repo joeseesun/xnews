@@ -1,0 +1,299 @@
+{
+  "id": "zh-circle-2026-12-16",
+  "type": "curated_column",
+  "column": "zh-circle",
+  "date": "2026-12-16",
+  "published_at": "2026-12-16T00:00:00+08:00",
+  "ingested_at": "2026-12-16T20:03:16+08:00",
+  "title": "GPT-6.3 Astra 拼回碎纸，字节发布 Seedance 2.6",
+  "dek": "一段 GPT-6.3 Astra 从俯拍图还原碎纸文件的演示在中文圈传开。宝玉说以后碎纸机也靠不住了，Orange AI 说信息保密在 Astra 面前不堪一击，Max For AI 发现打了马赛克的微信截图也被猜对，鲁棒逊则提醒视频里的碎纸机保密等级并不高。中午字节发布 Seedance 2.6，向阳乔木说李连杰的演示片全是回忆，梁汝波回应 Seedance 吃掉算力的传言。歸藏分享了一段 6500 字提示词做出的水墨动画，Orange AI 看到国内团队的实时操控电脑 demo，说国产的 Skydive 要来了。",
+  "tags": [
+    "中文圈",
+    "专栏"
+  ],
+  "sources": [
+    {
+      "author": "宝玉",
+      "handle": "dotey",
+      "url": "https://x.com/dotey/status/2132939876123525275",
+      "published_at": "2026-12-15T20:44:29.000Z"
+    },
+    {
+      "author": "Orange AI",
+      "handle": "oran_ge",
+      "url": "https://x.com/oran_ge/status/2132967955634012602",
+      "published_at": "2026-12-15T22:36:03.000Z"
+    },
+    {
+      "author": "歸藏(guizang.ai)",
+      "handle": "op7418",
+      "url": "https://x.com/op7418/status/2133094652500914408",
+      "published_at": "2026-12-16T06:59:30.000Z"
+    },
+    {
+      "author": "AB Kuai.Dong",
+      "handle": "_FORAB",
+      "url": "https://x.com/_FORAB/status/2133020904577986565",
+      "published_at": "2026-12-16T02:06:27.000Z"
+    },
+    {
+      "author": "AB Kuai.Dong",
+      "handle": "_FORAB",
+      "url": "https://x.com/_FORAB/status/2133160175536374106",
+      "published_at": "2026-12-16T11:19:52.000Z"
+    },
+    {
+      "author": "Max For AI",
+      "handle": "MaxForAI",
+      "url": "https://x.com/MaxForAI/status/2132999190213251183",
+      "published_at": "2026-12-16T00:40:10.000Z"
+    },
+    {
+      "author": "Max For AI",
+      "handle": "MaxForAI",
+      "url": "https://x.com/MaxForAI/status/2133007618381926867",
+      "published_at": "2026-12-16T01:13:40.000Z"
+    },
+    {
+      "author": "思维怪怪",
+      "handle": "0xLogicrw",
+      "url": "https://x.com/0xLogicrw/status/2133038737160577319",
+      "published_at": "2026-12-16T03:17:19.000Z"
+    },
+    {
+      "author": "数字生命卡兹克",
+      "handle": "Khazix0918",
+      "url": "https://x.com/Khazix0918/status/2132999229400572065",
+      "published_at": "2026-12-16T00:40:20.000Z"
+    },
+    {
+      "author": "铁锤人",
+      "handle": "lxfater",
+      "url": "https://x.com/lxfater/status/2133062845080236430",
+      "published_at": "2026-12-16T04:53:07.000Z"
+    },
+    {
+      "author": "Robinson · 鲁棒逊",
+      "handle": "python_xxt",
+      "url": "https://x.com/python_xxt/status/2133054617688949037",
+      "published_at": "2026-12-16T04:20:25.000Z"
+    },
+    {
+      "author": "宝玉",
+      "handle": "dotey",
+      "url": "https://x.com/dotey/status/2132919690213441783",
+      "published_at": "2026-12-15T19:24:16.000Z"
+    },
+    {
+      "author": "宝玉",
+      "handle": "dotey",
+      "url": "https://x.com/dotey/status/2132984312114860158",
+      "published_at": "2026-12-15T23:41:03.000Z"
+    },
+    {
+      "author": "小互",
+      "handle": "xiaohu",
+      "url": "https://x.com/xiaohu/status/2133054023091757178",
+      "published_at": "2026-12-16T04:18:03.000Z"
+    },
+    {
+      "author": "小互",
+      "handle": "xiaohu",
+      "url": "https://x.com/xiaohu/status/2133054053609525473",
+      "published_at": "2026-12-16T04:18:11.000Z"
+    },
+    {
+      "author": "小互",
+      "handle": "xiaohu",
+      "url": "https://x.com/xiaohu/status/2133063669584220553",
+      "published_at": "2026-12-16T04:56:23.000Z"
+    },
+    {
+      "author": "向阳乔木",
+      "handle": "vista8",
+      "url": "https://x.com/vista8/status/2133109274297663938",
+      "published_at": "2026-12-16T07:57:36.000Z"
+    },
+    {
+      "author": "思维怪怪",
+      "handle": "0xLogicrw",
+      "url": "https://x.com/0xLogicrw/status/2133056785028358474",
+      "published_at": "2026-12-16T04:29:02.000Z"
+    },
+    {
+      "author": "思维怪怪",
+      "handle": "0xLogicrw",
+      "url": "https://x.com/0xLogicrw/status/2133058838085677473",
+      "published_at": "2026-12-16T04:37:11.000Z"
+    },
+    {
+      "author": "宝玉",
+      "handle": "dotey",
+      "url": "https://x.com/dotey/status/2133108957191287057",
+      "published_at": "2026-12-16T07:56:21.000Z"
+    },
+    {
+      "author": "小互",
+      "handle": "xiaohu",
+      "url": "https://x.com/xiaohu/status/2133118778120741254",
+      "published_at": "2026-12-16T08:35:22.000Z"
+    },
+    {
+      "author": "铁锤人",
+      "handle": "lxfater",
+      "url": "https://x.com/lxfater/status/2133094669932192144",
+      "published_at": "2026-12-16T06:59:34.000Z"
+    },
+    {
+      "author": "阑夕",
+      "handle": "foxshuo",
+      "url": "https://x.com/foxshuo/status/2133134470832157113",
+      "published_at": "2026-12-16T09:37:44.000Z"
+    },
+    {
+      "author": "Ding",
+      "handle": "dingyi",
+      "url": "https://x.com/dingyi/status/2133110337583100102",
+      "published_at": "2026-12-16T08:01:50.000Z"
+    },
+    {
+      "author": "歸藏(guizang.ai)",
+      "handle": "op7418",
+      "url": "https://x.com/op7418/status/2133027409624740087",
+      "published_at": "2026-12-16T02:32:18.000Z"
+    },
+    {
+      "author": "Orange AI",
+      "handle": "oran_ge",
+      "url": "https://x.com/oran_ge/status/2133119780685279703",
+      "published_at": "2026-12-16T08:39:21.000Z"
+    },
+    {
+      "author": "思维怪怪",
+      "handle": "0xLogicrw",
+      "url": "https://x.com/0xLogicrw/status/2133148413021519918",
+      "published_at": "2026-12-16T10:33:08.000Z"
+    },
+    {
+      "author": "Orange AI",
+      "handle": "oran_ge",
+      "url": "https://x.com/oran_ge/status/2132963015435960711",
+      "published_at": "2026-12-15T22:16:26.000Z"
+    },
+    {
+      "author": "Mashiro",
+      "handle": "Mashiro_0619",
+      "url": "https://x.com/Mashiro_0619/status/2132936231096865073",
+      "published_at": "2026-12-15T20:30:00.000Z"
+    },
+    {
+      "author": "Frank Wang 玉伯",
+      "handle": "lifesinger",
+      "url": "https://x.com/lifesinger/status/2133025222009946452",
+      "published_at": "2026-12-16T02:23:37.000Z"
+    },
+    {
+      "author": "Orange AI",
+      "handle": "oran_ge",
+      "url": "https://x.com/oran_ge/status/2132977763669995653",
+      "published_at": "2026-12-15T23:15:02.000Z"
+    },
+    {
+      "author": "小互",
+      "handle": "xiaohu",
+      "url": "https://x.com/xiaohu/status/2132996362035945980",
+      "published_at": "2026-12-16T00:28:56.000Z"
+    },
+    {
+      "author": "Orange AI",
+      "handle": "oran_ge",
+      "url": "https://x.com/oran_ge/status/2132968261176394033",
+      "published_at": "2026-12-15T22:37:16.000Z"
+    },
+    {
+      "author": "小互",
+      "handle": "xiaohu",
+      "url": "https://x.com/xiaohu/status/2133123211038793868",
+      "published_at": "2026-12-16T08:52:59.000Z"
+    },
+    {
+      "author": "宝玉",
+      "handle": "dotey",
+      "url": "https://x.com/dotey/status/2132997917342359914",
+      "published_at": "2026-12-16T00:35:07.000Z"
+    },
+    {
+      "author": "宝玉",
+      "handle": "dotey",
+      "url": "https://x.com/dotey/status/2132966147548983793",
+      "published_at": "2026-12-15T22:28:52.000Z"
+    },
+    {
+      "author": "Gorden Sun",
+      "handle": "Gorden_Sun",
+      "url": "https://x.com/Gorden_Sun/status/2133063750181892510",
+      "published_at": "2026-12-16T04:56:43.000Z"
+    },
+    {
+      "author": "Max For AI",
+      "handle": "MaxForAI",
+      "url": "https://x.com/MaxForAI/status/2133145428921286897",
+      "published_at": "2026-12-16T10:21:16.000Z"
+    },
+    {
+      "author": "岚叔",
+      "handle": "lanshu",
+      "url": "https://x.com/lanshu/status/2133022557276459033",
+      "published_at": "2026-12-16T02:13:01.000Z"
+    },
+    {
+      "author": "小互",
+      "handle": "xiaohu",
+      "url": "https://x.com/xiaohu/status/2133032386518736907",
+      "published_at": "2026-12-16T02:52:05.000Z"
+    },
+    {
+      "author": "Ding",
+      "handle": "dingyi",
+      "url": "https://x.com/dingyi/status/2133004188783349813",
+      "published_at": "2026-12-16T01:00:02.000Z"
+    },
+    {
+      "author": "陈大黄",
+      "handle": "realchendahuang",
+      "url": "https://x.com/realchendahuang/status/2133135465134096473",
+      "published_at": "2026-12-16T09:41:41.000Z"
+    },
+    {
+      "author": "小弟调调",
+      "handle": "jaywcjlove",
+      "url": "https://x.com/jaywcjlove/status/2133085317339201978",
+      "published_at": "2026-12-16T06:22:25.000Z"
+    },
+    {
+      "author": "小弟调调",
+      "handle": "jaywcjlove",
+      "url": "https://x.com/jaywcjlove/status/2133129044162117817",
+      "published_at": "2026-12-16T09:16:10.000Z"
+    },
+    {
+      "author": "Geek",
+      "handle": "geekbb",
+      "url": "https://x.com/geekbb/status/2133030967690576124",
+      "published_at": "2026-12-16T02:46:27.000Z"
+    },
+    {
+      "author": "Geek",
+      "handle": "geekbb",
+      "url": "https://x.com/geekbb/status/2132999145892057336",
+      "published_at": "2026-12-16T00:40:00.000Z"
+    },
+    {
+      "author": "oil-oil",
+      "handle": "I_am_oil_oil",
+      "url": "https://x.com/I_am_oil_oil/status/2133155545704264155",
+      "published_at": "2026-12-16T11:01:28.000Z"
+    }
+  ],
+  "body_md": "凌晨，一段演示在网上传开：有人用交叉碎纸机碎掉四份文件，只给 GPT-6.3 Astra 一张碎纸片的俯拍扫描图，20 分钟后，四份文件都被完整还原。\n\n中文圈从早上讨论到晚上。有人说以后碎纸机也靠不住了，有人自己拿微信聊天截图打上马赛克去试，也有人提醒，视频里那台碎纸机的保密等级并不高。\n\n中午，字节在上海的火山引擎 FORCE 大会上发布视频生成模型 Seedance 2.6，李连杰主演的演示片把不少人带回了旧片记忆。CEO 梁汝波还回应了「Seedance 吃掉字节算力」的传言，说视频生成只占字节全部推理 Token 的 1.4%。\n\n另一边，昨天发布的 Skydive 余温还在。国内团队放出了实时操控电脑的 demo，有人追问 AI 剪视频该操作剪映，还是直接写 ffmpeg。\n\n## Astra 拼回碎纸，马赛克也开始被怀疑\n\n#### 宝玉 [@dotey](https://x.com/dotey)\n\n凌晨 4 点 44 分，宝玉引用了这段演示：「以后碎纸机也靠不住了，GPT 6.3 Astra 对碎纸片进行一次俯拍扫描，就能重建被碎纸机粉碎的文件。」这条拿到了 1300 多个赞，是当天中文圈讨论这件事里传播最广的一条。\n\n来源：[以后碎纸机也靠不住了](https://x.com/dotey/status/2132939876123525275)\n\n#### Orange AI [@oran_ge](https://x.com/oran_ge)\n\n早上 6 点 36 分，Orange AI 引用同一段演示，只写了两行：「结束了」「人类所谓的各种信息保密在 Astra 面前根本不堪一击」。\n\n来源：[信息保密不堪一击](https://x.com/oran_ge/status/2132967955634012602)\n\n#### 歸藏(guizang.ai) [@op7418](https://x.com/op7418)\n\n下午 2 点 59 分，歸藏也引用了这段碎纸还原的演示。正文只有两个表情：「🍐🎼」。\n\n来源：[引用碎纸还原演示](https://x.com/op7418/status/2133094652500914408)\n\n#### AB Kuai.Dong [@_FORAB](https://x.com/_FORAB)\n\n上午 10 点 06 分，AB 称这是「今天让市场对 AI 最恐慌的视频」。他描述，有位老哥分别把带隐私信息的生活照、表格、账单放进碎纸机嚼碎，把碎片摊在桌上拍照，让 GPT-6.3 Astra 读取，随后模型真的还原了所有信息，「像专业间谍一样」。\n\n晚上 7 点 19 分，他又贴出另一段演示：GPT-6.3 Astra 看了 5 次别人手输 iPhone 开机密码的视频，有 4 次通过手势判断出了开屏密码。他说，这就是为何手输开机密码已不再安全。\n\n![AB 转发的碎纸还原视频画面：桌上摊着碎纸片，旁边有电脑屏幕](https://pbs.twimg.com/amplify_video_thumb/2132926060530675712/img/Q39clM3Jto9eb0jT.jpg)\n\n来源：[最恐慌的视频](https://x.com/_FORAB/status/2133020904577986565) · [手输开机密码不再安全](https://x.com/_FORAB/status/2133160175536374106)\n\n#### Max For AI [@MaxForAI](https://x.com/MaxForAI)\n\n早上 8 点 40 分，Max For AI 换了个方向测试马赛克。他把三条自己的微信聊天记录截图打上马赛克，扔给 ChatGPT，只问了一句「你破解下这个文字是什么」。9 分 22 秒后，三句话全被猜对，连最后的感叹号都对上了。他说，这是第一次体会到 AGI 的恐怖。\n\n9 点 13 分，他补充了自己看到的思考过程。模型先算出每个马赛克方块大约 7 个像素，一个汉字只剩三四行采样点，于是按这个网格模拟常用汉字打码后的样子，逐个匹配。到第二句话，它发现这行文字的宽度怎么都凑不出整数个汉字，就开始尝试中英文混排，最后发现 Anthropic 的匹配度最高，连小写字母 p 往下伸出的那一笔都能对上。后面它还在 CEO 和 CFO 之间纠结了一会儿。\n\n![Max For AI 的测试截图：打了马赛克的微信聊天记录](https://pbs.twimg.com/media/HZnu8DGaYAA-KRf.jpg)\n\n来源：[马赛克不再能加密](https://x.com/MaxForAI/status/2132999190213251183) · [它的思考过程](https://x.com/MaxForAI/status/2133007618381926867)\n\n#### 思维怪怪 [@0xLogicrw](https://x.com/0xLogicrw)\n\n上午 11 点 17 分，思维怪怪转述了手工川在公众号公开的一组微信打码截图实测。手工川和多位群友把打满马赛克的 5 条微信消息丢给 GPT-6.3 Astra，模型跑脚本不到半小时，还原出整段中文对话，连最后一条被糊成方块的「合同金额是 1000 万」也被挖了出来。\n\n按运行记录，模型先按气泡宽度估字数，用系统字体把常用词重排打码，逐格核对明暗误差，拼出对话后定住「合同金额是……万」。随后它枚举了 1 到 99,999 搭配空格的近 40 万种写法，「1000 万」误差最小。\n\n群友又新写了 3 条冷门消息加测。模型跑了 40 多分钟，第一条猜中开头的「你好 我是」，后面的名字无法确定；第二条还原出做空、做多和「20x 杠杆梭哈」等大意，三个交易代码只错一个；第三条信息太少、色块重合太多，模型主动放弃。\n\n思维怪怪补充，2016 年就有安全论文证明马赛克可以被逆向，但过去要懂算法、手动调字体写脚本，现在把截图丢给能长时间跑代码的模型，等半小时就能自动穷举。\n\n![思维怪怪转述的微信打码截图实测](https://pbs.twimg.com/media/HZoS12na0AA0Sa4.jpg)\n\n来源：[微信打码截图实测](https://x.com/0xLogicrw/status/2133038737160577319)\n\n#### 数字生命卡兹克 [@Khazix0918](https://x.com/Khazix0918)\n\n早上 8 点 40 分，数字生命卡兹克发长文《分享5种GPT-6.3 Astra的多模态神级玩法，我愿称之为当代赛博魔法。》。\n\n第一种玩法就是信息还原。他们让小伙伴画画，全程不露纸面，只露手和笔杆上半截，GPT 花了 14 分钟还原出一幅「非常扭曲的奶蛙」。换成复杂的鲸鱼娘，它没能逐笔还原，但推测出是一个女仆装的二次元少女。在空中写字，它识别出所有字，还把笔迹走向可视化了。\n\n碎纸也在里面。他们先把写好字的纸撕碎摆在桌上拍照，GPT 用 15 分钟拼了出来。有个小伙伴又打印了一份奥特曼的简历，用财务办公室的碎纸机碎掉，花半小时把所有纸条翻到正面。GPT 在不联网搜索的情况下逐片定位、分组试拼，花了 41 分钟，虽然不是百分百还原，但绝大多数信息都有了。卡兹克说，如果真是机密信息，可能一把火烧了才最稳妥。\n\n另外四种玩法是视频解说、视频二创、音乐拆解和配音：给樊振东对张本智和的奥运男单四分之一决赛配解说，给《喜剧之王》的片段拉片，用 32 条以《孤勇者》为 BGM 的视频混剪，拆解坂本龙一的合奏，以及根据在桌面上模拟弹钢琴的视频配上琴声。\n\n来源：[5 种多模态神级玩法](https://x.com/Khazix0918/status/2132999229400572065)\n\n#### 铁锤人 [@lxfater](https://x.com/lxfater)\n\n中午 12 点 53 分，铁锤人拿历史做对比。2011 年美国军方研究机构 DARPA 悬赏 5 万美元办过碎纸大赛，冠军团队写算法加人工核对，折腾了将近 600 个人工小时。以前复原交叉碎纸要专业团队啃上几天几周，现在一个通用大模型 20 分钟就能复原 4 份文件。\n\n来源：[和 DARPA 碎纸大赛对比](https://x.com/lxfater/status/2133062845080236430)\n\n#### Robinson · 鲁棒逊 [@python_xxt](https://x.com/python_xxt)\n\n中午 12 点 20 分，鲁棒逊说原推有点博眼球，大家不必对碎纸机的保密效果过度担忧。\n\n他解释，碎纸机保密等级从 P1 到 P7，视频里那台目测也就 P4 的水平，很多办公室用的是颗粒式碎纸机，保密要求高的场所还会用 P6、P7 的微粒式。按他给的估算，一次销毁 10 张 A4 纸并充分混合，P4 约 3900 片，P5 约 2.08 万片，P7 约 12.47 万片。碎片越小，单片留下的文字和边缘特征越少，从几百条纸条复原和从十几万片纸屑复原，难度不在一个量级。他认为 P5、P6 现在也不贵，家用商用可以 P5 起步。\n\n来源：[不必过度担忧碎纸机](https://x.com/python_xxt/status/2133054617688949037)\n\n#### 宝玉 [@dotey](https://x.com/dotey)\n\n凌晨 3 点 24 分，宝玉对另一个 Astra 演示提出疑问。他说，如果没理解错，是先录好摇骰子视频，再让 Astra 根据视频里的结果反向生成视频，「就好比摇奖号码都知道了再补一个摇奖彩球动画」。\n\n早上 7 点 41 分，他又贴出一条：「AI 说：我认为有 16.67% 的概率是 4 点」「真是 4 点」，配文是「瘫倒坐地，GPT 6.3 Astra 能预测骰子点数」。\n\n来源：[先知道答案再生成视频](https://x.com/dotey/status/2132919690213441783) · [16.67% 的概率是 4 点](https://x.com/dotey/status/2132984312114860158)\n\n## Seedance 2.6 发布，梁汝波回应算力质疑\n\n#### 小互 [@xiaohu](https://x.com/xiaohu)\n\n中午 12 点 18 分，小互发帖「Seedance 2.6 发布」，附上效果视频，这条拿到了 1200 多个赞。同一分钟，他又发了一张「Seedance 3.0 coming soon…」的图。\n\n12 点 56 分，他贴出李连杰用 Seedance 2.6 做的短片，说这个短片不错，把自己拍过的所有作品串联起来。下午 5 点 27 分，他又在回复里贴出「五个李连杰跨时空对打」的片段。\n\n![小互发布的 Seedance 2.6 效果视频画面](https://pbs.twimg.com/amplify_video_thumb/2133053078245089280/img/K4jOp0xgOs5CfUJp.jpg)\n\n![李连杰 Seedance 2.6 短片的视频画面](https://pbs.twimg.com/media/HZoppcBbQAAKmWt.jpg)\n\n来源：[Seedance 2.6 发布](https://x.com/xiaohu/status/2133054023091757178) · [Seedance 3.0 coming soon](https://x.com/xiaohu/status/2133054053609525473) · [李连杰的短片](https://x.com/xiaohu/status/2133063669584220553)\n\n#### 向阳乔木 [@vista8](https://x.com/vista8)\n\n下午 3 点 57 分，向阳乔木贴出这段演示片：「字节跳动请李连杰做了一个 Seedance 2.6 的效果演示片，全是回忆啊。」他的评价是：「sd 2.6 视觉效果没得说，断档领先。」\n\n![向阳乔木分享的李连杰 Seedance 2.6 演示片画面](https://pbs.twimg.com/amplify_video_thumb/2133108946902880256/img/QJz8nyxNoNtC27qA.jpg)\n\n来源：[李连杰演示片，全是回忆](https://x.com/vista8/status/2133109274297663938)\n\n#### 思维怪怪 [@0xLogicrw](https://x.com/0xLogicrw)\n\n中午 12 点 29 分，思维怪怪梳理了发布信息。Seedance 2.6 在上海火山引擎 FORCE 原动力大会上发布，下一代大版本 Seedance 3.0 将在明年年初推出。官方把 2.6 定位为「覆盖能力最全面、表现最均衡的全球 SOTA 视频生成模型」，升级集中在四方面：参考、编辑和视频延长等多模态任务，运动稳定性、指令遵循和画面一致性，表演、剪辑、镜头调度和特效等成片质量，以及生成过程中的自主创意。\n\n他也列出了竞争背景：阿里 12 月 8 日发布的 HappyWan 把单次直出拉到 45 秒，爱诗科技前一天开放了 PixVerse V7 的 60 秒 Beta 测试。\n\n12 点 37 分，他介绍了同一场大会发布的实时交互世界模型「豆包世界模型 Seed-World 1.0 Preview」。输入一段场景描述或一张首帧图，就能生成可实时操控的 720p、24 帧/秒音画同步虚拟世界。现场演示里，扫地机清走地面落叶后，镜头绕回原地时扫过的区域依然干净。当前预览版单次交互最长 60 秒，网页端 SDK 暂不兼容 Safari 和 Firefox。\n\n来源：[Seedance 2.6 发布梳理](https://x.com/0xLogicrw/status/2133056785028358474) · [Seed-World 1.0 Preview](https://x.com/0xLogicrw/status/2133058838085677473)\n\n#### 宝玉 [@dotey](https://x.com/dotey)\n\n下午 3 点 56 分，宝玉解释梁汝波的说法为什么听起来反常识：字节的 Seedance 不用抢顶级显卡，拿五年前为搜索、推荐设计的淘汰芯片拼起来就能跑，单颗成本只要 30 美元，最紧缺的高性能算力几乎全留给了文字大模型。\n\n他用厨房打比方。大语言模型一个 Token 接一个 Token 往后生成，每次都要读取庞大的参数和历史信息，厨师手快，就得拼命送食材，所以吃内存带宽。视频生成模型采用扩散架构，同一批参数读进来一次，能重复用于大量画面区块，瓶颈更多落在计算能力上，而且用户已经接受视频生成要等几分钟。\n\n他也提醒，单颗芯片 30 美元，不代表集群整体成本也这么低。老芯片要很多颗拼起来，网络设备、机柜、供电散热都会增加开销。\n\n![宝玉解释梁汝波发言的视频画面](https://pbs.twimg.com/amplify_video_thumb/2133108830611345408/img/PCFTm1sEQGoLSFzB.jpg)\n\n来源：[30 美元的老芯片为什么能跑视频模型](https://x.com/dotey/status/2133108957191287057)\n\n#### 小互 [@xiaohu](https://x.com/xiaohu)\n\n下午 4 点 35 分，小互说，老有人讲 Seedance 把字节的算力都吃光了，今天梁汝波自己出来回应：没这回事。\n\n他列出三点：视频生成的 Token 只占字节所有推理 Token 的 1.4%；最好的那批算力几乎全给了大语言模型的 Scaling；Seedance 用的是五年前给搜索、推荐设计的老芯片，重新集成互联后接着用，一颗才 30 美元。\n\n他也追了传言的来源。6 月有人提过一个行业数据，说国内 Token 消耗里短剧和视频生成占了 55%，传着传着，Token 变成了算力，「这俩可不是一回事」。至于 Seedance 老排队，他认为是用的人太多，不能说明它抢了训练的卡。\n\n![小互整理的梁汝波回应视频画面](https://pbs.twimg.com/amplify_video_thumb/2133118645987618816/img/a5zlj9y6HuDFC3Rn.jpg)\n\n来源：[梁汝波回应算力传言](https://x.com/xiaohu/status/2133118778120741254)\n\n#### 铁锤人 [@lxfater](https://x.com/lxfater)\n\n下午 2 点 59 分，铁锤人也讲了同一件事。他说，大语言模型像老式打字机，每吐一个词都要把权重和上下文从显存搬一遍，卡在显存带宽上；视频生成是扩散架构，每一步把整段视频的几万个画面块打包一起算，权重搬进来一次就能复用，对显存带宽没那么敏感。\n\n他提到自己实测跑高清视频时，显存带宽低了 3 倍多的卡，靠算力反而跑得更快。他还补充，豆包大模型日均调用量当天刚破 400 万亿 Token，盘子本来就大，视频又是生成一次、反复看很多次，摊下来只占 1.4% 不奇怪。\n\n来源：[视频生成不抢大模型的卡](https://x.com/lxfater/status/2133094669932192144)\n\n#### 阑夕 [@foxshuo](https://x.com/foxshuo)\n\n下午 5 点 37 分，阑夕说，隔三差五就有字节是不是把算力都拿去供给视频模型的质疑，今天终于有了一个规格很高的回应。\n\n他注意到，字节过去十几年为抖音、今日头条建设的推荐系统基础设施，今天还能成为它在视频生成领域的成本优势。他还记得，去年 6 月发布的 Seedance 1.0 论文就提到，通过混合并行计算和异步卸载，在内存受限的设备上部署视频模型，性能损失不到 2%。\n\n在他看来，这次回应更像字节上层意志的表态：视频模型固然成功，但 AI 时代的皇冠始终在语言模型。他最后调侃，氛围都烘托到这里了，豆包大模型的压力应该大到爆表了。\n\n来源：[规格很高的回应](https://x.com/foxshuo/status/2133134470832157113)\n\n#### Ding [@dingyi](https://x.com/dingyi)\n\n下午 4 点 01 分，Ding 看到有人说视频模型拿 5 年前的芯片还卖那么贵，回应说 30 美元只是单颗旧芯片的残值。真要算一条视频的成本，还要算用了多少芯片、占用时长，机房的电费和网络，失败重跑吃掉的存储，养工程师的钱，以及模型本身的研发摊销。\n\n来源：[30 美元只是单颗旧芯片的残值](https://x.com/dingyi/status/2133110337583100102)\n\n#### 歸藏(guizang.ai) [@op7418](https://x.com/op7418)\n\n上午 10 点 32 分，歸藏贴出一段水墨动画：「居然有视频模型能将水墨动画做到如此地步！」他注明用的是「Kling 4.5 + Carbon，提示词 6500 字」。这条拿到 200 多个赞，铁锤人下午 3 点 22 分引用时只写了一句「太牛了，卧槽」。\n\n![歸藏分享的水墨动画视频画面](https://pbs.twimg.com/amplify_video_thumb/2133027293417377792/img/gsjQ8fd_YwEV8HIs.jpg)\n\n来源：[水墨动画，提示词 6500 字](https://x.com/op7418/status/2133027409624740087)\n\n## Skydive 之后，有人说国产版要来了\n\n#### Orange AI [@oran_ge](https://x.com/oran_ge)\n\n下午 4 点 39 分，Orange AI 说：「国产的 Skydive 这么快就要来了...」他看到国内模型团队当天发布的 demo，宣称实现了 Skydive 的视频流极速推理，可以实时操控电脑，demo 右侧是模型的思维链，速度非常快。\n\n他解释，Skydive 在技术上是用视频流作为输入来预测 next token，速度是传统 computer use 的 10 到 30 倍。目前有几个团队都号称逆向了 Skydive，但大多只是基于全双工语音方案做工程模拟，「真正做到模型层面的好像就这一个」。\n\n来源：[国产的 Skydive 要来了](https://x.com/oran_ge/status/2133119780685279703)\n\n#### 思维怪怪 [@0xLogicrw](https://x.com/0xLogicrw)\n\n晚上 6 点 33 分，思维怪怪补充了这个团队的背景。清华大学副教授代季峰创办的大模型公司 NaiveAI，放出实时交互产品 NaivePilot 的演示，直接宣称「已经搞定了 Skydive」，距离 OpenAI 发布 Skydive 只过去两天。产品由一款尚未发布的自研模型驱动，将于近期推出并计划开放内测。\n\n演示里，用户打字提需求后，模型看着屏幕切换应用、点击鼠标、编辑文字、处理复杂统计表格，执行中可以随时被打断或修改指令；另一段演示里，两个模型分别操控机械臂打冰球。\n\n来源：[NaivePilot 演示](https://x.com/0xLogicrw/status/2133148413021519918)\n\n#### Orange AI [@oran_ge](https://x.com/oran_ge)\n\n早上 6 点 16 分，Orange AI 抛出一个问题：「未来是 skydive 控制 GUI 剪映还是 codex 直接用 ffmpeg 剪辑视频呢？」他接着说，其实想一想就知道答案吧。\n\n来源：[剪映还是 ffmpeg](https://x.com/oran_ge/status/2132963015435960711)\n\n#### Mashiro [@Mashiro_0619](https://x.com/Mashiro_0619)\n\n凌晨 4 点 30 分，Mashiro 说，现在吹语音交互马上要彻底淘汰鼠标键盘的，大概从来没在工位上过班。他让人想象一整层楼几十号程序员对着屏幕同时大喊「把第三十四行那个变量名给我换了」，「这画面光是脑补一下就已经社死到脚趾抠地了」。\n\n来源：[语音交互和工位](https://x.com/Mashiro_0619/status/2132936231096865073)\n\n#### Frank Wang 玉伯 [@lifesinger](https://x.com/lifesinger)\n\n上午 10 点 23 分，玉伯说，Skydive 的技术确实很牛，把自然交互推进了一大步，极有可能是机器人历史上的关键一步。\n\n可他接着问：然而，然后呢。有钱人效率极大提升，越来越有钱，也越来越有闲；普通老百姓本来就闲得发慌，去看更多红果短剧吗。他说自己特别认可技术上的加速创新，可内心总觉得不对劲，「老百姓需要的，真正的创新，压根可能还没开始」。\n\n来源：[然而，然后呢](https://x.com/lifesinger/status/2133025222009946452)\n\n## 大睡理论、SaaS 和几条行业消息\n\n#### Orange AI [@oran_ge](https://x.com/oran_ge)\n\n早上 7 点 15 分，Orange AI 说：「A 社那边也印证了大睡理论。」他引用的内容是，Anthropic 联合创始人杰克·克拉克表示，明年的 AI 发展速度会让人感觉像是今年的 10 倍，所以建议「圣诞节期间要好好睡一觉」。\n\n来源：[A 社也印证了大睡理论](https://x.com/oran_ge/status/2132977763669995653)\n\n#### 小互 [@xiaohu](https://x.com/xiaohu)\n\n早上 8 点 28 分，小互补充了杰克·克拉克接受 Sky News 专访时的另一段话：我们正身处人类历史上最具决定性的时刻之一，几百年甚至几千年后，人们回望此刻，会把它视为历史时代的分界点。\n\n来源：[圣诞节好好睡一觉](https://x.com/xiaohu/status/2132996362035945980)\n\n#### Orange AI [@oran_ge](https://x.com/oran_ge)\n\n早上 6 点 37 分，Orange AI 又写了两行「结束了」「SaaS 彻底结束了」。他引用的是一组来自 Stripe 的公开数据：从 10 月开始，不论 SaaS 公司收入规模大小，增长都在放缓，甚至开始负增长，ARR 超过 500 万美元的成熟公司也未能幸免。\n\n来源：[SaaS 彻底结束了](https://x.com/oran_ge/status/2132968261176394033)\n\n#### 小互 [@xiaohu](https://x.com/xiaohu)\n\n下午 4 点 52 分，小互整理了这组数据。根据 Stripe 18.2 万家企业的数据，SaaS 行业自今年 10 月起出现全面负增长，48 个营收超 10 万美元 ARR 的群体里有 39 个在萎缩；11 月客户流失率升到 7.62%，净收入流失率达 5.68%。\n\n他在后续回复里说，年初软件股暴跌的 2 月，反倒是这批公司收入涨得最好的一个月，真正的「SaaS 末日」从 10 月才开始，比股市的恐慌晚了大半年。\n\n![小互整理的 Stripe SaaS 数据图](https://pbs.twimg.com/media/HZpfxg8boAARQ76.jpg)\n\n来源：[SaaS 末日从 10 月开始了](https://x.com/xiaohu/status/2133123211038793868)\n\n#### 宝玉 [@dotey](https://x.com/dotey)\n\n早上 8 点 35 分，宝玉解读 Anthropic 公开的智能体扩展报告：在把模型训得更大、让模型思考更久之外，给 Agent 扩编组团，正在成为提升 AI 能力的第三条路。\n\n他引用的数据显示，Anthropic 约 5300 名员工背后，同时在线干活的 Claude 智能体达到 4.3 万个。受控实验里，扩编团队买到的主要是交付速度，提速上限取决于任务好不好切分。他也提到一个空转事故：放任自流时，智能体一天互发了 61435 次权限申请。\n\n来源：[给 Agent 扩编组团](https://x.com/dotey/status/2132997917342359914)\n\n#### 宝玉 [@dotey](https://x.com/dotey)\n\n早上 6 点 28 分，宝玉介绍 Google 发布的音乐模型 Lyria 4。和上一代相比，最大的变化是能改：歌生成之后，可以只重写某一段、只换某件乐器，或者整首换个曲风。它也能从用户自己的录音或哼唱开始编歌。开发者通过 Gemini API 使用，每次请求 0.1 美元。\n\n中午 12 点 56 分，Gorden Sun 给出了自己的体验：规矩，不浪漫，没品味，能生成还可以的音乐，但都是平均水平的音乐；唯一的优点是人声特别清晰，几乎没有电音。\n\n来源：[Google 发布 Lyria 4](https://x.com/dotey/status/2132966147548983793) · [Gorden Sun 的体验](https://x.com/Gorden_Sun/status/2133063750181892510)\n\n#### Max For AI [@MaxForAI](https://x.com/MaxForAI)\n\n晚上 6 点 21 分，Max For AI 说，谷歌不小心泄露了两个还没发布的 Gemini 语音模型，6 分钟后紧急撤回。他翻了原始提交，发现连定价都写好了。\n\n一个是 Gemini Live 1，计划接替两周前刚发布的 Gemini 4 Live，支持 70 多种语言、2000 多种预设音色。另一个是 Gemini Live Duplex 1，原生全双工音视频模型，能让人和 AI 互相打断、同时说话，还能以每秒一帧持续观察视频画面。泄露文档里的定价是纯语音每小时 5.4 美元，开启视频每小时 6.3 美元。\n\n他说，未来判断一个语音 AI 像不像人，有一个很简单的标准：它能不能在我说话的时候，恰到好处地插一句嘴。\n\n来源：[谷歌泄露两个 Gemini 语音模型](https://x.com/MaxForAI/status/2133145428921286897)\n\n## 小工具\n\n**Popost**：岚叔推荐的开源工具，能直接解析抖音、小红书等社交平台的爆款视频和图文链接，把它们转成 AI Agent 可以理解、修改和重新渲染的代码工程，还能识别 12 类转场。他让 Codex 基于 Popost 复刻流浪地球官方抖音视频，全程没用视频生成模型，迭代五版。\n\n[https://github.com/PopostAI/popost](https://github.com/PopostAI/popost)\n[发现者原帖](https://x.com/lanshu/status/2133022557276459033)\n\n**Diffusers.js**：小互介绍的 Hugging Face 新项目，把文生图、视频和音乐生成搬进浏览器，靠 WebGPU 调用本地显卡运行，提示词和生成内容不离机，支持 Qwen-Image 2.1、FLUX.3 Klein、Wan 2.1 等 8 个模型家族。\n\n[https://huggingface.co/blog/diffusersjs](https://huggingface.co/blog/diffusersjs)\n[发现者原帖](https://x.com/xiaohu/status/2133032386518736907)\n\n**Shift Nudge skill**：Ding 分享的免费 skill，Shift Nudge 把他们的 16 条设计原则做成了这个 skill。\n\n[https://shiftnudge.com/skill](https://shiftnudge.com/skill)\n[发现者原帖](https://x.com/dingyi/status/2133004188783349813)\n\n**NodeWarden**：陈大黄发现的密码保险箱，托管在 Cloudflare 上，用来管理账号、密码和各种 key。\n\n[https://nodewarden.app/zh/](https://nodewarden.app/zh/)\n[发现者原帖](https://x.com/realchendahuang/status/2133135465134096473)\n\n**InputBridge**：小弟调调分享的开源跨电脑 KVM 工具，让同一局域网内的多台电脑共用一套鼠标键盘，还能互相拖拽文件、复制图片，纯软件实现。\n\n[https://github.com/Fourques/InputBridge](https://github.com/Fourques/InputBridge)\n[发现者原帖](https://x.com/jaywcjlove/status/2133085317339201978)\n\n**Kettu**：小弟调调分享的跨平台 AI 编程代理工作台，把 Claude Code、Codex、OpenCode、Pi 等几十种代理集中到一个应用里，可以同时运行多个 Agent、查看代码修改、管理 Git，并用手机远程控制。\n\n[https://github.com/KettuAI/Kettu](https://github.com/KettuAI/Kettu)\n[发现者原帖](https://x.com/jaywcjlove/status/2133129044162117817)\n\n**onepluspad-2pro-macos**：Geek 分享的项目，让一加平板 2 Pro（骁龙 8 至尊版）通过 XNU 内核原生运行 macOS，替代虚拟化方案。\n\n[https://github.com/yzddmr6/onepluspad-2pro-macos](https://github.com/yzddmr6/onepluspad-2pro-macos)\n[发现者原帖](https://x.com/geekbb/status/2133030967690576124)\n\n**pi-leftovers**：Geek 分享的 Pi 扩展，翻看本地的 Pi 历史会话，找出 Agent 以前顺手装过的全局工具，能认出 12 种安装方式，逐条核对后选择跳过、保留或卸载。\n\n[https://github.com/bishalr0y/pi-leftovers](https://github.com/bishalr0y/pi-leftovers)\n[发现者原帖](https://x.com/geekbb/status/2132999145892057336)\n\n**xhs-check**：oil-oil 做的小红书审核 Skill，他用它讲这个 Skill 的视频在小红书也顺利过审；目前只适合 AI 博主使用，因为还没有其他类目视频的数据样本。\n\n[https://github.com/oil-oil/xhs-check](https://github.com/oil-oil/xhs-check)\n[发现者原帖](https://x.com/I_am_oil_oil/status/2133155545704264155)\n"
+}
