@@ -1,0 +1,154 @@
+{
+  "id": "breen-shakespeare-1593-debt",
+  "date": "2026-12-16",
+  "published_at": "2026-12-16T14:09:02+00:00",
+  "ingested_at": "2026-12-17T08:30:00+08:00",
+  "source": {
+    "type": "web",
+    "url": "https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack",
+    "author": "Benjamin Breen",
+    "handle": "ResObscura",
+    "title_en": "Finding Shakespeare in a haystack",
+    "related_url": "https://x.com/emollick/status/2133244264406823139"
+  },
+  "title": "直接搜「Shakespeare」找不到，Fable 放宽拼写后，在 1593 年诉讼里找到了莎士比亚",
+  "dek": "历史学家 Benjamin Breen 借助 Glyph Machina 档案库和 Claude Fable 5.2，找到一份 1593 年起诉莎士比亚欠债 40 英镑的诉讼，同案被告里有 Richard Burbage。多位专家确认了身份认定，作者也说明 1594 年的另一件案子已有学者独立发现。",
+  "tags": [
+    "AI for science",
+    "historical research",
+    "Claude",
+    "archives",
+    "Shakespeare"
+  ],
+  "original": {
+    "lang": "en",
+    "title": "Finding Shakespeare in a haystack",
+    "text_md": "# Finding Shakespeare in a haystack\n\n*Using Glyph Machina and Fable 5.2 to recover a new chapter in the life of the young William Shakespeare*\n\n*By Benjamin Breen, Res Obscura, Dec 16, 2026*\n\nLast Friday, roughly an hour before my two-year-old daughter was due to return home from preschool, a document popped up on my laptop screen that made my heart race. One of the names listed as a defendant in a 1593 lawsuit appeared to be William Shakespeare.\n\n![](https://substack-post-media.s3.amazonaws.com/public/images/afc3acd4-bcc3-4265-bbf8-bcb42c97e6a9_2164x884.png)\n\nWas this *the* William Shakespeare?\n\nI tried not to jump to conclusions. In the formulaic Latin of early modern law courts, Shakespeare was described simply as a “yeoman of London.” He was being sued for failure to pay a debt of £40, a very large amount at the time — equal to perhaps two years of an ordinary craftsman’s salary.\n\nAs I read further, I realized that this was indeed the real thing. That’s because two telltale names appeared as co-defendants alongside Shakespeare’s: “Ric[ardu]m Burbadge” and “Samuelem Crosse.”\n\nHere was something close to a smoking gun. [Richard Burbage](https://en.wikipedia.org/wiki/Richard_Burbage) and William Shakespeare were co-founders of the [Lord Chamberlain’s Men](https://en.wikipedia.org/wiki/Lord_Chamberlain's_Men), and Burbage is thought to have been the first actor to perform as Hamlet, Richard III, Macbeth, and Othello. Samuel Crosse, too, is a documented member of the acting company.\n\nHere are their names in the 1593 lawsuit at left, and in the [First Folio](https://en.wikipedia.org/wiki/First_Folio) at right:\n\n![Shakespeare, Burbage and Crosse in 1593 and 1623](https://substack-post-media.s3.amazonaws.com/public/images/43ac966e-4317-45e6-a609-79873ffe22b6_1840x1572.png)\n\nEarly modern secretaries frequently condensed and Latinized names — here Richard is written as “Ric[ardu]m”\n\nMy next thought was that this *must* have already been described in the extremely thorough scholarship on Shakespeare and Elizabethan theater.\n\nBut it soon became clear that it had not.\n\nAll extant sources described the earliest known contact between Burbage and Shakespeare as taking place in *1595*, a year and a half later than the document I was now looking at. This was true across the board: biographies, scholarly articles, Wikipedia, and, naturally, the answers given by AI models.\n\n![](https://substack-post-media.s3.amazonaws.com/public/images/9855eeb4-72b2-4bae-9b16-c2ac8cb7eddb_1238x676.png)\n\nWhat makes this document extraordinary is not just that it pushes back the timeline of when Shakespeare and Burbage became associated, but that it links them to a lawsuit involving a group of actors *before* the formation of the famous Lord Chamberlain’s Men.\n\nFor people who are not Shakespeare fans: one of the most fascinating things about his life is how little we know about it. The list of [documented “life records”](https://shakespearedocumented.folger.edu/resource/family-legal-property-records) directly naming Shakespeare can fit on a single piece of paper.\n\nHere, it seemed, was a new one. And an especially important one, too, because it records a twenty-nine-year-old actor and playwright during the mysterious period at the very beginning of his career.\n\nThe defendant named here was already well on his way to being a successful playwright and poet, but he was also a young father with three children ([Hamnet](https://en.wikipedia.org/wiki/Hamnet_(film)) was eight years old) who turns out to have been facing a significant financial hardship which we had no previous record of. And facing it *alongside* at least two figures who would later become immortalized as the original actors in Shakespeare’s own plays!\n\nThe find itself has now been [announced in *The Times* (UK)](https://www.thetimes.com/uk/history/article/william-shakespeare-debt-struggles-revealed-ai-f9d6gd0gx), and I’m told it’s going to be covered by the BBC World Service later today as well.\n\n![](https://substack-post-media.s3.amazonaws.com/public/images/bf577682-0f0c-44f5-879e-2e341aadeb49_2410x1930.png)\n\nRhys Blakely, *The Times*, Dec 16 2026, p. 3.\n\n![](https://substack-post-media.s3.amazonaws.com/public/images/8a7962ec-7ec3-467e-a61a-fb4e967cfc00_3000x241.png)\n\n## The method\n\nAll Friday morning, I had been using Claude Fable and GPT-Astra to search through a new digital database of English legal records called [Glyph Machina](https://glyphmachina.com).\n\nGlyph Machina is in effect a searchable layer of OCR (optical character recognition) over an existing corpus of [digitized English legal cases](http://aalt.law.uh.edu) spanning the thirteenth to the eighteenth centuries. The unlock it provides is the ability to have reasonably accurate text search. You can, for instance, [search “aromata”](https://glyphmachina.com/Search.html?q=aromata) (the Latin word for spices or drugs) and find a host of lawsuits involving spice merchants.\n\nIf you search the simple text string “Shakespeare” on the site, you do indeed find some interesting materials relating to Shakespeare’s father, John. But William makes no appearances:\n\n![](https://substack-post-media.s3.amazonaws.com/public/images/ea906295-32a8-4339-a278-2be8139b66f2_2522x876.png)\n\nThe issue is that the “court hand” used in these documents is extremely difficult for both humans and machines to read, and even high quality OCR produces garbled text.\n\nThis is where a frontier model like GPT-Astra, Gemini 4, or Claude Fable can be enormously useful. The Glyph Machina site is designed to be accessible to LLMs, and this made it easy for Fable to test not just a few variant spellings of the name (like Shakspeare) but hundreds.\n\nThis resulted in the [following find](https://glyphmachina.com/AALT7/Eliz/CP40no1520/bCP40no1520dorses/IMG_2121.htm):\n\n![](https://substack-post-media.s3.amazonaws.com/public/images/f319fa3f-3119-474a-8316-18f9c90bc314_2778x656.png)\n\nIt’s certainly possible that a human working alone would repeatedly search a database like this for variant spellings until they hit on “**Thakespere**” and “**Scakespere**.”[^1] But AI enormously accelerates the process. It does so in a way that is, frankly, a bit stunning to witness, because of the way it combines deep historical and linguistic knowledge with a rigorous computational approach.\n\nYou can get a sense of this from Fable’s own writeup of its method:\n\n![](https://substack-post-media.s3.amazonaws.com/public/images/868de34a-f9d5-4d2d-93ad-0a8b17946b30_1356x688.png)\n\nThis is not just a matter of searching for variants repeatedly, but creating a whole system of custom code to methodically narrow down the search space until a reasonable number of candidates remained, moving from 54,132 lines to 39 entries over the course of about an hour of work.\n\nHere is the key portion of the text:\n\n![](https://substack-post-media.s3.amazonaws.com/public/images/d765012e-de54-4c67-9d81-566f7655c199_2604x938.png)\n\nThen came the transcription and translation:\n\n> London [Michaelmas Term, 1593].\n>\n> Anthony Warman and Hector Grymes, gentlemen, appeared by their attorney on the fourth day against Bevis Todd, late of London, yeoman, otherwise called Bevis Todd, and against William Shakespere, late of London, yeoman, otherwise called William Shakespere, and against Robert Shaa, late of London, yeoman, otherwise called Robert Shaa, and against Richard Burbadge, late of London, yeoman, otherwise called Richard Burbadge, and against Samuel Crosse, late of London, yeoman, otherwise called Samuel Crosse, and against Arnold Shepparde, late of London, yeoman, otherwise called Arnold Shepparde alias van Cullen, [and against] William Petteson, yeoman, otherwise called William Petteson, servant of the most noble Earl of Hertford, in a plea that each of them render to the plaintiffs forty pounds which they owe them and unjustly withhold, etc. And they did not come.\n>\n> The sheriffs had been commanded to summon them, etc. The sheriffs now return that they have nothing, etc. Therefore let them be taken to appear here at the quindene of Martinmas, etc.\n\nI had studied both Latin and 16th century paleography in grad school, so I felt fairly comfortable working with Fable’s transcriptions of the documents and verifying the key names. At the same time, though, I freely acknowledge that the frontier models are now better than me both at reading this hand and at translating Latin. (If I’m being honest, *much* better). And they also do both at superhuman speeds.\n\nThe remarkable thing is that once Fable found the case above, it was able to then follow up on the other names and discover several more legal cases that flesh out a new chapter of Shakespeare’s life: the inclusion of other actors (“players” in Elizabethan parlance) as defendants strongly suggests that this still-mysterious group was engaged in a joint theatrical venture.\n\nRemarkably, the same search even yielded *another* new legal case naming Shakespeare as a defendant, this time in 1594, with Shakespeare being sued on his own. This, too, had not been described in any published sources.\n\nNaturally, that doesn’t mean no one had discovered it before. And as I was to learn, the 1594 case, despite not being mentioned in print, was actually in the process of being studied by two Shakespeare experts in the UK. The 1593 case, though, turned out to be entirely new.\n\n![](https://substack-post-media.s3.amazonaws.com/public/images/8a7962ec-7ec3-467e-a61a-fb4e967cfc00_3000x241.png)\n\n## Expert verification is more important than ever\n\nThis is the place where I copiously thank the experts who worked with me to verify and interpret these results. I wrote first to the Glyph Machina team, who graciously helped put me in touch with a Shakespeare expert at Carnegie Mellon named [Stephen Wittek](https://www.cmu.edu/dietrich/english/about-us/faculty/bios/stephen-wittek.html).\n\nI also wrote to [Alan Nelson](https://english.berkeley.edu/people/alan-h-nelson) (UC Berkeley), [Heather Wolfe](https://en.wikipedia.org/wiki/Heather_Wolfe) (Folger Shakespeare Library), [Stephen Greenblatt](https://en.wikipedia.org/wiki/Stephen_Greenblatt) (author of my favorite book on Shakespeare, *[Will in the World](https://www.goodreads.com/en/book/show/25622782-will-in-the-world)*), [Alexa Alice Joubin](https://english.columbian.gwu.edu/alexa-joubin) (GWU) and [Daniel Gosling](https://www.nationalarchives.gov.uk/people/dr-daniel-gosling/), a curator at the National Archives, which owns the physical copies of the legal cases.\n\n![](https://substack-post-media.s3.amazonaws.com/public/images/6b0e851e-5fba-424b-8cc1-0d4a3ee04eee_1070x928.png)\n\nLegal secretaries creating documents like the one that the Shakespeare court cases appear on, written on rolls of parchment at the Court of Common Pleas, circa 1450.\n\nEveryone emailed me back promptly and confirmed the identification. After working with Alan and Heather over the weekend (I’m extremely grateful to them both for taking the time to do this) we had arrived at an improved transcription and a fuller understanding of who the people in this legal case were: a group of actors, most likely owing money on a loan to support theatrical performances — a theatrical bond — that had disastrously failed due to the 1593 closure of London’s theaters during an outbreak of bubonic plague.\n\nThe next development came on Monday, when Daniel put me in touch with [Lucy Munro](https://www.kcl.ac.uk/people/lucy-munro), one of the leading scholars of Shakespeare, and someone who was in the news earlier this year for discovering the exact site of Shakespeare’s London residence. It turned out that Lucy and her former PhD student, [Jonathan Powell](https://edwebprofiles.ed.ac.uk/profile/jonathan-powell), had independently discovered the **1594**legal case the old fashioned way, through patient work over months and years in the actual physical archive.\n\nTo be honest, this news made me feel incredibly relieved.\n\nAs it became apparent that this finding was a big deal in Shakespeare studies, I was growing increasingly uneasy about my own lack of relevant archival expertise. I love Shakespeare, and even studied him a bit in graduate school, but have never seen any of the actual records involved, let alone spent decades with them (as Alan Nelson has). It felt strange to be announcing this find without having had that long connection to an archive and to a scholarly community. So I was very grateful to be able to compare notes with Alan and these other experts.\n\nWhat had begun as an AI-generated archival hunt turned into something very human, collegial, and fun (it is actually a *lot* of fun to discover new historical information!)\n\nThis experience was a model for the direction I hope things go in the future. History is a field in which AI-augmented research can expand the questions we ask and speed up the gathering of data. But the tactile experience of being in an archive, the wisdom of decades of tacit knowledge, and the collaborative networks of scholarship are not readily replaced, and we should not try to.\n\n![](https://substack-post-media.s3.amazonaws.com/public/images/8a7962ec-7ec3-467e-a61a-fb4e967cfc00_3000x241.png)\n\n## Try it yourself\n\nWe can, however, invite new people *into* these networks of scholarship, including non-professionals who now have new opportunities to make historical discoveries.\n\nI wanted to encourage anyone reading this who is interested in the above to **try to find new things yourself** using the combination of Glyph Machina and frontier models. I’m convinced that there are many more historical finds lying hidden in plain sight within records that had previously been accessible only to a small group of experts.\n\nOne note about the process I’m using. I am doing all of this work via Claude Code and Codex, applications originally intended to be used for coding, but which work quite well for any form of agentic research. The model I’ve used most lately is Fable 5.2 on Max reasoning level, but I believe Gemini 4 and Astra 6.3 can do comparable work.\n\nAnd a tip about how to get started: I increasingly think that it’s really important to establish a custom “harness” for guiding these models toward historical research. This means, in effect:\n- written documentation, in the form of markdown files that give custom instructions (for instance, I ask models to estimate probability scores for how likely the components of a claim are to be true),\n- records of past successes and failures to provide concrete methodological lessons (I’ve begun creating the public version of this at [historyproblems.com](https://historyproblems.com)),\n- lists of recommended archives and tools which an AI system can use to explore historical topics.\n\nGlyph Machina is an amazing resource on its own, but it’s also a wonderful model that can be reproduced across other archives, especially in less well-studied eras and languages. Please get in touch if you’re interested in further exploring the potential of newly digitized archives or if you are involved in projects similar to GM. And I’d love if readers shared their own finds and explorations in the comments.\n\nA final note: a crucial thing here is funding. Librarians and special collections archivists are [under-resourced and under-appreciated](https://newsletter.dancohen.org/archive/when-fair-use-is-also-unfair/). I hope some of the wealth being generated by frontier AI can be diverted to the libraries and archives that helped to provide much of the underlying training data for these systems — and which make finds like this one possible.\n\n*For assistance with this research, thank you to: Mackenzie Cooley, Dan Gosling, Stephen Greenblatt, Alexa Alice Joubin, Lucy Munro, Alan Nelson, Seth Strickland, Elise Wang, Charlotte Clare Whatley, Stephen Wittek, and Heather Wolfe*\n\n[^1]: In fact, Heather Wolfe, curator at the Folger Shakespeare Library and one of the experts I wrote to afterward to confirm the result, managed to replicate it herself on the Glyph Machina site by using old school fuzzy search methods, like searching “*akesp”",
+    "media": [
+      {
+        "id": "media_name_crop",
+        "type": "image",
+        "url": "https://substack-post-media.s3.amazonaws.com/public/images/afc3acd4-bcc3-4265-bbf8-bcb42c97e6a9_2164x884.png",
+        "alt": "1593 年诉讼手稿局部，下方逐字母标注 Willm Shakespere，并写作 Willelmum Shakespere"
+      },
+      {
+        "id": "media_names_folio",
+        "type": "image",
+        "url": "https://substack-post-media.s3.amazonaws.com/public/images/43ac966e-4317-45e6-a609-79873ffe22b6_1840x1572.png",
+        "alt": "Shakespeare, Burbage and Crosse in 1593 and 1623"
+      },
+      {
+        "id": "media_ai_overview",
+        "type": "image",
+        "url": "https://substack-post-media.s3.amazonaws.com/public/images/9855eeb4-72b2-4bae-9b16-c2ac8cb7eddb_1238x676.png",
+        "alt": "Google AI Overview 截图：现存最早把莎士比亚与 Burbage 联系起来的记录是 1595 年 3 月的宫廷付款"
+      },
+      {
+        "id": "media_times",
+        "type": "image",
+        "url": "https://substack-post-media.s3.amazonaws.com/public/images/bf577682-0f0c-44f5-879e-2e341aadeb49_2410x1930.png",
+        "alt": "The Times, Dec 16 2026, p. 3: Much ado about mystery £40 debt"
+      },
+      {
+        "id": "media_divider",
+        "type": "image",
+        "url": "https://substack-post-media.s3.amazonaws.com/public/images/8a7962ec-7ec3-467e-a61a-fb4e967cfc00_3000x241.png",
+        "alt": "Res Obscura 分隔装饰图"
+      },
+      {
+        "id": "media_search_results",
+        "type": "image",
+        "url": "https://substack-post-media.s3.amazonaws.com/public/images/ea906295-32a8-4339-a278-2be8139b66f2_2522x876.png",
+        "alt": "Glyph Machina 搜索结果：1553、1558、1561 年案卷中的 Shakespeare 相关拼写"
+      },
+      {
+        "id": "media_find",
+        "type": "image",
+        "url": "https://substack-post-media.s3.amazonaws.com/public/images/f319fa3f-3119-474a-8316-18f9c90bc314_2778x656.png",
+        "alt": "Glyph Machina 档案页与索引，高亮 Willelmum Thakespere"
+      },
+      {
+        "id": "media_method",
+        "type": "image",
+        "url": "https://substack-post-media.s3.amazonaws.com/public/images/868de34a-f9d5-4d2d-93ad-0a8b17946b30_1356x688.png",
+        "alt": "Fable 的方法说明第 3 至 7 步"
+      },
+      {
+        "id": "media_roll",
+        "type": "image",
+        "url": "https://substack-post-media.s3.amazonaws.com/public/images/d765012e-de54-4c67-9d81-566f7655c199_2604x938.png",
+        "alt": "The National Archives, CP 40/1520, dorse, probably rot. 2321d. London. AALT 2122 and 2121."
+      },
+      {
+        "id": "media_scribes",
+        "type": "image",
+        "url": "https://substack-post-media.s3.amazonaws.com/public/images/6b0e851e-5fba-424b-8cc1-0d4a3ee04eee_1070x928.png",
+        "alt": "约 1450 年民事法院书记员书写羊皮纸卷的插图"
+      }
+    ],
+    "markdown_base_url": "https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack"
+  },
+  "body_md": "上周五，离两岁的女儿从幼儿园回家还有大约一个小时，加州大学圣克鲁兹分校的历史学家 Benjamin Breen 在笔记本电脑上看到一份文件，心跳一下子加快了。一份 1593 年的诉讼里，被告名单上有一个名字，看起来是 William Shakespeare。\n\n他没有急着下结论。在近代早期法庭公式化的拉丁文里，这个 Shakespeare 只被写成「伦敦的自耕农」（yeoman）。他被起诉的原因是欠债 40 英镑未还。Breen 说，这在当时是很大一笔钱，大约相当于一个普通工匠两年的薪水。\n\n继续往下读，他确认这就是那个莎士比亚。因为与他同为被告的人里，出现了两个关键名字：「Ric[ardu]m Burbadge」和「Samuelem Crosse」。\n\n这几乎可以算是确凿的证据。Richard Burbage 和莎士比亚同为「宫内大臣剧团」（Lord Chamberlain's Men）的创始成员，Burbage 被认为是第一个扮演哈姆雷特、理查三世、麦克白和奥赛罗的演员。Samuel Crosse 也是有文献记载的剧团成员。\n\n左边是 1593 年诉讼中的三人名字，右边是 1623 年《第一对开本》里的演员名单。图注说明，当时的书记员常常缩写并把名字拉丁化，比如 Richard 被写成「Ric[ardu]m」。\n\n**接下来他想到的是：莎士比亚和伊丽莎白时代戏剧的研究已经非常详尽，这份材料一定早就被描述过了。结果并没有。**\n\n所有现存资料都把 Burbage 与莎士比亚之间最早已知的联系定在 1595 年，比眼前这份文件晚了一年半。传记、学术论文、维基百科都这么写，AI 模型给出的回答也一样。下图是搜索「what is the earliest record linking shakespeare with richard burbage」时，Google 的 AI Overview 给出的回答：现存最早的记录是 1595 年 3 月的一笔宫廷付款。\n\nBreen 认为，这份文件特别之处不只是把两人产生联系的时间往前推了，还在于它把两人与一群演员卷入的一场诉讼联系在一起，而时间早于著名的宫内大臣剧团成立之前。\n\n对不熟悉莎士比亚的读者，他解释说，莎士比亚生平最吸引人的一点，就是我们对他了解得太少。直接提到莎士比亚本人、有文献记载的「生平记录」，全部加起来一张纸就能写完。\n\n眼前这份似乎就是新的一条，而且格外重要，因为它记录的是莎士比亚 29 岁时的样子，正处在他职业生涯最初那段充满谜团的时期。\n\n这位被告当时已经在成为成功的剧作家和诗人的路上，但他也是一个有三个孩子的年轻父亲（Hamnet 当时 8 岁）。文件显示，他正面临一场此前没有记载的严重财务困境，而且是和至少两位后来因出演莎士比亚本人剧作而名垂史册的演员一起面对。\n\nBreen 说，这一发现已经由英国《泰晤士报》报道，他还得知 BBC 国际频道当天晚些时候也会报道。文中附上了该报 2026 年 12 月 16 日第 3 版的剪报，标题是「Much ado about mystery £40 debt」，记者为 Rhys Blakely。\n\n## Fable 先写脚本筛掉大部分档案，再用放宽的模糊匹配找出 1593 年那一条\n\n上周五整个上午，Breen 一直在用 Claude Fable 和 GPT-Astra，检索一个新的英国法律记录数字数据库 Glyph Machina。\n\nGlyph Machina 实际上是在一批已数字化的英国法律案件之上，加了一层可检索的 OCR（光学字符识别）文本，这些案件的时间跨度从 13 世纪到 18 世纪。它带来的变化是可以进行相当准确的文本搜索。比如搜索拉丁语里表示香料或药材的「aromata」，就能找到许多涉及香料商人的诉讼。\n\n如果在网站上直接搜索「Shakespeare」，确实能找到一些与莎士比亚父亲 John 有关的有趣材料，但 William 一次也没有出现。下图是这类搜索结果的样子，三条记录分别来自 1553 年、1558 年和 1561 年的案卷，高亮的词依次是「Shakespeare」、「Shakespere」和「Shakespeare」。Breen 说，搜「Shakespeare」能找到与莎士比亚父亲 John 有关的材料。\n\n原因在于，这些文件使用的「法庭书记体」（court hand）无论对人还是对机器都极难辨认，即使是高质量的 OCR，也会产生乱码文本。\n\n这时，GPT-Astra、Gemini 4 或 Claude Fable 这样的前沿模型就能派上大用场。Glyph Machina 网站在设计上就考虑了让大语言模型方便访问，这让 Fable 可以轻松测试这个名字的各种拼写变体（比如 Shakspeare），而且不止几种，是几百种。\n\n这样找到了下面这条记录。图中左侧是档案页面，右侧高亮的一行里写着「Willelmum Thakespere」，即拉丁化的 William Thakespere。\n\nBreen 承认，一个独自工作的人也可能在这样的数据库里反复尝试各种拼写，直到碰上「Thakespere」和「Scakespere」。他在脚注里补充，Folger 莎士比亚图书馆的馆长 Heather Wolfe 是他事后写信请教、帮忙确认结果的专家之一，她后来用传统的模糊搜索方法，比如搜索「*akesp」，在 Glyph Machina 网站上自己复现了这一发现。**但他认为，AI 极大地加快了这个过程。**让他觉得几乎令人震惊的是，AI 把深厚的历史和语言学知识，与严格的计算方法结合在了一起。\n\n从 Fable 自己写下的方法说明里，可以看出这一点。图中保留的步骤如下：\n\n- 第 3 步，第 1 轮（12 月 11 日上午 7:42）：一个 Python 脚本流式读取整个档案，不把它解包进 ripgrep，一次遍历就检查了 102 种模式，用时约 2.5 分钟。其中唯一针对 Shakespeare 的模式要求单词以「sha」开头。它找到了 John Shakespeare 的诉讼，但匹配不上「Thakespere」，因此漏掉了 1593 年那一条。\n- 第 4 步，第 4 轮，模糊匹配（上午 9:29）：方法相同，但加入三种更宽松的模式，允许「ha」前面多出一到两个字母。这一轮返回了 54,132 行。\n- 第 5 步，过滤（上午 10:28）：脚本保留爱德华六世到詹姆斯一世时期案卷中，与九种真实拼写之一相似度至少达到 74% 的词，然后去掉噪声。剩下 1,134 行，分布在 894 页上，共有 396 种不同拼写。\n- 第 6 步，找到（上午 10:37）：Fable 从档案中取出这些页面的全文，把各行合并成条目，列出名字前面带有「Will...」这类名字的条目，共 39 条。其中两条是伦敦的诉讼：CP 40/1520 image 2121 和 CP 40/1531 image 1283。\n- 第 7 步，阅读照片（上午 10:40）：直到这一步，它才回到网站，用 curl 获取这些图像对应的查看页面和照片，Fable 放大每一行的局部，自己去读。\n\n这不只是反复搜索变体，而是编写一整套自定义代码，有条不紊地缩小搜索范围，直到剩下数量合理的候选。大约一个小时的工作里，范围从 54,132 行缩小到 39 条。\n\n下图是这份文件的关键部分，图注写着：The National Archives, CP 40/1520, dorse, probably rot. 2321d. London. AALT 2122 and 2121.\n\n## 同一轮搜索还找到一份 1594 年的案件，而它早已有学者在研究\n\n接着是转录和翻译。Breen 给出的英译文如下：\n\n> London [Michaelmas Term, 1593].\n>\n> Anthony Warman and Hector Grymes, gentlemen, appeared by their attorney on the fourth day against Bevis Todd, late of London, yeoman, otherwise called Bevis Todd, and against William Shakespere, late of London, yeoman, otherwise called William Shakespere, and against Robert Shaa, late of London, yeoman, otherwise called Robert Shaa, and against Richard Burbadge, late of London, yeoman, otherwise called Richard Burbadge, and against Samuel Crosse, late of London, yeoman, otherwise called Samuel Crosse, and against Arnold Shepparde, late of London, yeoman, otherwise called Arnold Shepparde alias van Cullen, [and against] William Petteson, yeoman, otherwise called William Petteson, servant of the most noble Earl of Hertford, in a plea that each of them render to the plaintiffs forty pounds which they owe them and unjustly withhold, etc. And they did not come.\n>\n> The sheriffs had been commanded to summon them, etc. The sheriffs now return that they have nothing, etc. Therefore let them be taken to appear here at the quindene of Martinmas, etc.\n\n大意是：1593 年米迦勒节开庭期，两位绅士通过代理人起诉七名被告，其中包括 William Shakespere、Richard Burbadge 和 Samuel Crosse，要求每人偿还欠他们的 40 英镑。被告没有出庭。郡长回报说被告名下没有可供扣押的财产，于是下令逮捕他们，让他们在圣马丁节后第十五天出庭。\n\nBreen 在研究生阶段学过拉丁语和 16 世纪古文字学，所以他对着 Fable 的转录核对关键名字时相当有把握。但他也坦言，前沿模型现在无论是辨认这种字体还是翻译拉丁文，都比他强，而且强很多，速度也远超人类。\n\n他还写道，Fable 找到上面这件案子后，能顺着其他名字继续追查，又发现了另外几件法律案件，勾勒出莎士比亚人生中新的一段。其他演员（伊丽莎白时代称为 players）也作为被告出现，这强烈暗示这个至今仍显得神秘的团体，当时在共同从事一项戏剧事业。\n\n同一轮搜索甚至还找到了另一件新的法律案件，同样把莎士比亚列为被告。时间是 1594 年，这次莎士比亚是单独被起诉的。这件案子同样没有在任何已出版的资料里被描述过。\n\n当然，这不等于以前没有人发现过它。Breen 后来得知，1594 年那件案子虽然没有见于出版物，但英国两位莎士比亚专家已经在研究它。**而 1593 年这件，结果证明是完全新的发现。**\n\n## 专家确认了身份，也补上了这群演员欠债的可能背景\n\nBreen 专门感谢了帮助他核实和解读这些结果的专家。他先写信给 Glyph Machina 团队，对方帮他联系上了卡内基梅隆大学的莎士比亚专家 Stephen Wittek。\n\n他还写信给加州大学伯克利分校的 Alan Nelson、Folger 莎士比亚图书馆的 Heather Wolfe、Stephen Greenblatt（他最喜欢的莎士比亚著作《Will in the World》的作者）、乔治华盛顿大学的 Alexa Alice Joubin，以及英国国家档案馆的馆长 Daniel Gosling。这些案件的实体文本就归国家档案馆所有。\n\n下图是一幅约 1450 年的插图，画的是民事法院（Court of Common Pleas）的法律书记员在羊皮纸卷上书写，和莎士比亚这些案件所在的文书类似。\n\n所有人都很快回信，并确认了身份认定。经过那个周末与 Alan 和 Heather 的合作（他特别感谢两人抽出时间），他们得到了改进后的转录，也更完整地了解了案件中这些人是谁：这是一群演员，很可能欠的是一笔用来支持戏剧演出的借款，也就是一份戏剧演出担保契约（theatrical bond）。这笔借款因为 1593 年伦敦剧院在一场鼠疫暴发期间关闭而惨败收场。\n\n接下来的进展发生在周一。Daniel 把他介绍给莎士比亚研究领域的顶尖学者之一 Lucy Munro，她今年早些时候因为发现莎士比亚伦敦住所的确切位置而登上新闻。结果发现，Lucy 和她以前的博士生 Jonathan Powell 已经用老办法，靠在实体档案馆里几个月甚至几年的耐心工作，独立发现了 1594 年那件案子。\n\nBreen 说，听到这个消息，他其实松了一大口气。\n\n随着这项发现在莎士比亚研究中显得越来越重要，他也越来越不安，因为自己缺乏相关的档案专业经验。他热爱莎士比亚，研究生时也学过一些，但从没见过这些记录的实物，更谈不上像 Alan Nelson 那样与它们相伴几十年。在没有这种与档案馆、与学术共同体的长期联系的情况下宣布这一发现，让他觉得有些奇怪。所以能和 Alan 以及其他专家交流比对，他非常感激。\n\n这场从 AI 驱动的档案搜寻开始的经历，最后变成了一件非常有人情味、充满同行情谊、也很有趣的事。他说，发现新的历史信息确实非常有意思。\n\nBreen 希望，这段经历能成为未来发展方向的一个范本。在历史这个领域，AI 辅助的研究可以拓展我们提出的问题，加快收集资料的速度。但置身档案馆的切身体验、几十年积累的隐性知识所带来的判断力，以及学者之间协作的网络，都不容易被替代，我们也不应该试图去替代它们。\n\n## 他自己的做法：用编程智能体做研究，并给模型一套历史研究的约束\n\n不过，我们可以邀请新的人进入这些学术网络，包括非专业人士，他们现在有了做出历史发现的新机会。\n\nBreen 鼓励有兴趣的读者，自己用 Glyph Machina 和前沿模型去找新东西。他相信，在那些过去只有少数专家才能接触到的记录里，还有许多历史发现就藏在明处。\n\n他说，自己所有这些工作都是通过 Claude Code 和 Codex 完成的。这两个应用原本是为编程设计的，但用来做任何形式的智能体研究都很好用。他最近用得最多的模型是开启最高推理档（Max）的 Fable 5.2，不过他认为 Gemini 4 和 Astra 6.3 也能完成类似的工作。\n\n他还给了一个上手建议：他越来越觉得，建立一套自定义的「约束框架」（harness），引导模型去做历史研究，非常重要。具体来说包括三部分：\n\n- 书面文档，也就是写有自定义指令的 markdown 文件。比如他会要求模型给一项说法的各个组成部分估算出为真的概率分数。\n- 过去成功和失败的记录，用来提供具体的方法上的经验。他已经开始在 historyproblems.com 上整理这部分的公开版本。\n- 推荐的档案馆和工具清单，供 AI 系统探索历史话题时使用。\n\n他认为 Glyph Machina 本身就是很棒的资源，也是一个很好的样板，可以在其他档案馆复制，尤其是在研究较少的时代和语言里。如果你有兴趣进一步探索新近数字化档案馆的潜力，或者参与了类似 GM 的项目，他欢迎联系。他也希望读者在评论里分享自己的发现和探索。\n\n最后他说，资金是这里的关键。图书馆员和特藏档案管理员资源不足，也没有得到应有的重视。他希望前沿 AI 创造的财富中，能有一部分流向图书馆和档案馆。这些机构帮助提供了这些系统大量的底层训练数据，也让这样的发现成为可能。\n\n文末的致谢名单是：感谢 Mackenzie Cooley、Dan Gosling、Stephen Greenblatt、Alexa Alice Joubin、Lucy Munro、Alan Nelson、Seth Strickland、Elise Wang、Charlotte Clare Whatley、Stephen Wittek 和 Heather Wolfe 对这项研究的协助。\n\n如果你也想在数字化档案里找东西，可以照着他公开的顺序试一遍：先确认直接搜索目标名字会不会因为拼写差异漏掉结果，再让能运行代码的模型放宽匹配、按相似度过滤，把候选缩到人能逐条看完的数量，最后回到原始照片亲自核对。Breen 的经历也提醒了一点，找到之后，要请熟悉这批档案的专家确认和解读。",
+  "rewrite_media": [
+    {
+      "media_id": "media_name_crop",
+      "placement": "after_paragraph",
+      "after_md": "上周五，离两岁的女儿从幼儿园回家还有大约一个小时，加州大学圣克鲁兹分校的历史学家 Benjamin Breen 在笔记本电脑上看到一份文件，心跳一下子加快了。一份 1593 年的诉讼里，被告名单上有一个名字，看起来是 William Shakespeare。",
+      "evidence": "source_position_verified"
+    },
+    {
+      "media_id": "media_names_folio",
+      "placement": "after_paragraph",
+      "after_md": "左边是 1593 年诉讼中的三人名字，右边是 1623 年《第一对开本》里的演员名单。图注说明，当时的书记员常常缩写并把名字拉丁化，比如 Richard 被写成「Ric[ardu]m」。",
+      "evidence": "source_position_verified"
+    },
+    {
+      "media_id": "media_ai_overview",
+      "placement": "after_paragraph",
+      "after_md": "所有现存资料都把 Burbage 与莎士比亚之间最早已知的联系定在 1595 年，比眼前这份文件晚了一年半。传记、学术论文、维基百科都这么写，AI 模型给出的回答也一样。下图是搜索「what is the earliest record linking shakespeare with richard burbage」时，Google 的 AI Overview 给出的回答：现存最早的记录是 1595 年 3 月的一笔宫廷付款。",
+      "evidence": "source_position_verified"
+    },
+    {
+      "media_id": "media_times",
+      "placement": "after_paragraph",
+      "after_md": "Breen 说，这一发现已经由英国《泰晤士报》报道，他还得知 BBC 国际频道当天晚些时候也会报道。文中附上了该报 2026 年 12 月 16 日第 3 版的剪报，标题是「Much ado about mystery £40 debt」，记者为 Rhys Blakely。",
+      "evidence": "source_position_verified"
+    },
+    {
+      "media_id": "media_divider",
+      "placement": "after_paragraph",
+      "after_md": "Breen 说，这一发现已经由英国《泰晤士报》报道，他还得知 BBC 国际频道当天晚些时候也会报道。文中附上了该报 2026 年 12 月 16 日第 3 版的剪报，标题是「Much ado about mystery £40 debt」，记者为 Rhys Blakely。",
+      "evidence": "source_position_verified"
+    },
+    {
+      "media_id": "media_search_results",
+      "placement": "after_paragraph",
+      "after_md": "如果在网站上直接搜索「Shakespeare」，确实能找到一些与莎士比亚父亲 John 有关的有趣材料，但 William 一次也没有出现。下图是这类搜索结果的样子，三条记录分别来自 1553 年、1558 年和 1561 年的案卷，高亮的词依次是「Shakespeare」、「Shakespere」和「Shakespeare」。Breen 说，搜「Shakespeare」能找到与莎士比亚父亲 John 有关的材料。",
+      "evidence": "source_position_verified"
+    },
+    {
+      "media_id": "media_find",
+      "placement": "after_paragraph",
+      "after_md": "这样找到了下面这条记录。图中左侧是档案页面，右侧高亮的一行里写着「Willelmum Thakespere」，即拉丁化的 William Thakespere。",
+      "evidence": "source_position_verified"
+    },
+    {
+      "media_id": "media_method",
+      "placement": "after_paragraph",
+      "after_md": "从 Fable 自己写下的方法说明里，可以看出这一点。图中保留的步骤如下：",
+      "evidence": "source_position_verified"
+    },
+    {
+      "media_id": "media_roll",
+      "placement": "after_paragraph",
+      "after_md": "下图是这份文件的关键部分，图注写着：The National Archives, CP 40/1520, dorse, probably rot. 2321d. London. AALT 2122 and 2121.",
+      "evidence": "source_position_verified"
+    },
+    {
+      "media_id": "media_scribes",
+      "placement": "after_paragraph",
+      "after_md": "下图是一幅约 1450 年的插图，画的是民事法院（Court of Common Pleas）的法律书记员在羊皮纸卷上书写，和莎士比亚这些案件所在的文书类似。",
+      "evidence": "source_position_verified"
+    }
+  ]
+}
