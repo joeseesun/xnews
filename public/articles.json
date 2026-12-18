@@ -1,5 +1,20 @@
 [
   {
+    "id": "anthropic-claude-conjectures",
+    "date": "2026-12-17",
+    "title": "数千个 Claude 智能体两个月挖出数万条生物学线索，Anthropic 拿出 1 亿美元请全球实验室做验证",
+    "dek": "Anthropic 发布 Claude Conjectures 开放目录，公开数百条经人类科学家复核的生物学猜想，并为每条通过审核的实验验证提供 12 万美元现金加 10 万美元 Claude 额度，同时开源结构比对工具 VIA-align 并开放 mgdb 连接器。",
+    "url": "/a/anthropic-claude-conjectures",
+    "source_url": "https://www.anthropic.com/conjectures",
+    "tags": [
+      "AI for science",
+      "biology",
+      "Claude",
+      "agents",
+      "Anthropic"
+    ]
+  },
+  {
     "id": "breen-shakespeare-1593-debt",
     "date": "2026-12-16",
     "title": "直接搜「Shakespeare」找不到，Fable 放宽拼写后，在 1593 年诉讼里找到了莎士比亚",
