@@ -1,0 +1,45 @@
+{
+  "id": "openai-etched-faster-inference",
+  "date": "2026-12-18",
+  "published_at": "2026-12-18T22:30:17+00:00",
+  "ingested_at": "2026-12-19T08:15:00+08:00",
+  "source": {
+    "type": "web",
+    "url": "https://openai.com/index/faster-inference-with-etched/",
+    "author": "OpenAI",
+    "handle": "OpenAI",
+    "title_en": "From better models to faster inference with Etched",
+    "related_url": "https://x.com/OpenAI/status/2134053666172940345"
+  },
+  "title": "训练集里根本没有这块芯片，OpenAI模型28小时把Kimi-K3算子优化到理论上限的97%",
+  "dek": "OpenAI与芯片创企Etched合作展示，仅凭架构与编程文档，模型从零写出Kimi-K3 Gated MLA算子并在28小时内逼近97%屋顶线，还将工程师优化过的DeepSeek-V3.1解码速度最高提速116%。",
+  "tags": [
+    "OpenAI",
+    "Etched",
+    "AI hardware",
+    "kernel optimization",
+    "inference"
+  ],
+  "original": {
+    "lang": "en",
+    "title": "From better models to faster inference with Etched",
+    "text_md": "Developing and optimizing kernels for new silicon has traditionally required a deep understanding of the target hardware and painstaking kernel engineering.\n\nOpenAI and Etched collaborated to demonstrate how our models can dramatically accelerate this process, automatically developing and optimizing inference software for an architecture absent from the models’ training data in a matter of hours.\n\nGiven documentation for Etched’s programming model and architecture, our models created a numerically accurate Kimi-K3 Gated MLA kernel and optimized it to 97% of roofline in 28 hours.\n\nOpenAI models were also able to improve inference performance of already optimized models like Kimi-K3-2.8T and DeepSeek-V3.1 on Etched hardware, across both prefill and decode.\n\nThese early results demonstrate the potential of our models to generalize across heterogeneous compute platforms.\n\n## Reaching near-roofline performance from scratch\n\nOur models can develop software for newly supported models much faster than engineers can alone.\n\nGiven documentation for Etched’s programming model and architecture, our models created a numerically accurate Gated MLA kernel and optimized it to 97% of roofline in 28 hours. Roofline estimates the performance ceiling for a workload given the hardware’s compute and memory-bandwidth limits.\n\n*Figure caption: 97% of roofline on Kimi K3 MLA kernel for Etched, with >0.999 cosine similarity.*\n\nThis demonstrates how our models can accelerate development on new hardware, achieving in hours and days what historically has taken teams weeks and months.\n\n## Optimizing for unfamiliar hardware\n\nEtched’s architecture and programming environment were not included in our models’ training data. Starting from a Kimi-K3 implementation already optimized by both expert kernel engineers and AI agents, our models increased prefill throughput per chip by 14.2% in 30 hours. Strong prefill performance is key for modern inference workloads, which process increasingly long context lengths and prompt sizes. The optimized version produced nearly identical outputs to the original, scoring above 0.999 on cosine similarity.\n\n*Figure caption: 14.21% increased prefill throughput for engineer-optimized Kimi K3 2.8T, with >0.999 cosine similarity.*\n\nAfter prefill comes decode, the phase of inference where a model generates an output to return to the user. For DeepSeek-V3.1 671B, we improved decode performance across concurrencies C=1 (27%), C=16 (49%), and C=256 (116%).\n\n*Figure caption: Increased decode speed for DeepSeek-V3.1 on concurrencies 1, 16, and 256, with KL divergences of ≤ 0.015 each.*\n\nThe approach generalized well to different classes of kernels within the model. For the Kimi KDA Decode kernel at concurrency 8, we saw a 21.25% improvement over the engineer-optimized baseline.\n\n*Figure caption: 21.25% improvement in Kimi KDA decode performance at concurrency 8, relative to the engineer baseline.*\n\nThese results show the models applying optimization techniques to hardware outside their training data, using measured feedback to discover which changes work.\n\nModel capabilities continue to improve with generalization across heterogeneous compute platforms being an important new skill.\n\nWe’re excited to continue collaborating with Etched to unlock the best possible performance on their first-gen system as they scale into mass production.",
+    "media": [
+      {
+        "id": "media_cover",
+        "type": "image",
+        "url": "https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&h=900&fit=fill",
+        "alt": "From better models to faster inference with Etched — OpenAI"
+      }
+    ]
+  },
+  "body_md": "给一块全新的AI芯片写底层推理算子，过去是整个行业最耗人力的硬骨头之一，往往需要资深内核工程师吃透硬件细节，花上几周甚至几个月一点点抠性能。\n\n2026年12月18日，OpenAI公布了与定制芯片公司Etched的合作结果：**在Etched的芯片架构和编程环境完全没有出现在模型训练数据里的前提下，OpenAI的模型仅凭架构与编程模型文档，从零写出了数值精确的Kimi-K3 Gated MLA算子，并在28小时内把它优化到了理论性能上限（roofline）的97%。**\n\n所谓roofline（屋顶线），指的是给定一块芯片的算力和显存带宽上限后，某个工作负载理论上能跑到的性能天花板。从零起步在一天多时间里逼近97%，同时与原版保持了大于0.999的余弦相似度，把以往动辄数周数月的软件适配周期压缩到了小时级别。\n\n## 工程师和AI联手优化过的基线，还能再榨出两位数提升\n\n第二组实验把已经优化过的成熟代码交给OpenAI模型，在完全陌生的硬件上继续挖潜。\n\n在Kimi-K3-2.8T的预填充（prefill）阶段，起跑线已经是专家级内核工程师和AI智能体共同打磨过的版本。**OpenAI模型用30小时把单芯片预填充吞吐量又往上提了14.2%（图注精确值为14.21%）**，且输出与原版几乎一致，余弦相似度同样大于0.999。如今推理负载的上下文和提示词越来越长，预填充吞吐直接决定长文本场景下的吞吐和延迟表现。\n\n到了模型逐字生成输出的解码（decode）阶段，提速幅度更大。针对**DeepSeek-V3.1 671B**，模型在三个并发度下都拉高了解码速度，且每个并发档位的KL散度都控制在0.015及以内，确保输出分布没有跑偏：\n\n| 模型与算子 | 阶段与条件 | 相对基线提升 | 数值保真度口径 |\n| :--- | :--- | :--- | :--- |\n| Kimi-K3 Gated MLA（从零编写） | 28小时自动开发与优化 | 达到roofline的97% | 余弦相似度 > 0.999 |\n| Kimi-K3-2.8T | 30小时，单芯片Prefill（起点为工程师+AI已优化版） | +14.2%（图注14.21%） | 余弦相似度 > 0.999 |\n| DeepSeek-V3.1 671B | Decode，并发 C=1 | +27% | KL散度 ≤ 0.015 |\n| DeepSeek-V3.1 671B | Decode，并发 C=16 | +49% | KL散度 ≤ 0.015 |\n| DeepSeek-V3.1 671B | Decode，并发 C=256 | +116% | KL散度 ≤ 0.015 |\n| Kimi KDA Decode | Decode，并发 C=8（相对工程师优化基线） | +21.25% | 见原文图表 |\n\n这套方法也没有局限于单一算子类型。在Kimi KDA Decode算子上，并发为8时，模型同样在工程师优化基线上跑出了21.25%的性能增益。\n\n## 靠实测反馈闭环，跨出「CUDA垄断」的软件护城河\n\n这次实验真正有启发的地方，在于它验证了一种机制：**模型不需要在预训练里背过某块芯片的指令集，只要拿到清晰的编程文档，再接上真实硬件的实测性能反馈，就能自己摸索出哪些优化改动有效。**\n\n站在AI硬件行业的角度看，新芯片最难迈过的坎往往卡在生态和软件栈，远超流片本身。每出一个新架构模型（比如Gated MLA、KDA这类注意力或解码变体），如果全靠手工重写和调优算子，非主流芯片很难跟上模型迭代的速度。OpenAI在文中把「跨异构计算平台的泛化能力」点名为一项正在成型的新能力，并表示会继续与Etched合作，在其第一代系统迈向量产的过程中继续压榨性能。\n\n当然，这篇短报属于早期合作成果展示，文中没有公开具体的模型版本号、搜索预算、硬件绝对吞吐数值以及完整调优脚手架，实际量产中多算子融合与端到端服务调度的表现也有待后续验证。\n\n## 对基础设施与芯片团队的启发\n\n如果团队正在评估非主流AI加速卡，或者需要频繁为新模型结构适配底层算子，可以从这次合作里直接借鉴一条工程路径：**把「清晰可读的硬件编程文档 + 自动化数值精度校验（如余弦相似度、KL散度门槛）+ 真实硬件性能基准回传」搭成闭环，交给前沿模型跑自动化内核搜索与优化**，用来缩短新架构适配周期，再由资深内核工程师把关最终集成与边界稳定性。\n\n注：OpenAI原文页面内嵌了4张前端交互式性能图表，静态抓取无法直接保存交互组件，文中所有4张图的图注与精确指标均已在正文与表格中完整保留，交互图表可在原文链接查看。",
+  "rewrite_media": [
+    {
+      "media_id": "media_cover",
+      "placement": "after_body",
+      "placement_note": "原文页面官方封面图；原文内含4张前端交互式图表，无法静态抓取，图注与核心指标已在正文及表格中完整保留，可点击原文链接查看交互图表。",
+      "evidence": "source_metadata_only"
+    }
+  ]
+}
