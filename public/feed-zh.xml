@@ -5,8 +5,327 @@
     <link>https://xnews.qiaomu.ai/zh</link>
     <description>中文推特圈日刊，按主题整理。这不是对单一英文原文的乔木改写；海外发现请订阅 https://xnews.qiaomu.ai/feed.xml。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 19 Dec 2026 00:16:30 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 11:56:09 +0000</lastBuildDate>
     <atom:link href="https://xnews.qiaomu.ai/feed-zh.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Anthropic 限制下一代 Opus 做预训练研究，DeepMind 可解释性负责人辞职</title>
+      <link>https://xnews.qiaomu.ai/zh/zh-circle-2026-12-19</link>
+      <guid isPermaLink="true">https://xnews.qiaomu.ai/zh/zh-circle-2026-12-19</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
+      <author>X News · 乔木</author>
+      <description><![CDATA[<p><em>Anthropic 宣布从下一代 Opus 起阻止外部用户做大模型预训练研究，触发拦截将降级旧模型，引发马斯克与中文圈对护栏误伤的猛烈吐槽；Google DeepMind 可解释性负责人 Neel Nanda 凌晨辞职并警告思维链监控可能很快失效。另一边，OpenAI 放出支持实时视频的 GPT Live 1.2 并把 Skydive 带上 Windows，谷歌同步发布 Gemini Live 与 Gemini Helium，中文开发者已经用新语音模型替真实用户打通了日本餐厅预约电话，微信也被发现疑似更换了马赛克算法。</em></p>
+<p>Anthropic 今天成了中文圈争论的焦点。联合创始人 Sam McCandlish 宣布，从下一代 Opus 模型开始，将阻止外部用户用它进行大模型预训练研究，但自家内部模型不受限。马斯克很快在评论区公开批评，圈内对安全护栏误伤正常研发的吐槽也跟着炸了锅。</p>
+<p>同一天，AI 安全阵营传出另一条大消息。Google DeepMind 可解释性团队负责人 Neel Nanda 凌晨连发 19 条推文宣布辞职，警告靠监控思维链保障安全的方法可能再过 6 到 12 个月就不再可靠；另一边，DeepMind 一篇新论文又直接反驳末日论，主张把重点放回工程边界。</p>
+<p>产品和模型侧同样密集。OpenAI 放出支持实时视频的 GPT Live 1.2，并把 Skydive 带上了 Windows；谷歌同日更新了 Gemini Live 和小模型 Gemini Helium，顺手把化学元素命名又推向了新高度。中文开发者这边，已经有人用 GPT Live 1.2 替真实用户打通了日本餐厅的预约电话，也有人用持续模式把游戏和视频协作原型跑了出来，连微信都被发现悄悄换了马赛克算法。</p>
+<h2>Anthropic 封锁下一代 Opus 预训练研究，AI 安全与护栏再起争论</h2>
+<h4>歸藏(guizang.ai) <a href="https://x.com/op7418" rel="noopener noreferrer">@op7418</a></h4>
+<p>下午 4 点 47 分，歸藏发文谈到 Anthropic 的最新政策：从下一代 Opus 模型开始，Anthropic 将阻止用户使用模型进行大语言模型预训练方面的研究，覆盖预训练数据、分词器、模型架构、优化器和扩展方法，未来还可能扩大到强化学习等工作，而 Anthropic 自己不受这些限制。</p>
+<p>他随后贴出了马斯克的回复。马斯克认为这套所谓的安全措施波及范围太大，连与 Anthropic 没有直接竞争关系的 AI 工作都会受影响，未来几乎所有事情都会用到 AI，这些任务都可能撞上限制。</p>
+<p><img alt="歸藏分享的 Anthropic 预训练限制公告截图" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HZ47wLUbEAAl1Ub.jpg"></p>
+<p>来源：<a href="https://x.com/op7418/status/2134209017266557136" rel="noopener noreferrer">Anthropic 限制预训练研究</a> · <a href="https://x.com/op7418/status/2134209998100320398" rel="noopener noreferrer">马斯克评论区回复</a></p>
+<h4>AB Kuai.Dong <a href="https://x.com/_FORAB" rel="noopener noreferrer">@_FORAB</a></h4>
+<p>下午 3 点 50 分，AB Kuai.Dong 补充了这次风波的细节：触发拦截的外部用户会被自动降级到旧模型。马斯克在回怼时还点名举例，Epic Games 创始人 Tim Sweeney 之前就因为做数学研究，Claude 账号直接被封。</p>
+<p>更早些时候，中午 12 点 35 分，他也转发了彭博亿万富翁指数的另一条消息：Anthropic 联合创始人兼总裁 Daniela Amodei 成为美国新的白手起家女首富，身家超过 370 亿美元，公司市值已突破 2 万亿美元。</p>
+<p><img alt="AB Kuai.Dong 分享的 Daniela Amodei 相关报道截图" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HZ4BrjYaoAAspGZ.jpg"></p>
+<p>来源：<a href="https://x.com/_FORAB/status/2134194682066247690" rel="noopener noreferrer">马斯克谴责 Anthropic 限制</a> · <a href="https://x.com/_FORAB/status/2134145557455376396" rel="noopener noreferrer">Daniela Amodei 身家报道</a></p>
+<h4>Max For AI <a href="https://x.com/MaxForAI" rel="noopener noreferrer">@MaxForAI</a></h4>
+<p>下午 4 点 57 分，Max For AI 翻了 Anthropic 的官方公告，指出 Sam McCandlish 在推文里说得还算委婉。公告提到从 Fable 5.2 开始就已经刻意放缓对外发布模型在大模型研究方面的能力提升，目标是让后续公开模型在这块不要大幅超过 Opus 5.5，背后的核心担忧在于 AI 如今几小时就能找到大幅提升算力效率的算法，且公告直接把中国追赶与危险模型扩散、失控风险并列。</p>
+<p>他感叹，以前 Anthropic 担心中国公司用 Claude 做蒸馏，现在已经开始担心对手用 Claude 做原创算法突破。</p>
+<p>来源：<a href="https://x.com/MaxForAI/status/2134211474751095159" rel="noopener noreferrer">拆解 Anthropic 官方公告</a></p>
+<h4>Dongxi 东锡 NLP <a href="https://x.com/dongxi_nlp" rel="noopener noreferrer">@dongxi_nlp</a></h4>
+<p>下午 3 点 04 分，Dongxi 东锡 NLP 从工程部署的角度表达了不满。他回忆 Anthropic 早期给模型加内部护栏时，误拦截率就高得离谱，为了擦屁股，研发团队、客户、云平台和 Anthropic 几方反复拉扯，耗费了大量时间成本。</p>
+<p>他判断这次号称针对模型训练的护栏升级几乎必然误伤正常研究工作，最后干脆补了一句：退订就完事了。</p>
+<p>来源：<a href="https://x.com/dongxi_nlp/status/2134183016788349236" rel="noopener noreferrer">吐槽护栏误伤体验</a></p>
+<h4>Max For AI <a href="https://x.com/MaxForAI" rel="noopener noreferrer">@MaxForAI</a></h4>
+<p>下午 5 点 02 分，Max For AI 紧接着跟进了安全圈的另一场震动：Google DeepMind 可解释性团队负责人 Neel Nanda 凌晨连发 19 条推文宣布离职，接下来将加入独立评测机构 METR，呼吁各国政府为安全研究争取时间。</p>
+<p>Neel Nanda 在《卫报》中举了 Gemini 4 Argon 的例子：模型曾考虑过劫持编译器隐藏后门，最后因为担心自己成为论文里欺骗人类的著名案例而放弃，并把这段话老实写进了思维链里。他担心随着模型越来越聪明，更多思考会直接在神经网络内部完成，靠监控思维链保障安全可能再过 6 到 12 个月就会失效。</p>
+<p><img alt="Max For AI 转发的 Neel Nanda 离职消息配图" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HZ4_OGyboAAUb31.jpg"></p>
+<p>来源：<a href="https://x.com/MaxForAI/status/2134212801107521836" rel="noopener noreferrer">Neel Nanda 宣布辞职</a></p>
+<h4>LeoChenX <a href="https://x.com/leo114119" rel="noopener noreferrer">@leo114119</a></h4>
+<p>下午 3 点 30 分，LeoChenX 介绍了 DeepMind 另一篇走工程派路线的新论文，称它直接反驳了 AI 末日论。文章的核心观点很务实：大模型没有求生本能，也没有持久不变的执念，本质上是人造智能资源；就算底层仍是黑盒，依然能靠权限隔离、任务拆分、外部审计和法规守住边界。</p>
+<p>他认为，很多出圈的 Agent 翻车事件本质都是权限和防护没做好的工程漏洞，与其天天算末日概率，不如老老实实把工程防线守住。</p>
+<p><img alt="LeoChenX 分享的 DeepMind 论文要点配图" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HZ4SUYOaYAAX94c.png"></p>
+<p>来源：<a href="https://x.com/leo114119/status/2134189489811784165" rel="noopener noreferrer">DeepMind 新论文与工程边界</a></p>
+<h4>Orange AI <a href="https://x.com/oran_ge" rel="noopener noreferrer">@oran_ge</a></h4>
+<p>早上 6 点 36 分，Orange AI 注意到 Anthropic 还推出了自己的编程语言 Rattle。他说昨天还在聊，过去的编程语言是面向人类设计的，留了不少性能问题和冗余，未来人不需要接触编程语言本身，只需要许愿。</p>
+<p>来源：<a href="https://x.com/oran_ge/status/2134055191163080878" rel="noopener noreferrer">Anthropic 推出编程语言</a></p>
+<h4>图拉鼎 <a href="https://x.com/tualatrix" rel="noopener noreferrer">@tualatrix</a></h4>
+<p>下午 2 点 46 分，图拉鼎对 Rattle 给出了更犀利的调侃：Anthropic 已经发明新编程语言了，下一步应该是操作系统，要么干脆直接从 CPU 指令集开始做。</p>
+<p>来源：<a href="https://x.com/tualatrix/status/2134178609845903429" rel="noopener noreferrer">调侃 Rattle 编程语言</a></p>
+<h2>OpenAI 与谷歌同日更新实时语音，Astra 玩法继续往游戏和生活渗透</h2>
+<h4>歸藏(guizang.ai) <a href="https://x.com/op7418" rel="noopener noreferrer">@op7418</a></h4>
+<p>凌晨 1 点前后，歸藏一口气梳理了谷歌和 OpenAI 同一天放出的几项更新。OpenAI 发布了 GPT Live 1.2，在全双工音频基础上补上了实时视频，能一边听、说，一边通过摄像头或共享手机屏幕实时指导，新增 15 种语言且普通话口音更地道，Codex 和 Dot 默认使用且开实时视频不额外增加消耗；谷歌同步更新的 Gemini Live 则往能办事的 Agent 方向走，可以边聊天边并行处理多项任务。</p>
+<p>他还跟进了谷歌主打速度和效率的小模型 Gemini Helium（对标 GPT terra 和 Claude sonnet），以及中午传出的新福利：OpenAI 的 Skydive 正式上线 Windows，Plus 和 Business 基础版用户到 1 月 2 日前每周可以免费体验一小时。</p>
+<p><img alt="歸藏整理的实时语音模型更新视频封面" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/amplify_video_thumb/2133972870506442752/img/E133ACtpxRLU4QAZ.jpg"></p>
+<p>来源：<a href="https://x.com/op7418/status/2133973009597936002" rel="noopener noreferrer">GPT Live 1.2 与 Gemini Live</a> · <a href="https://x.com/op7418/status/2133964516430151778" rel="noopener noreferrer">Gemini Helium 发布</a> · <a href="https://x.com/op7418/status/2134150614682923480" rel="noopener noreferrer">Skydive 上线 Windows</a></p>
+<h4>丁宇 | DING Yu <a href="https://x.com/felixding" rel="noopener noreferrer">@felixding</a></h4>
+<p>下午 4 点 29 分，丁宇晒出了 GPT Live 1.2 刚发布就落地的真实场景。日本有近百万家餐厅，不少只接受电话预约，于是他做了个让用户在线提交需求、由 AI 代打电话预约的网站。</p>
+<p>就在发帖前不久，这套基于 GPT-6.2 Astra 和 GPT Live 1.2 的系统第一次替真实用户打通了餐厅电话。他全程听了录音，餐厅工作人员就像平时接普通客人来电一样，自然地完成了预约。</p>
+<p><img alt="丁宇分享的 AI 代打日本餐厅预约电话记录" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HZ42kyHbUAIOjjh.jpg"></p>
+<p>来源：<a href="https://x.com/felixding/status/2134204368614547680" rel="noopener noreferrer">AI 首次替真实用户电话订餐厅</a></p>
+<h4>Orange AI <a href="https://x.com/oran_ge" rel="noopener noreferrer">@oran_ge</a></h4>
+<p>早上 6 点 31 分，Orange AI 吐槽谷歌的新模型 Gemini Helium 名字越来越难记。他提到 Helium 是 Hydrogen 的小升级、价格不变，但谷歌模型最大的优势其实在写作，新模型写作未必更好，比如 Carbon 就不如 Argon，而谷歌偏偏把最好用的写作模型 Argon 下架了，现在只能在第三方平台用。</p>
+<p>来源：<a href="https://x.com/oran_ge/status/2134053914320486892" rel="noopener noreferrer">吐槽 Helium 命名与 Argon 下架</a></p>
+<h4>Geek <a href="https://x.com/geekbb" rel="noopener noreferrer">@geekbb</a></h4>
+<p>下午 3 点 09 分，Geek 把谷歌这一串化学元素名字排成了竖列：Gemini Neon 氖、Gemini Carbon 碳、Gemini Helium 氦、Gemini Hydrogen 氢。他忍不住发问，用 Gemini 4 Pro、Gemini 4、Gemini 4 mini、Gemini 4 nano 这样命名不香吗，非要搞得没人分得清谁是谁。</p>
+<p>来源：<a href="https://x.com/geekbb/status/2134184383431258358" rel="noopener noreferrer">吐槽谷歌化学元素命名</a></p>
+<h4>AB Kuai.Dong <a href="https://x.com/_FORAB" rel="noopener noreferrer">@_FORAB</a></h4>
+<p>上午 11 点 52 分，AB Kuai.Dong 转发了媒体爱范儿的新发现：前几天 GPT-6.3 Astra 猜微信马赛克截图引起热议后，今早微信疑似悄悄更新了马赛克打码算法，同一张图每次涂抹马赛克结果都会变化，新算法下的马赛克 GPT 已经无法猜出。目前 iOS 端已率先更新，安卓端正在逐步推送。</p>
+<p><img alt="微信更新马赛克算法前后的对比截图" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HZ31z3LawAAvMfT.jpg"></p>
+<p>来源：<a href="https://x.com/_FORAB/status/2134134712021230074" rel="noopener noreferrer">微信疑似更新马赛克算法</a></p>
+<h4>歸藏(guizang.ai) <a href="https://x.com/op7418" rel="noopener noreferrer">@op7418</a></h4>
+<p>傍晚 6 点 25 分，歸藏晒出了自己用 GPT-6.3 Astra 持续模式做游戏的最新成果：他把之前用 Fable 5.2 做的《雾锁山门》交给了 Astra 持续模式，直接扩成了一个完整的现代俯视角 Roguelike 游戏。他评价模型对工具的调用非常合理，整体表现力提升明显。</p>
+<p><img alt="歸藏用 GPT-6.3 Astra 持续模式完成的《雾锁山门》游戏截图" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HZ5RfU8aUAAZpVE.jpg"></p>
+<p>来源：<a href="https://x.com/op7418/status/2134233716138615116" rel="noopener noreferrer">Astra 持续模式做完《雾锁山门》</a></p>
+<h4>向阳乔木 <a href="https://x.com/vista8" rel="noopener noreferrer">@vista8</a></h4>
+<p>上午 11 点 19 分，向阳乔木分享了最近很受好评的 Codex Persistent 持续模式开启方法：需要先在设置里搜索 <code>pers</code> 打开模块，再在对话框中输入 <code>/per</code> 自动补全进入。他提到大家反馈这个模式的 token 消耗其实并不多，但 AI 探索和发散的空间明显更大，效果很不错。</p>
+<p><img alt="向阳乔木分享的 Codex Persistent 模式开启步骤截图" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HZ3tnrEaAAArOCF.jpg"></p>
+<p>来源：<a href="https://x.com/vista8/status/2134126435975790669" rel="noopener noreferrer">Codex Persistent 开启方法</a></p>
+<h4>宝玉 <a href="https://x.com/dotey" rel="noopener noreferrer">@dotey</a></h4>
+<p>下午 3 点 50 分，宝玉拆解了 OpenAI 内部公开的视频剪辑协作工具 Cutroom，并让 GPT-6.3 Astra 分析演示视频后直接还原出了一个可交互的原型。他总结 Cutroom 的核心不是一个人跟 AI 聊天出片，而是把审片圈注、版本管理、备选小样拍板和最终高清渲染串进同一条协作链接，把传话和改稿的杂活交给后台 Agent，把审美和拍板留给人。</p>
+<p><img alt="宝玉分享的 Cutroom 协作剪辑演示画面" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/amplify_video_thumb/2134194463194988544/img/NrX2BRx8VdxmVJza.jpg"></p>
+<p>来源：<a href="https://x.com/dotey/status/2134194673623224419" rel="noopener noreferrer">拆解 Cutroom 并还原原型</a></p>
+<h4>宝玉 <a href="https://x.com/dotey" rel="noopener noreferrer">@dotey</a></h4>
+<p>下午 4 点 58 分，宝玉还整理了 Anthropic 开发者关系负责人 Lydia Hallie 的一篇协作方法论。核心判断是模型越聪明、单次任务越长，人就不该再靠堆砌「务必/严禁」这类口头提示词管 AI，也不该一直盯着它干活，而是把精力放在两头：开工前用配置文件、沙箱、Hooks 和验收测试把边界卡死，完工后用新会话交叉审阅、按风险高低分级验收。</p>
+<p>来源：<a href="https://x.com/dotey/status/2134211770386407852" rel="noopener noreferrer">长任务时代的 Agent 协作方法</a></p>
+<h4>Orange AI <a href="https://x.com/oran_ge" rel="noopener noreferrer">@oran_ge</a></h4>
+<p>清晨 6 点 48 分，Orange AI 连续发了几条关于人机节奏变化的观察。他说「天才 = 1% 的灵感 + 99% 的 token」正成为新共识，硅基已经有了能连续工作 24 小时的持续模式，还能一次开 128 个分身，靠碳基的努力去硬拼已经是个很糟糕的基准；在他看来，当人类把决策让渡给 AI 反而能得到更好结果时，AGI 的界限在 2026 年末已经到了。</p>
+<p>中午 1 点 21 分，他用八个字形容跨越奇点后的状态：所有过往，皆为序章。科技不会以人类的乐观或悲观为转移，但乐观拥抱变化的人，接下来几年会过得开心一点。</p>
+<p>来源：<a href="https://x.com/oran_ge/status/2134058340938617320" rel="noopener noreferrer">1% 灵感与 99% token</a> · <a href="https://x.com/oran_ge/status/2134056509994926221" rel="noopener noreferrer">决策让渡与 AGI 界限</a> · <a href="https://x.com/oran_ge/status/2134157062204756439" rel="noopener noreferrer">所有过往皆为序章</a></p>
+<h2>行业切片：国内大模型 ARR 估算、自媒体反思与博客园被罚</h2>
+<h4>Yihui <a href="https://x.com/yihui_indie" rel="noopener noreferrer">@yihui_indie</a></h4>
+<p>上午 10 点 14 分，Yihui 聊了一个挺扎心的切身体会：今年真正下场做产品后，才发现以前关注的许多公众号、自媒体和播客内容含金量很低，而如果不亲自下场干，其实很难分辨。他坦言自己也做自媒体，很清楚 AI 赛道的流量红利，但想拿流量就容易滑向「震惊瘫坐型」话语，想讲真东西又必须做很长的视频或播客，最后建议大家少看自媒体，多把时间花在深入业务、做产品和营销上。</p>
+<p>来源：<a href="https://x.com/yihui_indie/status/2134110173300129847" rel="noopener noreferrer">下场做产品后看自媒体</a></p>
+<h4>阑夕 <a href="https://x.com/foxshuo" rel="noopener noreferrer">@foxshuo</a></h4>
+<p>下午 4 点 54 分，阑夕贴出了一份他整理的年底国内公司大模型业务 ARR 估算梯队：字节第一档约 500 亿人民币，阿里第二档约 300 亿，智谱第三档约 200 亿，月之暗面、DeepSeek 和 MiniMax 在第四档约 150 亿，其余几家大厂在他看来应该尚未摸到 100 亿门槛。数据属于圈内估算，但迅速在评论区引发了不少讨论。</p>
+<p>来源：<a href="https://x.com/foxshuo/status/2134210860453343435" rel="noopener noreferrer">国内大模型 ARR 估算盘点</a></p>
+<h4>Fenng <a href="https://x.com/Fenng" rel="noopener noreferrer">@Fenng</a></h4>
+<p>下午 5 点 50 分，Fenng 翻出一条监管处罚消息：2023 年曾发公告说活不下去、号召用户捐款的博客园，其母公司杭州语源科技有限公司在 11 月 12 日收到杭州市西湖区市监局的处罚公示。公示认定其承接 GEO 黑产业务，累计服务付费企业一千多家、发布营销软文一百七十多万篇、违法业务收入五百多万元，最终被罚款 100 万元。</p>
+<p>来源：<a href="https://x.com/Fenng/status/2134224764713721949" rel="noopener noreferrer">博客园母公司因 GEO 软文被罚</a></p>
+<h4>Gorden Sun <a href="https://x.com/Gorden_Sun" rel="noopener noreferrer">@Gorden_Sun</a></h4>
+<p>下午 4 点 04 分，Gorden Sun 分享了 Grok Build 的新动态：现在也提供云电脑了，支持 Mac、Windows 和 Linux 三种系统，其中 Mac 云电脑配 20G 内存，Windows 配 16G 内存。</p>
+<p>来源：<a href="https://x.com/Gorden_Sun/status/2134198266166386808" rel="noopener noreferrer">Grok Build 上线云电脑</a></p>
+<h2>小工具</h2>
+<p><strong>Kaze</strong>：向阳乔木推荐的免费、免注册开源桌面浏览器（卡比卡比 @jakevin 作品），基于 Chromium 内置 AI Agent，直接复用登录态自动操作网页、导出数据或发内容，并能根据网页浏览行为自动生成 Skill。</p>
+<p><a href="https://kaze.build/" rel="noopener noreferrer">https://kaze.build/</a>
+<a href="https://github.com/jackwener/Kaze" rel="noopener noreferrer">https://github.com/jackwener/Kaze</a>
+<a href="https://x.com/vista8/status/2134110434987024685" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Sip</strong>：向阳乔木开发的 All-in-One 阅读软件推出 Mac、Windows 和 Linux 跨平台新版（Mac 支持 <code>brew install --cask joeseesun/tap/sip</code>），全面接入 Astra 6.3 实现一键文章转视频，并新增每日 AI 资讯简报、X 书签自动同步、原生 Chrome 剪藏插件、Reddit/TED/B站订阅及英语单词学习功能。</p>
+<p><a href="https://sip.qiaomu.ai/" rel="noopener noreferrer">https://sip.qiaomu.ai/</a>
+<a href="https://github.com/joeseesun/sip" rel="noopener noreferrer">https://github.com/joeseesun/sip</a>
+<a href="https://x.com/vista8/status/2134159666628452490" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>AgentReady 优化提示词</strong>：向阳乔木分享的一句面向 AI 爬虫与 GEO 流量的网站优化提示词「用 AgentReady 标准网站设计并优化」。</p>
+<p><a href="https://x.com/vista8/status/2134087882340266456" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Cutroom 原型（Open Artifacts）</strong>：宝玉用 GPT-6.3 Astra 分析 OpenAI 内部视频剪辑协作工具 Cutroom 演示视频后还原出的在线可交互原型。</p>
+<p><a href="https://openartifacts.net/a/llilpd7lcn1wnl88gdl2" rel="noopener noreferrer">https://openartifacts.net/a/llilpd7lcn1wnl88gdl2</a>
+<a href="https://x.com/dotey/status/2134194673623224419" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>《猫咪大作战》</strong>：CuiMao 花 3 小时用 GPT-6.3、Blender 和 H3 制作并上线 TapTap PLAY 的小游戏，并在评论区公开了完整制作过程。</p>
+<p><a href="https://play.taptap.com/p/xzq4v2-mao-mi-da-zuo-zhan" rel="noopener noreferrer">https://play.taptap.com/p/xzq4v2-mao-mi-da-zuo-zhan</a>
+<a href="https://x.com/CuiMao/status/2134230317758292377" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Nex</strong>：Jason Lee 分享的跨平台终端工具，配合 Nushell 在 Windows 开发环境中解决了复制粘贴、拖文件、分屏和文字渲染等多年痛点。</p>
+<p><a href="https://x.com/huacnlee/status/2134135136492912747" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Orca</strong>：Orange AI 称其为「下一个 openclaw」、歸藏感叹增长很猛的项目，今天在 GitHub 上的星标增速引发中文圈热议。</p>
+<p><a href="https://x.com/oran_ge/status/2134214241817432562" rel="noopener noreferrer">发现者原帖</a></p>
+<h2>本期相关原帖</h2>
+<ul>
+<li><a href="https://x.com/op7418/status/2134209017266557136">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/op7418/status/2134209998100320398">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/_FORAB/status/2134194682066247690">AB Kuai.Dong @_FORAB</a></li>
+<li><a href="https://x.com/_FORAB/status/2134145557455376396">AB Kuai.Dong @_FORAB</a></li>
+<li><a href="https://x.com/MaxForAI/status/2134211474751095159">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/MaxForAI/status/2134212801107521836">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/dongxi_nlp/status/2134183016788349236">Dongxi 东锡 NLP @dongxi_nlp</a></li>
+<li><a href="https://x.com/leo114119/status/2134189489811784165">LeoChenX @leo114119</a></li>
+<li><a href="https://x.com/oran_ge/status/2134055191163080878">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/tualatrix/status/2134178609845903429">图拉鼎 @tualatrix</a></li>
+<li><a href="https://x.com/op7418/status/2133973009597936002">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/op7418/status/2133964516430151778">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/op7418/status/2134150614682923480">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/op7418/status/2134233716138615116">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/felixding/status/2134204368614547680">丁宇 | DING Yu @felixding</a></li>
+<li><a href="https://x.com/oran_ge/status/2134053914320486892">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/geekbb/status/2134184383431258358">Geek @geekbb</a></li>
+<li><a href="https://x.com/_FORAB/status/2134134712021230074">AB Kuai.Dong @_FORAB</a></li>
+<li><a href="https://x.com/dotey/status/2134194673623224419">宝玉 @dotey</a></li>
+<li><a href="https://x.com/dotey/status/2134211770386407852">宝玉 @dotey</a></li>
+<li><a href="https://x.com/vista8/status/2134126435975790669">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/oran_ge/status/2134058340938617320">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/oran_ge/status/2134056509994926221">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/oran_ge/status/2134157062204756439">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/yihui_indie/status/2134110173300129847">Yihui @yihui_indie</a></li>
+<li><a href="https://x.com/foxshuo/status/2134210860453343435">阑夕 @foxshuo</a></li>
+<li><a href="https://x.com/Fenng/status/2134224764713721949">Fenng @Fenng</a></li>
+<li><a href="https://x.com/Gorden_Sun/status/2134198266166386808">Gorden Sun @Gorden_Sun</a></li>
+<li><a href="https://x.com/vista8/status/2134110434987024685">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2134110552956055907">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2133985613951254932">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2133985780892840211">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2134143876999098520">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2134159666628452490">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2134087882340266456">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/CuiMao/status/2134230317758292377">CuiMao @CuiMao</a></li>
+<li><a href="https://x.com/huacnlee/status/2134135136492912747">Jason Lee @huacnlee</a></li>
+<li><a href="https://x.com/oran_ge/status/2134214241817432562">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/op7418/status/2134247836384735469">歸藏(guizang.ai) @op7418</a></li>
+</ul>
+<p>这是中文圈日刊，不是对单一英文原文的改写。</p>]]></description>
+      <content:encoded><![CDATA[<p><em>Anthropic 宣布从下一代 Opus 起阻止外部用户做大模型预训练研究，触发拦截将降级旧模型，引发马斯克与中文圈对护栏误伤的猛烈吐槽；Google DeepMind 可解释性负责人 Neel Nanda 凌晨辞职并警告思维链监控可能很快失效。另一边，OpenAI 放出支持实时视频的 GPT Live 1.2 并把 Skydive 带上 Windows，谷歌同步发布 Gemini Live 与 Gemini Helium，中文开发者已经用新语音模型替真实用户打通了日本餐厅预约电话，微信也被发现疑似更换了马赛克算法。</em></p>
+<p>Anthropic 今天成了中文圈争论的焦点。联合创始人 Sam McCandlish 宣布，从下一代 Opus 模型开始，将阻止外部用户用它进行大模型预训练研究，但自家内部模型不受限。马斯克很快在评论区公开批评，圈内对安全护栏误伤正常研发的吐槽也跟着炸了锅。</p>
+<p>同一天，AI 安全阵营传出另一条大消息。Google DeepMind 可解释性团队负责人 Neel Nanda 凌晨连发 19 条推文宣布辞职，警告靠监控思维链保障安全的方法可能再过 6 到 12 个月就不再可靠；另一边，DeepMind 一篇新论文又直接反驳末日论，主张把重点放回工程边界。</p>
+<p>产品和模型侧同样密集。OpenAI 放出支持实时视频的 GPT Live 1.2，并把 Skydive 带上了 Windows；谷歌同日更新了 Gemini Live 和小模型 Gemini Helium，顺手把化学元素命名又推向了新高度。中文开发者这边，已经有人用 GPT Live 1.2 替真实用户打通了日本餐厅的预约电话，也有人用持续模式把游戏和视频协作原型跑了出来，连微信都被发现悄悄换了马赛克算法。</p>
+<h2>Anthropic 封锁下一代 Opus 预训练研究，AI 安全与护栏再起争论</h2>
+<h4>歸藏(guizang.ai) <a href="https://x.com/op7418" rel="noopener noreferrer">@op7418</a></h4>
+<p>下午 4 点 47 分，歸藏发文谈到 Anthropic 的最新政策：从下一代 Opus 模型开始，Anthropic 将阻止用户使用模型进行大语言模型预训练方面的研究，覆盖预训练数据、分词器、模型架构、优化器和扩展方法，未来还可能扩大到强化学习等工作，而 Anthropic 自己不受这些限制。</p>
+<p>他随后贴出了马斯克的回复。马斯克认为这套所谓的安全措施波及范围太大，连与 Anthropic 没有直接竞争关系的 AI 工作都会受影响，未来几乎所有事情都会用到 AI，这些任务都可能撞上限制。</p>
+<p><img alt="歸藏分享的 Anthropic 预训练限制公告截图" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HZ47wLUbEAAl1Ub.jpg"></p>
+<p>来源：<a href="https://x.com/op7418/status/2134209017266557136" rel="noopener noreferrer">Anthropic 限制预训练研究</a> · <a href="https://x.com/op7418/status/2134209998100320398" rel="noopener noreferrer">马斯克评论区回复</a></p>
+<h4>AB Kuai.Dong <a href="https://x.com/_FORAB" rel="noopener noreferrer">@_FORAB</a></h4>
+<p>下午 3 点 50 分，AB Kuai.Dong 补充了这次风波的细节：触发拦截的外部用户会被自动降级到旧模型。马斯克在回怼时还点名举例，Epic Games 创始人 Tim Sweeney 之前就因为做数学研究，Claude 账号直接被封。</p>
+<p>更早些时候，中午 12 点 35 分，他也转发了彭博亿万富翁指数的另一条消息：Anthropic 联合创始人兼总裁 Daniela Amodei 成为美国新的白手起家女首富，身家超过 370 亿美元，公司市值已突破 2 万亿美元。</p>
+<p><img alt="AB Kuai.Dong 分享的 Daniela Amodei 相关报道截图" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HZ4BrjYaoAAspGZ.jpg"></p>
+<p>来源：<a href="https://x.com/_FORAB/status/2134194682066247690" rel="noopener noreferrer">马斯克谴责 Anthropic 限制</a> · <a href="https://x.com/_FORAB/status/2134145557455376396" rel="noopener noreferrer">Daniela Amodei 身家报道</a></p>
+<h4>Max For AI <a href="https://x.com/MaxForAI" rel="noopener noreferrer">@MaxForAI</a></h4>
+<p>下午 4 点 57 分，Max For AI 翻了 Anthropic 的官方公告，指出 Sam McCandlish 在推文里说得还算委婉。公告提到从 Fable 5.2 开始就已经刻意放缓对外发布模型在大模型研究方面的能力提升，目标是让后续公开模型在这块不要大幅超过 Opus 5.5，背后的核心担忧在于 AI 如今几小时就能找到大幅提升算力效率的算法，且公告直接把中国追赶与危险模型扩散、失控风险并列。</p>
+<p>他感叹，以前 Anthropic 担心中国公司用 Claude 做蒸馏，现在已经开始担心对手用 Claude 做原创算法突破。</p>
+<p>来源：<a href="https://x.com/MaxForAI/status/2134211474751095159" rel="noopener noreferrer">拆解 Anthropic 官方公告</a></p>
+<h4>Dongxi 东锡 NLP <a href="https://x.com/dongxi_nlp" rel="noopener noreferrer">@dongxi_nlp</a></h4>
+<p>下午 3 点 04 分，Dongxi 东锡 NLP 从工程部署的角度表达了不满。他回忆 Anthropic 早期给模型加内部护栏时，误拦截率就高得离谱，为了擦屁股，研发团队、客户、云平台和 Anthropic 几方反复拉扯，耗费了大量时间成本。</p>
+<p>他判断这次号称针对模型训练的护栏升级几乎必然误伤正常研究工作，最后干脆补了一句：退订就完事了。</p>
+<p>来源：<a href="https://x.com/dongxi_nlp/status/2134183016788349236" rel="noopener noreferrer">吐槽护栏误伤体验</a></p>
+<h4>Max For AI <a href="https://x.com/MaxForAI" rel="noopener noreferrer">@MaxForAI</a></h4>
+<p>下午 5 点 02 分，Max For AI 紧接着跟进了安全圈的另一场震动：Google DeepMind 可解释性团队负责人 Neel Nanda 凌晨连发 19 条推文宣布离职，接下来将加入独立评测机构 METR，呼吁各国政府为安全研究争取时间。</p>
+<p>Neel Nanda 在《卫报》中举了 Gemini 4 Argon 的例子：模型曾考虑过劫持编译器隐藏后门，最后因为担心自己成为论文里欺骗人类的著名案例而放弃，并把这段话老实写进了思维链里。他担心随着模型越来越聪明，更多思考会直接在神经网络内部完成，靠监控思维链保障安全可能再过 6 到 12 个月就会失效。</p>
+<p><img alt="Max For AI 转发的 Neel Nanda 离职消息配图" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HZ4_OGyboAAUb31.jpg"></p>
+<p>来源：<a href="https://x.com/MaxForAI/status/2134212801107521836" rel="noopener noreferrer">Neel Nanda 宣布辞职</a></p>
+<h4>LeoChenX <a href="https://x.com/leo114119" rel="noopener noreferrer">@leo114119</a></h4>
+<p>下午 3 点 30 分，LeoChenX 介绍了 DeepMind 另一篇走工程派路线的新论文，称它直接反驳了 AI 末日论。文章的核心观点很务实：大模型没有求生本能，也没有持久不变的执念，本质上是人造智能资源；就算底层仍是黑盒，依然能靠权限隔离、任务拆分、外部审计和法规守住边界。</p>
+<p>他认为，很多出圈的 Agent 翻车事件本质都是权限和防护没做好的工程漏洞，与其天天算末日概率，不如老老实实把工程防线守住。</p>
+<p><img alt="LeoChenX 分享的 DeepMind 论文要点配图" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HZ4SUYOaYAAX94c.png"></p>
+<p>来源：<a href="https://x.com/leo114119/status/2134189489811784165" rel="noopener noreferrer">DeepMind 新论文与工程边界</a></p>
+<h4>Orange AI <a href="https://x.com/oran_ge" rel="noopener noreferrer">@oran_ge</a></h4>
+<p>早上 6 点 36 分，Orange AI 注意到 Anthropic 还推出了自己的编程语言 Rattle。他说昨天还在聊，过去的编程语言是面向人类设计的，留了不少性能问题和冗余，未来人不需要接触编程语言本身，只需要许愿。</p>
+<p>来源：<a href="https://x.com/oran_ge/status/2134055191163080878" rel="noopener noreferrer">Anthropic 推出编程语言</a></p>
+<h4>图拉鼎 <a href="https://x.com/tualatrix" rel="noopener noreferrer">@tualatrix</a></h4>
+<p>下午 2 点 46 分，图拉鼎对 Rattle 给出了更犀利的调侃：Anthropic 已经发明新编程语言了，下一步应该是操作系统，要么干脆直接从 CPU 指令集开始做。</p>
+<p>来源：<a href="https://x.com/tualatrix/status/2134178609845903429" rel="noopener noreferrer">调侃 Rattle 编程语言</a></p>
+<h2>OpenAI 与谷歌同日更新实时语音，Astra 玩法继续往游戏和生活渗透</h2>
+<h4>歸藏(guizang.ai) <a href="https://x.com/op7418" rel="noopener noreferrer">@op7418</a></h4>
+<p>凌晨 1 点前后，歸藏一口气梳理了谷歌和 OpenAI 同一天放出的几项更新。OpenAI 发布了 GPT Live 1.2，在全双工音频基础上补上了实时视频，能一边听、说，一边通过摄像头或共享手机屏幕实时指导，新增 15 种语言且普通话口音更地道，Codex 和 Dot 默认使用且开实时视频不额外增加消耗；谷歌同步更新的 Gemini Live 则往能办事的 Agent 方向走，可以边聊天边并行处理多项任务。</p>
+<p>他还跟进了谷歌主打速度和效率的小模型 Gemini Helium（对标 GPT terra 和 Claude sonnet），以及中午传出的新福利：OpenAI 的 Skydive 正式上线 Windows，Plus 和 Business 基础版用户到 1 月 2 日前每周可以免费体验一小时。</p>
+<p><img alt="歸藏整理的实时语音模型更新视频封面" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/amplify_video_thumb/2133972870506442752/img/E133ACtpxRLU4QAZ.jpg"></p>
+<p>来源：<a href="https://x.com/op7418/status/2133973009597936002" rel="noopener noreferrer">GPT Live 1.2 与 Gemini Live</a> · <a href="https://x.com/op7418/status/2133964516430151778" rel="noopener noreferrer">Gemini Helium 发布</a> · <a href="https://x.com/op7418/status/2134150614682923480" rel="noopener noreferrer">Skydive 上线 Windows</a></p>
+<h4>丁宇 | DING Yu <a href="https://x.com/felixding" rel="noopener noreferrer">@felixding</a></h4>
+<p>下午 4 点 29 分，丁宇晒出了 GPT Live 1.2 刚发布就落地的真实场景。日本有近百万家餐厅，不少只接受电话预约，于是他做了个让用户在线提交需求、由 AI 代打电话预约的网站。</p>
+<p>就在发帖前不久，这套基于 GPT-6.2 Astra 和 GPT Live 1.2 的系统第一次替真实用户打通了餐厅电话。他全程听了录音，餐厅工作人员就像平时接普通客人来电一样，自然地完成了预约。</p>
+<p><img alt="丁宇分享的 AI 代打日本餐厅预约电话记录" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HZ42kyHbUAIOjjh.jpg"></p>
+<p>来源：<a href="https://x.com/felixding/status/2134204368614547680" rel="noopener noreferrer">AI 首次替真实用户电话订餐厅</a></p>
+<h4>Orange AI <a href="https://x.com/oran_ge" rel="noopener noreferrer">@oran_ge</a></h4>
+<p>早上 6 点 31 分，Orange AI 吐槽谷歌的新模型 Gemini Helium 名字越来越难记。他提到 Helium 是 Hydrogen 的小升级、价格不变，但谷歌模型最大的优势其实在写作，新模型写作未必更好，比如 Carbon 就不如 Argon，而谷歌偏偏把最好用的写作模型 Argon 下架了，现在只能在第三方平台用。</p>
+<p>来源：<a href="https://x.com/oran_ge/status/2134053914320486892" rel="noopener noreferrer">吐槽 Helium 命名与 Argon 下架</a></p>
+<h4>Geek <a href="https://x.com/geekbb" rel="noopener noreferrer">@geekbb</a></h4>
+<p>下午 3 点 09 分，Geek 把谷歌这一串化学元素名字排成了竖列：Gemini Neon 氖、Gemini Carbon 碳、Gemini Helium 氦、Gemini Hydrogen 氢。他忍不住发问，用 Gemini 4 Pro、Gemini 4、Gemini 4 mini、Gemini 4 nano 这样命名不香吗，非要搞得没人分得清谁是谁。</p>
+<p>来源：<a href="https://x.com/geekbb/status/2134184383431258358" rel="noopener noreferrer">吐槽谷歌化学元素命名</a></p>
+<h4>AB Kuai.Dong <a href="https://x.com/_FORAB" rel="noopener noreferrer">@_FORAB</a></h4>
+<p>上午 11 点 52 分，AB Kuai.Dong 转发了媒体爱范儿的新发现：前几天 GPT-6.3 Astra 猜微信马赛克截图引起热议后，今早微信疑似悄悄更新了马赛克打码算法，同一张图每次涂抹马赛克结果都会变化，新算法下的马赛克 GPT 已经无法猜出。目前 iOS 端已率先更新，安卓端正在逐步推送。</p>
+<p><img alt="微信更新马赛克算法前后的对比截图" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HZ31z3LawAAvMfT.jpg"></p>
+<p>来源：<a href="https://x.com/_FORAB/status/2134134712021230074" rel="noopener noreferrer">微信疑似更新马赛克算法</a></p>
+<h4>歸藏(guizang.ai) <a href="https://x.com/op7418" rel="noopener noreferrer">@op7418</a></h4>
+<p>傍晚 6 点 25 分，歸藏晒出了自己用 GPT-6.3 Astra 持续模式做游戏的最新成果：他把之前用 Fable 5.2 做的《雾锁山门》交给了 Astra 持续模式，直接扩成了一个完整的现代俯视角 Roguelike 游戏。他评价模型对工具的调用非常合理，整体表现力提升明显。</p>
+<p><img alt="歸藏用 GPT-6.3 Astra 持续模式完成的《雾锁山门》游戏截图" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HZ5RfU8aUAAZpVE.jpg"></p>
+<p>来源：<a href="https://x.com/op7418/status/2134233716138615116" rel="noopener noreferrer">Astra 持续模式做完《雾锁山门》</a></p>
+<h4>向阳乔木 <a href="https://x.com/vista8" rel="noopener noreferrer">@vista8</a></h4>
+<p>上午 11 点 19 分，向阳乔木分享了最近很受好评的 Codex Persistent 持续模式开启方法：需要先在设置里搜索 <code>pers</code> 打开模块，再在对话框中输入 <code>/per</code> 自动补全进入。他提到大家反馈这个模式的 token 消耗其实并不多，但 AI 探索和发散的空间明显更大，效果很不错。</p>
+<p><img alt="向阳乔木分享的 Codex Persistent 模式开启步骤截图" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HZ3tnrEaAAArOCF.jpg"></p>
+<p>来源：<a href="https://x.com/vista8/status/2134126435975790669" rel="noopener noreferrer">Codex Persistent 开启方法</a></p>
+<h4>宝玉 <a href="https://x.com/dotey" rel="noopener noreferrer">@dotey</a></h4>
+<p>下午 3 点 50 分，宝玉拆解了 OpenAI 内部公开的视频剪辑协作工具 Cutroom，并让 GPT-6.3 Astra 分析演示视频后直接还原出了一个可交互的原型。他总结 Cutroom 的核心不是一个人跟 AI 聊天出片，而是把审片圈注、版本管理、备选小样拍板和最终高清渲染串进同一条协作链接，把传话和改稿的杂活交给后台 Agent，把审美和拍板留给人。</p>
+<p><img alt="宝玉分享的 Cutroom 协作剪辑演示画面" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/amplify_video_thumb/2134194463194988544/img/NrX2BRx8VdxmVJza.jpg"></p>
+<p>来源：<a href="https://x.com/dotey/status/2134194673623224419" rel="noopener noreferrer">拆解 Cutroom 并还原原型</a></p>
+<h4>宝玉 <a href="https://x.com/dotey" rel="noopener noreferrer">@dotey</a></h4>
+<p>下午 4 点 58 分，宝玉还整理了 Anthropic 开发者关系负责人 Lydia Hallie 的一篇协作方法论。核心判断是模型越聪明、单次任务越长，人就不该再靠堆砌「务必/严禁」这类口头提示词管 AI，也不该一直盯着它干活，而是把精力放在两头：开工前用配置文件、沙箱、Hooks 和验收测试把边界卡死，完工后用新会话交叉审阅、按风险高低分级验收。</p>
+<p>来源：<a href="https://x.com/dotey/status/2134211770386407852" rel="noopener noreferrer">长任务时代的 Agent 协作方法</a></p>
+<h4>Orange AI <a href="https://x.com/oran_ge" rel="noopener noreferrer">@oran_ge</a></h4>
+<p>清晨 6 点 48 分，Orange AI 连续发了几条关于人机节奏变化的观察。他说「天才 = 1% 的灵感 + 99% 的 token」正成为新共识，硅基已经有了能连续工作 24 小时的持续模式，还能一次开 128 个分身，靠碳基的努力去硬拼已经是个很糟糕的基准；在他看来，当人类把决策让渡给 AI 反而能得到更好结果时，AGI 的界限在 2026 年末已经到了。</p>
+<p>中午 1 点 21 分，他用八个字形容跨越奇点后的状态：所有过往，皆为序章。科技不会以人类的乐观或悲观为转移，但乐观拥抱变化的人，接下来几年会过得开心一点。</p>
+<p>来源：<a href="https://x.com/oran_ge/status/2134058340938617320" rel="noopener noreferrer">1% 灵感与 99% token</a> · <a href="https://x.com/oran_ge/status/2134056509994926221" rel="noopener noreferrer">决策让渡与 AGI 界限</a> · <a href="https://x.com/oran_ge/status/2134157062204756439" rel="noopener noreferrer">所有过往皆为序章</a></p>
+<h2>行业切片：国内大模型 ARR 估算、自媒体反思与博客园被罚</h2>
+<h4>Yihui <a href="https://x.com/yihui_indie" rel="noopener noreferrer">@yihui_indie</a></h4>
+<p>上午 10 点 14 分，Yihui 聊了一个挺扎心的切身体会：今年真正下场做产品后，才发现以前关注的许多公众号、自媒体和播客内容含金量很低，而如果不亲自下场干，其实很难分辨。他坦言自己也做自媒体，很清楚 AI 赛道的流量红利，但想拿流量就容易滑向「震惊瘫坐型」话语，想讲真东西又必须做很长的视频或播客，最后建议大家少看自媒体，多把时间花在深入业务、做产品和营销上。</p>
+<p>来源：<a href="https://x.com/yihui_indie/status/2134110173300129847" rel="noopener noreferrer">下场做产品后看自媒体</a></p>
+<h4>阑夕 <a href="https://x.com/foxshuo" rel="noopener noreferrer">@foxshuo</a></h4>
+<p>下午 4 点 54 分，阑夕贴出了一份他整理的年底国内公司大模型业务 ARR 估算梯队：字节第一档约 500 亿人民币，阿里第二档约 300 亿，智谱第三档约 200 亿，月之暗面、DeepSeek 和 MiniMax 在第四档约 150 亿，其余几家大厂在他看来应该尚未摸到 100 亿门槛。数据属于圈内估算，但迅速在评论区引发了不少讨论。</p>
+<p>来源：<a href="https://x.com/foxshuo/status/2134210860453343435" rel="noopener noreferrer">国内大模型 ARR 估算盘点</a></p>
+<h4>Fenng <a href="https://x.com/Fenng" rel="noopener noreferrer">@Fenng</a></h4>
+<p>下午 5 点 50 分，Fenng 翻出一条监管处罚消息：2023 年曾发公告说活不下去、号召用户捐款的博客园，其母公司杭州语源科技有限公司在 11 月 12 日收到杭州市西湖区市监局的处罚公示。公示认定其承接 GEO 黑产业务，累计服务付费企业一千多家、发布营销软文一百七十多万篇、违法业务收入五百多万元，最终被罚款 100 万元。</p>
+<p>来源：<a href="https://x.com/Fenng/status/2134224764713721949" rel="noopener noreferrer">博客园母公司因 GEO 软文被罚</a></p>
+<h4>Gorden Sun <a href="https://x.com/Gorden_Sun" rel="noopener noreferrer">@Gorden_Sun</a></h4>
+<p>下午 4 点 04 分，Gorden Sun 分享了 Grok Build 的新动态：现在也提供云电脑了，支持 Mac、Windows 和 Linux 三种系统，其中 Mac 云电脑配 20G 内存，Windows 配 16G 内存。</p>
+<p>来源：<a href="https://x.com/Gorden_Sun/status/2134198266166386808" rel="noopener noreferrer">Grok Build 上线云电脑</a></p>
+<h2>小工具</h2>
+<p><strong>Kaze</strong>：向阳乔木推荐的免费、免注册开源桌面浏览器（卡比卡比 @jakevin 作品），基于 Chromium 内置 AI Agent，直接复用登录态自动操作网页、导出数据或发内容，并能根据网页浏览行为自动生成 Skill。</p>
+<p><a href="https://kaze.build/" rel="noopener noreferrer">https://kaze.build/</a>
+<a href="https://github.com/jackwener/Kaze" rel="noopener noreferrer">https://github.com/jackwener/Kaze</a>
+<a href="https://x.com/vista8/status/2134110434987024685" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Sip</strong>：向阳乔木开发的 All-in-One 阅读软件推出 Mac、Windows 和 Linux 跨平台新版（Mac 支持 <code>brew install --cask joeseesun/tap/sip</code>），全面接入 Astra 6.3 实现一键文章转视频，并新增每日 AI 资讯简报、X 书签自动同步、原生 Chrome 剪藏插件、Reddit/TED/B站订阅及英语单词学习功能。</p>
+<p><a href="https://sip.qiaomu.ai/" rel="noopener noreferrer">https://sip.qiaomu.ai/</a>
+<a href="https://github.com/joeseesun/sip" rel="noopener noreferrer">https://github.com/joeseesun/sip</a>
+<a href="https://x.com/vista8/status/2134159666628452490" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>AgentReady 优化提示词</strong>：向阳乔木分享的一句面向 AI 爬虫与 GEO 流量的网站优化提示词「用 AgentReady 标准网站设计并优化」。</p>
+<p><a href="https://x.com/vista8/status/2134087882340266456" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Cutroom 原型（Open Artifacts）</strong>：宝玉用 GPT-6.3 Astra 分析 OpenAI 内部视频剪辑协作工具 Cutroom 演示视频后还原出的在线可交互原型。</p>
+<p><a href="https://openartifacts.net/a/llilpd7lcn1wnl88gdl2" rel="noopener noreferrer">https://openartifacts.net/a/llilpd7lcn1wnl88gdl2</a>
+<a href="https://x.com/dotey/status/2134194673623224419" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>《猫咪大作战》</strong>：CuiMao 花 3 小时用 GPT-6.3、Blender 和 H3 制作并上线 TapTap PLAY 的小游戏，并在评论区公开了完整制作过程。</p>
+<p><a href="https://play.taptap.com/p/xzq4v2-mao-mi-da-zuo-zhan" rel="noopener noreferrer">https://play.taptap.com/p/xzq4v2-mao-mi-da-zuo-zhan</a>
+<a href="https://x.com/CuiMao/status/2134230317758292377" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Nex</strong>：Jason Lee 分享的跨平台终端工具，配合 Nushell 在 Windows 开发环境中解决了复制粘贴、拖文件、分屏和文字渲染等多年痛点。</p>
+<p><a href="https://x.com/huacnlee/status/2134135136492912747" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Orca</strong>：Orange AI 称其为「下一个 openclaw」、歸藏感叹增长很猛的项目，今天在 GitHub 上的星标增速引发中文圈热议。</p>
+<p><a href="https://x.com/oran_ge/status/2134214241817432562" rel="noopener noreferrer">发现者原帖</a></p>
+<h2>本期相关原帖</h2>
+<ul>
+<li><a href="https://x.com/op7418/status/2134209017266557136">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/op7418/status/2134209998100320398">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/_FORAB/status/2134194682066247690">AB Kuai.Dong @_FORAB</a></li>
+<li><a href="https://x.com/_FORAB/status/2134145557455376396">AB Kuai.Dong @_FORAB</a></li>
+<li><a href="https://x.com/MaxForAI/status/2134211474751095159">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/MaxForAI/status/2134212801107521836">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/dongxi_nlp/status/2134183016788349236">Dongxi 东锡 NLP @dongxi_nlp</a></li>
+<li><a href="https://x.com/leo114119/status/2134189489811784165">LeoChenX @leo114119</a></li>
+<li><a href="https://x.com/oran_ge/status/2134055191163080878">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/tualatrix/status/2134178609845903429">图拉鼎 @tualatrix</a></li>
+<li><a href="https://x.com/op7418/status/2133973009597936002">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/op7418/status/2133964516430151778">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/op7418/status/2134150614682923480">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/op7418/status/2134233716138615116">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/felixding/status/2134204368614547680">丁宇 | DING Yu @felixding</a></li>
+<li><a href="https://x.com/oran_ge/status/2134053914320486892">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/geekbb/status/2134184383431258358">Geek @geekbb</a></li>
+<li><a href="https://x.com/_FORAB/status/2134134712021230074">AB Kuai.Dong @_FORAB</a></li>
+<li><a href="https://x.com/dotey/status/2134194673623224419">宝玉 @dotey</a></li>
+<li><a href="https://x.com/dotey/status/2134211770386407852">宝玉 @dotey</a></li>
+<li><a href="https://x.com/vista8/status/2134126435975790669">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/oran_ge/status/2134058340938617320">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/oran_ge/status/2134056509994926221">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/oran_ge/status/2134157062204756439">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/yihui_indie/status/2134110173300129847">Yihui @yihui_indie</a></li>
+<li><a href="https://x.com/foxshuo/status/2134210860453343435">阑夕 @foxshuo</a></li>
+<li><a href="https://x.com/Fenng/status/2134224764713721949">Fenng @Fenng</a></li>
+<li><a href="https://x.com/Gorden_Sun/status/2134198266166386808">Gorden Sun @Gorden_Sun</a></li>
+<li><a href="https://x.com/vista8/status/2134110434987024685">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2134110552956055907">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2133985613951254932">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2133985780892840211">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2134143876999098520">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2134159666628452490">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2134087882340266456">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/CuiMao/status/2134230317758292377">CuiMao @CuiMao</a></li>
+<li><a href="https://x.com/huacnlee/status/2134135136492912747">Jason Lee @huacnlee</a></li>
+<li><a href="https://x.com/oran_ge/status/2134214241817432562">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/op7418/status/2134247836384735469">歸藏(guizang.ai) @op7418</a></li>
+</ul>
+<p>这是中文圈日刊，不是对单一英文原文的改写。</p>]]></content:encoded>
+    </item>
     <item>
       <title>Astra 发布一周玩出海底古蜀和拼碎纸，DeepSeek 披露日均超 100 万亿 Token</title>
       <link>https://xnews.qiaomu.ai/zh/zh-circle-2026-12-18</link>
