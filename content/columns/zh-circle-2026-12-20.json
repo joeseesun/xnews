@@ -1,0 +1,209 @@
+{
+  "id": "zh-circle-2026-12-20",
+  "type": "curated_column",
+  "column": "zh-circle",
+  "date": "2026-12-20",
+  "published_at": "2026-12-20T00:00:00+08:00",
+  "ingested_at": "2026-12-20T19:58:00+08:00",
+  "title": "OpenAI 宣称攻克 BSD 猜想，英伟达隔空开怼 Anthropic",
+  "dek": "OpenAI 甩出 896 页论文宣称证明七大千禧年数学难题之一 BSD 猜想核心命题并公开 Lean 形式化证明，引发中文圈热议「10 倍加速」与碳基生活。Anthropic 限制外部预训练研究的风波第二天继续升级，英伟达官号发黄仁勋视频隔空开怼，海外网友号召信用卡拒付。应用侧，毛宁转发卡兹克复原圆明园作品，网易传出 GPT-6.3 Astra 将游戏音效打到奇点时刻，还有人拿它做 888 次马桶防溅水模拟、512 次微波炉热饭模拟，以及连跑 19 小时打磨游戏。",
+  "tags": [
+    "中文圈",
+    "专栏"
+  ],
+  "sources": [
+    {
+      "author": "AB Kuai.Dong",
+      "handle": "_FORAB",
+      "url": "https://x.com/_FORAB/status/2134472006938886448",
+      "published_at": "2026-12-20T02:12:37.000Z"
+    },
+    {
+      "author": "Max For AI",
+      "handle": "MaxForAI",
+      "url": "https://x.com/MaxForAI/status/2134472483592175838",
+      "published_at": "2026-12-20T02:14:31.000Z"
+    },
+    {
+      "author": "Orange AI",
+      "handle": "oran_ge",
+      "url": "https://x.com/oran_ge/status/2134583606156906588",
+      "published_at": "2026-12-20T09:36:05.000Z"
+    },
+    {
+      "author": "Orange AI",
+      "handle": "oran_ge",
+      "url": "https://x.com/oran_ge/status/2134475662635516392",
+      "published_at": "2026-12-20T02:27:09.000Z"
+    },
+    {
+      "author": "Orange AI",
+      "handle": "oran_ge",
+      "url": "https://x.com/oran_ge/status/2134571765691032046",
+      "published_at": "2026-12-20T08:49:02.000Z"
+    },
+    {
+      "author": "Orange AI",
+      "handle": "oran_ge",
+      "url": "https://x.com/oran_ge/status/2134480633057710131",
+      "published_at": "2026-12-20T02:46:54.000Z"
+    },
+    {
+      "author": "歸藏(guizang.ai)",
+      "handle": "op7418",
+      "url": "https://x.com/op7418/status/2134330580338950458",
+      "published_at": "2026-12-19T16:50:38.000Z"
+    },
+    {
+      "author": "AB Kuai.Dong",
+      "handle": "_FORAB",
+      "url": "https://x.com/_FORAB/status/2134558563150467491",
+      "published_at": "2026-12-20T07:56:34.000Z"
+    },
+    {
+      "author": "Max For AI",
+      "handle": "MaxForAI",
+      "url": "https://x.com/MaxForAI/status/2134573664578506976",
+      "published_at": "2026-12-20T08:56:34.000Z"
+    },
+    {
+      "author": "Max For AI",
+      "handle": "MaxForAI",
+      "url": "https://x.com/MaxForAI/status/2134586047606690050",
+      "published_at": "2026-12-20T09:45:47.000Z"
+    },
+    {
+      "author": "响马",
+      "handle": "xicilion",
+      "url": "https://x.com/xicilion/status/2134580309186494545",
+      "published_at": "2026-12-20T09:22:58.000Z"
+    },
+    {
+      "author": "范凯说AI",
+      "handle": "fankaishuoai",
+      "url": "https://x.com/fankaishuoai/status/2134597854182441429",
+      "published_at": "2026-12-20T10:32:42.000Z"
+    },
+    {
+      "author": "LeoChenX",
+      "handle": "leo114119",
+      "url": "https://x.com/leo114119/status/2134548102258307346",
+      "published_at": "2026-12-20T07:15:00.000Z"
+    },
+    {
+      "author": "Max For AI",
+      "handle": "MaxForAI",
+      "url": "https://x.com/MaxForAI/status/2134466437209276822",
+      "published_at": "2026-12-20T01:50:29.000Z"
+    },
+    {
+      "author": "数字生命卡兹克",
+      "handle": "Khazix0918",
+      "url": "https://x.com/Khazix0918/status/2134492850587087014",
+      "published_at": "2026-12-20T03:35:27.000Z"
+    },
+    {
+      "author": "LeoChenX",
+      "handle": "leo114119",
+      "url": "https://x.com/leo114119/status/2134590255194079509",
+      "published_at": "2026-12-20T10:02:30.000Z"
+    },
+    {
+      "author": "宝玉",
+      "handle": "dotey",
+      "url": "https://x.com/dotey/status/2134531631582941345",
+      "published_at": "2026-12-20T06:09:33.000Z"
+    },
+    {
+      "author": "AB Kuai.Dong",
+      "handle": "_FORAB",
+      "url": "https://x.com/_FORAB/status/2134500959846064460",
+      "published_at": "2026-12-20T04:07:40.000Z"
+    },
+    {
+      "author": "Max For AI",
+      "handle": "MaxForAI",
+      "url": "https://x.com/MaxForAI/status/2134581911393812672",
+      "published_at": "2026-12-20T09:29:20.000Z"
+    },
+    {
+      "author": "歸藏(guizang.ai)",
+      "handle": "op7418",
+      "url": "https://x.com/op7418/status/2134484227244851574",
+      "published_at": "2026-12-20T03:01:11.000Z"
+    },
+    {
+      "author": "向阳乔木",
+      "handle": "vista8",
+      "url": "https://x.com/vista8/status/2134564225507029494",
+      "published_at": "2026-12-20T08:19:04.000Z"
+    },
+    {
+      "author": "Fenng",
+      "handle": "Fenng",
+      "url": "https://x.com/Fenng/status/2134544825718624283",
+      "published_at": "2026-12-20T07:01:59.000Z"
+    },
+    {
+      "author": "Geek",
+      "handle": "geekbb",
+      "url": "https://x.com/geekbb/status/2134493964640416058",
+      "published_at": "2026-12-20T03:39:52.000Z"
+    },
+    {
+      "author": "逸尘",
+      "handle": "gengdaJ",
+      "url": "https://x.com/gengdaJ/status/2134516459418054822",
+      "published_at": "2026-12-20T05:09:15.000Z"
+    },
+    {
+      "author": "图拉鼎",
+      "handle": "tualatrix",
+      "url": "https://x.com/tualatrix/status/2134530020001583216",
+      "published_at": "2026-12-20T06:03:09.000Z"
+    },
+    {
+      "author": "oil-oil",
+      "handle": "I_am_oil_oil",
+      "url": "https://x.com/I_am_oil_oil/status/2134594423346659496",
+      "published_at": "2026-12-20T10:19:04.000Z"
+    },
+    {
+      "author": "向阳乔木",
+      "handle": "vista8",
+      "url": "https://x.com/vista8/status/2134587969009017200",
+      "published_at": "2026-12-20T09:53:25.000Z"
+    },
+    {
+      "author": "歸藏(guizang.ai)",
+      "handle": "op7418",
+      "url": "https://x.com/op7418/status/2134579582925991951",
+      "published_at": "2026-12-20T09:20:05.000Z"
+    },
+    {
+      "author": "小弟调调",
+      "handle": "jaywcjlove",
+      "url": "https://x.com/jaywcjlove/status/2134527535333704106",
+      "published_at": "2026-12-20T05:53:16.000Z"
+    },
+    {
+      "author": "小弟调调",
+      "handle": "jaywcjlove",
+      "url": "https://x.com/jaywcjlove/status/2134441494581067945",
+      "published_at": "2026-12-20T00:11:22.000Z"
+    },
+    {
+      "author": "小弟调调",
+      "handle": "jaywcjlove",
+      "url": "https://x.com/jaywcjlove/status/2134508356350116139",
+      "published_at": "2026-12-20T04:37:04.000Z"
+    },
+    {
+      "author": "小弟调调",
+      "handle": "jaywcjlove",
+      "url": "https://x.com/jaywcjlove/status/2134526744912957950",
+      "published_at": "2026-12-20T05:50:08.000Z"
+    }
+  ],
+  "body_md": "OpenAI 今天甩出一篇 896 页论文，宣称内部模型给出了七大千禧年数学难题之一 BSD 猜想的核心命题证明，并同步公开了 Lean 形式化证明。中文圈还没从前一个月的黎曼猜想缓过神来，又开始刷起「10 倍加速」和硅基时代该怎么活的讨论。\n\n昨天 Anthropic 宣布下一代 Opus 将阻止外部大模型预训练研究，今天风波继续升级。英伟达官号一早放出黄仁勋谈开源与科研自由的视频隔空开怼，马斯克现身评论区补刀，海外网友甚至号召发起信用卡拒付，国内开发者也开始晒出自己切去其他模型组合的理由。\n\n应用与创作侧同样热闹。外交部发言人毛宁转发了卡兹克用 AI 复原圆明园的作品，网易内部流传出 GPT-6.3 Astra 把《燕云十六声》游戏音效打到「奇点时刻」的反馈。有人用它跑了 888 次模拟改造马桶内壁防溅水，有人跑了 512 次模拟研究微波炉热饭该把碗放哪，还有人用持续模式连跑 19 小时打磨游戏，或是直接在抖音里玩起了自己开发的小游戏。\n\n## OpenAI 宣称攻克 BSD 猜想，中文圈热议「10 倍加速」\n\n#### AB Kuai.Dong [@_FORAB](https://x.com/_FORAB)\n\n上午 10 点 12 分，AB Kuai.Dong 转发了 Sam Altman 的推文：OpenAI 刚放出一篇 896 页的数学论文，宣称攻克了七大千禧年数学难题之一的 BSD 猜想核心命题。\n\n他感叹二十多年来人类在七大难题里才解出过一道，BSD 猜想卡了数学界几十年，如今每天都像在经历一场 AI 革命。\n\n![OpenAI 公布 BSD 猜想论文截图](https://pbs.twimg.com/media/HZ8qQXob0AA5ExC.jpg)\n\n来源：[OpenAI 公布 896 页 BSD 猜想论文](https://x.com/_FORAB/status/2134472006938886448)\n\n#### Max For AI [@MaxForAI](https://x.com/MaxForAI)\n\n两分钟后，Max For AI 补齐了这项研究的背景：OpenAI 内部模型给出的是有理数域上所有椭圆曲线的 BSD 秩猜想证明，并同步公开了 Lean 形式化证明，正好对应克雷数学研究所悬赏 100 万美元的核心命题，目前仍有待数学界独立核验。\n\n他还翻出一段颇具戏剧性的旧采访。2008 年，猜想提出者之一 Peter Swinnerton-Dyer 曾开玩笑说想拿这 100 万美元还不如去抢银行，被问到计算机能不能帮忙解决时，老爷子当年给出的回答非常干脆：计算机帮不上忙。\n\n来源：[BSD 猜想证明背景与旧采访](https://x.com/MaxForAI/status/2134472483592175838)\n\n#### Orange AI [@oran_ge](https://x.com/oran_ge)\n\n今天 Orange AI 一连发了几条关于「10 倍加速」的观察。下午 5 点 36 分，他看着一个月前的黎曼猜想和今天的 BSD 猜想忍不住发问，最难的 P 与 NP 问题不会也在今年被攻破吧。\n\n更早些时候，他还注意到一个很魔幻的软件案例：有人今天做出一款新的 3D 工具 Bob，体积只有 1.35M，速度却比 Blender 还快，而开发它用的居然是两天前刚发布的新编程语言 Rattle。在他看来，Astra 的持续模式和 Orca 的百个 Bot 协同，本质都是用暴力消耗 token 把决策权让渡给 AI，并拿出更好的结果。\n\n聊到普通人怎么应对这个加速的世界，他的建议很实在：学会指挥能 10 倍加速的硅基数字员工，同时过好自己线性的碳基生活，保证睡眠、锻炼身体、关心亲友、建立信任。\n\n来源：[Rattle 语言写出的 3D 工具](https://x.com/oran_ge/status/2134475662635516392) · [10 倍加速与碳基生活](https://x.com/oran_ge/status/2134571765691032046) · [硅基员工与碳基生活](https://x.com/oran_ge/status/2134480633057710131) · [BSD 猜想与 P/NP 之问](https://x.com/oran_ge/status/2134583606156906588)\n\n#### 歸藏(guizang.ai) [@op7418](https://x.com/op7418)\n\n凌晨 0 点 50 分，歸藏转发了投资人 Elad Gil 关于 AI 时代的长文并提炼出一句判断：AI 的传播与扩散是线性的，但能力增长是指数级的，这两条曲线中间藏着非常大的套利空间。\n\n![歸藏分享的 AI 能力与扩散曲线配图](https://pbs.twimg.com/media/HZ6qWMmbsAEZrE9.jpg)\n\n来源：[线性扩散与指数能力的套利空间](https://x.com/op7418/status/2134330580338950458)\n\n## Anthropic 护栏风波升级，英伟达官号隔空开怼\n\n#### AB Kuai.Dong [@_FORAB](https://x.com/_FORAB)\n\n下午 3 点 56 分，AB Kuai.Dong 截下了今天最火的一场隔空交锋。就在 Anthropic 宣布限制外部大模型研究的第二天，英伟达官方账号突然放出一段黄仁勋谈开源和科研自由的视频，配文只有一句「试图限制研究让我们很困惑」。\n\n整条帖子全程没点名，评论区却一眼看懂在说谁，马斯克也在下面顺手补了一句说得对。\n\n![英伟达官号发黄仁勋视频与评论区截图](https://pbs.twimg.com/media/HZ95EwlbYAATFzr.jpg)\n\n来源：[英伟达官号隔空回应限制研究](https://x.com/_FORAB/status/2134558563150467491)\n\n#### Max For AI [@MaxForAI](https://x.com/MaxForAI)\n\n下午 4 点 56 分，Max For AI 进一步拆解了这段今年 3 月黄仁勋接受 Lex Fridman 采访的原话：黄仁勋希望 AI 普及到每个行业、每个国家和每位研究者与学生，如果所有东西都闭源，大家就很难站在已有成果上继续创新。\n\n对照两天前 Anthropic 的公告，Max For AI 指出里面最让人不适的一段是，Anthropic 担心某个独立研究者早上公开省算力的新算法、下午全世界实验室就都用上了。在他看来，这本来是科学界最美好的事，却被 Anthropic 当成了要阻止的风险。\n\n来源：[拆解黄仁勋采访与 Anthropic 公告](https://x.com/MaxForAI/status/2134573664578506976)\n\n#### Max For AI [@MaxForAI](https://x.com/MaxForAI)\n\n下午 5 点 45 分，他又跟进了这场风波在用户侧的升级：海外网友 @arlogilbert 在 X 上号召被封号或未获对应服务的 Claude 付费用户，直接向信用卡公司发起「未提供服务」拒付，利用 Visa 和万事达对商户拒付率的红线反制 Anthropic。\n\nMax For AI 提到不少国内用户也遇到过刚续费就被封、申诉无门也不退款的情况。顺手一查才发现，这位出主意的海外老哥之所以对这套规则门儿清，是因为十几年前他自己创办的一家年收入 5000 万美元的公司，就是这么被拒付率搞垮的。\n\n来源：[海外用户号召对 Anthropic 发起拒付](https://x.com/MaxForAI/status/2134586047606690050)\n\n#### 响马 [@xicilion](https://x.com/xicilion)\n\n下午 5 点 22 分，响马转发了圈内关于 Opus 新护栏已经误伤常规工程任务的反馈：不只大模型预训练和强化学习，连 Agent、排序检索的 embedding 等常规开发代码都在触发降级。\n\n他给出一个颇为悲观的判断：再过一个月，写 Agent 相关的代码恐怕都会被降级。\n\n来源：[预判 Agent 代码也会触发降级](https://x.com/xicilion/status/2134580309186494545)\n\n#### 范凯说AI [@fankaishuoai](https://x.com/fankaishuoai)\n\n傍晚 6 点 32 分，范凯说 AI 直言 Anthropic 的价值观出了大问题，迟早会在这件事上栽跟头。他表示自己早就停掉了 Claude 订阅，目前只偶尔在 Copilot 里拿来做对比评测，因为自己用 Neon 搭配 Astra 的实际效果已经明显超过 Opus 5.5，不再有理由继续付费。\n\n来源：[停用 Claude 改用 Neon 加 Astra](https://x.com/fankaishuoai/status/2134597854182441429)\n\n#### LeoChenX [@leo114119](https://x.com/leo114119)\n\n下午 3 点 15 分，LeoChenX 把两家头部公司的版权官司放在一起对照：OpenAI 刚因绕过付费墙抓取数万篇文章训练模型被《新闻周刊》起诉，回应称属于「合理使用」；Anthropic 此前因下载盗版书赔偿 15 亿美元，这个月又被音乐出版商告上法庭。\n\n他讽刺道，别人花钱调 API 就被扣上「蒸馏攻击」的帽子，自己绕付费墙、下种子训练却叫「合理使用」，双标得太明显。\n\n![OpenAI 与 Anthropic 版权诉讼相关截图](https://pbs.twimg.com/media/HZ9oJr0bcAAWhIR.jpg)\n\n来源：[点评 OpenAI 与 Anthropic 版权双标](https://x.com/leo114119/status/2134548102258307346)\n\n#### Max For AI [@MaxForAI](https://x.com/MaxForAI)\n\n上午 9 点 50 分，Max For AI 还解读了马斯克关于 Grok Bot 使用限额的最新表态：要么收入至少回本（break even），要么用户允许 Grok 使用数据训练模型，既亏钱又不能训练显然不可持续。\n\n他算了一笔挺有意思的账：交 20 美元会员却用掉 200 美元算力的重度用户，每天都在带着真实业务需求反复纠错和验证结果，这种完整试错数据恰恰是 AI 公司花钱都难买到的。越是拼命把会员费用回本的人，反而越能帮模型进化。\n\n来源：[解读马斯克 Grok Bot 回本逻辑](https://x.com/MaxForAI/status/2134466437209276822)\n\n## GPT-6.3 Astra 花式落地，从圆明园、游戏音效到马桶与微波炉\n\n#### 数字生命卡兹克 [@Khazix0918](https://x.com/Khazix0918)\n\n上午 11 点 35 分，数字生命卡兹克迎来高光时刻。外交部发言人毛宁在海外社交账号转发并介绍了他此前的圆明园复原作品，提到他用 30 亿 token 和 300 多份史料，让圆明园废墟重现昔日风貌。\n\n卡兹克转发感慨「这下真出息了」，很开心能以中国创作者的身份出一份力，让世界看到中国文化。\n\n来源：[毛宁转发圆明园复原作品](https://x.com/Khazix0918/status/2134492850587087014)\n\n#### LeoChenX [@leo114119](https://x.com/leo114119)\n\n傍晚 6 点 02 分，LeoChenX 贴出一张流传出来的网易内部发给丁磊的反馈截图：团队把音效工程样板和网易几百万个音效素材库接给 GPT-6.3 Astra 后，模型能直接看懂视频节奏并精准调用素材，连《燕云十六声》这类大作的音效都能直接出活，内部称游戏音效已经到了「奇点时刻」，准备大范围铺开。\n\n他在文末顺带补了一句传闻：据说把这张内部截图发出来的员工已经被开除了。\n\n![流传的网易内部音效反馈截图](https://pbs.twimg.com/media/HZ-WZQzbUAA6Vtz.png)\n\n来源：[网易内部 Astra 游戏音效反馈](https://x.com/leo114119/status/2134590255194079509)\n\n#### 宝玉 [@dotey](https://x.com/dotey)\n\n下午 2 点 09 分，宝玉转发了一条用 Astra 6.3 写 C++ 3D 代码生成的视频，并拿它和当年 Sora 的官方宣传片做对比，觉得效果已经非常接近。\n\n他用通俗的话拆解了这条技术路线：不打开 Blender，也不靠视频模型逐像素抽卡，而是让 AI 写 C++ 代码，用数学公式直接算出每一帧 3D 画面和配乐再拼成 MP4。同时他也客观指出短板，现阶段纯代码方案还不擅长高度写实的人脸、细微情绪和复杂毛发衣物。\n\n来源：[拆解 C++ 代码生成 3D 视频路线](https://x.com/dotey/status/2134531631582941345)\n\n#### AB Kuai.Dong [@_FORAB](https://x.com/_FORAB)\n\n中午 12 点 07 分，AB Kuai.Dong 搬运了一个极其硬核又离谱的生活实验：有海外网友用 GPT-6.3 Astra 建模分析了 6 种现有马桶内壁结构，自己又新设计出 48 种造型，一口气跑了 888 次流体模拟，最终胜出的设计把高水花飞溅减少了 53%。\n\n来源：[Astra 888 次模拟改造防溅水马桶](https://x.com/_FORAB/status/2134500959846064460)\n\n#### Max For AI [@MaxForAI](https://x.com/MaxForAI)\n\n下午 5 点 29 分，Max For AI 也刷到了另一个类似的模拟实验。网友 @carverfomo 让 GPT-6.3 Astra 跑了 512 次微波炉加热模拟，专门研究为什么经常碗烫得拿不起来、里面的饭却还是凉的。\n\n结论很简单却反直觉：微波炉内部微波分布不均，把碗放在转盘正中间反而一直在原地转，往旁边挪一点才能跟着转盘经过更多加热区、受热更均匀。Max For AI 自嘲，自己以前放歪了还要特意伸手把它挪回正中间。\n\n来源：[512 次模拟得出微波炉热饭窍门](https://x.com/MaxForAI/status/2134581911393812672)\n\n#### 歸藏(guizang.ai) [@op7418](https://x.com/op7418)\n\n上午 11 点 01 分，歸藏晒出了自己让 GPT-6.3 Astra 用持续模式打磨俯视角 Roguelike 游戏《雾锁山门》的最新进度，配文只有五个字：十九个小时了。\n\n![歸藏持续模式开发游戏进度截图](https://pbs.twimg.com/media/HZ82Efra4AAlibC.jpg)\n\n来源：[持续模式连跑 19 小时打磨游戏](https://x.com/op7418/status/2134484227244851574)\n\n#### 向阳乔木 [@vista8](https://x.com/vista8)\n\n下午 4 点 19 分，向阳乔木晒出一张手机截屏：在抖音兴趣卡 CLI 开放之后，他已经在抖音里玩上了自己开发的游戏，直呼真好玩。\n\n![向阳乔木在抖音里玩自研游戏截图](https://pbs.twimg.com/media/HZ9-2B0bIAEj5uM.jpg)\n\n来源：[抖音兴趣卡 CLI 跑起自研游戏](https://x.com/vista8/status/2134564225507029494)\n\n## 开发者与工作流切片：硬件折腾、Token 账单与线下摆摊\n\n#### Fenng [@Fenng](https://x.com/Fenng)\n\n下午 3 点 01 分，Fenng 针对网友热议的「家里放高配 Mac mini、出门背廉价笔记本靠 Tailscale 远程编程」方案泼了盆冷水。技术上当然完全可行，但这类思路往往把硬件成本抠到极致，却把自己的时间成本算成零。\n\n在他看来，这套组合维护麻烦又牺牲体验，每天对着电脑干八小时、持续几年，一台好电脑带来的体验收益会被不断放大。很多技术人都有一种职业病，喜欢靠增加系统复杂度，去解决一个原本多花点钱就能搞定的问题。\n\n来源：[点评远程连 Mac mini 的省钱陷阱](https://x.com/Fenng/status/2134544825718624283)\n\n#### Geek [@geekbb](https://x.com/geekbb)\n\n上午 11 点 39 分，Geek 终于把过去 30 天的 AI 消耗算了个明白。他把日常用量全部切到 Gemini 后，一个月跑了 5.5 亿 Token；按 API 计费账单是 237.23 美元（约合人民币 1591 元），而这还是沾了高缓存命中率的光，否则原价得超过 1400 美元（约 9387 元）。他忍不住感叹，没有订阅套餐的话，这开销普通人根本用不起。\n\n![Geek 晒出的 30 天 Gemini 用量账单](https://pbs.twimg.com/media/HZ88pREbAAANo-Y.jpg)\n\n来源：[30 天 5.5 亿 Token 账单复盘](https://x.com/geekbb/status/2134493964640416058)\n\n#### 逸尘 [@gengdaJ](https://x.com/gengdaJ)\n\n下午 1 点 09 分，逸尘分享了自己用 Ego-Lite 浏览器跑 Agent 自动化的实操思路：靠多 Space 隔离不同职能，比如 Space 1 提前登录好全部自媒体账号专管内容分发，Space 2 管网站运营，Space 3 调用各类网页工具，再配合权限边界和上下文系统，把原本花一倍时间干的活压到十分之一，腾出时间去搭新的收入曲线。\n\n![逸尘分享的 Ego-Lite 多 Space 自动化截图](https://pbs.twimg.com/media/HZ9RfNybUAA75S2.jpg)\n\n来源：[Ego-Lite 多 Space 自动化工作流](https://x.com/gengdaJ/status/2134516459418054822)\n\n#### 图拉鼎 [@tualatrix](https://x.com/tualatrix)\n\n下午 2 点 03 分，图拉鼎晒出了 PopAgent 第一次线下摆摊的现场照。为了直观证明软件能在各种配置的老机器上流畅运行，他特意把压箱底的 2018 款 Intel MacBook Pro 搬到了展台。\n\n![图拉鼎带 2018 款 Intel MacBook Pro 线下摆摊](https://pbs.twimg.com/media/HZ9fvaAa4AAIfci.jpg)\n\n来源：[PopAgent 首次线下摆摊实拍](https://x.com/tualatrix/status/2134530020001583216)\n\n#### oil-oil [@I_am_oil_oil](https://x.com/I_am_oil_oil)\n\n傍晚 6 点 19 分，oil-oil 把今年 9 月 @sunyuzheng 采访 Orca 联合创始人梁津晶的 65 分钟对话整理成了长文。当时 Orca 在 GitHub 上还是 5 万 Star，如今已经逼近 20 万 Star，回头重看其中关于多 Agent 协同、借力增长和产品打磨的判断，依然很耐读。\n\n来源：[Orca 联创 65 分钟访谈长文](https://x.com/I_am_oil_oil/status/2134594423346659496)\n\n## 小工具\n\n**Sip**：向阳乔木开发的 All-in-One 阅读软件今天发布更新，支持左侧栏自定义隐藏不常用功能，复制任意链接按 `option+command+o` 即可自动抓取保存，同时强化了 MCP 与 CLI 能力，不打开软件也能查询总结资料；功能稳定后计划推出手机版。\n\n[https://sip.qiaomu.ai/](https://sip.qiaomu.ai/)\n[https://github.com/joeseesun/sip](https://github.com/joeseesun/sip)\n[发现者原帖](https://x.com/vista8/status/2134587969009017200)\n\n**Antigravity 场景主题**：Antigravity 新上线 `/theme` 自定义主题能力，歸藏用自己前几天做的网页场景顺手制作了一套包含四套配色与对应场景的主题。\n\n[发现者原帖](https://x.com/op7418/status/2134579582925991951)\n\n**Sidelight**：小弟调调分享的免费开源 iOS / iPadOS 应用侧载管理工具，可在 iPhone、iPad 和 Apple TV 上安装非 App Store 应用并自动续签更新，定位为 AltStore、SideStore、Sideloadly 的替代品。\n\n[https://github.com/second-light/sidelight](https://github.com/second-light/sidelight)\n[发现者原帖](https://x.com/jaywcjlove/status/2134527535333704106)\n\n**VistoGallery**：小弟调调分享的 macOS 原生照片和视频管理应用，轻量级本地版 Lightroom 加照片浏览器，适合管理电脑硬盘、移动硬盘或 NAS 文件夹里的素材。\n\n[https://github.com/Davin-X/visto-gallery](https://github.com/Davin-X/visto-gallery)\n[发现者原帖](https://x.com/jaywcjlove/status/2134441494581067945)\n\n**TokenGauge**：小弟调调分享的 macOS 菜单栏 AI 编程额度监控工具，不用打开终端就能随时查看 Claude Code 和 OpenAI Codex 的剩余使用额度。\n\n[https://github.com/StevenACZ/TokenGauge](https://github.com/StevenACZ/TokenGauge)\n[发现者原帖](https://x.com/jaywcjlove/status/2134508356350116139)\n\n**Velo**：小弟调调分享的免费开源 WhatsApp 第三方桌面客户端，使用 Rust 编写并由 GPU 直接绘制界面，支持 Windows、Linux 和 macOS，不依赖 Electron 或内置浏览器。\n\n[https://github.com/Ruchin-Audichya/velo](https://github.com/Ruchin-Audichya/velo)\n[发现者原帖](https://x.com/jaywcjlove/status/2134526744912957950)\n"
+}
