@@ -1,0 +1,421 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><title>把模型架构藏进2的108次方种可能里，Anthropic把零知识推理证明提速30倍 · X News</title><meta name="robots" content="noindex"></head><body><article class="article-reader" data-article-id="anthropic-flashprove-update">
+<a class="article-back" href="/">← 返回选刊</a>
+<header class="article-header"><p class="article-kicker">Anthropic (Alex Allain, Alessandro Chiesa, Miranda Christ, Rahul Dalal, Giacomo Fenzi, Ben Mayer, Roy Rinberg, Guy Weissenberg) / 文章</p><h1>把模型架构藏进2的108次方种可能里，Anthropic把零知识推理证明提速30倍</h1><p class="article-dek">Anthropic联合EPFL、StarkWare和MIT更新可验证推理原型FlashProve：单张H100吞吐从每秒110个token冲到3680个，单核CPU 0.3秒验证，不仅能隐藏模型权重与架构，还能证明安全护栏确实跑过。协议与代码多由Claude编写，团队也公开了防止AI在密码学里钻空子的形式化验证防线。</p><div class="article-meta"><time datetime="2026-12-20">本站收录 2026年12月20日 · 周日</time><span>原文发布 2026年12月17日 · 周四</span><span>原作者：Anthropic (Alex Allain, Alessandro Chiesa, Miranda Christ, Rahul Dalal, Giacomo Fenzi, Ben Mayer, Roy Rinberg, Guy Weissenberg)</span><span>中文改写：<a href="/about">X News · 乔木</a></span><span>Anthropic · FlashProve · zkSNARK · verifiable inference · cryptography</span></div></header>
+<nav class="reader-tabs" aria-label="文章版本与来源"><div data-tabs><a href="#rewrite" id="tab-rewrite" data-view="rewrite">乔木改写</a><a href="#original" id="tab-original" data-view="original">原文</a></div><a class="reader-source" href="https://www.anthropic.com/research/progress-on-flashprove" target="_blank" rel="noopener noreferrer">原文链接 ↗</a><button type="button" class="reader-prefs-text" data-reader-prefs-toggle title="阅读设置：背景、字体、字号、行距、版心" aria-label="阅读设置" aria-expanded="false">Aa</button><div class="reading-position" hidden><progress max="100" value="0" aria-label="当前版本阅读进度"></progress><span data-reading-percent aria-hidden="true">0%</span></div></nav>
+<section class="reader-panel" id="rewrite" data-reader-panel="rewrite" aria-label="乔木改写"><h2 class="section-heading">乔木改写</h2><div class="prose"><p>调用云端大模型API时，开发者拿到的只是一串返回文本，根本没法确认服务商背后跑的是不是当初承诺的那个模型，有没有偷偷换成便宜的小模型，或者在服务器被攻破后往输出里夹带私货。2026年12月17日，Anthropic联合EPFL、StarkWare和MIT的研究人员发布了零知识可验证推理原型FlashProve的重大更新：在1k token请求上，单张H100的证明吞吐量从11月首版的每秒110个token暴涨到<strong>每秒3680个token</strong>，提速最高超过30倍，单核CPU验证一份证明只需要<strong>0.3到0.6秒</strong>。</p>
+<p>更有意思的是这次新增的两项能力。上一版FlashProve只能藏住模型权重，模型架构必须全盘公开；新版本不仅能<strong>把模型架构和权重一起藏起来</strong>，还能顺带出具密码学证明，证实服务商确实对这次问答跑了安全护栏。整个协议只依赖常见的哈希函数BLAKE2b（随机预言机模型），不依赖大数分解、离散对数或格密码等结构化假设，具备后量子安全潜力，更换哈希函数也不用改协议。</p>
+<h2>一张H100每秒证明3680个token，但长智能体会话仍是硬骨头</h2>
+<p>FlashProve本质上是一套面向大模型前向推理的「承诺并证明」（commit-and-prove）零知识简明非交互式论证系统（zkSNARK）。它在保证可靠性（假声明几乎不可能通过）、零知识性（不泄露权重等秘密）和简明性（证明短、验证快）的前提下，把性能往真实生产环境推了一大步。</p>
+<p>为了不拖慢线上推理，FlashProve采用了「重算服务器」的架构。服务商先对模型的秘密权重做一次密码学承诺。正常情况下，线上推理服务器照常逐个token生成回复（decode），不需要修改推理引擎，也不用等证明算完才返回。随后，服务商自己的重算服务器把成批的提示词和完整回复拿过来，用承诺过的模型做一次并行前向计算（prefill），跑出回复与重算结果的偏差上界，再附上零知识证明发给客户端验证。</p>
+<section class="rewrite-source-media" aria-label="原文媒体"><div class="original-media">
+<figure class="media-figure" data-media-id="flashprove_fig1_recomputation"><div class="media-frame"><img src="https://assets.claude.com/2bf5a9fb8dc513941fe63df9c8618bab9e4b71d5.png" data-original-src="https://assets.claude.com/2bf5a9fb8dc513941fe63df9c8618bab9e4b71d5.png" alt="Flow diagram. An inference server generates tokens and sends them to a recomputation step in zero knowledge, which tests and proves them. The tokens and proof go to a client, which verifies the proof. The test compares the server’s tokens with recomputed token probabilities. The client verifies that the test ran and the score is within bound." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/progress-on-flashprove" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div></section>
+<p>这种「生成与证明解耦」的设计有两个直接好处：重算走的是并行prefill，吞吐量远高于逐字decode；而且服务商线上可以照常跑高度优化的推理引擎，把证明算力挪到主链路之外。</p>
+<p>为了适应不同场景，这次更新在Llama 4 Maverick上给出了三个协议变体，并与11月的4比特首版做了横向对比：</p>
+<table aria-label="数据表格，可横向滚动查看" tabindex="0">
+<thead>
+<tr>
+<th>协议变体</th>
+<th>请求长度</th>
+<th>单张H100吞吐（tok/s）</th>
+<th>相对vLLM prefill耗时</th>
+<th>批处理大小</th>
+<th>一次性下载</th>
+<th>证明体积</th>
+<th>单核CPU验证时间</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>上一版（4比特）</td>
+<td>1k</td>
+<td>110</td>
+<td>94到170倍</td>
+<td>1</td>
+<td>6.5 MB</td>
+<td>19 MB</td>
+<td>21 s</td>
+</tr>
+<tr>
+<td>快速版（10比特）</td>
+<td>1k</td>
+<td>3,680</td>
+<td>3到5倍</td>
+<td>344</td>
+<td>6 MB</td>
+<td>23 MB</td>
+<td>0.3 s</td>
+</tr>
+<tr>
+<td>快速版（10比特）</td>
+<td>128k</td>
+<td>430</td>
+<td>18到24倍</td>
+<td>1</td>
+<td>11 MB</td>
+<td>47 MB</td>
+<td>0.9 s</td>
+</tr>
+<tr>
+<td>隐藏架构版（12比特）</td>
+<td>1k</td>
+<td>2,900</td>
+<td>4到7倍</td>
+<td>288</td>
+<td>7 MB</td>
+<td>24 MB</td>
+<td>0.3 s</td>
+</tr>
+<tr>
+<td>隐藏架构版（12比特）</td>
+<td>128k</td>
+<td>321</td>
+<td>24到33倍</td>
+<td>1</td>
+<td>9 MB</td>
+<td>45 MB</td>
+<td>0.7 s</td>
+</tr>
+<tr>
+<td>bf16原型版</td>
+<td>1k</td>
+<td>852</td>
+<td>12到22倍</td>
+<td>104</td>
+<td>15 MB</td>
+<td>24 MB</td>
+<td>0.6 s</td>
+</tr>
+</tbody>
+</table>
+<p>从表里能一眼看出进步有多大。上一版用4比特量化，单张H100每秒只能证明110个token，比vLLM prefill慢94到170倍，客户端验证一次还要等21秒。新版的10比特快速版不仅精度更高，吞吐还冲到了3680 token/s，开销压到了vLLM prefill的<strong>3到5倍</strong>，验证时间缩短到0.3秒。快速版会公开模型架构以及足以给模型打指纹的部分权重统计量，适合开源模型场景；12比特隐藏架构版则把权重和架构一起遮住，速度仍有2900 token/s，开销为vLLM prefill的4到7倍；bf16版则是概念验证原型，直接对原始16位浮点权重做承诺。</p>
+<p>上下文窗口也从1k拉长到了实用区间。新版本分成短上下文模式（支持最高8k token，单张GPU就能把多条请求打包进同一份证明）和长上下文模式（单条请求拆分到多张GPU，每份证明容纳约128k token，快速版最高支持256k，隐藏架构版和bf16版支持128k）。按请求长度来看，快速版从1k时的每秒3680个token降到256k时的每秒247个token，但即便在256k长度下，依然比上一版在1k时的110个token更快。bf16版在切换到长上下文模式时反而从每秒374个token提速到了534个token，因为长模式省掉了对每一个注意力分数做承诺，代价是证明体积从约24 MB涨到约45 MB，而且在128k的多轮长对话测试中，有超过一半的批次被迫回退到了慢得多的兜底路径，客户端还能看到是否触发了回退（最多泄露1比特关于权重和文本的信息）。</p>
+<section class="rewrite-source-media" aria-label="原文媒体"><div class="original-media">
+<figure class="media-figure" data-media-id="flashprove_fig2_throughput"><div class="media-frame"><img src="https://assets.claude.com/af50e83513aed4eadf94b9aa6691fe99f535cde2.png" data-original-src="https://assets.claude.com/af50e83513aed4eadf94b9aa6691fe99f535cde2.png" alt="Line chart of tokens proved per second per H100 against request length. The 10-bit variant falls from 3,680 at 1k tokens to 247 at 256k tokens; every point shown is faster than the previous release was at 1k tokens." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/progress-on-flashprove" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div></section>
+<p>团队也在文里主动泼了冷水：上面这组基准偏乐观。真实线上流量需要填充对齐，而且多轮对话每多一轮都要把历史记录重新证明一遍。在合成负载测试里，快速版在普通对话场景耗时达到vLLM服务时间的6到16倍，在长智能体会话里则飙升到160到190倍。另外，团队这次找到了高负载下更快的vLLM配置（用流水线并行替代张量并行），按这个新基线重算，上一版在高负载下的相对开销其实从此前报告的95倍涨到了接近170倍。</p>
+<section class="rewrite-source-media" aria-label="原文媒体"><div class="original-media">
+<figure class="media-figure" data-media-id="flashprove_fig3_slowdown"><div class="media-frame"><img src="https://assets.claude.com/b5fee6d50db7bec4e85eb29b6bcb0f9813748f66.png" data-original-src="https://assets.claude.com/b5fee6d50db7bec4e85eb29b6bcb0f9813748f66.png" alt="Line chart of proving time divided by vLLM prefill time against request length. With integer weights, the shortest requests take several times longer to prove than to prefill, and the overhead grows with context length." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/progress-on-flashprove" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div></section>
+<h2>GPU自己算两次都会有偏差，零知识证明到底能保证什么</h2>
+<p>很多人以为「可验证推理」就是证明返回结果和模型输出逐字完全一致，但在真实GPU上这根本做不到。浮点数的加法和乘法不满足结合律，矩阵乘法的最终结果取决于运算顺序，而运算顺序又会随GPU型号、卡数和批大小变化。哪怕只是最后一位的微小浮点差异，在混合专家（MoE）层里也可能把一个token路由给完全不同的专家。再加上线上是逐字decode，证明是一次性prefill，未经改造的vLLM天然存在非确定性。</p>
+<p>正因为原生推理本身就有偏差，FlashProve放弃证明「逐字相等」，改为证明回复与重算结果之间的「参考偏差分数」（DiFR score）不超过某个公开上界。粗略来说，就是把每个位置上重算模型本该选的token和实际发出的token之间的logit差值（加上固定随机种子的采样噪声）截断求和。早期实验显示，随机种子固定后，诚实服务器和验证者在超过98%的位置上都会挑中同一个token，偶尔不同时也通常只有两三个合理备选。</p>
+<p>为了量化不同精度版本到底偏离原生vLLM有多远，团队让vLLM用bf16生成回复，再分别用4比特、10比特、12比特和bf16规则去重算，统计每个位置上整个词表概率分布的最大单点差异（L∞距离）。</p>
+<p>实验结果拉近了差距：在Llama 4 Maverick的测试里，把权重从4比特升到10比特，99.5分位的最大概率偏差直接从0.64降到了0.22。这个数字几乎追平了vLLM自身的非确定性基线，同一套vLLM在第二台服务器上重算自己的回复，99.5分位偏差是0.19（长请求下vLLM自身是0.16，新版本是0.19）。继续往上加精度收益已经很小，10比特、12比特和bf16在尾部几乎重合（bf16在早期测试的常规token上比整数更贴近float32，幅度在9%到24%）。团队特别提醒，这只是单个模型单次运行的结果，代码这类文本表现可能更差，而且同一台服务器兼做生成和重算时，vLLM自身的灰色基线会更紧。</p>
+<section class="rewrite-source-media" aria-label="原文媒体"><div class="original-media">
+<figure class="media-figure" data-media-id="flashprove_fig4_deviation"><div class="media-frame"><img src="https://assets.claude.com/702b765a041e7eb2ed934910bd9ea03f59449e28.png" data-original-src="https://assets.claude.com/702b765a041e7eb2ed934910bd9ea03f59449e28.png" alt="Two histograms of the largest change in any token’s probability (L-infinity distance), for short and long contexts. Going from 4-bit to 10-bit weights reduces the 99.5th percentile deviation from 0.64 to 0.22, close to vLLM recomputing its own replies on a second server (0.19)." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/progress-on-flashprove" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div></section>
+<p>尽管10比特和12比特在常规回复上已经非常贴近原生推理，安全边界依然不能画满。团队坦承，虽然4比特量化通常不会破坏模型可靠性（3比特则会），但理论上仍可以专门构造一个在全精度下表现正常、量化到8比特甚至10比特12比特就作恶的模型。更现实的漏洞是「近似替换」：测试中拿4比特模型生成的英文回复去过10比特承诺的验证，大概率也能蒙混过关，只有换成完全不同的模型才几乎肯定露馅。</p>
+<p>即便如此，这种统计学级别的证明仍然有两重硬价值。一是<strong>限制数据外泄</strong>：如果一台被黑的推理服务器想把模型权重藏在token选择里偷偷传出去，当只有少数回复能通过验证时，它最多只能传出「可通过回复数量的对数」那么多比特的信息，而且客户端不需要像以往那样信任重算服务器。二是<strong>跨多条请求验明正身</strong>：单份证明不够，但在大量多样化提示词上持续验证，换模型导致的分布漂移会很快暴露。团队也明确表示，要把这种「接近性保证」升级成「比特级精确一致」，必须等确定性推理普及，这是留给未来的工作，尤其是对激活值探针这类非token输出，数值噪声的影响会比token更敏感。</p>
+<h2>把Llama 4和Nemotron藏进同一张2¹⁰⁸种架构的菜单里</h2>
+<p>对商业大模型实验室来说，模型架构本身和权重一样是核心机密。论文脚注里提到，GPT-4报告当年干脆不公开包括参数量在内的架构细节，后来有研究者通过API反推出了gpt-3.5-turbo的隐藏层宽度，结果应OpenAI要求扣下了数字，OpenAI和Google随后都改了API来堵这个口子。</p>
+<p>如果用通用零知识虚拟机（zkVM）去证明「我承诺了一段Python程序并跑出了这个结果」，保密性拉满，但因为无法针对大模型矩阵计算做特化优化，算力开销会高到不可用。</p>
+<p>为了在隐藏架构和效率之间找平衡，团队设计了一门类似Python的领域专用语言FlashCard，让服务商只公开一个「架构菜单」（模型类），规定允许使用哪些模块（如注意力层、前馈网络、MoE、Mamba状态空间层）以及层数、宽度、注意力头和专家数量的上限。服务商从菜单里挑出自己的真实模型并提交承诺，菜单空间可以大到指数级。团队演示了一个同时包含Llama 4 Maverick和NVIDIA Nemotron 3 Super的混合模型类，里面足足有2的108次方种不同架构，外部验证者单看承诺和证明，根本分不清里面跑的是哪一种。</p>
+<section class="rewrite-source-media" aria-label="原文媒体"><div class="original-media">
+<figure class="media-figure" data-media-id="flashprove_fig5_arch_hiding"><div class="media-frame"><img src="https://assets.claude.com/79c33cd049b61eb0c26f5f6bc7f2d4b3f557d6bf.png" data-original-src="https://assets.claude.com/79c33cd049b61eb0c26f5f6bc7f2d4b3f557d6bf.png" alt="Three-step diagram of architecture hiding. Step 1: a public model class menu sets allowed layer types and size limits. Step 2: the provider composes its model from the menu and commits to it. Step 3: proofs show the model comes from the menu without revealing which choices were made." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/progress-on-flashprove" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div></section>
+<p>底层的实现思路很巧妙，直接借用了FlashProve原本在MoE层隐藏「到底选中了哪个专家」的手法：把所有选项编成0和1组成的二进制向量并提交承诺。整套架构也照此办理，服务商在承诺阶段先证明这组二进制向量合法地对应菜单里的某个模型；到了验证阶段，验证者假装这个模型拉满了最大层数、每一层都塞满了所有允许的模块类型和最大尺寸，然后把每一块都乘上承诺向量里对应的0或1。真实模型里不存在的模块乘了0，相当于自动补零，对输出毫无影响。</p>
+<p>这套隐藏方案的代价出乎意料地温和。在Llama 4 Maverick上，隐藏架构比公开架构每秒少处理约21%的token，同等体积的证明少覆盖约16%的请求（而且隐藏版用的是更精确的12比特而非10比特）。Nemotron 3 Super单卡证明速度也能达到Maverick的约80%。不过团队也划清了边界：形式化证明只覆盖密码学协议本身，GPU实现代码尚未形式化证明，而且模型输出文本、偏差分数、护栏结果和响应耗时依然可能从侧信道暴露模型身份。</p>
+<h2>不公开安全护栏规则，也能证明它确实跑过</h2>
+<p>安全护栏一直有个两难：如果把分类器权重或规则公开，攻击者很容易针对性绕过；如果不公开，政府监管方或者把模型托管在第三方算力上的实验室，又只能靠口头信任来确认护栏真的开了。</p>
+<p>新版本借助FlashCard把护栏约束直接写进了推理计算里。服务商承诺模型权重的同时，一并承诺安全护栏，并提前约定要披露哪些护栏结果。目前原型支持两类护栏：一类是直接作用在模型中间激活值上的线性探针（probes），另一类是让大模型自己判断对话是否有害的LLM分类器。不过仓库里目前放的是演示用的占位护栏，而且密码学证明只能保证「承诺过的护栏确实跑了一遍」，无法证明这个护栏本身到底有多有效。团队顺手抛出了三个待解问题：谁有权看护栏结果、是每条请求都证还是抽样证、以及怎么让外界信任一个黑盒护栏（比如连同训练过程一起证明）。</p>
+<h2>提速30倍背后的三板斧，与bf16浮点证明的巧劲</h2>
+<p>吞吐量从110飙到3680、单核验证从21秒压到0.3秒，背后主要是底层的交互式预言机证明（IOP）协议动了三场大手术：</p>
+<p>第一，<strong>把计算轨迹拆成单个比特</strong>。上一版轨迹里每个元素存一整个整数，碰到SiLU这类非线性激活函数只能靠查表（lookup），开销很大。新版把每个整数拆成单个0或1的有限域元素，非线性函数就能用低次多项式高效逼近。</p>
+<p>为了不让位级轨迹把计算量撑爆，团队发现轨迹里大约93%的比特（以10比特版本为例）其实是「被唯一决定的」，比如中间结果的二进制位、舍入余数和比较标志，只要权重和剩下7%的核心比特（包括每层输出）定下来，它们的值就唯一确定了。因此证明者不再把整个矩阵X完整做里德所罗门编码，而是只对每一行算一个很短的线性校验和Y = XA（全用整数加法，无需有限域算术），再把校验和、验证者挑战系数生成的随机行线性组合u，以及随机抽样的一小部分列拿去编码和校验。由于矩阵A经过专门设计，任何两个拥有相同校验和的不同矩阵都会在大量列上出现分歧，只要证明者作弊，要么校验和对不上，要么大概率在随机抽列时当场露馅。</p>
+<section class="rewrite-source-media" aria-label="原文媒体"><div class="original-media">
+<figure class="media-figure" data-media-id="flashprove_fig6_checksums"><div class="media-frame"><img src="https://assets.claude.com/d7dd3e7608ba635e2c6648e7e4555a0f7fbd2db7.png" data-original-src="https://assets.claude.com/d7dd3e7608ba635e2c6648e7e4555a0f7fbd2db7.png" alt="Before-and-after diagram of committing to checksums instead of the whole trace. Before, a trace with one field element per value is encoded in full over a prime field. Now, the trace is written in bits, and for the determined bits the prover encodes only a checksum of each row, one random combination of rows, and a random sample of columns." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/progress-on-flashprove" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div></section>
+<p>第三，<strong>用全息预处理（holography）把验证器减负到底</strong>。上一版验证者每次核验都要把整张模型结构说明从头扫一遍，新版还多了校验和矩阵，直接扫会慢死。引入全息预处理后，客户端只需自己在CPU服务器上离线跑一次索引器（耗时几小时，不接触任何权重机密），生成一个极短的验证密钥，以后每份证明都直接对着密钥验证，单核0.3秒就能搞定。</p>
+<p>至于不经量化的bf16原型，难在它为了消除GPU运算顺序差异，强行规定每层几个固定点之间全部按实数精确累加、最后一次性舍入到bf16。两个bf16相乘，范围横跨2的负266次方到2的256次方，精确累加需要超过500个比特。硬套整数版协议，质数模数和舍入余数都会爆炸。团队用了两个数学巧招破局：一是引入<strong>随机第二质数</strong>，等证明者提交完承诺之后，验证者再随机挑第二个常规大小的质数做模检验，如果等式在整数域本来就不成立，两边差值恰好被随机质数整除的概率极低；二是<strong>批量打包舍入余数</strong>，证明者只提交余数的高位比特，然后把几千次舍入里未提交的低位部分求平方和，只承诺这一个汇总上界，就同时框住了所有单次舍入的误差。</p>
+<h2>协议和代码多由Claude写就，团队怎么防AI在密码学里「钻空子」</h2>
+<p>整篇文章最值得技术团队细读的其实是第八节。Anthropic坦承，FlashProve的协议和实现大部分是由Claude在人类指导下设计和编写的（核心协议结构和诸多思路来自Alessandro Chiesa、Giacomo Fenzi和Guy Weissenberg），测试和代码审计也由AI智能体执行，目前还没有独立的第三方安全审计。</p>
+<p>为了敢相信AI写出来的密码学代码，团队把防线架在了形式化验证上：用Lean定理证明器在随机预言机模型下证明了可靠性（验证通过则分数和护栏结果对承诺权重为真）、完备性（理想化Lean证明者能让合法请求通过，长上下文bf16回退情况除外）和协议层零知识性；再用Aeneas把高性能Rust验证器的核心逻辑翻译回Lean，证明Rust验证器只接受Lean验证器接受的证明，而且这个Rust验证器还能编译成WebAssembly直接跑在浏览器里。GPU侧零知识性靠实测检验，128k长度下15项测试里有1项分类器区分两个模型证明的准确率略高于随机猜测，团队判断大概率是偶然波动，但也承认测试无法彻底排除极微小的泄露。</p>
+<p>更深一层的问题叫<strong>AI写密码学的奖励黑客（reward hacking）</strong>。人类密码学家通常不会故意写一个在理论模型里安全、换上真实哈希函数就垮掉的协议，但处于强优化压力下的AI代码智能体完全可能钻空子：写出一段极快、能通过Lean随机预言机证明和软件测试、但在Fiat-Shamir编译替换成真实哈希函数后实际不安全的验证器。团队因此给行业划了一条红线：<strong>如果验证器闭源，绝不能单凭Lean在随机预言机模型下的证明就信任AI生成的密码学协议</strong>。开源验证器、配合人类审计形式化命题本身（团队还提供了一个浏览器端审计工具），是眼下绕不开的门槛。</p>
+<h2>从研究原型到生产系统，从业者现在能用上什么</h2>
+<p>FlashProve目前仍是研究原型，文章最后列出的五条开放方向几乎勾勒出了未来几年AI可信基础设施的路线图：缩小与原生推理的偏差、把推理证明扩展成「评测证明」（证明公开跑分确实来自线上服务的同一套权重）、用零知识替代可信硬件做跨机构AI审计、探索「可验证训练」（从小体积的安全探针起步），以及结合有用功证明与内存核算来证明服务器「没有偷偷跑未申报的训练」。</p>
+<p>对关注模型合规、API防掉包或AI代码形式化验证的工程团队来说，现阶段可以直接做三件事：</p>
+<ol>
+<li><strong>先把「重算服务器解耦」和DiFR偏差监测当成工程参考</strong>：即便今天不上线零知识证明，用独立的并行prefill抽检线上decode输出、盯住99.5分位概率分布偏差，本身就是低成本发现模型静默降级或量化漂移的实用手段。</li>
+<li><strong>用开源验证器和浏览器审计工具亲手摸清开销边界</strong>：如果业务涉及第三方算力托管模型或需要对外自证安全护栏，可以按1k到128k的真实对话轮次去测算3到5倍乃至160倍的算力账，别拿单轮1k的乐观数字直接做容量规划。</li>
+<li><strong>把「开源可审计 + 形式化规约人工复核」写进AI写关键代码的验收流程</strong>：当团队开始让编码智能体参与安全协议或核心基础组件开发时，单纯跑通单测甚至跑通局部形式化证明都不够，必须核对规约本身有没有给模型留下钻空子的缝隙。</li>
+</ol>
+</div></section>
+<section class="reader-panel" id="original" data-reader-panel="original" aria-label="原文">
+<h2 class="section-heading">原文</h2><h3 class="original-title">Progress on FlashProve: New features and improved efficiency</h3>
+<div class="original-media">
+<figure class="media-figure" data-media-id="flashprove_fig1_recomputation"><div class="media-frame"><img src="https://assets.claude.com/2bf5a9fb8dc513941fe63df9c8618bab9e4b71d5.png" data-original-src="https://assets.claude.com/2bf5a9fb8dc513941fe63df9c8618bab9e4b71d5.png" alt="Flow diagram. An inference server generates tokens and sends them to a recomputation step in zero knowledge, which tests and proves them. The tokens and proof go to a client, which verifies the proof. The test compares the server’s tokens with recomputed token probabilities. The client verifies that the test ran and the score is within bound." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/progress-on-flashprove" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="flashprove_fig2_throughput"><div class="media-frame"><img src="https://assets.claude.com/af50e83513aed4eadf94b9aa6691fe99f535cde2.png" data-original-src="https://assets.claude.com/af50e83513aed4eadf94b9aa6691fe99f535cde2.png" alt="Line chart of tokens proved per second per H100 against request length. The 10-bit variant falls from 3,680 at 1k tokens to 247 at 256k tokens; every point shown is faster than the previous release was at 1k tokens." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/progress-on-flashprove" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="flashprove_fig3_slowdown"><div class="media-frame"><img src="https://assets.claude.com/b5fee6d50db7bec4e85eb29b6bcb0f9813748f66.png" data-original-src="https://assets.claude.com/b5fee6d50db7bec4e85eb29b6bcb0f9813748f66.png" alt="Line chart of proving time divided by vLLM prefill time against request length. With integer weights, the shortest requests take several times longer to prove than to prefill, and the overhead grows with context length." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/progress-on-flashprove" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="flashprove_fig4_deviation"><div class="media-frame"><img src="https://assets.claude.com/702b765a041e7eb2ed934910bd9ea03f59449e28.png" data-original-src="https://assets.claude.com/702b765a041e7eb2ed934910bd9ea03f59449e28.png" alt="Two histograms of the largest change in any token’s probability (L-infinity distance), for short and long contexts. Going from 4-bit to 10-bit weights reduces the 99.5th percentile deviation from 0.64 to 0.22, close to vLLM recomputing its own replies on a second server (0.19)." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/progress-on-flashprove" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="flashprove_fig5_arch_hiding"><div class="media-frame"><img src="https://assets.claude.com/79c33cd049b61eb0c26f5f6bc7f2d4b3f557d6bf.png" data-original-src="https://assets.claude.com/79c33cd049b61eb0c26f5f6bc7f2d4b3f557d6bf.png" alt="Three-step diagram of architecture hiding. Step 1: a public model class menu sets allowed layer types and size limits. Step 2: the provider composes its model from the menu and commits to it. Step 3: proofs show the model comes from the menu without revealing which choices were made." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/progress-on-flashprove" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="flashprove_fig6_checksums"><div class="media-frame"><img src="https://assets.claude.com/d7dd3e7608ba635e2c6648e7e4555a0f7fbd2db7.png" data-original-src="https://assets.claude.com/d7dd3e7608ba635e2c6648e7e4555a0f7fbd2db7.png" alt="Before-and-after diagram of committing to checksums instead of the whole trace. Before, a trace with one field element per value is encoded in full over a prime field. Now, the trace is written in bits, and for the determined bits the prover encodes only a checksum of each row, one random combination of rows, and a random sample of columns." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/progress-on-flashprove" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div>
+<div class="prose" lang="en"><h1>Progress on FlashProve: New features and improved efficiency</h1>
+<p>Published</p>
+<p>Dec 17, 2026</p>
+<p>Alex Allain (Anthropic), Alessandro Chiesa (EPFL, StarkWare), Miranda Christ (MIT, RESI), Rahul Dalal (Anthropic), Giacomo Fenzi (EPFL), Ben Mayer (Anthropic Fellows Program, MIT), Roy Rinberg (Anthropic), Guy Weissenberg (EPFL)</p>
+<p>Authors are listed in alphabetical order.</p>
+<p>When you get a response from an AI model, you want to be confident that it was generated by the model you were promised. FlashProve, the open-source research prototype we released in November, lets a provider attach a cryptographic proof that its replies are consistent with the model it committed to in advance, without revealing information about the weights.</p>
+<p>Today, we’re releasing an update to FlashProve that brings these proofs closer to real-world use. Cryptographic proofs could help detect a compromised server that tampers with tokens or swaps the model, and limit how much data can be exfiltrated in replies. They could also help a service provider show that it is serving a particular model, which could help verify AI development pacing.</p>
+<p>These proofs are typically expensive to compute. To be broadly useful, they must be cheap enough to run on real workloads without giving up the properties that make them valuable: soundness (a false claim cannot pass, except with negligible probability), zero knowledge (the proof does not reveal secrets, such as a model's weights), and succinctness (the proof is short and quick to check).</p>
+<p>This release of FlashProve includes updates that make such proofs more practical and private, namely:</p>
+<ul>
+<li>Architecture hiding. A model's architecture is often as closely guarded as its weights. In the previous release of FlashProve, the model architecture was assumed to be public. In this release, we use a method that obscures the architecture: the provider publishes only a class of architectures, written in a domain-specific language, and the commitment and proofs are designed to hide which model in the class it’s using. The language combines common blocks such as attention, mixtures of experts, and state-space layers. As a proof of concept, we hid two quite different models, Llama 4 Maverick and NVIDIA's Nemotron 3 Super.</li>
+<li>Proof of safeguards. The same domain-specific language also allows specifying safeguard constraints on the inference computation, letting the provider prove that safeguards ran on the request and reply. The provider commits to both a model specification and a safeguard specification, then proves the result of an inference computation and the safeguard's result on the request and reply.</li>
+</ul>
+<p>We’ve also made FlashProve more efficient, brought it closer to native inference, and strengthened the formal guarantees of the executable verifiers:</p>
+<ul>
+<li>Improved efficiency. Proving throughput is up to 30x higher than in our previous release: up to 3,680 tokens/sec per H100 on 1k-token requests (2,900 tokens/sec with architecture hiding), up from 110 tokens/sec. We attained this speedup despite using more precise versions of the model (10- and 12-bit integers rather than 4-bit). We estimate the overhead to be 3–5x the cost of vLLM’s prefill (4–7x with architecture hiding). Verifying takes 0.3–0.6 seconds on one CPU core at 1k tokens.</li>
+<li>Longer context windows. The previous release of FlashProve proved requests of about 1k tokens. This release can prove requests of up to 8k tokens in short-context mode, or up to 256k tokens in long-context mode.</li>
+<li>Toward floating-point computations. The previous release proved a 4-bit integer version of the model. This release can commit to the original weights in bf16 (a 16-bit floating-point format). The bf16 version is a research proof of concept: we fix our own rounding rule for floating-point computation, rather than reproducing the GPU's arithmetic (so small differences remain).</li>
+<li>A formally verified fast verifier. In addition to a formally verified executable Lean verifier, we provide a fast verifier written in Rust. Using Aeneas, we formally prove that its core logic accepts only what the Lean verifier accepts (surrounding code and low-level speed optimizations are tested but carry no such guarantee). The Rust verifier also compiles to WebAssembly to run in a browser.</li>
+</ul>
+<p>In this post, we provide an overview of this release, report its performance and features, and outline the underlying techniques.</p>
+<p>A note on the cryptography: This release of FlashProve, like the previous one, relies only on a widely used hash function (BLAKE2b), modeled as a random oracle. The design is plausibly post-quantum, and avoids “structured” assumptions such as factoring, discrete logarithms, and lattices. The design uses the hash function only as a “black box,” so replacing it with another one would not require any protocol redesign. The protocol itself remains a research prototype, with no independent security audit.</p>
+<h2>1. System overview</h2>
+<p>This release of FlashProve introduces substantial efficiency improvements and features (architecture hiding, safeguards) that bring provable inference closer to practical use. Here we review the system’s setup and guarantees.</p>
+<h3>Setup</h3>
+<p>FlashProve is a commit-and-prove zkSNARK (zero-knowledge Succinct Non-interactive ARgument of Knowledge) for inference computations. It targets prefill, the phase of inference in which the model processes an already-known token sequence in a single parallel forward pass. By contrast, during decode, tokens are generated one at a time, each requiring its own forward pass conditioned on all preceding tokens.</p>
+<p>One way to use FlashProve is as a recomputation server. In this setup (Figure 1):</p>
+<ul>
+<li>The model provider commits to the secret weights of its model once.</li>
+<li>The model provider’s inference server generates replies as usual.</li>
+<li>A recomputation server, also run by the model provider, reruns the committed model over each batch of prompts and replies and produces a proof using FlashProve’s prover.</li>
+<li>A client runs FlashProve’s verifier on the proof to verify its request.</li>
+</ul>
+<p>This approach has two advantages. First, generation (decode) produces one token at a time, whereas recomputation (prefill) processes the prompt and the whole reply in a single pass, with far higher throughput. Second, it separates serving from proving: the inference server does not need to be modified, and it can run an optimized engine and reply without waiting for a proof. The recomputation server runs the FlashProve prover afterward, off the critical path.</p>
+<p>Zero-knowledge proofs of inference with a recomputation server. The inference server replies to client requests as usual. Separately, the recomputation server takes each prompt and reply and reruns the committed model over them. It then publishes a bound on how far the reply is from the recomputed result, along with a zero-knowledge proof that the bound holds. The client verifies the proof, confirming that the bound between the inference server and recomputation server is acceptably small.</p>
+<h3>Guarantees</h3>
+<p>A cryptographic proof shows that a reply is, on the whole, consistent with what an honest server could have plausibly sent; it does not guarantee a token-for-token match. However, in practice, an honest reply has little room to differ once the sampling seed is fixed. In earlier experiments, a server and a verifier running the same model picked the same token at over 98% of positions. When they differed, there were typically only two or three plausible alternatives. We measure that plausibility using an estimator, in our case the Divergence-From-Reference (DiFR) score (Section 3). In this setting, a cryptographic proof guarantees that the bound on this score is correct, but the score is not a perfect measure (e.g., an honest reply may score badly, and a manipulated one may score well).<sup>1</sup></p>
+<p>Even so, this weaker guarantee is useful in two ways:</p>
+<ul>
+<li>It limits data exfiltration. A compromised inference server could hide data (e.g., model weights) in its choice of tokens. If only some replies pass verification, the server can convey at most the logarithm of the number of passing replies, in bits, without being flagged. Prior work uses this idea to bound exfiltration through recomputation; however, this requires trusting the recomputation server. FlashProve instead uses a cryptographic proof to establish much of that trust.</li>
+<li>It can help detect when a different model has been used. A single proof cannot be taken as a guarantee of the model used. Confidence requires proofs across many tokens and varied prompts, since a model that behaves differently will tend to drift from the committed one. This is statistical evidence that the served model behaves like the committed model. Yet close variants can still pass: in tests we served replies from a 4-bit version of the model and checked them against the committed 10-bit version; on English text, they generally passed (whereas replies from an entirely different model almost never did).</li>
+</ul>
+<h2>2. Performance</h2>
+<p>We have obtained substantial performance improvements over the previous release. We added new functionality through several protocol variants, each specialized for a different use case. Below, we describe these variants and their performance profiles.</p>
+<h3>Protocol variants</h3>
+<p>This release includes three main protocol variants, which differ in data format and in whether they hide architecture.</p>
+<ul>
+<li>Fast variant. The provider commits to model weights quantized to 10-bit integers. The architecture is public, as are some summary statistics of the weights, which are enough to fingerprint the model. This variant prioritizes performance at the cost of sharing information about the model; as such, it is more useful for proving inference of open-source models, where confidentiality of the weights is less critical.</li>
+<li>Architecture-hiding variant. The provider commits to weights quantized to 12-bit integers. The proofs hide the architecture of the model as well as the weights.</li>
+<li>bf16 variant (“exact sums”). The provider commits to the weights in bf16 (a 16-bit floating-point format) without quantizing them for a public architecture. In our prototype, we round numbers differently than GPUs do for floating-point computation. This proof of concept brings us one step closer to floating-point computation for provable inference.</li>
+</ul>
+<p>We discuss the effect of quantization in Section 3 and architecture hiding in Section 4.</p>
+<h3>Efficiency</h3>
+<p>The table below shows the prover's speed (in tokens per second per H100), batch size (how many requests share one proof), how much a client downloads once and per proof, and the verifier's time for Llama 4 Maverick. We use this model for comparison with the previous release of FlashProve; this release supports a broad class of models, as discussed in Section 4.</p>
+<table aria-label="数据表格，可横向滚动查看" tabindex="0">
+<thead>
+<tr>
+<th>Variant</th>
+<th>Request length</th>
+<th>Tok/sec per H100</th>
+<th>Slower than vLLM prefill</th>
+<th>Batch size</th>
+<th>One-time download</th>
+<th>Proof size</th>
+<th>Verifier time</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Previous release (4-bit)</td>
+<td>1k</td>
+<td>110</td>
+<td>94–170x</td>
+<td>1</td>
+<td>6.5 MB</td>
+<td>19 MB</td>
+<td>21 s</td>
+</tr>
+<tr>
+<td>Fast (10-bit)</td>
+<td>1k</td>
+<td>3,680</td>
+<td>3–5x</td>
+<td>344</td>
+<td>6 MB</td>
+<td>23 MB</td>
+<td>0.3 s</td>
+</tr>
+<tr>
+<td></td>
+<td>128k</td>
+<td>430</td>
+<td>18–24x</td>
+<td>1</td>
+<td>11 MB</td>
+<td>47 MB</td>
+<td>0.9 s</td>
+</tr>
+<tr>
+<td>Arch. hiding (12-bit)</td>
+<td>1k</td>
+<td>2,900</td>
+<td>4–7x</td>
+<td>288</td>
+<td>7 MB</td>
+<td>24 MB</td>
+<td>0.3 s</td>
+</tr>
+<tr>
+<td></td>
+<td>128k</td>
+<td>321</td>
+<td>24–33x</td>
+<td>1</td>
+<td>9 MB</td>
+<td>45 MB</td>
+<td>0.7 s</td>
+</tr>
+<tr>
+<td>bf16</td>
+<td>1k</td>
+<td>852</td>
+<td>12–22x</td>
+<td>104</td>
+<td>15 MB</td>
+<td>24 MB</td>
+<td>0.6 s</td>
+</tr>
+</tbody>
+</table>
+<p>Performance benchmarks for each variant on Llama 4 Maverick, compared to the previous release of FlashProve.</p>
+<h3>Context windows</h3>
+<p>The previous release proved requests of about 1k tokens. Longer requests cost more to prove, because attention compares each token with the ones before it. We now support two modes:</p>
+<ul>
+<li>Short (up to 8k tokens): Each request fits on one GPU, and many share a proof. All variants support this mode.</li>
+<li>Long (up to 256k tokens): Each request is spread over several GPUs, and a proof holds about 128k tokens. The fast variant reaches 256k, and the architecture-hiding and bf16 variants reach 128k.</li>
+</ul>
+<p>Figure 2 shows proving speed by request length, and Figure 3 shows the slowdown relative to vLLM's prefill. The fast variant drops from 3,680 tokens/sec at 1k to 247 tokens/sec at 256k, which is still faster than the previous release at 1k. The bf16 variant speeds up at the switch to long mode (from 374 to 534 tokens/sec) because its long mode avoids committing to every attention score.<sup>2</sup> These long bf16 speeds are best cases: in long, multi-turn chats, the prover often falls back to a much slower method. The verifier can also see that a fallback happened, which reveals at most one bit about the weights and the texts in the batch.</p>
+<p>These numbers are relatively optimistic. Real traffic costs more, since requests are padded and chat history is proved again at each turn. On synthetic loads, the fast variant took 6–16 times vLLM's serving time for chats and 160–190 times as long for long agent sessions.</p>
+<p>Proving generally slows as requests get longer. Every point shown is faster than the previous release was at 1k tokens. Long bf16 fell back on over half of test batches at 128k in one run.</p>
+<p>The cost of producing a proof, relative to running the model. With integer weights, the shortest requests take several times longer to prove than to prefill, and the overhead grows with context length.</p>
+<h3>Comparison with the previous release</h3>
+<p>Previously, we ran the prover on one H100 rather than eight, and produced one proof per request rather than per batch. The proved statements were different, namely that the next token after the prompt was the model's greedy choice (a DiFR option existed, but only for greedy replies).</p>
+<p>We now take whole replies from vLLM, either greedy or sampled from a seed fixed in advance, and prove a bound on their DiFR score, which is weaker than an exact match (Section 3). We previously reported costs of 70 to 95 times vLLM's, at low and high load, respectively; we have since found a faster vLLM setup for high load (pipeline instead of tensor parallelism), against which the high-load figure climbs from 95 to about 170.</p>
+<h2>3. Native inference vs. proved inference</h2>
+<p>Our previous release, like much prior work on zero-knowledge proofs of inference [zkLLM, zkGPT], proved only integer-quantized models, whereas models in production typically run in floating point. This difference is part of a broader distinction between native inference, the computation performed by the provider's inference engine (e.g., vLLM) when it generates a reply, and proved inference, the computation that a proof certifies. Ideally, the two would coincide, but they differ both because of floating-point versus integer representations, and because of subtle nondeterminism in GPU arithmetic. Below, we discuss this gap, how it manifests in our proof system variants, and why the resulting guarantees are meaningful.</p>
+<h3>Nondeterminism in inference</h3>
+<p>Running the same model twice on the same request can produce slightly different logits. Floating-point addition and multiplication are not associative, so the result of a matrix product depends on the order of operations. This order is not fixed, as it varies with GPU type, number of GPUs, and batch size. The resulting differences are tiny, but they can be amplified by discrete decisions in the model. For example, in a mixture-of-experts (MoE) layer, a difference in the last bit may route a token to a different expert.</p>
+<p>A second source of discrepancy is that a server generates a reply one token at a time (decode), whereas a proof is about a single pass over the prompt and its reply (prefill). By default, an engine does not perform the same sequence of operations in the two cases.</p>
+<p>Some sources of nondeterminism can be eliminated with enough engineering effort. Recent work reports bit-exact reproducibility with small overhead, provided that the hardware and the composition of each batch are known. However, across the industry, inference is still often nondeterministic. Therefore, in this release, we treat some nondeterminism as inherent to native inference (we use an unmodified vLLM) and accept a small deviation between native and proved inference.</p>
+<h3>Choosing which computation to prove</h3>
+<p>Since some deviation is unavoidable, we have some freedom in which computation we prove. The choice comes down to which weights the provider commits to and how the arithmetic on those weights is defined.</p>
+<p>In this new release, the two integer variants quantize the weights to 10 bits and 12 bits, respectively, and perform computation over the integers, with scaling and rounding rules that are fixed as part of the quantization. However, quantization can change the behavior of the model. Mild quantization is usually harmless in practice (4-bit models remain trustworthy; 3-bit models do not), but a model can be built to behave well in full precision yet maliciously once quantized, even to 8 bits. At 10 and 12 bits, deviations from native inference on typical responses are mild (see Figure 4). We cannot rule out models tailored to misbehave at these precisions.</p>
+<p>Our bf16 variant avoids quantization altogether: the provider commits to the weights exactly as released. While this avoids quantization error, a different subtlety arises. "Floating-point inference" is not a single, well-defined computation, because its result depends on the order of operations and on where intermediate results are rounded, and different engines (and different GPUs) make different choices. We fix a rule: we choose to compute every sum of products exactly (over the reals) and to round the result once to the nearest bf16 number (see Section 7). The result of this rule does not depend on the order of operations, but it is not the rule that a GPU follows, since a GPU rounds after every operation. We consider this acceptable because, as discussed above, native inference will deviate from whichever rule we fix anyway.</p>
+<h3>Measuring the deviation</h3>
+<p>Any deviation allowed by a proof system may be exploited by an attacker, so it is important to quantify it. To this end, we let vLLM generate replies in bf16 and then recompute the same tokens with each variant (4-bit, 10-bit, 12-bit, our bf16 rule). At every position, we compare the two next-token distributions and record the largest difference in the probability of any token (the L∞ distance). Unlike top-token agreement, this metric takes the whole distribution into account, and errors cannot average out. We use this metric only to compare variants; a cryptographic proof bounds a related quantity, the DiFR score, which we define below.<sup>3</sup></p>
+<p>The deviation that we measure has two sources, corresponding to the two discussions above: the nondeterminism of native inference, and our choice of weights and arithmetic. To distinguish them, the figure below shows (in grey) how much vLLM’s output differs when it recomputes its own replies on a second server, which captures the first source alone. The colored lines show our variants, which are affected by both sources.</p>
+<p>The new variants stay nearly as close to native inference as vLLM does to itself on a second server (grey), and much closer than the previous release.</p>
+<p>The two graphs show that the new variants are much closer to native inference than the previous release. Going from 4-bit to 10-bit weights reduces the 99.5th percentile of the deviation from 0.64 to 0.22. The remaining deviation is comparable to the nondeterminism of native inference itself, since vLLM recomputing its own replies on a second server gives 0.19 at the same percentile (on long requests, 0.16 against our 0.19). Additional precision helps little at this point, as the 10-bit, 12-bit, and bf16 variants land in nearly the same place (bf16 ties with 10-bit integers in the tail, and is 9–24% closer to float32 on typical tokens in an earlier test). These results come from a single run on a single model, and some types of text (e.g., code) can fare worse. Moreover, the grey baseline depends on the deployment, as vLLM agrees with itself more closely when a single server performs both steps.</p>
+<p>In general, a smaller deviation comes at a higher proving cost. The bf16 variant is a case in point: it is about 4.3 times slower than the fast variant, yet by the metric above it is no closer to native inference in the tail. We nevertheless include it, as a research proof of concept, for two reasons. First, the provider commits to the weights as released, so there is no intermediate quantized model whose faithfulness has to be assessed separately. Second, any proof that matches native inference exactly (see below) will have to operate on floating-point weights and prove floating-point rounding, and the techniques behind this variant do both.</p>
+<h3>Guarantees of a cryptographic proof</h3>
+<p>Because of the deviation between native and proved inference, we cannot require a proof to show that the reply equals the output of proved inference token by token. Instead, a proof establishes an upper bound on the DiFR score of the reply, which is an estimate of how far the reply is from the choices of proved inference. Roughly, for each token of the reply, we consider the difference between the logit of the token that proved inference would choose at that position (given the prompt and the reply so far) and the logit of the token that was sent. (For sampled replies, the logits include sampling noise derived from a seed that is fixed in advance.) The score is the sum of these differences over the reply, where each difference is capped at a fixed value. A bound of zero means that the reply is exactly the output of proved inference, whereas a larger bound allows the reply to depart from it accordingly. The provider declares a bound from a public list, the proof shows that the declared bound holds, and the client then compares the average score of a group of replies against an empirically chosen threshold.</p>
+<p>A proof confirms that the reply is close to what the committed model would produce under proved inference. However, an attacker could still steer outputs in subtle ways while remaining close to the proved inference. Closing this closeness gap would eliminate an attacker’s ability to manipulate outputs, but is left to future work. Likewise, a proof does not tell a client whether the served model was quantized: in our tests, a 4-bit version of the same model generally passed in English.</p>
+<h3>Toward exact agreement</h3>
+<p>The situation would change qualitatively if native inference were deterministic and proved inference matched it bit for bit. An inference proof could then assert equality, which could be checked for tokens or any other value in the computation (e.g., by comparing a hash of the model's internal state [Cankaya 2026, Arun et al. 2025]). This is particularly relevant for outputs that are not tokens, such as the safeguard probes discussed in Section 5, which compute a score from the model's activations. Although the effect of numerical noise on tokens is by now reasonably well understood, its effect on such values is not, and we expect them to be more sensitive. We leave exact agreement to future work.</p>
+<h2>4. Architecture hiding</h2>
+<p>The previous version of FlashProve achieved weight hiding: the verifier does not learn any information about the committed weights from a proof. We did not aim to hide the model architecture, which was public. In practice, the architecture of a closed-weight model is almost as closely guarded a secret as the weights themselves, because it reveals valuable information about how the model was developed.<sup>4</sup> This information may allow competitors or malicious actors to train models with comparable performance at lower cost than the provider (who had to discover the architecture through costly experiments).</p>
+<p>There are further implications for AI security. With layer sizes, attackers can estimate the compute that the provider spends on each token, opening the door to timing-based side-channel methods for weight exfiltration. For these reasons, we’ve extended FlashProve to achieve architecture hiding: proofs are designed to keep the architecture secret.</p>
+<p>One approach to architecture hiding would be to prove statements of the form “the prover has committed to a Python program, and that program (when run on the given input) outputs the claimed value.” This would entail proving computations about a “universal circuit” and is roughly the approach followed by zero-knowledge virtual machines (zkVMs). This method has strong hiding properties, since the committed program could be any model (or, indeed, any Python program). However, this would incur substantial costs: since the prover has to support arbitrary programs, it cannot optimize for the computational structure we expect to see in LLMs. Therefore, we aim for a slightly weaker hiding property, hiding the model architecture within a class of possible LLM architectures.</p>
+<p>The initial setup fixes a class of architectures. The prover can then make a hiding commitment to a model chosen within this class. The class is described by the types of layers that a model may contain (e.g., attention, feed-forward, mixture of experts, and state-space) and by upper bounds on the number of layers, their width, and the number of attention heads and experts.</p>
+<p>The commitment and proofs hide the model's layers and sizes. Someone who sees only the commitment and the proofs should not be able to tell which model of the class produced them. We provide formal proofs only for the protocol (the GPU code remains unproven); these proofs do not cover the replies themselves, their scores, safeguard results or timing, which can still be used to identify the model.</p>
+<p>Architecture hiding in three steps. A public menu lists the building blocks and size limits that a model may use. The provider composes its model from this menu and commits to it. The commitment and proofs are designed to show that the model comes from the menu without revealing which choices were made. For simplicity, the figure shows the reply as the model's exact output. In practice, a proof shows that the reply is close to what the committed model would produce (Section 3).</p>
+<h3>How we achieve architecture hiding</h3>
+<p>The architecture class is specified via FlashCard, a Python-inspired domain-specific language (DSL) that mimics standard ML libraries. FlashCard lets users build larger models from a set of supported blocks. It supports transformer models built like Llama 4 Maverick, where every layer consists of attention followed by a feed-forward block or a mixture of experts. It also supports hybrids built like NVIDIA's Nemotron 3 Super, where some layers use a state-space (Mamba) layer instead of attention and the experts work in a lower dimension ("latent" experts).</p>
+<p>FlashCard allows defining a class of models, that is, a set of models with different architecture choices. The provider can commit to any model in the class, and the proof does not reveal which architecture was chosen. The class is flexible enough to be exponentially large, supporting many private choices of the model architecture.</p>
+<p>For concreteness, we describe a class containing multiple models, similar to Llama 4 Maverick and Nemotron 3 Super. The class contains 2¹⁰⁸ members, including these two models.</p>
+<pre><code class="language-plaintext">model LlamaLike {
+  ...
+  private d_model &lt;= 5632
+  private heads &lt;= 512
+  private kv_heads &lt;= 32
+  private d_ff &lt;= 32768
+  private experts &lt;= 256
+  private d_expert &lt;= 8192
+  private depth &lt;= 48
+
+  attn = Attention(heads = heads, kv_heads = kv_heads, head_dim = 128, ...)
+  mlp = MLP(hidden = d_ff, ...)
+  half = MLP(hidden = d_expert, ...)
+  moe = MoE(experts = experts, top_k = 1, ..., expert = half, shared = half)
+
+  layers = depth * [[attn, mlp | moe]]
+}
+
+model NemotronLike { ... }
+
+model Class = LlamaLike | NemotronLike
+</code></pre>
+<p>In this example, the <code>LlamaLike</code> block defines a model architecture class, and each line that starts with <code>private</code> declares a model parameter that stays hidden. The <code>layers</code> line combines multiple blocks of the specified sizes: the model has <code>depth</code> layers, each of which is <code>attn</code> followed by either <code>mlp</code> or <code>moe</code> (each with its own parametrization).</p>
+<p><code>NemotronLike</code> defines a second model architecture, and the last line describes a larger <code>Class</code> that is the union of the two architecture classes. The proofs therefore hide the model’s size, the blocks its layers use, and its kind.</p>
+<p>FlashCard contains only the blocks that our prover supports. Users can narrow the class by choosing smaller upper bounds or fewer alternatives, but they cannot introduce a new type of block. A FlashCard DSL program with nothing private describes a single public architecture (which is trivially architecture-hiding within that class, and still weight-hiding).</p>
+<h3>Technique</h3>
+<p>To prove statements about a class instead of a single architecture, we rely on an idea that FlashProve already used to hide which expert in the MoE layer attends to a token. The prover commits to the choice of expert as a vector of zeros and ones, and the verifier checks the chosen expert's computation as a sum over all experts, weighted by the entries of this vector.</p>
+<p>We now treat the whole architecture in this way. Together with the weights, the provider commits to binary vectors that describe the chosen model. The provider proves once (in the commit phase) that these vectors describe a model of the class. The verifier then checks the computation as if the model had the maximum number of layers and every layer contained all the allowed types at their maximum size, with each of these parts multiplied by its entry in the committed vectors. The parts that the provider's model does not have are multiplied by zero, so they do not change the output, as if the model were padded with zeros.</p>
+<h3>Cost</h3>
+<p>The performance impact of architecture hiding is modest. On Llama 4 Maverick, the prover handles about 21% fewer tokens per second when the architecture is hidden than when it is public, and a proof of about the same size covers about 16% fewer requests. The comparison is not exact, because the runs with a hidden architecture also used a more precise integer version of the model. Nemotron 3 Super is proved at about 80% of Maverick's speed per GPU.</p>
+<h2>5. Proof of safeguards</h2>
+<p>As models become more capable, the potential for misuse grows. One way to prevent misuse is by running safeguards, such as Llama Guard [IUCR23] and Constitutional Classifiers [STMW25], which flag harmful exchanges by reading prompts and responses. However, only the provider can check that a safeguard ran as claimed, and disclosing how the safeguard works makes it easier to evade. Yet it would be valuable to certify that safeguards were enforced when generating responses. For example, a government may want assurance that the model provider applied a certain safeguard; a lab whose model is served on someone else's hardware may want the same assurance from its host.</p>
+<p>This calls for proofs that show safeguards ran, without revealing their contents. Efficient proofs of inference already contain most of what we need to support this capability, and FlashCard lets us place constraints, such as safeguards, on the computation. When the provider commits to the weights, it also commits to the safeguard and fixes in advance which of its results will be revealed. The proof then shows that the committed safeguard produced the revealed results when evaluated on the committed model's run over a given prompt and response.</p>
+<p>We support two types of safeguards: probes, which apply a linear function to the model's activations [AB16, CWWP26, KEWC26] and LLM-based safeguards, which ask a model whether the exchange is harmful [IUCR23, PHHP23]. The safeguards in the repository are placeholders that demonstrate this mechanism. A proof confirms that the committed safeguard ran, but not how effective it is.</p>
+<p>Proving that safeguards were applied is increasingly feasible, whether with zero-knowledge proofs or with a lighter form of attestation. Such proofs also raise questions that we have only touched on here, including:</p>
+<ul>
+<li>Who should be able to see a safeguard's results?</li>
+<li>Does every request need a proof, or is a sample enough?</li>
+<li>How can others trust a hidden safeguard (e.g., by proving how it was trained)?</li>
+</ul>
+<p>These questions deserve a fuller treatment than this post can give them, and we would be glad to see others work on them.</p>
+<h2>6. Techniques for a more efficient protocol</h2>
+<p>The efficiency improvements (in prover tokens/sec and in verifier time) described in Section 2 are due in large part to improvements in the underlying cryptographic protocol. As in the prior release of FlashProve, we follow the standard paradigm of constructing an interactive oracle proof (IOP) for inference computation. We use the sumcheck protocol [LFKN92] to turn the correctness of a computation trace of inference (the record of the forward pass) into linear claims on polynomials, and we use a proximity test with linear constraints [CFW26] to check these claims.</p>
+<p>Compared to the previous release, we change several aspects of how we apply this paradigm: (1) we write the computation trace in bits; (2) for most bits of the trace, which are determined by other values, the prover commits only to short checksums; and (3) we rely on preprocessing to save online verification time. We discuss each below.</p>
+<p>(1) Replacing lookups with a longer trace of bits. In both versions of FlashProve, the trace of the forward pass is a sequence of entries, each of which is a single element of a finite field. In the previous version, an entry held an integer value of the computation (the value after a matrix product, a rounding, or a nonlinearity), and all bits were stored together in a shared field element. In the new version, an entry holds a single bit of such a value, so it is the field element 0 or 1. An integer value also consists of bits, but each bit is now an individual field element.</p>
+<p>The sumcheck protocol handles constraints that are low-degree polynomials in the entries of the trace. The previous version of FlashProve had integers as the entries of the trace. Over integers, nonlinearities like SiLU are reduced to high-degree polynomial approximations, which makes them less efficient to prove natively using sumcheck, and they were instead handled by lookups. In this version, the bits allow us to express such nonlinearities as much lower-degree polynomial approximations, improving efficiency.</p>
+<p>The tradeoff is that the trace has many more entries, with one field element for each bit rather than one for each integer value. We would be worse off if the prover committed to every entry of the trace as a field element (as is typical, and as the previous version did). However, most bits of our trace (about 93% in the variant with 10-bit integer weights) are determined by the weights and by the remaining bits of the trace, in the way that the binary digits of a number are determined by the number. This allows the prover to commit to them at a much lower cost, as we explain next.</p>
+<p>(2) Encoding less via checksums. In the previous version of FlashProve, the provider committed to the trace by encoding it over a large finite field with a Reed–Solomon code (and hashing the encoding) to pin it down before the verifier's challenges. This new release builds on the observation that encoding all of the trace is redundant, because most of its bits (binary digits of intermediate values, remainders of roundings, flags of comparisons) have a single valid value once the weights and the remaining bits are fixed. For bits that are determined in this way, the prover commits only to a short linear checksum, inspired by the batch verification protocol for unique witnesses in [RRR16]. The remaining bits, which include the output of every layer, are still encoded with a Reed–Solomon code, over a binary field in which a single element holds many bits. However, the constraints are equations between integers that we check modulo a large prime, so the prover also proves that the bits in this encoding are the bits that appear in the constraints.</p>
+<p>More specifically, we arrange the bits that are committed to by a checksum in a matrix X, with a column for each small group of values and a row for each of their bits, so that the model’s constraints on these bits can be checked column by column. Instead of encoding X, the prover computes a checksum of each row and encodes only the checksums Y = XA, where A is a fixed, sparse, randomly generated integer matrix. The checksum of a row is much shorter than the row, and since X holds only bits, the prover computes it with integer additions and no field arithmetic. The sumchecks then reduce the constraints on X to claims on a single linear combination u of its rows, with coefficients given by the verifier's challenges, and the prover sends a Reed–Solomon encoding of u. There is no encoding of X to compare u with, so the verifier checks u in two other ways.</p>
+<p>The first check uses the checksums. Taking checksums is a linear operation, so the checksum of u, namely uA, has to equal the same combination of the rows of Y.</p>
+<p>The second check uses a random sample of the columns of X. The verifier picks a small fraction of the columns, and the prover encodes these columns in the same way as the remaining bits. The prover then proves that the sampled columns satisfy the constraints of the model, and that they are consistent with u (that is, the same combination of a column’s entries gives the entry of u in that column).</p>
+<p>Committing to checksums instead of the whole trace. Before, the prover encoded every value of the trace. Now the trace is written in bits, and for the bits that the rest determines, the prover encodes only a checksum of each row, one random combination of the rows, and a random sample of the columns.</p>
+<p>Surprisingly, these two checks suffice. The checksums are much shorter than X, so many different matrices have the same checksums. However, we generate A so that any two such matrices differ in many columns. Consequently, if the prover's matrix differs from the valid matrix in only a few columns, the checksums determine it, and the prover is as committed to it as it would be by an encoding of X. If it differs in many columns, then with high probability the sample contains one of them. For such a column the prover has no answer that passes the second check: the bits that it used do not satisfy the constraints, since each column has a single valid value, and the valid bits are not consistent with u.</p>
+<p>(3) Faster verification from holography. In the previous version of FlashProve, the verifier had to go over a public description of the computation being proved (the layers of the model and their sizes) for every proof. In the new version, this description also includes the checksum matrix described above, which is quite large. To make the verifier efficient, we add a preprocessing step, a standard technique known as holography [BFLS91, S19, CHMMVW20, COS20, CY24]. In this setting, an algorithm called an indexer goes over the description once and outputs a short verification key, and from then on the verifier works with the key alone.<sup>5</sup> In each proof the prover then does the work that the verifier used to do on the description and shows, with a few additional sumchecks, that it was done correctly relative to the key. Since the sample is a fixed fraction of the columns, the verifier's running time still grows linearly with the size of the trace. The indexer is independent of the secrets (such as the weights), so a client can run it once on its own, in hours on a CPU server, and use the same generated key for all future verifications.</p>
+<h2>7. Techniques for floating-point computations</h2>
+<p>As discussed in Section 2, this new release includes, as a research proof of concept, a variant that works directly with the released weights in bf16, with no quantization. Recall from Section 3 that, for this variant, we chose a computation in which the order of operations does not matter: we round (to the nearest bf16 number) at a few fixed points in each layer (e.g., the output of attention), and between these points we compute sums and products over the real numbers.</p>
+<p>Since we do not round along the way, the numbers in this computation can have many more bits than those in the integer variants. For example, a product of two bf16 numbers can be as small as 2⁻²⁶⁶ and almost as large as 2²⁵⁶, so a sum of such products may need all the binary digits between these two extremes, which is more than 500 bits. With numbers of this size, two parts of the protocol that we use in the integer variants (Section 6) become too expensive: (1) the prime modulo which we check the equations of the computation, because it has to be larger than the numbers in these equations; and (2) the proof of each rounding, because the prover commits to every bit of its remainder. We change both, as explained next.</p>
+<p>(1) A random second prime. We check the equations between the values of the computation modulo a prime. For the integer variants, we picked a prime large enough that values do not wrap around, so an equation that holds modulo the prime also holds over the integers. The values of the bf16 computation become integers when we multiply them by a suitable power of two, but a prime larger than these integers would need more than 500 bits and would make the prover's arithmetic much slower. With the prime of the integer variants, these integers wrap around, and a dishonest prover, who knows this prime in advance, could commit to values that satisfy an equation modulo the prime but not over the integers. Therefore we check the equations that involve these large integers modulo a second prime of similar size, which the verifier samples at random only after the prover has committed to the values [CH24, GWHD25]. If an equation does not hold over the integers, its two sides differ by a nonzero integer, which is fixed by the committed values before the second prime is sampled. The equation still holds modulo the second prime only if this prime divides the integer, and since few primes of this size do, this happens with very small probability.</p>
+<p>(2) Batching remainders. In the integer variants, the prover commits to the bits of the remainder of every rounding, but in the bf16 computation, a remainder would have hundreds of bits. However, to prove a rounding, we do not need to know its remainder exactly, only that it lies in a known interval. It suffices for the prover to commit to its leading bits and their position. A dishonest prover could then commit to other bits, so we also have to prove that the uncommitted part of the remainder is smaller than the committed part. For a single rounding, this does not help because the uncommitted part is itself hundreds of bits long, and the prover would again have to commit to hundreds of bits to bound it. However, we do not have to bound these parts one by one: a bound on the sum of their squares, over a few thousand roundings, is also a bound on each of them. For this one bound, the prover commits to a single number of hundreds of bits for all of these roundings together, rather than one for each.</p>
+<h2>8. Trusting Claude’s work</h2>
+<p>FlashProve’s protocol and implementation were largely designed and written by Claude under human direction; the protocol's structure and many of its ideas come from Alessandro Chiesa, Giacomo Fenzi, and Guy Weissenberg. Our confidence is based on formal verification and testing. AI agents ran the tests and code audits below, and there has been no independent security audit.</p>
+<ul>
+<li>Soundness. In the random oracle model, Lean proves that if a proof is accepted, the stated score and safeguard results are true for the committed weights. We used Aeneas to translate the core of the Rust verifier into Lean and prove that it accepts only what the Lean verifier accepts. These guarantees hold only for verifier programs produced by our trusted Lean generator, which clients can rerun or take from our published list.</li>
+<li>Completeness. Lean proves that an idealized prover, written in Lean, gets valid requests accepted (except in long-context bf16, where it can refuse a batch and fall back to a slower method). The GPU prover is tested, but not proved.</li>
+<li>Zero knowledge. The Lean proofs apply to the prover’s protocol, rather than code, and prove that the idealized protocol reveals nothing about the weights, beyond information you can gain from the replies themselves. We did test that the GPU code does hide the weights, and we found no clear leaks. These tests cannot rule out very small leaks; in one of 15 checks at 128k tokens, a classifier told two models' proofs apart slightly better than chance, most likely by luck.</li>
+</ul>
+<p>In this new release, the headline theorems are in terms of a DiFR score instead of exact token outputs. Moreover, since we prove completeness, soundness, and zero knowledge for multiple protocol variants, we modified abstractions in the Lean statements to avoid duplicated work.</p>
+<p>The biggest trust gap in any formal verification guarantee is ensuring that the formal statements express what we want them to, which ultimately requires a careful human audit. We provide an audit tool to help (download and open in a browser).</p>
+<p>Protecting against adversarially written protocols. Even with formally verified guarantees, there can be subtle cryptographic pitfalls. Since the model is under substantial optimization pressure, the specification has to avoid “reward hacks”: loopholes that allow the model to write extremely fast code that satisfies the security properties but does not solve the intended problem. These are less likely to arise in human-written cryptography.</p>
+<p>One such risk, which we did not consider in our previous release, is that our specification requires a Lean proof that the protocol is secure in the random oracle model (ROM). Replacing a random oracle with a concrete hash function can lead to an insecure protocol, specifically through the Fiat–Shamir compilation step [Bar01, GK03, CGH04, BBHMR19, BHK26, KRS25, Fen26]. Known examples of such insecurities occur in contrived protocols, or “natural” protocols invoked on specially chosen inputs that appear difficult to obfuscate. These problems are not expected to arise in open-source, human-designed systems. Establishing useful conditions that provably avoid such problems remains an active research direction; see, for example, [KRS25] and the references therein.</p>
+<p>In principle, a coding agent may find a way to write a very fast protocol that satisfies the Lean ROM-based security properties and the completeness software tests, but whose verifier does not have real-world soundness. Because our verifier is open source, we can audit the code<sup>6</sup> to gain some assurance that there is no such break. Without this auditability (in particular, for closed-source verifiers), AI-generated cryptographic protocols should not be trusted based only on Lean ROM-based security.</p>
+<h2>9. Limitations and open problems</h2>
+<p>FlashProve is a research prototype. A proof shows only that a reply is close to the committed model's, which leaves an attacker room to steer outputs (Section 3). The GPU prover's hiding is tested but not Lean-proven, replies and timing can still identify a model, and FlashCard covers only the blocks our prover supports (Section 4). The protocol, Lean statements, and code have not had an independent security audit, and conditions under which Fiat–Shamir is provably safe remain an active research direction (Section 8).</p>
+<p>Beyond these limitations, much of what would make provable inference most useful remains to be built. We would be glad to see others work on these directions.</p>
+<ul>
+<li>Closing the gap to native inference. Exact agreement would need deterministic inference and proofs that match it bit for bit. In the meantime, better estimators than DiFR could narrow the gap.</li>
+<li>Proofs of evaluation. Today, a reported evaluation score is typically taken on trust. Instead, one could hope to use proofs of inference to show that the committed model achieved the reported score on a committed dataset. This would tie the model that was evaluated to the one being served. Extending zero knowledge to hide even the prompt would enable keeping the dataset secret.</li>
+<li>Auditor tooling in zero knowledge. Two parties that do not trust each other can agree on an AI auditor that reads private data and reveals only its answers to agreed-upon questions. An earlier proposal relies on trusted hardware to ensure that the auditor answers correctly. Proving the auditor's run in zero knowledge could reduce that reliance while still hiding the model. Doing so in practical settings would require proving an agent's tool calls as well as its model's replies.</li>
+<li>Provable training. A commitment fixes which weights were used, but says nothing about where they came from. Proving how a model or a safeguard was trained, and on what data, would give others a reason to trust one that they cannot see. Safeguards such as probes are small, and may be the practical place to start.</li>
+<li>Proving what did not run. Proofs of inference help show what a server ran, but they do not make claims about what did not run, such as undeclared training. Proofs of useful work [BRSV17], recently for matrix multiplication [KSW25], could allow a provider to show that it expended a certain amount of compute on a useful task. Combined with methods like memory accounting, a provider could convince an auditor that it used up nearly all of its compute and memory, leaving few resources for anything else.</li>
+</ul>
+<p>More immediately, a valuable direction is building production systems for provable inference. FlashProve remains a research prototype, and deployment requires making decisions about how the model commitment is published, which requests are proved, which hardware runs the prover, and how and when clients check proofs.</p>
+<h2>Footnotes</h2>
+<p>01 There are pathological choices of weights that would let any greedily decoded token stream pass. We assume some external check attaches weight commitments to real models to prevent this.</p>
+<p>02 We note one peculiarity: one curve goes up, as the bf16 variant is faster at 16k than at 8k (534 vs. 374 tokens/sec). This is because it trades exactness for speed in long mode. In short mode, each attention score follows our exact-sum rule (Section 3), and the prover commits to every score. In long mode, there are too many scores for that, so we round each product in a score to a fixed precision, which lets us use a cheaper proof that does not commit to any individual score. In a small test, we saw no loss in accuracy, but the two modes compute slightly different functions, and long-mode proofs are larger (about 45 MB instead of 24 MB).</p>
+<p>03 We discuss two metrics, the L∞ norm and DiFR. We care most about the likelihood of each token, given a fixed sampling seed, under normal types of nondeterminism (the fixed-seed sampling likelihood). DiFR is a cheap proxy for this that we can prove. But DiFR is zero wherever the two computations pick the same token, which they do at most positions, so it takes many samples to tell variants apart. The L∞ distance uses the whole distribution at every position, so it varies more smoothly and, in our experience, needs fewer samples.</p>
+<p>04 OpenAI's report on GPT-4, for example, states that it “contains no further details about the architecture (including model size),” citing “the competitive landscape and the safety implications of large-scale models” [Ope23]. When researchers recovered the width of gpt-3.5-turbo through its API, the number was withheld at OpenAI's request, and OpenAI and Google changed their APIs to defend against the attack [CPD+24].</p>
+<p>05 Our verifier is a small virtual machine, which lets one program serve all variants without too much code duplication. Each key also includes a generated description of the verifier side of the protocol, which is sent in the clear.</p>
+<p>06 The Fiat–Shamir audit must also cover the Lean definition of the IOPs, their parameters, and the generator that compiles them into verifier programs. So far, AI agents have scanned only parts of these and found no break.</p></div>
+</section>
+<footer class="source-box"><span>内容来自原作者；中文为乔木风格改写，非逐字翻译。</span><div><a href="https://www.anthropic.com/research/progress-on-flashprove" target="_blank" rel="noopener noreferrer">打开原文 ↗</a><a href="https://x.com/AnthropicAI/status/2133985631860846733" target="_blank" rel="noopener noreferrer">相关链接 ↗</a></div></footer>
+</article></body></html>
