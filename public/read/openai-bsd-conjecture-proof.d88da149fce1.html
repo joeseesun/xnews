@@ -1,0 +1,59 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><title>三个月解出三道千禧年难题，OpenAI攻克BSD猜想，MIT数学家次日凌晨完成Lean验真 · X News</title><meta name="robots" content="noindex"></head><body><article class="article-reader" data-article-id="openai-bsd-conjecture-proof">
+<a class="article-back" href="/">← 返回选刊</a>
+<header class="article-header"><p class="article-kicker">Joseph Howlett (Scientific American) / 文章</p><h1>三个月解出三道千禧年难题，OpenAI攻克BSD猜想，MIT数学家次日凌晨完成Lean验真</h1><p class="article-dek">OpenAI在GitHub放出近千页论文与Lean证明，解决克雷百万美元悬赏版本的贝赫和斯维纳通-戴尔猜想；MIT数学家Andrew Sutherland独立验真通过。背后新工具「算术张量几何」也引发对椭圆曲线密码学前景的关注。</p><div class="article-meta"><time datetime="2026-12-21">本站收录 2026年12月21日 · 周一</time><span>原文发布 2026年12月20日 · 周日</span><span>原作者：Joseph Howlett (Scientific American)</span><span>中文改写：<a href="/about">X News · 乔木</a></span><span>OpenAI · mathematics · Millennium Prize · Lean · cryptography</span></div></header>
+<nav class="reader-tabs" aria-label="文章版本与来源"><div data-tabs><a href="#rewrite" id="tab-rewrite" data-view="rewrite">乔木改写</a><a href="#original" id="tab-original" data-view="original">原文</a></div><a class="reader-source" href="https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/" target="_blank" rel="noopener noreferrer">原文链接 ↗</a><button type="button" class="reader-prefs-text" data-reader-prefs-toggle title="阅读设置：背景、字体、字号、行距、版心" aria-label="阅读设置" aria-expanded="false">Aa</button><div class="reading-position" hidden><progress max="100" value="0" aria-label="当前版本阅读进度"></progress><span data-reading-percent aria-hidden="true">0%</span></div></nav>
+<section class="reader-panel" id="rewrite" data-reader-panel="rewrite" aria-label="乔木改写"><h2 class="section-heading">乔木改写</h2><div class="prose"><p>克雷数学研究所悬赏百万美元的七大千禧年难题，如今只剩两道还完全屹立不倒。2026年之前，人类独立解出的只有一道；而从今年9月算起，AI已经连续攻克了三道，还在第四道上拿下了关键进展。</p>
+<p>2026年12月19日周六晚，OpenAI在GitHub仓库openai/math放出了一份接近1000页的论文和配套Lean形式化证明，宣布攻克数论领域的重磅难题「贝赫和斯维纳通-戴尔猜想」（Birch and Swinnerton-Dyer conjecture，简称BSD猜想）的百万美元悬赏版本。<strong>不到一天后的周日美东时间凌晨1点左右，麻省理工学院（MIT）数学家安德鲁·萨瑟兰（Andrew Sutherland）完成了独立验证，确认这份Lean证明逻辑无误。</strong></p>
+<p>OpenAI首席执行官山姆·奥尔特曼（Sam Altman）和总裁格雷格·布罗克曼（Greg Brockman）随即在X上转发了论文链接。OpenAI推理研究员诺姆·布朗（Noam Brown）评论称，数学界多年稳定的大模型进展，在能力越过人类顶尖水平后发生了突然相变，大语言模型在约三个月内解出了三道千禧年难题，而机器人、生物学和AI研究本身正在出现同样的稳定推进曲线。</p>
+<h2>一道诞生于1960年代早期计算机实验的猜想</h2>
+<p>BSD猜想研究的对象叫椭圆曲线，写出来非常简洁，比如 y² = x³ - x。把满足等式的有理数 x 和 y 找出来，这些解构成的结构却极其精妙，数学家已经琢磨了数千年。</p>
+<p>1960年代，英国数学家布莱恩·贝赫（Bryan Birch）和彼得·斯维纳通-戴尔（Peter Swinnerton-Dyer）借用剑桥大学的早期计算机，在多条著名椭圆曲线上尽可能多地穷举有理数解。他们惊讶地发现，这些解背后藏着比前人想象深得多的规律，并写下了一个宏大的公式，推测所有椭圆曲线的解都服从它。萨瑟兰把BSD猜想称作自己整个学术生涯的指路明灯，并形容那个公式「美得不可能为假」。</p>
+<p>OpenAI这篇论文的摘要写得很克制：证明了每一条有理数域上的椭圆曲线，其有理点群的秩（rank）等于对应的L函数在 s=1 处的零点阶数。<strong>《科学美国人》特别指出，这份成果并没有证明贝赫与斯维纳通-戴尔当年写下的完整公式（更强的首项系数公式仍属进一步猜想），但它已经完整解决了克雷数学研究所悬赏条文所规定的「秩相等」版本。</strong></p>
+<p>按照OpenAI在openai/math仓库说明中的披露，这批数学手稿和证明产物来自一个未公开命名的OpenAI内部模型；仓库目前已经收录了756份手稿，归为381个主题族，OpenAI将其定位为原始研究数据，而非润色定稿的学术论文，并表示署名与优先权问题完全交由数学界评判。</p>
+<h2>背后工具叫「算术张量几何」，连NSA都在月初提前预警</h2>
+<p>椭圆曲线解的结构，正好是椭圆曲线密码学（ECC）的数学地基，比特币和许多现代加密系统都靠它守门。</p>
+<p>BSD猜想本身被证明，目前并没有已知的直接破密后果，毕竟绝大多数数学家早就默认它成立。<strong>真正让安全界神经紧绷的，是AI为了证明它所组装或发明的新数学工具，这些工具带来了对椭圆曲线整体结构更深一层的理解，长远来看可能动摇椭圆曲线密码学的根基。</strong> 2026年12月2日，美国国家安全局（NSA）就曾公开敦促公众尽快迁离椭圆曲线密码学等传统方案，据报道，背后原因正是AI实验室当时尚未公开的数学突破。</p>
+<p>至于AI到底用了什么新武器，《科学美国人》提到，它似乎源自同一套名为「算术张量几何」（arithmetic tensor geometry）的新工具。OpenAI和Anthropic近期都宣称发现了这一数学对象，人类专家至今还没完全吃透它，但两家公司靠着它在短短一周左右，就接连扫平了数论领域惊人比例的未解难题。</p>
+<h2>清空旧时代的猜想，只是迈向新阶段的前奏</h2>
+<p>在智利天主教大学及智利国家人工智能中心数学家埃克托·帕斯滕（Hector Pasten）看来，把数学家苦战几十年的经典猜想逐一清零，只是告别旧时代的最后一步。</p>
+<p>他打了个比方：「我觉得这就像探索太阳系。等把太阳系这一圈走完，我们就能启程奔向星辰大海了。」从1960年代剑桥机房里的计算机实验催生出猜想，到六十多年后由AI给出近千页证明并经Lean代码机器验真，数论这门与人类文明同样古老的学科，正在换一套全新引擎运转。</p>
+<h2>值得立刻盯住的两条线</h2>
+<ol>
+<li><strong>负责安全与基础设施的团队，需要把后量子与替代加密迁移提上日程。</strong> 虽然BSD猜想本身不等于椭圆曲线加密立刻失效，但NSA在12月2日已经给出明确迁移信号，叠加AI在数论工具上的密集突破，继续拖延ECC替代评估的风险正在放大。</li>
+<li><strong>判断AI科研突破时，优先看「是否附带独立验真的形式化证明」。</strong> 这次BSD成果之所以在不到24小时内赢得MIT学者公开背书，关键在于近千页手稿同步附上了Lean代码，让人类专家能用机器在几小时内核验逻辑正确性；面对后续层出不穷的AI数学或科学宣称，有无可独立复现的形式化验证，会是最硬的筛选门槛。</li>
+</ol>
+</div></section>
+<section class="reader-panel" id="original" data-reader-panel="original" aria-label="原文">
+<h2 class="section-heading">原文</h2><h3 class="original-title">OpenAI just solved another million-dollar math problem</h3>
+
+<div class="prose" lang="en"><h1>OpenAI just solved another million-dollar math problem</h1>
+<p>December 20, 2026</p>
+<p>Just two of the seven famous “Clay problems” now remain fully intact. Only one was solved by a human alone</p>
+<p>By Joseph Howlett, edited by Lee Billings (Scientific American)</p>
+<p>OpenAI has solved the “million-dollar” version of the Birch and Swinnerton-Dyer conjecture, a massive open problem in number theory, using artificial intelligence.</p>
+<p>The conjecture is one of seven problems each assigned a million-dollar prize by the Clay Mathematics Institute at the turn of the millennium. Before this year, the only one solved was in 2006, by the Russian mathematician Grigori Perelman. But with this latest result, since September AI has solved three “millennium problems,” and made significant progress on a fourth.</p>
+<p>“The Birch and Swinnerton-Dyer conjecture has really been the guiding light of my career,” says Andrew Sutherland, a mathematician at MIT. “It is the motivation for much of the work that I do, and I am far from alone in this.”</p>
+<p>OpenAI posted its work on GitHub on Saturday night—a nearly 1,000-page document alongside a proof in the programming language Lean, which mathematicians use to verify a proof’s logical correctness. Close to 1 AM Eastern time on Sunday, Sutherland finished independently confirming that the Lean proof is correct.</p>
+<p>The Birch and Swinnerton-Dyer conjecture, or BSD, is about elliptic curves—simple objects represented by simple equations, like y^2 = x^3 - x. The solutions of these equations (numbers you put in for “x” and “y” that make the equation true) obey a rich and intricate pattern that mathematicians have been studying for millennia.</p>
+<p>The conjecture is about that pattern. In the 1960s, the mathematicians Bryan Birch and Peter Swinnerton-Dyer used a computer at the University of Cambridge to find as many of these solutions as they could on a number of well-known elliptic curves. They noticed that those solutions contained even deeper layers of structure than anyone before had realized.</p>
+<p>They couldn’t prove it, but they wrote down a formula that they believed all elliptic curves’ solutions to follow. Sutherland says the formula is “just too beautiful not to be true.”</p>
+<p>OpenAI’s result doesn’t fully prove that formula. But the proof resolves the Clay problem as written, which validates much of the phenomenon the two mathematicians observed on their Cambridge computer, and is a significant step towards their full conjecture.</p>
+<p>The structure of elliptic curves’ solutions is also the basis of elliptic curve cryptography, which undergirds Bitcoin and several other important systems.</p>
+<p>BSD has no immediate known implications for cryptography. Most mathematicians already assumed it was true. The mathematical tools the AI assembled or invented to prove it, however, clearly yield a deeper understanding of elliptic curves in general—which could threaten the encryption method. The U.S. National Security Agency on December 2 urged the public to move past methods like elliptic curve cryptography, reportedly due to math advances the AI labs had yet to release at the time.</p>
+<p>As for what new tools the AI used, they seem to derive from the same “arithmetic tensor geometry” that both OpenAI and Anthropic recently claimed to discover. The two companies have used this tool, a mathematical object yet to be fully grasped by experts, to topple a staggering proportion of number theory’s open problems in barely a week.</p>
+<p>For mathematicians, finding this missing mathematical puzzle piece marks the beginning of an entirely new era in the study of numbers—a discipline as old as humanity itself.</p>
+<p>According to Hector Pasten, a mathematician at the Pontifical Catholic University of Chile and the country’s National Center for Artificial Intelligence, cleaning the slate of conjectures mathematicians have struggled with for decades is just the final step in leaving the old era behind.</p>
+<p>“I believe that this is like exploring the solar system,” says Pasten. “After we get that out of the way, we can start our journey to the stars.”</p>
+<hr>
+<h3>Primary Preprint Abstract (OpenAI, GitHub / alphaXiv, Dec 19, 2026)</h3>
+<p>Title: On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over Q</p>
+<p>Abstract: We prove that for every elliptic curve E/Q the rank of E(Q) equals the order of vanishing of L(E,s) at 1. This establishes the rank equality in the Birch and Swinnerton-Dyer Conjecture for elliptic curves over Q.</p>
+<p>OpenAI GitHub (openai/math): "This repository contains mathematical manuscripts and supporting proof artifacts produced by an unnamed internal OpenAI model... The current catalogue contains 756 manuscripts organized into 381 families."</p>
+<h3>X Posts (Dec 20, 2026)</h3>
+<ul>
+<li>Sam Altman (@sama): "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q: https://www.alphaxiv.org/pdf/2612.birch-and-swinnerton-dyer-rank-conjecture"</li>
+<li>Noam Brown (@polynoamial, OpenAI researcher): "In math, years of steady LLM progress led to a sudden phase transition when performance finally surpassed top humans. LLMs have now solved 3 millennium prize problems in ~3 months. We’re seeing the same steady progress in other domains like robotics, bio, and AI research itself."</li>
+</ul></div>
+</section>
+<footer class="source-box"><span>内容来自原作者；中文为乔木风格改写，非逐字翻译。</span><div><a href="https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/" target="_blank" rel="noopener noreferrer">打开原文 ↗</a><a href="https://x.com/sama/status/2134459705598894566" target="_blank" rel="noopener noreferrer">相关链接 ↗</a></div></footer>
+</article></body></html>

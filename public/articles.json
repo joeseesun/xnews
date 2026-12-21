@@ -1,5 +1,35 @@
 [
   {
+    "id": "openai-bsd-conjecture-proof",
+    "date": "2026-12-20",
+    "title": "三个月解出三道千禧年难题，OpenAI攻克BSD猜想，MIT数学家次日凌晨完成Lean验真",
+    "dek": "OpenAI在GitHub放出近千页论文与Lean证明，解决克雷百万美元悬赏版本的贝赫和斯维纳通-戴尔猜想；MIT数学家Andrew Sutherland独立验真通过。背后新工具「算术张量几何」也引发对椭圆曲线密码学前景的关注。",
+    "url": "/a/openai-bsd-conjecture-proof",
+    "source_url": "https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/",
+    "tags": [
+      "OpenAI",
+      "mathematics",
+      "Millennium Prize",
+      "Lean",
+      "cryptography"
+    ]
+  },
+  {
+    "id": "anthropic-ai-research-safeguards",
+    "date": "2026-12-18",
+    "title": "从下一代Opus起，Anthropic将拦截公众用Claude做大模型预训练研究，但自家内部模型不设限",
+    "dek": "Anthropic联合创始人山姆·麦坎德利什公开说明AI研发限制方案：公开版Claude在LLM研发上的能力将压在Opus 5.5附近，预训练研究触发显式回退，Fable 5.2起已加入训练阶段限制；内部研究模型不受此限，同时推迟下次重大预训练至少六周。",
+    "url": "/a/anthropic-ai-research-safeguards",
+    "source_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "AI safety",
+      "compute multipliers",
+      "LLM pretraining"
+    ]
+  },
+  {
     "id": "neel-nanda-resigns-deepmind-metr",
     "date": "2026-12-18",
     "title": "带队三年后，DeepMind可解释性负责人Neel Nanda辞职加入METR：靠思维链监控AI的窗口只剩6到12个月",
