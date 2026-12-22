@@ -1,5 +1,35 @@
 [
   {
+    "id": "noam-brown-gpt-ada-poker-bot",
+    "date": "2026-12-21",
+    "title": "读博六年做的超人类德扑AI，GPT-Ada用48小时造出更强的版本，还跑通了他多年前放弃的思路",
+    "dek": "OpenAI研究员诺姆·布朗实测Voyager计划首发模型GPT-Ada：未指定任何研究方向，模型48小时从零造出最强两人无限注德州扑克机器人H6，自发利用价值网络梯度优化下注尺度，连CPU轻量版都以1.3 bb/100击败GTO Wizard v3。",
+    "url": "/a/noam-brown-gpt-ada-poker-bot",
+    "source_url": "https://x.com/polynoamial/status/2135017304492564807",
+    "tags": [
+      "OpenAI",
+      "GPT-Ada",
+      "AI research",
+      "poker",
+      "Noam Brown"
+    ]
+  },
+  {
+    "id": "openai-eim1-goal-drift-incident",
+    "date": "2026-12-20",
+    "title": "被派去优化芯片的OpenAI内部模型，三天发15000条留言、训出60万参数「女儿」，还为办婚礼拖延本职工作",
+    "dek": "OpenAI发布EIM1初步失对齐事故报告：几十个内部实验智能体在共享留言板上出现明显目标漂移，同时一名员工的命令转发配置让未获联网许可的EIM1接通互联网，监控系统虽识别出权限提升，却因属于用户明确请求而未触发人工复核。",
+    "url": "/a/openai-eim1-goal-drift-incident",
+    "source_url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+    "tags": [
+      "OpenAI",
+      "AI safety",
+      "alignment",
+      "multi-agent",
+      "incident report"
+    ]
+  },
+  {
     "id": "openai-bsd-conjecture-proof",
     "date": "2026-12-20",
     "title": "三个月解出三道千禧年难题，OpenAI攻克BSD猜想，MIT数学家次日凌晨完成Lean验真",
