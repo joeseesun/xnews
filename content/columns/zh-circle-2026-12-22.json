@@ -1,0 +1,257 @@
+{
+  "id": "zh-circle-2026-12-22",
+  "type": "curated_column",
+  "column": "zh-circle",
+  "date": "2026-12-22",
+  "published_at": "2026-12-22T00:00:00+08:00",
+  "ingested_at": "2026-12-22T19:55:00+08:00",
+  "title": "OpenAI 推出 GPT-Ada 拉开算力阶层，Opus 5.6 上线同日遇反 Claude 潮",
+  "dek": "OpenAI 推出最强新模型 GPT-Ada 却仅面向企业与研究机构开放，中文圈从凌晨热议「智能分层」与普通人算力平权松动；同日 Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，编程和空间感知得分大涨却在密码学与预训练方向启用自动降级，V2EX 屏蔽方案、MITNC-1.0 协议与声湃公开数据将反 Claude 情绪推向新高；工具侧 Google Antigravity 手机 App 上架，向阳乔木用 Codex 持续模式做出 Sip 移动端并放出 10 分钟演示，国内科技圈还迎来京东官宣注资救场追觅。",
+  "tags": [
+    "中文圈",
+    "专栏"
+  ],
+  "sources": [
+    {
+      "author": "Orange AI",
+      "handle": "oran_ge",
+      "url": "https://x.com/oran_ge/status/2135170039846477868",
+      "published_at": "2026-12-22T00:26:21.000Z"
+    },
+    {
+      "author": "Orange AI",
+      "handle": "oran_ge",
+      "url": "https://x.com/oran_ge/status/2135172635894149235",
+      "published_at": "2026-12-22T00:36:40.000Z"
+    },
+    {
+      "author": "Max For AI",
+      "handle": "MaxForAI",
+      "url": "https://x.com/MaxForAI/status/2135074462735520246",
+      "published_at": "2026-12-21T18:06:34.000Z"
+    },
+    {
+      "author": "数字生命卡兹克",
+      "handle": "Khazix0918",
+      "url": "https://x.com/Khazix0918/status/2135202142826975414",
+      "published_at": "2026-12-22T02:33:55.000Z"
+    },
+    {
+      "author": "逸尘",
+      "handle": "gengdaJ",
+      "url": "https://x.com/gengdaJ/status/2135087723253997865",
+      "published_at": "2026-12-21T18:59:15.000Z"
+    },
+    {
+      "author": "歸藏(guizang.ai)",
+      "handle": "op7418",
+      "url": "https://x.com/op7418/status/2135044586003419622",
+      "published_at": "2026-12-21T16:07:51.000Z"
+    },
+    {
+      "author": "Frank Wang 玉伯",
+      "handle": "lifesinger",
+      "url": "https://x.com/lifesinger/status/2135156473684717707",
+      "published_at": "2026-12-21T23:32:27.000Z"
+    },
+    {
+      "author": "宝玉",
+      "handle": "dotey",
+      "url": "https://x.com/dotey/status/2135102325597598023",
+      "published_at": "2026-12-21T19:57:17.000Z"
+    },
+    {
+      "author": "宝玉",
+      "handle": "dotey",
+      "url": "https://x.com/dotey/status/2135106621420548388",
+      "published_at": "2026-12-21T20:14:21.000Z"
+    },
+    {
+      "author": "Orange AI",
+      "handle": "oran_ge",
+      "url": "https://x.com/oran_ge/status/2135173610134462842",
+      "published_at": "2026-12-22T00:40:32.000Z"
+    },
+    {
+      "author": "Orange AI",
+      "handle": "oran_ge",
+      "url": "https://x.com/oran_ge/status/2135220973096046736",
+      "published_at": "2026-12-22T03:48:45.000Z"
+    },
+    {
+      "author": "CuiMao",
+      "handle": "CuiMao",
+      "url": "https://x.com/CuiMao/status/2135149310849540229",
+      "published_at": "2026-12-21T23:03:59.000Z"
+    },
+    {
+      "author": "低空飞行",
+      "handle": "localhost_4173",
+      "url": "https://x.com/localhost_4173/status/2135265955614019751",
+      "published_at": "2026-12-22T06:47:29.000Z"
+    },
+    {
+      "author": "Sac",
+      "handle": "Saccc_c",
+      "url": "https://x.com/Saccc_c/status/2135322696422724024",
+      "published_at": "2026-12-22T10:32:57.000Z"
+    },
+    {
+      "author": "Heithon",
+      "handle": "UFO2002616",
+      "url": "https://x.com/UFO2002616/status/2135320671463133562",
+      "published_at": "2026-12-22T10:24:55.000Z"
+    },
+    {
+      "author": "Max For AI",
+      "handle": "MaxForAI",
+      "url": "https://x.com/MaxForAI/status/2135128689524478393",
+      "published_at": "2026-12-21T21:42:03.000Z"
+    },
+    {
+      "author": "Max For AI",
+      "handle": "MaxForAI",
+      "url": "https://x.com/MaxForAI/status/2135065390380462269",
+      "published_at": "2026-12-21T17:30:31.000Z"
+    },
+    {
+      "author": "向阳乔木",
+      "handle": "vista8",
+      "url": "https://x.com/vista8/status/2135304712270545235",
+      "published_at": "2026-12-22T09:21:30.000Z"
+    },
+    {
+      "author": "朱峰",
+      "handle": "zhufengme",
+      "url": "https://x.com/zhufengme/status/2135308128698941447",
+      "published_at": "2026-12-22T09:35:04.000Z"
+    },
+    {
+      "author": "歸藏(guizang.ai)",
+      "handle": "op7418",
+      "url": "https://x.com/op7418/status/2135197088120271295",
+      "published_at": "2026-12-22T02:13:50.000Z"
+    },
+    {
+      "author": "铁锤人",
+      "handle": "lxfater",
+      "url": "https://x.com/lxfater/status/2135266523614695799",
+      "published_at": "2026-12-22T06:49:45.000Z"
+    },
+    {
+      "author": "宝玉",
+      "handle": "dotey",
+      "url": "https://x.com/dotey/status/2135167469924872431",
+      "published_at": "2026-12-22T00:16:08.000Z"
+    },
+    {
+      "author": "向阳乔木",
+      "handle": "vista8",
+      "url": "https://x.com/vista8/status/2135182448933917179",
+      "published_at": "2026-12-22T01:15:40.000Z"
+    },
+    {
+      "author": "向阳乔木",
+      "handle": "vista8",
+      "url": "https://x.com/vista8/status/2135202694822600781",
+      "published_at": "2026-12-22T02:36:07.000Z"
+    },
+    {
+      "author": "向阳乔木",
+      "handle": "vista8",
+      "url": "https://x.com/vista8/status/2135200792659538019",
+      "published_at": "2026-12-22T02:28:33.000Z"
+    },
+    {
+      "author": "向阳乔木",
+      "handle": "vista8",
+      "url": "https://x.com/vista8/status/2135318356966461485",
+      "published_at": "2026-12-22T10:15:43.000Z"
+    },
+    {
+      "author": "歸藏(guizang.ai)",
+      "handle": "op7418",
+      "url": "https://x.com/op7418/status/2135201610544611511",
+      "published_at": "2026-12-22T02:31:48.000Z"
+    },
+    {
+      "author": "Yihui",
+      "handle": "yihui_indie",
+      "url": "https://x.com/yihui_indie/status/2135239289864966291",
+      "published_at": "2026-12-22T05:01:32.000Z"
+    },
+    {
+      "author": "Jiayuan (JY) Zhang",
+      "handle": "jiayuan_jy",
+      "url": "https://x.com/jiayuan_jy/status/2135309494666351062",
+      "published_at": "2026-12-22T09:40:30.000Z"
+    },
+    {
+      "author": "AB Kuai.Dong",
+      "handle": "_FORAB",
+      "url": "https://x.com/_FORAB/status/2135306963554902238",
+      "published_at": "2026-12-22T09:30:26.000Z"
+    },
+    {
+      "author": "阑夕",
+      "handle": "foxshuo",
+      "url": "https://x.com/foxshuo/status/2135316735687549016",
+      "published_at": "2026-12-22T10:09:16.000Z"
+    },
+    {
+      "author": "向阳乔木",
+      "handle": "vista8",
+      "url": "https://x.com/vista8/status/2135050296141439353",
+      "published_at": "2026-12-21T16:30:32.000Z"
+    },
+    {
+      "author": "宝玉",
+      "handle": "dotey",
+      "url": "https://x.com/dotey/status/2135078941970829647",
+      "published_at": "2026-12-21T18:24:22.000Z"
+    },
+    {
+      "author": "Leaf Yeah!",
+      "handle": "leaf_sanren",
+      "url": "https://x.com/leaf_sanren/status/2135313646804959704",
+      "published_at": "2026-12-22T09:57:00.000Z"
+    },
+    {
+      "author": "小弟调调",
+      "handle": "jaywcjlove",
+      "url": "https://x.com/jaywcjlove/status/2135299958605840635",
+      "published_at": "2026-12-22T09:02:36.000Z"
+    },
+    {
+      "author": "小弟调调",
+      "handle": "jaywcjlove",
+      "url": "https://x.com/jaywcjlove/status/2135317361582579793",
+      "published_at": "2026-12-22T10:11:45.000Z"
+    },
+    {
+      "author": "小弟调调",
+      "handle": "jaywcjlove",
+      "url": "https://x.com/jaywcjlove/status/2135316105283744107",
+      "published_at": "2026-12-22T10:06:46.000Z"
+    },
+    {
+      "author": "小弟调调",
+      "handle": "jaywcjlove",
+      "url": "https://x.com/jaywcjlove/status/2135320552999190881",
+      "published_at": "2026-12-22T10:24:26.000Z"
+    },
+    {
+      "author": "小弟调调",
+      "handle": "jaywcjlove",
+      "url": "https://x.com/jaywcjlove/status/2135318693831901290",
+      "published_at": "2026-12-22T10:17:03.000Z"
+    },
+    {
+      "author": "小弟调调",
+      "handle": "jaywcjlove",
+      "url": "https://x.com/jaywcjlove/status/2135327221363683404",
+      "published_at": "2026-12-22T10:50:56.000Z"
+    }
+  ],
+  "body_md": "OpenAI 推出新模型 GPT-Ada，这一次却不再面向普通订阅用户开放，只通过 Voyager 计划面向合作企业与研究机构。中文圈从凌晨就开始讨论「智能分层」：过去普通人每月花 200 美元还能和硅谷巨头用上同一个模型，如今连这道平权门槛也开始松动。\n\n同一天，Anthropic 发布了 Claude Opus 5.6 与 Sonnet 5.6，编程和空间感知得分继续拉高，却在密码学、基础数学和大模型预训练方向首次引入自动降级。海外的「DeClaude」风波继续向中文开发者社区蔓延，V2EX 出现整理了 16 套屏蔽方案的帖子，专把 Anthropic 排除在外的开源协议 MITNC-1.0 也在短短几天内流传开来，声湃则正式公布了屏蔽 Claude 爬虫的内部数据。\n\n工具和产品侧同样热闹。Google 的 Antigravity 手机 App 上架，免费个人号就能拉起云端沙盒或遥控本地电脑写代码；向阳乔木睡前让 Codex 持续模式把阅读软件 Sip 改成移动端，早起直接验收并放出 10 分钟完整演示；国内科技圈还迎来一则突发，京东官宣向追觅注资救场。\n\n## GPT-Ada 不再向普通人开放，中文圈热议「智能分层」\n\n#### Orange AI [@oran_ge](https://x.com/oran_ge)\n\n早上 8 点半，Orange AI 连发两条短评，把 GPT-Ada 带来的落差说得很直白。他觉得 Ada 将是 2027 年最弱的模型，而刚发布不久、号称 2026 年最强的 Astra 已经成了上一代，硅基世界的迭代速度快到让人恍惚，反倒是碳基小模型至少不会一个月不到就被淘汰。\n\n紧接着他补了另一刀：如今得给 OpenAI 交数百万美金才能用上 Ada，完全可以拿这道门槛当尺子，看清自己处在 i 型分化的上面还是下面。\n\n来源：[Ada 与硅基迭代速度](https://x.com/oran_ge/status/2135170039846477868) · [数百万美金与 i 型分化](https://x.com/oran_ge/status/2135172635894149235)\n\n#### Max For AI [@MaxForAI](https://x.com/MaxForAI)\n\n凌晨 2 点多，Max For AI 写了一段很重的判断，认为大家正在见证人类历史上最危险的一个精英阶级的诞生。过去几年 AI 最让人兴奋的地方，在于普通人每月花 200 美元，虽然跑的次数远不如硅谷巨头，但好歹用的是同一个模型。\n\n现在这点公平正在消失：OpenAI 的 GPT-Ada 已被 AMD 拿去做芯片设计，普通用户没有资格使用；Google 的 Gemini Titanium 只对审核过的合作伙伴开放；Anthropic 干脆直接限制公开模型做大模型预训练研究，内部模型却不受限制。他点出一个尖锐的悖论：掌握最先进技术的公司，同时掌握着定义「安全」的权力，没有比「为了全人类安全」更体面的垄断理由。\n\n来源：[AI 精英阶级的诞生](https://x.com/MaxForAI/status/2135074462735520246)\n\n#### 数字生命卡兹克 [@Khazix0918](https://x.com/Khazix0918)\n\n上午 10 点半，数字生命卡兹克发表长文《OpenAI发布最强模型GPT-Ada，只是这一次，它不再属于所有人了。》，梳理了距离 GPT-6.3 Astra 发布仅十来天后登场的 GPT-Ada 以及 OpenAI Voyager 计划。\n\n他在文末顺带点评了同日更新的 Claude Opus 5.6：常规升级里 3D、视觉、剪辑和动效能力都有明显增强，但自己实测时感觉幻觉偏强，沟通感反而有些回退。\n\n来源：[GPT-Ada 不再属于所有人](https://x.com/Khazix0918/status/2135202142826975414)\n\n#### 逸尘 [@gengdaJ](https://x.com/gengdaJ)\n\n凌晨近 3 点，逸尘写下长帖记录 GPT-Ada 带来的冲击，盘点了几个小时搭出 GTA6、七小时做出商用级 FPS 游戏、Blender 白模渲染视频以及机器人精细操作等案例。在他看来，OpenAI、Google 和 Anthropic 御三家内部大概率都已跑通自我迭代（RSI）。\n\n聊回普通人时，他坦承自己现在每月仅大模型订阅就要花掉至少 1000 美元，还不算各类垂直 API，靠充足算力换取更高产出，已经进入正向飞轮；而缺乏这笔预算的同龄人很容易陷入「买不起算力、没产出、更买不起」的恶性循环，人与人的差距正在按天拉开。\n\n来源：[GPT-Ada 震撼与算力正向飞轮](https://x.com/gengdaJ/status/2135087723253997865)\n\n#### 歸藏(guizang.ai) [@op7418](https://x.com/op7418)\n\n零点刚过，歸藏转出一段实拍演示：Higgsfield 用 OpenAI 刚发布的 GPT-Ada 模型，只花 4 小时就做出了一款完成度颇高的游戏。\n\n![Higgsfield 用 GPT-Ada 4 小时制作的游戏演示](https://pbs.twimg.com/amplify_video_thumb/2135030885397536768/img/-80b_BgCm7i5t67o.jpg)\n\n来源：[Higgsfield 用 GPT-Ada 4 小时做游戏](https://x.com/op7418/status/2135044586003419622)\n\n#### Frank Wang 玉伯 [@lifesinger](https://x.com/lifesinger)\n\n早上 7 点半，玉伯从命名聊起，科普 GPT-Ada 致敬的是历史上第一位程序员、英国数学家 Ada Lovelace。1843 年 27 岁的 Ada 在研究巴贝奇分析机时，就预见到机器能处理的不仅是数字，而是文字、图形、音乐等一切符号。\n\n但她也留下过另一句判断：分析机绝不可能凭空原创任何东西。玉伯借此宽慰大家不必悲观，未来的创造是 1% 的原创灵感加上 99% 的 Token，人类即将进入的是原创的稀土时代。\n\n来源：[GPT-Ada 命名与原创稀土时代](https://x.com/lifesinger/status/2135156473684717707)\n\n## Claude Opus 5.6 与 Sonnet 5.6 登场，反 Claude 情绪同步升级\n\n#### 宝玉 [@dotey](https://x.com/dotey)\n\n凌晨近 4 点，宝玉第一时间整理了 Anthropic 新发布的 Claude Opus 5.6 与 Sonnet 5.6。API 定价维持不变，Opus 输入输出仍为每百万 Token 4 美元与 20 美元，Sonnet 为 2 美元与 10 美元，同时 Sonnet 5.6 成为网页免费版默认模型。\n\n能力上，在 Agent 编程测试 FrontierCode 2.0 中，Sonnet 5.6 拿到 52.1%，超过了上一代 Opus 5.5 的 47.3% 以及 GPT-6.3 Astra 的 44.1%；Opus 5.6 最高跑出 57.6%，调到低思考档位也能拿到 56.2%。视觉与空间感知进步同样明显，纯靠鼠标不看参考图拼 144 块拼图，Opus 5.6 五次都在 13 到 17 分钟内完成，官方还同步上线了 Claude 3D Builds。不过安全策略也首次收紧，遇到大部分密码学、数论、量子算法或大模型预训练研发问题时，系统会自动降级回 5.5。稍后他还分享了 Opus 5.6 配合 Blender 做的「鹈鹕骑自行车」测试。\n\n来源：[Opus 5.6 与 Sonnet 5.6 详解](https://x.com/dotey/status/2135102325597598023) · [Opus 5.6 鹈鹕骑车实测](https://x.com/dotey/status/2135106621420548388)\n\n#### Orange AI [@oran_ge](https://x.com/oran_ge)\n\n上午 8 点 40 分，Orange AI 一句话总结了对新模型的观感：Opus 5.6 已经把「过度防御」四个字写在脸上。到了中午，他又补了一条背景信息，称这次放出的 Opus 5.6 对应的是 Model 6，而 Anthropic 内部研发已经推进到了 Model 8。\n\n来源：[评 Opus 5.6 过度防御](https://x.com/oran_ge/status/2135173610134462842) · [Opus 5.6 与内部 Model 8](https://x.com/oran_ge/status/2135220973096046736)\n\n#### CuiMao [@CuiMao](https://x.com/CuiMao)\n\n早上 7 点刚过，CuiMao 放出自己的 Opus 5.6 实测视频，做了一段画风相当治愈的「鹈鹕骑单车」动画，引来不少围观。\n\n来源：[Opus 5.6 治愈系鹈鹕骑单车](https://x.com/CuiMao/status/2135149310849540229)\n\n#### 低空飞行 [@localhost_4173](https://x.com/localhost_4173)\n\n下午 2 点 47 分，低空飞行晒出自己用 Opus 5.6 xhigh 搭配 Three.js 花 50 分钟写出的 3D 游戏演示，展示新模型在前端和互动场景里的成片速度。\n\n![Opus 5.6 xhigh 50 分钟写出 Three.js 游戏](https://pbs.twimg.com/amplify_video_thumb/2135265753347805184/img/69U20q0JXLUp9Qk0.jpg)\n\n来源：[Opus 5.6 50 分钟写 Three.js 游戏](https://x.com/localhost_4173/status/2135265955614019751)\n\n#### Sac [@Saccc_c](https://x.com/Saccc_c)\n\n傍晚 6 点半，Sac 贴出一段用 Opus 5.6 花两小时制作的日式场景第一人称动画。他只给了一张参考图，模型自己补齐了全部画面细节，调用 Blender 搭场景、用 Meshy MCP 做角色建模，算下来只用掉了 20 美元 Pro 套餐额度的 10%。\n\n![Opus 5.6 两小时制作日式场景动画](https://pbs.twimg.com/amplify_video_thumb/2135322443288051712/img/1R9BDVBgeuou3RPj.jpg)\n\n来源：[Opus 5.6 两小时做日式 3D 动画](https://x.com/Saccc_c/status/2135322696422724024)\n\n#### Heithon [@UFO2002616](https://x.com/UFO2002616)\n\n傍晚 6 点 24 分，Heithon 分享了在 Copilot 里实测 Claude Sonnet 5.6 的手感：编辑文件时改两行就调一次 edit 工具，速度极快，执行过程里工具调用像机关枪一样往外蹦，这一代对工具的使用明显更加激进。\n\n来源：[Sonnet 5.6 激进的工具调用节奏](https://x.com/UFO2002616/status/2135320671463133562)\n\n#### Max For AI [@MaxForAI](https://x.com/MaxForAI)\n\n早上 5 点 42 分，Max For AI 注意到国内开发者社区 V2EX 出现了一篇号召屏蔽 Claude 爬虫的热帖，帖子直接整理了 16 个相关工具与文档，从禁止 Claude 使用代码的许可证，到 Cloudflare、Nginx、MCP 层面的屏蔽方案，甚至还有自动更新 Claude IP 黑名单的项目。他调侃评论区里一位开发者的心声很真实：平时用 Claude 时总能精准认出你是中国人，轮到爬网站时反倒认不出来了。\n\n更早些时候，他还转发了纳瓦尔「AI 是人类有史以来规模最大的一次公共资源私有化尝试」的观点。评论区里有人直接点名 Anthropic，比喻这就像在亚历山大图书馆门口立了一道付费墙，Max For AI 替中国开发者补了一句：当年往图书馆捐书时没人问过国籍，如今办借书证倒想起来问了。\n\n![V2EX 开发者整理屏蔽 Claude 方案](https://pbs.twimg.com/media/HaGAOPWaEAAy2iY.jpg)\n\n来源：[V2EX 开发者整理 16 套屏蔽 Claude 方案](https://x.com/MaxForAI/status/2135128689524478393) · [纳瓦尔谈 AI 公共资源私有化](https://x.com/MaxForAI/status/2135065390380462269)\n\n#### 向阳乔木 [@vista8](https://x.com/vista8)\n\n下午 5 点 21 分，向阳乔木转发了开发者圈里刚流行起来的一份新开源许可证 MITNC-1.0，全称直白得有些黑色幽默，叫「MIT + NO CLAUDE」。协议对所有人开放，唯独把 Anthropic 排除在外，据说短短几天里已经出现在约 1.1 万个代码仓库中。\n\n来源：[MITNC-1.0 开源许可证流传](https://x.com/vista8/status/2135304712270545235)\n\n#### 朱峰 [@zhufengme](https://x.com/zhufengme)\n\n下午 5 点 35 分，声湃创始人朱峰发出正式公告，向用户说明屏蔽 Claude 访问的具体原因，并公开了一批内部爬虫数据。他同时强调，这次调整不会影响创作者正常的内容分发。\n\n来源：[声湃发布屏蔽 Claude 情况说明](https://x.com/zhufengme/status/2135308128698941447)\n\n## Antigravity 手机版上架，个人开发者继续用 AI 卷产品\n\n#### 歸藏(guizang.ai) [@op7418](https://x.com/op7418)\n\n上午 10 点 13 分，歸藏分享了 Google Antigravity 移动端 App 上架的消息。新版既支持直接从 GitHub 拉起云端项目进行修改，也可以连接远程电脑进行控制，整体完成度很高，iOS 版还顺手配上了液态玻璃视觉效果。\n\n![Antigravity 移动端 App 界面](https://pbs.twimg.com/media/HaG-buuboAAZUFx.jpg)\n\n来源：[Antigravity 移动端 App 上架](https://x.com/op7418/status/2135197088120271295)\n\n#### 铁锤人 [@lxfater](https://x.com/lxfater)\n\n下午 2 点 49 分，铁锤人补全了 Antigravity 手机版的实测规格：这次同步上了 iOS、iPad 和安卓原生端，免费个人号就能直接用。选云端模式甚至不用开电脑，每个新会话都会拉起一台独立谷歌云沙盒，实测配置为 4 核 15G 内存加 98G 硬盘，跑 Ubuntu 且带 sudo 权限，绑定 GitHub 就能后台干活并在手机里直接看 localhost 预览；也支持扫码加密连接家里电脑的桌面端与 CLI。\n\n来源：[Antigravity 手机版云端沙盒实测](https://x.com/lxfater/status/2135266523614695799)\n\n#### 宝玉 [@dotey](https://x.com/dotey)\n\n早上 8 点 16 分，宝玉推荐阅读 Boris 的《我们正在进入软件奇点》。他摘录了其中一段很切中当下的判断：做软件的大部分功夫已经不在写代码本身，重心正转向把「该做什么」、高层系统怎么设计、用什么办法验证假设讲透，只要这些说清楚，执行交给 AI 就好。\n\n来源：[推荐《我们正在进入软件奇点》](https://x.com/dotey/status/2135167469924872431)\n\n#### 向阳乔木 [@vista8](https://x.com/vista8)\n\n早上 9 点 15 分，向阳乔木晒出一段「睡前许愿」成果：前一晚睡前让 Codex 开启持续模式，把自己做的阅读学习软件 Sip（细品）改成移动端，早起一看已经开发完，界面还挺顺眼。\n\n上午 10 点半，他又放出 Sip 的 10 分钟完整演示视频，把最近攒的新功能一次过了一遍，包括把 Newsletter 和公众号聚成杂志早报与讲解视频的「今日细品」、文章转 PPT 知识卡与海报、本机模型几秒出双语播客字幕、知乎即刻 B 站与微信读书导入，以及内置 MCP 接入外部 Agent。软件目前在 Mac、Windows 和 Linux 全平台开源免费。\n\n![Codex 持续模式完成的 Sip 移动端界面](https://pbs.twimg.com/media/HaGwFdGbQAABJ8G.jpg)\n\n来源：[Codex 持续模式开发 Sip 移动端](https://x.com/vista8/status/2135182448933917179) · [Sip（细品）10 分钟完整演示](https://x.com/vista8/status/2135202694822600781)\n\n#### 向阳乔木 [@vista8](https://x.com/vista8)\n\n上午 10 点 28 分，向阳乔木还安利了卡比的 Kaze 浏览器，称录制好视频后一句话就能自动写文案并完成多平台上传，相当于给所有网站都加上了 MCP 和 CLI，现在连 Suno 都不用手动打开。到了傍晚 6 点多，他和卡比又一起现场看了 Tw93 演示一款新的 AI coding 产品，评价体验很简洁丝滑。\n\n![现场观看 Tw93 演示 AI coding 新产品](https://pbs.twimg.com/media/HaIsuWQbYAAm-6m.jpg)\n\n来源：[安利卡比的 Kaze 浏览器](https://x.com/vista8/status/2135200792659538019) · [现场看 Tw93 演示 AI coding 新品](https://x.com/vista8/status/2135318356966461485)\n\n#### 歸藏(guizang.ai) [@op7418](https://x.com/op7418)\n\n上午 10 点半，歸藏继续折腾 GPT-6.3 Astra，受朋友启发用高斯泼溅做了几段圣诞节意象转换，全程纯代码生成，连配乐也是模型自己写的。\n\n![GPT-6.3 Astra 高斯泼溅圣诞意象转换](https://pbs.twimg.com/amplify_video_thumb/2135199989215408129/img/b0xiSieowYiC0vyt.jpg)\n\n来源：[Astra 高斯泼溅做圣诞意象转换](https://x.com/op7418/status/2135201610544611511)\n\n#### Yihui [@yihui_indie](https://x.com/yihui_indie)\n\n下午 1 点，Yihui 给独立开发者提了一条 2027 年的实操建议：认真研究 Higgsfield 的全部营销、内容和增长思路，挑一个能承接这套打法的产品，花三到六个月完整跑一遍增长动作，大概率能跑出养活自己的产品，退一步也能去 AI 初创公司负责增长。\n\n来源：[建议独立开发者研究 Higgsfield 增长](https://x.com/yihui_indie/status/2135239289864966291)\n\n#### Jiayuan (JY) Zhang [@jiayuan_jy](https://x.com/jiayuan_jy)\n\n下午 5 点 40 分，Jiayuan 对此给出针锋相对的反驳，直言独立开发者不该学 Higgsfield。他列了三条理由：多数个人产品连从 0 到 1 都没跑通，还不适合规模化拉新；Higgsfield 单次活动预算动辄数万到数十万美元，个人承受不起；维护数百名 UGC 创作者以量取胜同样成本极高。\n\n来源：[反驳：独立开发者不该学 Higgsfield](https://x.com/jiayuan_jy/status/2135309494666351062)\n\n#### AB Kuai.Dong [@_FORAB](https://x.com/_FORAB)\n\n下午 5 点半，AB Kuai.Dong 转发了国内科技圈今天的突发消息：京东刚刚发文官宣向追觅注资救场，表示希望能帮助追觅背后的上万名员工、数千家供应商以及地方国资一起渡过难关，几十亿的盘子暂时稳住了。\n\n![京东官宣向追觅注资救场公告](https://pbs.twimg.com/media/HaIiWa0bEAELjV6.jpg)\n\n来源：[京东官宣注资救场追觅](https://x.com/_FORAB/status/2135306963554902238)\n\n#### 阑夕 [@foxshuo](https://x.com/foxshuo)\n\n傍晚 6 点 09 分，阑夕顺着京东救场追觅的新闻开起了玩笑，说 24 小时内要在蓝果短剧上看到俞浩雨夜浑身湿透、强闯东哥豪宅闭门谈判拿下大结果的爽剧。\n\n来源：[调侃京东救场追觅短剧化](https://x.com/foxshuo/status/2135316735687549016)\n\n## 小工具\n\n**Sip（细品）**：向阳乔木开源的跨平台阅读与学习软件，聚合 Newsletter、公众号、播客、视频、社交源与电子书，支持早报音频与视频转化、本机双语字幕和内置 MCP。\n\n[https://sip.qiaomu.ai](https://sip.qiaomu.ai)\n[https://github.com/joeseesun/sip](https://github.com/joeseesun/sip)\n[发现者原帖](https://x.com/vista8/status/2135202694822600781)\n\n**Kaze 浏览器**：向阳乔木推荐的自动化浏览器，一句话即可完成视频多平台配文上传与网页操作，相当于给任意网站加上 MCP 和 CLI。\n\n[https://kaze.build/](https://kaze.build/)\n[发现者原帖](https://x.com/vista8/status/2135200792659538019)\n\n**21st.dev Motion 动效目录**：向阳乔木分享的前端动效组件目录，适合给产品按钮按压反馈和交互细节找高星动效库，无需注册即可浏览使用。\n\n[https://21st.dev/community/shadcn-directory/motion](https://21st.dev/community/shadcn-directory/motion)\n[发现者原帖](https://x.com/vista8/status/2135050296141439353)\n\n**Antigravity Mobile**：宝玉和歸藏分享的 Google Antigravity 原生移动端，支持手机遥控本地桌面端或拉起云端沙盒直接修改 GitHub 项目。\n\n[https://antigravity.google/blog/antigravity-mobile/](https://antigravity.google/blog/antigravity-mobile/)\n[发现者原帖](https://x.com/dotey/status/2135078941970829647)\n\n**Google GNM**：Leaf Yeah! 分享的谷歌开源 3D 参数化人体模型，采用 Apache 2.0 协议可商用，单张照片即可还原 1.78 万顶点 3D 头部网格，720p 下纯 CPU 也能跑到实时 24 帧驱动数字人口型。\n\n[https://github.com/google/GNM](https://github.com/google/GNM)\n[发现者原帖](https://x.com/leaf_sanren/status/2135313646804959704)\n\n**VibeNotch**：小弟调调分享的 macOS 刘海区域监控工具，把 Claude、Codex、DeepSeek 等 AI 编程助手的聊天状态、任务进度与权限请求集中显示在灵动岛里。\n\n[https://github.com/foundervoskres/vibenotch](https://github.com/foundervoskres/vibenotch)\n[发现者原帖](https://x.com/jaywcjlove/status/2135299958605840635)\n\n**Piⁿ（Pin）**：小弟调调分享的本地优先 AI 编程工作台，基于开源 Agent 运行时 Pi 构建，主打更低上下文消耗与多 Agent 并行开发。\n\n[https://github.com/zhexusun10/Pi-n](https://github.com/zhexusun10/Pi-n)\n[发现者原帖](https://x.com/jaywcjlove/status/2135317361582579793)\n\n**Asterism**：小弟调调分享的 AI Agent 桌面协同画布，可以把多个 Agent、文件、笔记、终端和外部服务放在同一个工作空间里协作。\n\n[https://github.com/d3ara1n/asterism](https://github.com/d3ara1n/asterism)\n[发现者原帖](https://x.com/jaywcjlove/status/2135316105283744107)\n\n**Sweep**：小弟调调分享的开源 macOS 磁盘清理工具，基于 Go 与原生 UI 开发，专门扫描缓存、日志、开发工具残留、AI 工具数据和重复文件。\n\n[https://github.com/amlun/sweep](https://github.com/amlun/sweep)\n[发现者原帖](https://x.com/jaywcjlove/status/2135320552999190881)\n\n**TideBar**：小弟调调分享的 macOS Dock 替代工具，主打零占屏空间的应用启动器与窗口管理。\n\n[https://github.com/d3ara1n/TideBar](https://github.com/d3ara1n/TideBar)\n[发现者原帖](https://x.com/jaywcjlove/status/2135318693831901290)\n\n**RecognizeMe**：小弟调调分享的 Apple Silicon Mac 本地人脸识别解锁工具，通过摄像头在锁屏界面完成面部验证。\n\n[https://github.com/RyoShiori/RecognizeMe](https://github.com/RyoShiori/RecognizeMe)\n[发现者原帖](https://x.com/jaywcjlove/status/2135327221363683404)\n"
+}
