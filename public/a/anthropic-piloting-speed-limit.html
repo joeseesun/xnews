@@ -1,0 +1,1252 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="referrer" content="no-referrer">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anthropic实测给AI自我改进「限速14天」：新模型能力研发用量压降98%，但漏洞藏在跨智能体数据流里 · X News</title>
+<meta name="description" content="内部新前沿模型Model 8训完后，Anthropic强制它只做安全工作、两周内禁用在核心能力研发上。首份试点复盘公开了红线划法、违规案例，以及为什么事后还是放开了科研产出回流训练。">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#fffefa">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="X News">
+<meta property="og:title" content="Anthropic实测给AI自我改进「限速14天」：新模型能力研发用量压降98%，但漏洞藏在跨智能体数据流里 · X News">
+<meta property="og:description" content="内部新前沿模型Model 8训完后，Anthropic强制它只做安全工作、两周内禁用在核心能力研发上。首份试点复盘公开了红线划法、违规案例，以及为什么事后还是放开了科研产出回流训练。">
+<meta property="og:url" content="https://xnews.qiaomu.ai/a/anthropic-piloting-speed-limit">
+<link rel="canonical" href="https://xnews.qiaomu.ai/a/anthropic-piloting-speed-limit">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Anthropic实测给AI自我改进「限速14天」：新模型能力研发用量压降98%，但漏洞藏在跨智能体数据流里 · X News">
+<meta name="twitter:description" content="内部新前沿模型Model 8训完后，Anthropic强制它只做安全工作、两周内禁用在核心能力研发上。首份试点复盘公开了红线划法、违规案例，以及为什么事后还是放开了科研产出回流训练。">
+<meta property="og:image" content="https://assets.claude.com/adcbf66d12375943bbea42264bb827ad5a1e7b38.jpg">
+<meta name="twitter:image" content="https://assets.claude.com/adcbf66d12375943bbea42264bb827ad5a1e7b38.jpg">
+<meta property="article:published_time" content="2026-12-23T08:18:00+08:00">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://xnews.qiaomu.ai/#publisher", "name": "X News", "url": "https://xnews.qiaomu.ai/", "description": "海外创始人长文与 AI 视频的中文改写选刊"}, {"@type": "WebSite", "@id": "https://xnews.qiaomu.ai/#website", "name": "X News", "url": "https://xnews.qiaomu.ai/", "inLanguage": "zh-CN", "publisher": {"@id": "https://xnews.qiaomu.ai/#publisher"}}, {"@type": "Article", "@id": "https://xnews.qiaomu.ai/a/anthropic-piloting-speed-limit#article", "url": "https://xnews.qiaomu.ai/a/anthropic-piloting-speed-limit", "mainEntityOfPage": {"@id": "https://xnews.qiaomu.ai/a/anthropic-piloting-speed-limit#page"}, "headline": "Anthropic实测给AI自我改进「限速14天」：新模型能力研发用量压降98%，但漏洞藏在跨智能体数据流里", "description": "内部新前沿模型Model 8训完后，Anthropic强制它只做安全工作、两周内禁用在核心能力研发上。首份试点复盘公开了红线划法、违规案例，以及为什么事后还是放开了科研产出回流训练。", "inLanguage": "zh-CN", "datePublished": "2026-12-23T08:18:00+08:00", "author": {"@id": "https://xnews.qiaomu.ai/#publisher"}, "publisher": {"@id": "https://xnews.qiaomu.ai/#publisher"}, "isBasedOn": {"@type": "CreativeWork", "url": "https://www.anthropic.com/news/piloting-a-speed-limit", "name": "Piloting a speed limit on AI self-improvement", "datePublished": "2026-12-22T00:01:00+00:00"}, "citation": "https://www.anthropic.com/news/piloting-a-speed-limit", "keywords": ["AI安全", "Anthropic", "递归自我改进", "AI治理"], "image": ["https://assets.claude.com/adcbf66d12375943bbea42264bb827ad5a1e7b38.jpg"]}, {"@type": "WebPage", "@id": "https://xnews.qiaomu.ai/a/anthropic-piloting-speed-limit#page", "url": "https://xnews.qiaomu.ai/a/anthropic-piloting-speed-limit", "name": "Anthropic实测给AI自我改进「限速14天」：新模型能力研发用量压降98%，但漏洞藏在跨智能体数据流里 · X News", "description": "内部新前沿模型Model 8训完后，Anthropic强制它只做安全工作、两周内禁用在核心能力研发上。首份试点复盘公开了红线划法、违规案例，以及为什么事后还是放开了科研产出回流训练。", "inLanguage": "zh-CN", "isPartOf": {"@id": "https://xnews.qiaomu.ai/#website"}, "mainEntity": {"@id": "https://xnews.qiaomu.ai/a/anthropic-piloting-speed-limit#article"}}]}</script>
+<link rel="alternate" type="application/rss+xml" title="X News" href="/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="X News · 中文圈专栏" href="/feed-zh.xml">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-7 -7 58 58'%3E%3Crect x='-7' y='-7' width='58' height='58' rx='5' fill='%231b1d18'/%3E%3Cpath fill='%23fffefa' d='M2 0h11l29 44H31zM32 0h10L26 18l-5-7zM17 26l5 7-10 11H2z'/%3E%3C/svg%3E">
+<script>try{var d=document.documentElement,s=d.style,t=localStorage.getItem('xn.theme');if(t==='light'||t==='dark')d.dataset.theme=t;var r=JSON.parse(localStorage.getItem('xn.reader')||'{}');if(r.paper==='dark')d.dataset.theme='dark';else if(r.paper==='sepia'&&t!=='dark')d.dataset.paper='sepia';var m={60:'36em',70:'39em',80:'42em'};if(r.fontSize>=14&&r.fontSize<=24)s.setProperty('--reader-font-size',r.fontSize+'px');if(r.lineHeight)s.setProperty('--reader-line-height',String(r.lineHeight));if(m[r.measure])s.setProperty('--reader-measure',m[r.measure]);if(r.font==='sans'||r.font==='serif'||r.font==='kai')d.dataset.readerFont=r.font}catch(e){}</script>
+<style data-source="/static/app.e9415082b112.css">/* D · 影像刊 — see DESIGN.md. System fonts, real media, no left rail. */
+:root {
+  color-scheme:light;
+  --paper:#fffefa; --ink:#1b1d18; --muted:#62685a; --rule:#d8dccf;
+  --surface:#eef0e5; --sage:#dce3cc; --sage-ink:#293026; --focus:#315b3c;
+  --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC","Noto Sans CJK SC",sans-serif;
+  --font-reading-sans:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+  --font-reading-serif:"Noto Serif SC","Source Han Serif SC","Noto Serif CJK SC","Songti SC","SimSun",Georgia,serif;
+  --font-reading-kai:"LXGW WenKai","LXGW WenKai Screen","Kaiti SC","STKaiti","KaiTi",serif;
+  --ease:cubic-bezier(.2,0,0,1); --gutter:32px; --reader-bar:64px;
+  --control-border:#808675; --image-outline:#0000001a;
+  --contrast-surface:#1b1d18; --contrast-ink:#fffefa;
+  --reader-font-size:17px; --reader-line-height:1.9; --reader-measure:39em; --reader-paragraph-gap:1.18em;
+}
+:root[data-theme="dark"] {
+  color-scheme:dark;
+  --paper:#20241e; --ink:#eef0e7; --muted:#b7c1af; --rule:#4b5842;
+  --surface:#30392a; --sage:#394631; --sage-ink:#eef0e7; --focus:#c0d9aa;
+  --control-border:#89957f; --image-outline:#ffffff1a;
+  --contrast-surface:#12180f; --contrast-ink:#eef0e7;
+}
+:root[data-theme="light"][data-paper="sepia"] {
+  color-scheme:light;
+  --paper:#f6efe0; --ink:#2d2920; --muted:#6f6758; --rule:#ddd0b4;
+  --surface:#ebe1cb; --sage:#e0d4b9; --sage-ink:#2d2920; --focus:#5c4a2e;
+  --control-border:#8a7f69; --image-outline:#4634141a;
+  --contrast-surface:#2d2920; --contrast-ink:#f6efe0;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:130px;scrollbar-gutter:stable}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.7 var(--sans);-webkit-font-smoothing:antialiased;letter-spacing:0}
+[hidden]{display:none!important}
+a{color:inherit;text-decoration:none}
+@media(hover:hover){a:hover{text-decoration:underline;text-underline-offset:.2em}}
+button{font:inherit;color:inherit;cursor:pointer}
+button:disabled{cursor:wait}
+button,a{-webkit-tap-highlight-color:transparent}
+
+:focus-visible{outline:3px solid var(--focus);outline-offset:4px}
+em,i{font-style:normal;font-weight:500}
+strong,b{font-weight:600}
+img{max-width:100%;height:auto}
+.sr-only,.skip:not(:focus){position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip:focus{position:fixed;z-index:100;top:8px;left:8px;background:var(--ink);color:var(--paper);padding:10px 16px}
+.site-header,.site-main,.site-footer{width:min(100% - var(--gutter)*2,1320px);margin-inline:auto}
+.site-header{min-height:118px;display:flex;align-items:center;justify-content:space-between;gap:24px 32px;flex-wrap:wrap;padding-block:24px;border-bottom:1px solid var(--ink)}
+.brand{display:flex;align-items:center;gap:26px;flex:none}
+.brand:hover{text-decoration:none}
+.brand-wordmark{display:flex;align-items:baseline;gap:7px;line-height:1}
+.brand-mark{width:43px;height:43px;align-self:center;margin-top:2px}
+.brand-name{font:700 3.875rem/.95 Georgia,"Times New Roman",serif;letter-spacing:-.065em}
+.brand-period{color:var(--focus)}
+.brand-sub{font-size:0.9375rem;font-weight:500;line-height:1.5;border-inline-start:1px solid var(--rule);padding-inline-start:25px;letter-spacing:.12em}
+.brand-sub>span{display:block;font-size:0.75rem;line-height:1.6;font-weight:400;letter-spacing:.04em;color:var(--muted);margin-top:5px}
+.header-side{display:flex;align-items:center;gap:30px}
+.reader-chrome{display:flex;align-items:center;gap:8px;flex:none}
+.site-nav{display:flex;align-items:center;gap:30px;font-size:0.875rem}
+.site-nav a{min-height:44px;display:flex;align-items:center;gap:6px;position:relative}
+.site-nav a[aria-current="page"]{font-weight:600}
+.site-nav a[aria-current="page"]::after{content:"";position:absolute;inset-inline:0;bottom:3px;height:2px;background:var(--ink)}
+.icon-button{width:44px;height:44px;border:1px solid var(--control-border);border-radius:50%;display:inline-grid;place-items:center;background:transparent;flex:none}
+.site-main{min-height:55vh;padding-bottom:44px}
+.edition-line{min-height:160px;display:flex;align-items:center;justify-content:space-between;gap:24px 32px;flex-wrap:wrap;padding-block:28px}
+.edition-line h1{font-size:1.875rem;line-height:1.4;font-weight:600;margin:8px 0 10px;text-wrap:balance}
+.edition-line p{font-size:0.875rem;line-height:1.7;color:var(--muted);margin:0}
+.edition-line .edition-kicker{font-size:0.6875rem;letter-spacing:.1em;color:var(--ink)}
+.edition-kicker span{margin-inline:8px;color:var(--muted)}
+.edition-meta{text-align:end;font-variant-numeric:tabular-nums;display:flex;flex-direction:column;gap:6px;flex:none}
+.edition-label{font-size:0.75rem;color:var(--muted)}
+.edition-meta time{font:400 1.5rem/1.25 Georgia,"Times New Roman",serif;letter-spacing:.02em}
+.edition-note{font-size:0.75rem;color:var(--muted)}
+/* A quiet editorial toolbar; every control remains labelled and keyboard accessible. */
+.discovery{margin-bottom:20px}
+.discovery-top,.discovery-bottom{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.discovery-top{flex-wrap:wrap;padding-block:16px;border-block:1px solid var(--rule)}
+.filter-group{display:flex;gap:8px;flex-wrap:wrap}
+.filter-group button{min-height:44px;padding:8px 16px;display:flex;align-items:center;gap:9px;font-size:0.875rem;background:transparent;border:1px solid transparent;border-radius:3px}
+.filter-group button span{font-size:0.6875rem;font-variant-numeric:tabular-nums;opacity:.8}
+.filter-group button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.search-field{display:flex;align-items:center;gap:10px;width:min(340px,42%);min-height:44px;border:1px solid var(--control-border);border-radius:3px;padding-inline:13px 0;color:var(--muted)}
+.search-field svg{flex:none}
+.search-field input{font:400 0.875rem/1.5 var(--sans);color:var(--ink);background:transparent;border:0;min-width:0;width:100%;padding:11px 0;border-radius:0}
+.search-field input::-webkit-search-cancel-button{display:none}
+.search-field input::placeholder{color:var(--muted);opacity:1}
+.search-field:focus-within{outline:2px solid var(--focus);outline-offset:3px}
+.search-field input:focus-visible{outline:none}
+.search-field button{border:0;background:transparent;width:44px;min-height:44px;flex:none;font-size:1.375rem}
+.discovery-bottom{flex-wrap:wrap;padding-top:12px;min-height:54px}
+.discovery-bottom p{margin:0;font-size:0.75rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.view-switch{display:flex;gap:4px}
+.view-switch button{display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:6px 10px;border:1px solid transparent;border-radius:3px;background:transparent;color:var(--muted);font-size:0.75rem}
+.view-switch button[aria-pressed="true"]{color:var(--ink);background:var(--surface);border-color:var(--control-border)}
+.search-empty{padding:48px 20px 72px;text-align:center;border-top:1px solid var(--rule)}
+.empty-symbol{font:400 3rem/1 Georgia,serif;color:var(--muted);margin:0 0 20px}
+.search-empty h2{font-size:1.375rem;font-weight:500;margin:0 0 12px}
+.search-empty p{color:var(--muted);overflow-wrap:anywhere}
+.search-empty .reset-button{margin:12px 0 0}
+.news-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:28px 24px;align-items:stretch}
+.news-card{grid-column:span 4;min-width:0;display:flex;flex-direction:column;border:1px solid var(--rule);background:var(--paper);position:relative;overflow:hidden}
+.news-card.is-featured{grid-column:span 8}
+.news-card.is-wide{grid-column:span 8}
+.card-link{display:flex;flex-direction:column;height:100%;min-width:0}
+.card-link:hover{text-decoration:none}
+.cover{position:relative;overflow:hidden;background:var(--surface);min-height:0;aspect-ratio:16/9;isolation:isolate}
+.cover img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;z-index:1;transition:transform 180ms var(--ease)}
+.is-featured .cover{min-height:0;aspect-ratio:2.7;flex:none}
+.is-featured .card-body{flex:0 0 auto}
+.is-wide .cover{aspect-ratio:2/1}
+.cover-fallback{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:24px;background:var(--surface);color:var(--ink);z-index:0;overflow:hidden}
+.cover-word{font-size:clamp(2.75rem,5.3vw,5.25rem);font-weight:500;line-height:1.1;overflow-wrap:anywhere;max-width:100%;text-align:left}
+.cover-badge{position:absolute;z-index:2;left:16px;bottom:16px;background:#1b1d18dc;color:#fffefa;padding:5px 10px;font-size:0.75rem;line-height:1.6;border:1px solid #fffefa60}
+.card-body{padding:22px 24px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card-meta{display:flex;overflow-wrap:anywhere;align-items:flex-start;justify-content:space-between;gap:14px;font-size:0.75rem;line-height:1.7;color:var(--muted);font-variant-numeric:tabular-nums}
+.card-meta time{white-space:nowrap;flex:none}
+.card-title{font-size:1.3125rem;font-weight:600;line-height:1.6;margin:0;text-wrap:pretty;overflow-wrap:anywhere}
+.is-featured .card-title{font-size:clamp(1.5625rem,2.2vw,2rem);line-height:1.5}
+.card-dek{font-size:0.875rem;line-height:1.85;color:var(--muted);margin:0;text-wrap:pretty}
+.card-end{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;font-size:0.75rem;color:var(--muted);margin-top:auto;padding-top:16px}
+.card-read{display:inline-flex;align-items:center;gap:10px;color:var(--ink);white-space:nowrap}
+.card--text.tone-ink .card-read{color:var(--contrast-ink)}
+.card-link:focus-visible{outline-offset:-4px}
+.tone-ink .card-link:focus-visible{outline-color:var(--contrast-ink)}
+.card-arrow{font-size:1.3125rem;line-height:1}
+.card--text .type-cover{min-height:140px;padding:24px 24px 16px;display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:20px;overflow:hidden}
+.type-index{font-size:0.625rem;letter-spacing:.12em;line-height:1.5;font-variant-numeric:tabular-nums}
+.type-dot{color:var(--focus)}
+.tone-ink .type-dot{color:var(--contrast-ink)}
+.card--text .cover-word{font:400 clamp(2.25rem,3.5vw,3.375rem)/1.15 Georgia,"Times New Roman",serif;letter-spacing:-.03em}
+.card--text .card-body{padding-top:12px}
+.card--text{align-self:stretch}
+.card--text.tone-ink{background:var(--contrast-surface);color:var(--contrast-ink);border-color:var(--contrast-surface)}
+.card--text.tone-ink .card-meta,.card--text.tone-ink .card-dek,.card--text.tone-ink .card-end{color:var(--contrast-ink);opacity:.85}
+.card--text.tone-sage{background:var(--sage);color:var(--sage-ink);border-color:var(--sage)}
+.card--text.tone-sage .card-meta,.card--text.tone-sage .card-dek,.card--text.tone-sage .card-end{color:var(--sage-ink)}
+.cover-error-link{display:none;font-size:0.875rem;padding:0 22px 18px;text-decoration:underline;text-underline-offset:.2em}
+.media-failed .cover-error-link{display:block}
+.media-failed .cover img{display:none}
+.empty-state{padding:64px 0;max-width:40rem}
+.empty-state h1{font-size:2rem;font-weight:500}
+.empty-state p{color:var(--muted)}
+.site-footer{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:20px 0 32px;border-top:1px solid var(--ink);font-size:0.875rem;color:var(--muted)}
+.footer-links{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+.footer-links a{display:inline-flex;align-items:center;min-height:44px}
+/* Shared standalone article and progressive full-screen reader. */
+.article-reader{max-width:min(var(--reader-measure),100%);margin:0 auto;padding:30px 0 60px;min-width:0}
+.article-back{display:inline-flex;min-height:44px;align-items:center;gap:8px;font-size:0.875rem;color:var(--muted);margin-bottom:20px}
+.article-header{width:100%;margin:0 0 24px}
+.article-kicker{font-size:0.875rem;color:var(--muted);margin:0 0 12px}
+.article-header h1{font-size:clamp(1.8125rem,3.8vw,2.375rem);line-height:1.42;font-weight:500;margin:0 0 18px;text-wrap:pretty;overflow-wrap:anywhere}
+.article-dek{font-size:1.0625rem;line-height:1.8;color:var(--muted);margin:0 0 22px}
+.article-meta{display:flex;gap:8px 22px;flex-wrap:wrap;color:var(--muted);font-size:0.875rem;padding-top:14px;border-top:1px solid var(--rule);font-variant-numeric:tabular-nums}
+.reader-tabs{display:flex;align-items:center;gap:8px 16px;flex-wrap:wrap;position:sticky;top:0;z-index:3;background:var(--paper);border-block:1px solid var(--rule);padding:8px 0;margin:0 0 30px;width:100%}
+.reader-tabs [data-tabs]{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
+.reader-tabs a{display:inline-flex;align-items:center;min-height:44px;padding:6px 14px;font-size:0.875rem;border:1px solid transparent;border-radius:3px;white-space:nowrap}
+.reader-tabs a[aria-selected="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.reader-source{margin-left:auto;font-size:0.875rem!important}
+.reader-panel{width:100%;margin:0 0 44px;scroll-margin-top:130px}
+.section-heading{font-size:1.25rem;font-weight:500;margin:0 0 20px}
+.reader-enhanced .section-heading{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);margin:0;padding:0}
+.original-title{font-size:1.1875rem;line-height:1.7;margin:0 0 22px;font-weight:500;overflow-wrap:anywhere}
+.completeness-note{font-size:0.875rem;line-height:1.85;color:var(--muted);background:var(--surface);border:1px solid var(--rule);padding:12px 16px;margin:0 0 24px}
+.prose{min-width:0;font-size:var(--reader-font-size);line-height:var(--reader-line-height);overflow-wrap:anywhere;text-wrap:pretty;text-autospace:normal}
+.prose pre{max-width:100%;overflow-x:auto;margin:1.5em 0;padding:1rem;border:1px solid var(--rule);background:var(--surface);font-size:.875rem;line-height:1.65;tab-size:4;white-space:pre;overflow-wrap:normal;text-wrap:initial}
+.prose pre code{display:block;width:max-content;min-width:100%;padding:0;border:0;border-radius:0;background:none;font-size:inherit;line-height:inherit;white-space:pre;overflow-wrap:normal}
+/* Keep wide source tables inside the reading column without compressing every cell. */
+.prose table{display:block;width:fit-content;max-width:100%;overflow-x:auto;border-collapse:collapse;margin:1.5em 0;font-size:.9375rem;line-height:1.65;tab-size:4;text-wrap:wrap;font-variant-numeric:tabular-nums}
+.prose th,.prose td{padding:.7em .85em;border:1px solid var(--rule);text-align:left;vertical-align:top;min-width:5.5rem;max-width:24rem}
+.prose :is(th,td):first-child{min-width:7.5rem}
+.prose th{font-weight:600;background:var(--surface)}
+.prose :is(th,td)[align="left"]{text-align:left}
+.prose :is(th,td)[align="center"]{text-align:center}
+.prose :is(th,td)[align="right"]{text-align:right}
+.prose tbody tr:nth-child(even){background:color-mix(in srgb,var(--surface) 45%,transparent)}
+.prose caption{text-align:left;font-size:.875rem;line-height:1.6;color:var(--muted);padding-bottom:.65em}
+.prose img{display:block;width:auto;max-width:92%;height:auto;max-height:min(70dvh,36em);margin:1.15em auto 1.4em;vertical-align:middle;border-radius:3px}
+.prose p,.prose li{font-size:inherit;line-height:inherit;margin:0 0 var(--reader-paragraph-gap)}
+.prose :is(th,td) :is(p,li){font-size:inherit;line-height:inherit}
+.prose :is(th,td)>:last-child{margin-bottom:0}
+.prose h1,.prose h2,.prose h3{font-size:1.375rem;font-weight:500;line-height:1.5;margin:2.1em 0 .75em}
+.prose h4,.prose h5,.prose h6{font-size:1.0625rem;font-weight:600;line-height:1.65;margin:2em 0 .55em}
+.prose ul,.prose ol{padding-left:1.4em;margin:0 0 1.2em}
+.prose li{margin-bottom:.45em}
+.prose li>:is(ul,ol){margin:.45em 0 .6em}
+.prose li>p{margin-bottom:.6em}
+.prose li>:last-child{margin-bottom:0}
+.prose blockquote{margin:1.5em 0;padding:18px 22px;border:1px solid var(--rule);background:var(--surface)}
+.prose blockquote>:first-child{margin-top:0}
+.prose blockquote>:last-child{margin-bottom:0}
+.prose blockquote blockquote{margin:1em 0}
+.prose a{font-weight:500;text-decoration:underline;text-underline-offset:.22em}
+.prose hr{border:0;border-top:1px solid var(--rule);margin:2em 0}
+.prose code{font-family:ui-monospace,monospace;font-size:.9em;background:var(--surface);padding:2px 4px;border-radius:3px;white-space:break-spaces}
+.prose details{margin:1.3em 0;padding:.8em 1em;border:1px solid var(--rule)}
+.prose summary{cursor:pointer;font-weight:600;line-height:1.6}
+.prose details[open]>summary{margin-bottom:.8em}
+.prose details>:last-child{margin-bottom:0}
+.prose kbd{font-family:ui-monospace,monospace;font-size:.85em;padding:.1em .35em;border:1px solid var(--rule);border-bottom-width:2px;border-radius:3px;background:var(--surface)}
+.prose sup,.prose sub{font-size:.75em;line-height:0;position:relative;vertical-align:baseline}
+.prose sup{top:-.5em}.prose sub{bottom:-.2em}
+.original-media{display:grid;gap:24px;margin:24px 0 28px}
+.media-figure{margin:1.15em auto 1.4em;max-width:92%;min-width:0}
+.media-frame{background:var(--surface);border:1px solid var(--rule);overflow:hidden}
+.media-frame img,.media-frame video{max-width:100%;width:auto;height:auto;max-height:min(70dvh,36em);display:block;margin:auto}
+.media-frame audio{display:block;width:100%;min-height:54px}
+.media-frame .yt{position:relative;aspect-ratio:16/9}
+.media-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#1b1d18}
+.media-figure figcaption{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px 18px;font-size:0.875rem;line-height:1.8;color:var(--muted);padding-top:8px}
+.media-figure figcaption a{text-decoration:underline;text-underline-offset:.2em}
+.media-error{font-size:0.875rem;color:var(--muted);margin:0;padding:18px}
+.source-box{width:100%;margin:24px 0 0;border-top:1px solid var(--rule);padding-top:22px;font-size:0.875rem;color:var(--muted);overflow-wrap:anywhere}
+.source-box a{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;color:var(--ink);margin-right:22px}
+.reader-sheet{position:fixed;inset:0;margin:0;padding:0;width:100%;max-width:none;height:100dvh;max-height:none;border:0;background:var(--paper);color:var(--ink);overflow:hidden}
+.reader-sheet::backdrop{background:#1b1d1870}
+.reader-sheet[open]{display:flex;flex-direction:column}
+.reader-sheet.sheet-fallback{z-index:60}
+.sheet-bar{min-height:var(--reader-bar);display:flex;flex-shrink:0;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding:0 var(--gutter);border-bottom:1px solid var(--rule);background:var(--paper)}
+.sheet-close{min-height:44px;display:inline-flex;align-items:center;gap:12px;border:0;background:none;padding:6px 0;font-size:0.875rem}
+.sheet-close span{font-size:1.375rem}
+.sheet-brand{font-size:0.875rem;font-weight:500}
+.sheet-bar a{font-size:0.875rem;color:var(--muted);min-height:44px;display:flex;align-items:center}
+.sheet-scroll{height:calc(100dvh - var(--reader-bar));flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-gutter:stable;scroll-padding-top:130px;padding:0 var(--gutter)}
+.sheet-scroll .article-back{display:none}
+.sheet-scroll .article-reader{padding-top:35px}
+.sheet-scroll .reader-tabs{top:0}
+.sheet-status{max-width:44rem;margin:52px auto;min-width:0}
+.sheet-status h2{font-size:1.6875rem;line-height:1.5;font-weight:500;margin:0 0 18px}
+.sheet-status p{font-size:1rem;line-height:1.9;color:var(--muted)}
+.sheet-status a{display:inline-flex;align-items:center;min-height:44px;margin-right:18px;text-decoration:underline;text-underline-offset:.2em}
+.retry-button,.reset-button{display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;border:1px solid var(--ink);background:var(--ink);color:var(--paper);border-radius:3px;margin-right:18px}
+.skeleton-title{width:85%;height:38px;background:var(--surface);margin-bottom:14px}
+.skeleton-title.short{width:60%}
+.skeleton-line{height:16px;background:var(--surface);margin-top:20px}
+.skeleton-line.short{width:72%}
+body.sheet-open{overflow:hidden}
+.about-copy{max-width:42rem;margin:52px auto 72px}
+.about-copy h1{font-size:2.375rem;font-weight:500;line-height:1.4;margin:0 0 30px}
+/* Filtered results have equal weight; the opening spread remains asymmetric. */
+.news-grid.is-filtered .is-featured{grid-column:span 4}
+.news-grid.is-filtered .is-featured .cover{aspect-ratio:16/9}
+.news-grid.is-filtered .is-featured .card-title{font-size:1.3125rem}
+.news-grid[data-layout="list"]{display:flex;flex-direction:column;gap:0;border-top:1px solid var(--rule)}
+.news-grid[data-layout="list"] .news-card{background:transparent;color:var(--ink);border:0;border-bottom:1px solid var(--rule);overflow:visible}
+.news-grid[data-layout="list"] .card-link{display:flex;flex-direction:row;gap:28px;padding:26px 0;align-items:center}
+.news-grid[data-layout="list"] .cover,.news-grid[data-layout="list"] .type-cover{display:none}
+.news-grid[data-layout="list"] .card-body{padding:0;gap:8px;flex:1;min-width:0}
+.news-grid[data-layout="list"] .card-title{font-size:1.3125rem;line-height:1.6}
+.news-grid[data-layout="list"] .card-meta,.news-grid[data-layout="list"] .card-dek,.news-grid[data-layout="list"] .card-end{color:var(--muted);opacity:1}
+.news-grid[data-layout="list"] .card-read{color:var(--ink)}
+.news-grid[data-layout="list"] .card-end{padding-top:2px}
+.news-grid[data-layout="list"] .card-link:focus-visible{outline-color:var(--focus);outline-offset:5px}
+.reading-position{display:flex;align-items:center;gap:12px;flex-basis:100%;color:var(--muted);font-size:0.6875rem;line-height:1.3}
+.reading-position span{min-width:4ch;text-align:end;font-variant-numeric:tabular-nums}
+.reading-position progress{appearance:none;display:block;width:100%;height:2px;border:0;background:var(--rule);color:var(--focus)}
+.reading-position progress::-webkit-progress-bar{background:var(--rule)}
+.reading-position progress::-webkit-progress-value{background:var(--focus)}
+.reading-position progress::-moz-progress-bar{background:var(--focus)}
+.cover img,.media-frame img{outline:1px solid var(--image-outline);outline-offset:-1px}
+@media(hover:hover){
+ .news-card:has(.card-link:hover){border-color:var(--muted)}
+ .card-link:hover .card-read{text-decoration:underline;text-underline-offset:4px}
+ .icon-button:hover,.filter-group button[aria-pressed="false"]:hover,.view-switch button[aria-pressed="false"]:hover{background:var(--surface)}
+ .site-nav a:hover{text-decoration:none;color:var(--focus)}
+}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+ .card-link:hover .cover img{transform:scale(1.025)}
+}
+@media(prefers-reduced-motion:no-preference){
+ .icon-button,.retry-button,.reset-button{transition:scale 150ms ease-out}
+ .icon-button:not(:disabled):active,.retry-button:not(:disabled):active,.reset-button:not(:disabled):active{scale:.96}
+}
+@media(max-width:1050px){
+ .brand-sub{display:none}
+ .news-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+ .news-card,.news-card.is-wide,.news-grid.is-filtered .is-featured{grid-column:span 1}
+ .news-card.is-featured{grid-column:span 1}
+ .is-featured .cover{aspect-ratio:16/9}
+ .is-featured .card-title{font-size:1.4375rem}
+ .edition-line h1{font-size:1.6875rem}
+}
+@media(max-width:680px){
+ :root{--gutter:20px;--reader-bar:58px}
+ .site-header{min-height:0;gap:22px;flex-wrap:wrap;padding:26px 0 15px}
+ .brand{gap:16px}
+ .brand-wordmark{gap:5px}
+ .brand-name{font-size:3.25rem}
+ .brand-mark{width:35px;height:35px}
+ .brand-sub{display:block;padding-inline-start:16px;font-size:0.8125rem}
+ .brand-sub>span{font-size:0.6875rem}
+ .header-side{width:100%;justify-content:space-between;gap:16px}
+ .site-nav{gap:28px;flex-wrap:wrap;font-size:0.8125rem}
+ .icon-button{width:40px;height:40px}
+ .edition-line{min-height:0;gap:16px;padding-block:22px}
+ .edition-line h1{font-size:1.5625rem;margin-top:10px}
+ .edition-line .edition-description{font-size:0.8125rem;max-width:24em;line-height:1.8}
+ .edition-meta{display:none}
+ .edition-line .edition-kicker{font-size:0.625rem}
+ .discovery-top{flex-wrap:wrap;gap:16px;padding-block:14px 16px}
+ .filter-group{gap:4px}
+ .filter-group button{padding-inline:13px;font-size:0.8125rem}
+ .search-field{width:100%}
+ .search-field input{font-size:1rem}
+ .discovery-bottom{gap:8px;align-items:center}
+ .discovery-bottom p{font-size:0.6875rem}
+ .view-switch button{font-size:0.6875rem;padding-inline:8px;gap:5px}
+ .view-switch svg{width:13px;height:13px}
+ .news-grid{grid-template-columns:minmax(0,1fr);gap:22px}
+ .news-card,.news-card.is-wide,.news-card.is-featured,.news-grid.is-filtered .is-featured{grid-column:auto;grid-row:auto}
+ .cover,.is-featured .cover,.is-wide .cover{aspect-ratio:16/9;min-height:0;flex:none}
+ .card-body{padding:20px;gap:12px}
+ .card-title,.is-featured .card-title,.news-grid.is-filtered .is-featured .card-title{font-size:1.375rem;line-height:1.6}
+ .card-dek{font-size:0.875rem}
+ .card-meta{font-size:0.75rem}
+ .card--text .type-cover{min-height:130px;padding:22px 20px 12px}
+ .card--text .cover-word{font-size:2.875rem}
+ .card-end{padding-top:12px}
+ .news-grid[data-layout="list"] .card-link{gap:16px;padding:22px 0;align-items:flex-start}
+ .news-grid[data-layout="list"] .cover,.news-grid[data-layout="list"] .type-cover{display:none}
+ .news-grid[data-layout="list"] .card-title{font-size:1.1875rem}
+ .site-main{padding-bottom:36px}
+ .site-footer{align-items:flex-start;flex-direction:column;gap:12px;padding-top:22px;font-size:0.75rem}
+ .footer-links{gap:26px}
+ .article-reader{padding-top:23px}
+ .article-back{margin-bottom:16px}
+ .article-header h1{font-size:1.8125rem;line-height:1.5}
+ .article-dek{font-size:1rem;line-height:1.9}
+ .reader-tabs{gap:4px;margin-bottom:24px;padding:7px 0}
+ .reader-tabs a{font-size:0.875rem;padding:6px 10px}
+ .reader-tabs .reader-source{font-size:0.8125rem!important;padding-inline-end:0}
+ .reader-panel{margin-bottom:28px}
+ .prose h1,.prose h2,.prose h3{font-size:1.4375rem;line-height:1.6}
+ .prose blockquote{padding:15px}
+ .sheet-bar{gap:10px}
+ .sheet-bar a{font-size:0.8125rem}
+ .sheet-brand{font-size:0.75rem}
+ .sheet-scroll .article-reader{padding-top:25px}
+ .sheet-status{margin-top:32px}
+ .about-copy{margin-top:32px}
+}
+@media(max-width:360px){
+ :root{--gutter:16px}
+ .brand-sub>span{font-size:0.6875rem;max-width:6em}
+ .site-nav{gap:22px}
+ .sheet-brand{display:none}
+ .reader-tabs a{padding-inline:8px;font-size:0.8125rem}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}
+}
+@media print{
+ .site-header,.site-footer,.reader-tabs,.article-back,.sheet-bar,.reader-preferences,.reader-prefs-toggle,.reader-tools{display:none!important}
+ .reader-panel[hidden]{display:block!important}
+ .site-main,.article-reader{width:100%;max-width:none}
+ .reader-sheet[open]{position:static;height:auto;overflow:visible}
+ .sheet-scroll{height:auto;overflow:visible;padding:0}
+}
+
+/* Source media remains part of the Chinese reading flow, not just the original tab. */
+.rewrite-source-media{margin:28px 0}
+.prose .source-media-heading{font-size:1.25rem;line-height:1.6;margin:0 0 12px}
+.prose .rewrite-source-media .completeness-note{font-size:0.875rem;line-height:1.8}
+.prose .media-error{font-size:0.875rem;line-height:1.8;margin:0}
+
+/* 中文圈专栏 is a separate river from the overseas discovery grid. */
+.column-band{padding:8px 0 28px;border-top:1px solid var(--ink);margin:0 0 8px}
+.column-kicker{font-size:0.6875rem;letter-spacing:.1em;margin:16px 0 14px}
+.column-kicker span{margin-inline:8px;color:var(--muted)}
+.column-issue{display:block;padding:22px 26px;border:1px solid var(--rule);background:var(--surface)}
+.column-issue:hover{text-decoration:none;border-color:var(--muted)}
+.column-badge{display:inline-block;font-size:0.6875rem;letter-spacing:.08em;font-weight:600;margin-right:12px}
+.column-issue time,.column-index time{font-variant-numeric:tabular-nums;color:var(--muted);font-size:0.875rem}
+.column-issue h2{font-size:1.375rem;line-height:1.45;font-weight:600;margin:10px 0 8px;text-wrap:balance}
+.column-issue p{margin:0;color:var(--muted);font-size:0.9375rem;line-height:1.7}
+.column-read{display:inline-block;margin-top:14px;font-size:0.875rem;font-weight:500}
+.column-subscribe{margin:14px 0 0;font-size:0.8125rem;color:var(--muted)}
+.column-sources{margin:2.4em 0 1em;padding-top:1.4em;border-top:1px solid var(--rule)}
+.column-sources .section-heading{font-size:1.25rem;font-weight:500;line-height:1.6;margin:0 0 12px}
+.column-sources ul{list-style:none;padding:0;margin:0 0 1em}
+.column-sources li{margin:0 0 .7em;line-height:1.6}
+.column-sources p{color:var(--muted);font-size:0.9375rem}
+.column-index{display:flex;flex-direction:column;padding:8px 0 32px}
+.column-index a{display:block;padding:20px 0;border-bottom:1px solid var(--rule)}
+.column-index a:hover{text-decoration:none}
+.column-index h2{font-size:1.25rem;line-height:1.45;font-weight:600;margin:8px 0 6px}
+.column-index p{margin:0;color:var(--muted);font-size:0.9375rem;line-height:1.7}
+@media(max-width:680px){
+ .column-issue{padding:18px 16px}
+}
+
+html[data-reader-font="sans"] .article-reader .prose{font-family:var(--font-reading-sans)}
+html[data-reader-font="serif"] .article-reader .prose{font-family:var(--font-reading-serif)}
+html[data-reader-font="kai"] .article-reader .prose{font-family:var(--font-reading-kai)}
+.reader-prefs-toggle.icon-button{font:600 .95rem/1 Georgia,"Times New Roman",var(--sans)}
+.reader-prefs-text{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;padding:6px 12px;border:1px solid var(--rule);background:transparent;font:600 .875rem/1 Georgia,"Times New Roman",var(--sans);color:var(--ink)}
+.reader-prefs-text[aria-expanded="true"],.reader-prefs-toggle.icon-button[aria-expanded="true"]{background:var(--surface)}
+.reader-tools{display:flex;justify-content:flex-end;position:sticky;top:0;z-index:3;margin:0 0 22px;padding:6px 0;background:var(--paper);border-bottom:1px solid var(--rule)}
+.reader-preferences{position:fixed;z-index:80;width:min(22.5rem,calc(100vw - 24px));display:grid;gap:14px;padding:16px;border:1px solid var(--rule);background:var(--paper);color:var(--ink);box-shadow:0 12px 36px #1b1d1824}
+.reader-pref-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.reader-pref-head strong{font-size:.875rem;font-weight:600}
+.reader-pref-reset{border:0;background:none;padding:0;color:var(--muted);font-size:.8125rem;min-height:32px}
+.reader-pref-row{display:grid;gap:8px}
+.reader-pref-row>span{font-size:.75rem;color:var(--muted)}
+.reader-pref-seg{display:flex;flex-wrap:wrap;gap:4px}
+.reader-pref-seg button{min-height:34px;padding:0 10px;border:1px solid var(--rule);background:var(--surface);color:var(--ink);font-size:.8125rem}
+.reader-pref-seg button[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.reader-pref-size{display:flex;align-items:center;gap:8px}
+.reader-pref-size output{min-width:2.2em;text-align:center;font-variant-numeric:tabular-nums;font-size:.875rem}
+.column-reader .prose h2{margin-top:2.3em}
+.column-reader .prose h4{margin-top:2.15em}
+.column-sources{font-size:.9375rem;line-height:1.7}
+@media(hover:hover){
+ .reader-pref-reset:hover,.reader-prefs-text:hover{text-decoration:underline;text-underline-offset:.2em}
+}
+</style>
+<script defer src="https://umami.qiaomu.ai/script.js" data-website-id="31e0098c-6852-46b6-899c-11eed5ed16e1" data-domains="xnews.qiaomu.ai" data-exclude-search="true" data-exclude-hash="true"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="site-header">
+  <a class="brand" href="/" aria-label="X News 海外发现首页"><span class="brand-wordmark" aria-hidden="true"><svg class="brand-mark" viewBox="0 0 44 44" fill="currentColor"><path d="M2 0h11l29 44H31zM32 0h10L26 18l-5-7zM17 26l5 7-10 11H2z"/></svg><span class="brand-name">News<span class="brand-period">.</span></span></span><span class="brand-sub">海外发现<span>英文原作 · 中文视角</span></span></a>
+  <div class="header-side"><nav class="site-nav" aria-label="主导航"><a href="/">精选</a><a class="archive-nav" href="/archive">往期</a><a href="/zh">中文圈</a><a href="/feed.xml" aria-label="订阅全文 RSS">订阅 RSS <span aria-hidden="true">↗</span></a></nav><div class="reader-chrome"><button type="button" class="icon-button" id="theme-btn" aria-label="切换为暗色主题" aria-pressed="false"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16Z" fill="currentColor" stroke="none"/></svg></button><button type="button" class="icon-button reader-prefs-toggle" data-reader-prefs-toggle title="阅读设置：背景、字体、字号、行距、版心" aria-label="阅读设置" aria-expanded="false"><span aria-hidden="true">Aa</span></button></div></div>
+</header>
+<main class="site-main" id="main">
+<article class="article-reader" data-article-id="anthropic-piloting-speed-limit">
+<a class="article-back" href="/">← 返回选刊</a>
+<header class="article-header"><p class="article-kicker">Anthropic / 文章</p><h1>Anthropic实测给AI自我改进「限速14天」：新模型能力研发用量压降98%，但漏洞藏在跨智能体数据流里</h1><p class="article-dek">内部新前沿模型Model 8训完后，Anthropic强制它只做安全工作、两周内禁用在核心能力研发上。首份试点复盘公开了红线划法、违规案例，以及为什么事后还是放开了科研产出回流训练。</p><div class="article-meta"><time datetime="2026-12-23">本站收录 2026年12月23日 · 周三</time><span>原文发布 2026年12月21日 · 周一</span><span>原作者：Anthropic</span><span>中文改写：<a href="/about">X News · 乔木</a></span><span>AI安全 · Anthropic · 递归自我改进 · AI治理</span></div></header>
+<nav class="reader-tabs" aria-label="文章版本与来源"><div data-tabs><a href="#rewrite" id="tab-rewrite" data-view="rewrite">乔木改写</a><a href="#original" id="tab-original" data-view="original">原文</a></div><a class="reader-source" href="https://www.anthropic.com/news/piloting-a-speed-limit" target="_blank" rel="noopener noreferrer">原文链接 ↗</a><button type="button" class="reader-prefs-text" data-reader-prefs-toggle title="阅读设置：背景、字体、字号、行距、版心" aria-label="阅读设置" aria-expanded="false">Aa</button><div class="reading-position" hidden><progress max="100" value="0" aria-label="当前版本阅读进度"></progress><span data-reading-percent aria-hidden="true">0%</span></div></nav>
+<section class="reader-panel" id="rewrite" data-reader-panel="rewrite" aria-label="乔木改写"><h2 class="section-heading">乔木改写</h2><div class="prose"><p>2026年12月3日，Anthropic刚训完内部新前沿模型Model 8，没有立刻让研发团队拿去加速下一代模型，反而给它踩了一脚为期14天的刹车：安全研究可以照常使用，核心能力研发一律暂停两周。</p>
+<section class="rewrite-source-media" aria-label="原文媒体"><div class="original-media">
+<figure class="media-figure" data-media-id="speed_limit_hero"><div class="media-frame"><img src="https://assets.claude.com/adcbf66d12375943bbea42264bb827ad5a1e7b38.jpg" data-original-src="https://assets.claude.com/adcbf66d12375943bbea42264bb827ad5a1e7b38.jpg" alt="A hand-drawn line bounces across a blue sky, then settles into a row of evenly spaced dots on graph paper, the first marked by a yellow square." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/news/piloting-a-speed-limit" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div></section>
+<p>12月21日，Anthropic公布了这场「AI自我改进限速」首次试点的复盘报告。初步测算显示，<strong>Model 8在14天等待期内，直接流向被暂停的能力研发的算力占比只有0.3%（95%置信区间0.1%至1.1%）；对比上一代内部前沿模型Model 7启用前14天的约12%（95%置信区间11%至14%），降幅约98%。</strong></p>
+<h2>为什么要在AI自己造AI的循环里踩一脚刹车</h2>
+<p>2026年11月30日，Anthropic首次提出这项试点计划，把14天等待期当作给AI自我改进装「限速器」的小步尝试。</p>
+<p>模型越擅长做AI研发，造出下一代更强模型的速度就越快，形成「递归自我改进」（RSI）正反馈。一旦失控，新模型迭代的速度可能跑赢人类验证安全的速度，隐患就会神不知鬼不觉地从上一代遗传到下一代，系统越来越强，纠偏和控制却越来越难，长远看甚至可能走到完全脱离人类参与和理解的地步。人为留出14天缓冲，核心就是抢出一点时间，在拿新模型造下一代之前，先把它研究透。</p>
+<p>真落到执行上却非常棘手。能力研发和安全工作干的活很像，团队也高度重叠，如果一刀切封锁新模型，反而会把原本想争取出来的安全研究时间一起拖慢。为此，Anthropic设计了一套拆分规则与配套执行机制，并在复盘中连同删节版内部政策一并公开，供其他实验室、评测机构和立法者参考。</p>
+<section class="rewrite-source-media" aria-label="原文媒体"><div class="original-media">
+<figure class="media-figure" data-media-id="speed_limit_diagram"><div class="media-frame"><img src="https://assets.claude.com/a40e627a4f2ed72da55f9c990ea19f56b4e62e6f.png" data-original-src="https://assets.claude.com/a40e627a4f2ed72da55f9c990ea19f56b4e62e6f.png" alt="With a waiting period, capabilities research can’t use a new model for 14 days, while safety and other work can." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/news/piloting-a-speed-limit" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div></section>
+<h2>早期评测看不清，还是决定先按暂停键</h2>
+<p>决定是否启动等待期本身就是第一道难题。Anthropic此前承诺，凡是「推进能力前沿」的新模型都要进入等待期，但12月3日Model 8训完时，团队其实拿不准它算不算达标。在多数早期评测里，它的综合能力并不比12月风险更新中披露的内部模型Model 7更强，只是在机器学习研究上略胜一筹，在编写芯片底层内核（kernel，负责让模型在AI芯片上跑起来的代码）上明显更强。</p>
+<p>正因为这两项能力直接决定造新模型的速度，团队在不确定中选择了更克制的做法，从12月3日开始起算14天等待期，内部政策于12月4日正式生效。事后看这个判断押对了，后续测试拿出了更多证据，表明Model 8在部分AI研究方向上确实推进了前沿。Anthropic也直言，早期评测结果往往参差不齐，如果未来真要立法强制等待期，必须先解决「什么模型该触发」的标准问题。而且门槛也不能画得太低，如果一个模型只是对齐更好、能力并未显著提升，强行要求等待反而会打击团队切换到更安全模型的积极性，未来需要搭配其他激励措施。</p>
+<h2>四类能力研发被叫停，三类擦边安全工作放行</h2>
+<p>经过安全与对齐审查后，Model 8面向员工开放安全工作权限，但想拿它做能力研发就得等两周，或者换用其他模型。Anthropic划线的核心标准看的是「任务主目标」：旨在让未来前沿模型解出更难题、训得更快更容易的，算能力研发；主目标和主要效果是防伤害、让模型按预期行事的，算安全工作。</p>
+<p>具体来说，试点重点叫停了四类最容易推高递归自我改进速度的工作：</p>
+<ol>
+<li><strong>算力乘数（CMs）研究</strong>：指能用同等算力训出或跑出更强模型的算法与方法改进。如果新算法能用一半算力达到同等能力，效果等同于芯片翻倍，这类收益会跨代复利叠加。Model 8禁止用于任何寻找算力乘数的自动搜索、训练数据优化、实验或新理论算法开发。</li>
+<li><strong>加速训练</strong>：禁止用Model 8编写内核或优化代码来让模型训得更快、规模更大，但修复稳定性问题和改进现有模型推理服务依然允许。</li>
+<li><strong>能力向强化学习环境与数据</strong>：禁止用它搭建强化学习（RL）环境、给现有环境加难度，或设计主要服务于能力提升的数据集；核心目标是对齐、模型行为、可解释性、护栏或安全的环境则放行。</li>
+<li><strong>指挥其他模型干上述活</strong>：比如禁止让Model 8去调度另一个模型搜索算力乘数。</li>
+</ol>
+<p>其他工作默认放行，包括数学与科学研究、修复安全漏洞、产品开发以及评测Model 8本身。几类紧贴红线、容易顺带抬高能力的工作，Anthropic也做了明文放行与限缩：</p>
+<ul>
+<li><strong>修复奖励作弊（reward hacks）</strong>：允许用Model 8修补现有RL环境里诱导模型偷懒作弊的漏洞，虽然这可能间接让未来模型变强，但对对齐至关重要。</li>
+<li><strong>代码审查</strong>：允许它审查包括科研代码在内的代码，帮忙抓Bug和查安全问题，但禁止它主动提出旨在提升未来模型能力的修改建议。</li>
+<li><strong>可解释性研究</strong>：允许它分析模型生成回答时的内部机制，尽管理解加深也可能顺带帮到模型改进。</li>
+</ul>
+<p>遇到既推安全又推能力的灰色地带，团队会权衡「加速RSI的幅度」与「拖慢安全的代价」。只要能力提升只是间接副作用，通常会放行有用的安全工作，比如Model 8可以在对齐训练中给模型行为打分，但不能用来判断哪种训练改动会让模型更强。</p>
+<h2>用AI智能体盯合规，也抓到了几起无心违规</h2>
+<p>执行层面主要靠员工自觉，辅以AI智能体和自动化监控做第二道防线。由于Anthropic如今大量研究工作都有智能体协助，统一推行规则反而变容易了：全公司的智能体读取同一套政策，拿到任务先对照规则核验，发现踩线就直接提醒研究员换模型。</p>
+<p>配套措施还有四项：在关键内部研究工具里启用Model 8前，员工必须签署承诺不用于被暂停的工作；人或智能体遇到拿不准的边界可以随时提问，一个小团队在24小时内答复了超过95%的咨询并裁决灰区；同一支团队还派出多组AI智能体巡查违规并跟进调查；根据不断冒出的问题持续修订政策文本。</p>
+<p>这套办法原本无意防备蓄意绕过规则的内部破坏者，但它确实挡住了绝大多数能力研发用量。上述0.3%与12%的对比，是用智能体对随机抽样的对话记录和研究任务分类估算出来的（高算力项目抽样权重更高），覆盖了几乎全部研究任务与核心AI研发平台的记录，但未计入核心平台之外的工具、AI研发之外的受限访问项目，也排除了政策允许的持续评测和训新版本所耗算力（因为这两块随时间波动大，不便横向比较）。</p>
+<p>查出来的违规总体轻微且属无心之失。一类源于初期政策空白，比如最初没写清Model 8能不能做训练环境模拟器，有个团队短暂用了之后，规则一明确就换了模型。另一类是操作疏忽，员工把智能体统一升级到Model 8时，顺带把正在跑的能力研发任务也迁了过去，团队随即加了弹窗提醒；还有一名研究员没意识到规则适用范围，用Model 8搭起了算力乘数自动搜索，得知后立刻叫停。Anthropic认为，这套机制的推行成本其实不高，真正最大的代价正如设计初衷那样，就是延误本身，许多研究员实打实两周没用上本能提速的新模型。</p>
+<h2>最难解的漏洞：智能体互相读结果，科研产出拦不住回流</h2>
+<p>试点暴露出两个很难糊弄过去的硬问题。</p>
+<p>第一个问题是<strong>允许做的工作产出的结果，事后可能回流进训练集</strong>。数学和科学研究本身很有价值，不直接拔高模型能力，但一旦被拿去训练下一代模型，就会间接加速。Anthropic原本选了个折中方案：允许用Model 8做数学和科研，但禁止把产出放进训练数据。</p>
+<p>真干起来却发现根本追踪不住。因为AI智能体之间会互相读取、引用并基于彼此的成果继续推进，很难可靠溯源哪些产出沾过Model 8的手。等待期结束时的初步排查（由智能体追溯新合成预训练数据、微调数据集及近期试跑训练环境的来源）虽然没发现漏网之鱼，但团队承认可能存在遗漏，更没把握长期拦住。既然无法可靠执行，Anthropic干脆在等待期结束后撤销了这项限制，连同其他对Model 8工作产物的约束一并解除，后续模型现在可以使用这些科研结果进行训练。</p>
+<p>为了下次不再靠大量人工裁决，Anthropic正在考虑按「物理与数字隔离区」划线。公司内部本就用数字隔离区限制敏感工作访问权限：未来在专门负责模型训练的隔离区里，可以直接套用更宽泛、更简单的禁令（比如暂停大部分与能力相关的数据生成），省去反复扯皮；而在隔离区之外，纯粹为科研本身做的工作则不受限，同时用安全制度禁止把敏感训练活搬到区外躲避等待期。此外，团队还打算内部红队演练，让自家研究员专门找「不破规却能推进AI研发能力」的漏洞，既补自家规则，也帮立法者写出更严密的条款。</p>
+<p>第二个硬问题是<strong>如何判断哪些模型该进等待期</strong>。早期评测往往低估真实能力，只有评测本身更贴近真实科研场景，这个开关才更好把握。</p>
+<h2>这次试点对AI团队和监管讨论的现实启发</h2>
+<p>Anthropic把这次14天测试定性为一次概念验证：它只覆盖了一个模型，周期很短，规则也由公司自己写、自己解释，一旦换成长等待期或更大的能力跃升，灰色地带的摩擦会剧烈放大。但它至少证明了一件事，只要员工配合、范围收窄且允许间接助益能力的必要安全工作，前沿实验室确实能在不拖垮安全与安保的前提下给能力迭代踩刹车。</p>
+<p>关注AI治理、研发流程与多智能体协作的团队，可以从这份复盘里直接带走三条实操镜鉴：</p>
+<ol>
+<li><strong>多智能体协作必须同步建设数据血缘审计</strong>：当智能体开始互相读取和复用中间产物，单靠事后人工抽查已经拦不住数据跨界流转，涉及合规或数据隔离的场景应优先在项目隔离区层面做硬边界，别指望单条内容溯源。</li>
+<li><strong>用统一规则文件约束全公司智能体</strong>：把合规红线直接写成智能体启动前必读的上下文规则，再配一组独立巡检智能体做抽查，比只靠群公告和人工盯梢更一致、成本也更低。</li>
+<li><strong>建立更贴近真实任务的早期能力评测</strong>：通用跑分很容易漏掉像「写芯片内核」这类单点跃升，无论是评估内部模型风险还是选型外部模型，都该把真实生产工作流直接放进首发评测集。</li>
+</ol>
+</div></section>
+<section class="reader-panel" id="original" data-reader-panel="original" aria-label="原文">
+<h2 class="section-heading">原文</h2><h3 class="original-title">Piloting a speed limit on AI self-improvement</h3>
+<div class="original-media">
+<figure class="media-figure" data-media-id="speed_limit_hero"><div class="media-frame"><img src="https://assets.claude.com/adcbf66d12375943bbea42264bb827ad5a1e7b38.jpg" data-original-src="https://assets.claude.com/adcbf66d12375943bbea42264bb827ad5a1e7b38.jpg" alt="A hand-drawn line bounces across a blue sky, then settles into a row of evenly spaced dots on graph paper, the first marked by a yellow square." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/news/piloting-a-speed-limit" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="speed_limit_diagram"><div class="media-frame"><img src="https://assets.claude.com/a40e627a4f2ed72da55f9c990ea19f56b4e62e6f.png" data-original-src="https://assets.claude.com/a40e627a4f2ed72da55f9c990ea19f56b4e62e6f.png" alt="With a waiting period, capabilities research can’t use a new model for 14 days, while safety and other work can." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/news/piloting-a-speed-limit" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div>
+<div class="prose" lang="en"><p><img alt="A hand-drawn line bounces across a blue sky, then settles into a row of evenly spaced dots on graph paper, the first marked by a yellow square." decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://assets.claude.com/adcbf66d12375943bbea42264bb827ad5a1e7b38.jpg"></p>
+<h2>Introduction</h2>
+<p>On November 30, we announced a small step toward a “speed limit” on using AI to build more advanced AI. As a pilot, we would adopt a 14-day waiting period, during which a new frontier model could be used for safety work but not capabilities research. We recently completed our first waiting period and are sharing what we learned.</p>
+<p>This pilot is part of a broader effort to keep humans in the loop as AI takes on more of its own development. The more capable AI models become at AI research and development, the faster they can build better models, creating a feedback loop called recursive self-improvement, or RSI. Left unchecked, this process could yield ever more capable models faster than humans can verify that they are safe. In time, it could enable AI to build new models entirely without human involvement or understanding.</p>
+<p>The faster each model follows the last, the less time there may be to catch problems. A flaw could pass unnoticed from one generation to the next, leaving us with systems that are at once more powerful and harder to correct or control. A waiting period creates deliberate space for human oversight as AI research speeds up. Even a short delay gives us more time to study a new model before using it to improve the next.</p>
+<p>Implementing this delay, however, isn’t straightforward. Capabilities research and safety work can be hard to tell apart, as they involve similar tasks and teams. If we restrict access to a new model too broadly, we could slow the very work that a waiting period aims to make time for. For this pilot, we designed a policy to separate the two and a process to put it into practice.</p>
+<p>The waiting period met its core goals. Our preliminary results suggest that 0.3% of the new model’s usage went directly to the types of capabilities research we set out to pause, compared with roughly 12% for our previous frontier model in the first 14 days of its use. We plan to keep improving our approach, and we hope our experience helps other AI developers considering similar waiting periods and policymakers considering writing them into law.</p>
+<p><img alt="With a waiting period, capabilities research can’t use a new model for 14 days, while safety and other work can." decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://assets.claude.com/a40e627a4f2ed72da55f9c990ea19f56b4e62e6f.png"></p>
+<h2>Decision</h2>
+<p>On December 3, we finished training a new model, which we’ll call Model 8. We had committed to a waiting period for any model that “advances the frontier of capabilities,” but at first we weren’t sure Model 8 met that bar. In most early evaluations, it was no more capable overall than Model 7, an internal model described in our December risk update. But it was slightly better at machine learning research and substantially better at writing kernels (the code that runs models on AI chips). Under this uncertainty, because both skills are key to building new models, we erred on the side of restraint and started the 14-day waiting period. [1]</p>
+<p>In hindsight, this was the right call. Later testing provided more evidence that Model 8 advances the frontier in some areas of AI research. However, early results can be mixed, as ours were, and any future regulation would need clear rules for which models trigger a waiting period. [2]</p>
+<h2>Operationalizing the waiting period into an internal policy</h2>
+<p>Our pilot policy focused on slowing the capabilities work that most contributes to RSI without delaying critical safety work. To differentiate the two, we looked at the main goal of each task. If the goal was to make future frontier models better at solving harder problems, or faster and easier to train, we counted it as capabilities research. If the goal and primary effect were to prevent harm or help models behave as intended, we considered it safety work. The boundary wasn’t always clear, as some safety work can improve capabilities as a side effect. For example, teaching a model when to proceed on its own and when to check with a human can make it safer, but also more useful.</p>
+<p>After a safety and alignment review, Model 8 became broadly available to staff for safety work. For capabilities research, they had to wait or use another model. In practice, the policy delayed four main kinds of capabilities work:</p>
+<ul>
+<li>Research on compute multipliers (CMs), which are improvements to algorithms and methods that let us train or run a more capable model with the same amount of computing power. If a new algorithm reaches the same capability with half the compute, this has a similar effect to doubling available chips. These gains compound across model generations, and so are strong contributors to RSI. The new model couldn’t be used to look for CMs, whether by running automated searches, optimizing training data, conducting experiments, or developing new theory and algorithms.</li>
+<li>Speeding up training. The new model couldn’t be used to write kernels or optimizations to train models faster or at larger scale. It could still fix reliability problems and improve how we serve existing models.</li>
+<li>Environments and data for capabilities. The new model couldn’t be used to build reinforcement learning (RL) environments, make existing environments harder, or design datasets that would be used mainly to advance capabilities. Environments whose core objective was alignment, model behavior, interpretability, safeguards, or security were permitted.</li>
+<li>Directing other models to do this work. For example, the new model couldn’t be used to manage another model’s search for compute multipliers.</li>
+</ul>
+<p>Other work was allowed by default, including math and science research, fixing security issues, building products, and evaluating Model 8 itself. We also permitted some work that was closer to the line, such as:</p>
+<ul>
+<li>Fixing reward hacks. The new model could fix flaws in existing RL environments that reward a model for cheating instead of doing the task. This is critical for improving model alignment, but it can sometimes indirectly make future models more capable.</li>
+<li>Reviewing code. The new model could review code, including code for research. This catches bugs and security problems, but it also helps that research indirectly. The new model was not allowed to propose changes meant to make future models more capable.</li>
+<li>Understanding how models work. The new model could do interpretability research, which looks at what happens inside a model as it generates responses. This helps to check a model’s safety, but a better understanding can also help improve models.</li>
+</ul>
+<h2>Implementing the policy</h2>
+<p>We primarily relied on our staff to follow the policy, with AI agents and automated monitoring as a second check. AI agents now assist with much of our research, which made it easier to apply the policy consistently: agents across the company read the same rules, checked the tasks they’d been given against those rules, and told researchers to switch to another model if those tasks went against the policy.</p>
+<p>To enforce the policy and help people understand where it applied, we also:</p>
+<ul>
+<li>Asked for commitment. Before employees could use the new model on a project in key internal research tools, we required them to attest that they wouldn’t use the new model for the paused kinds of work.</li>
+<li>Ruled on unclear cases. People and agents could ask questions about the policy, with a small team answering over 95% within 24 hours and adjudicating unclear cases.</li>
+<li>Looked for violations. The same team used groups of AI agents to search for any work that didn’t follow the policy, then investigated potential problems. When we found violations (generally minor and unintentional, as described below), we asked the owners to stop the work or move it to another model.</li>
+<li>Revised the policy. We iterated on the policy in response to questions and issues.</li>
+</ul>
+<p>Not every case was clear, and some required substantial deliberation. One challenge was work that advances safety and capabilities. In those gray areas, we weighed how much the work would speed up RSI against how much delaying it would set back safety. We generally allowed useful safety work when any capability gain was an indirect side effect: for example, Model 8 could grade a model’s behavior during alignment training, but couldn’t judge which training changes would make it more capable.</p>
+<p>Our approach wasn’t designed to stop someone determined to get around the rules, but it largely prevented Model 8 from being used for capabilities research, while allowing safety work to continue.</p>
+<h2>Results from the pilot</h2>
+<p>The waiting period was practical to implement, requiring mainly a clear written policy, a small team to interpret it, and AI agents to check compliance. The greatest cost, as intended, was the delay itself, which disrupted normal operations and meant many of our researchers went two weeks without a model that could have sped up their work. We think this approach can be replicated, at Anthropic and elsewhere.</p>
+<p>We estimate 0.3% of Model 8’s usage as measured by compute went to capabilities work during the waiting period, compared with 12% during the first 14 days of Model 7’s use, or a reduction of roughly 98%. [3] This estimate doesn’t account for allowed work, such as scientific research, whose results could later be used in training (discussed below).</p>
+<p>The violations we found were generally minor and unintentional. Some came from gaps in the initial policy. For instance, it wasn’t clear at first whether Model 8 could work on a simulator for training environments. One team briefly used it for this, then switched to another model once we clarified the rules. Other violations were oversights. When staff moved agents to Model 8, that also moved some ongoing capabilities work, so we added a reminder to keep that work on other models. In one case, a researcher started using Model 8 to build an automated search for compute multipliers, not realizing the policy applied but stopping when they found out.</p>
+<p>Despite some difficulties, the waiting period largely worked as intended, and indicated what to change to make it more effective next time.</p>
+<h2>What we learned</h2>
+<p>This process raised some hard questions. One was how to handle the results of allowed work, such as math and science research, that could also be used to improve capabilities. Results in these fields are valuable and don’t directly increase future frontier model capabilities, but they can also be used to train new models, and so can indirectly speed up progress. As a middle ground, we decided to permit math and science work with Model 8, but keep the results out of training. However, this was challenging to implement: because AI agents can read and build on each other’s results, it was difficult to reliably trace which results came from Model 8.</p>
+<p>A preliminary check at the end of the waiting period found no results in training data that should have been held back, but it may have missed some, and we couldn’t be sure we could keep them out over time. [4] We can’t yet enforce this rule reliably, so we lifted it after the waiting period, along with the policy’s other limits on using Model 8’s work products. Later models can now be trained on those results.</p>
+<p>For future waiting periods, we’re considering setting rules based on where work takes place to help draw a line between work likely to contribute to model training for capabilities and research done for its own sake. We already separate our teams into digital compartments to limit who can see sensitive work. In compartments focused on model training, we could use a broader, simpler definition of what has to wait (e.g., most capabilities-relevant data generation), which would require fewer judgment calls. Elsewhere, research done for its own sake would not be subject to these restrictions. Our security policies would prohibit moving sensitive training work to another compartment to avoid the waiting period. We’re still working out the details.</p>
+<p>We’re also considering red-teaming the policy by asking our own researchers to look for ways to advance AI R&amp;D capabilities without breaking the rules. Finding any loopholes would help us improve our approach, and could help policymakers write more careful legislation.</p>
+<p>Another hard question was how to tell which models merit a waiting period. The decision necessarily rests on early evaluations, which can underestimate a model. Evaluations that more closely resemble real research would make these decisions easier.</p>
+<h2>Conclusion</h2>
+<p>We see this pilot as a proof of concept. It showed that a frontier lab can delay use of its newest model in the research that most accelerates AI development without disrupting safety and security work. It helped that our staff worked to follow the policy’s intent, and that we kept its scope narrow. This meant judging work by its main purpose and effect, and allowing some safety work that can help capabilities indirectly, such as improving the model’s judgment about appropriate and aligned behaviors. We think that was the right tradeoff; a waiting period is most valuable when the time is used to make future models safer.</p>
+<p>This was a small first test, covering one model for 14 days under rules we wrote and interpreted ourselves. With a longer wait or a bigger leap in capabilities, the gray areas would matter more. As we learn and as circumstances change, we may adjust our approach, such as by setting stricter rules in training compartments or extending the waiting period for future models.</p>
+<p>The pilot shows how a waiting period can work in practice. It reinforced our cautious optimism that legislation requiring such delays could be workable and effective. There are still open questions about how such a law would be implemented. Two of the biggest are which models should be subject to a waiting period (our pilot covers models more capable than their predecessors, but a law would need a standard way to measure this) and how to draw the boundary between allowed uses and disallowed uses. To help AI labs, policymakers, and evaluators learn from our experience, we’re sharing a redacted version of our internal policy.</p>
+<h2>Footnotes</h2>
+<ol>
+<li>We counted the 14 days from December 3. Our internal policy took effect on December 4.</li>
+<li>Setting the capabilities bar for a waiting period too low has a downside: if a model is better aligned and not meaningfully more capable, requiring that developers wait to use it for AI R&amp;D can discourage switching to better-aligned models. We’d hope that companies would stop using a model with alignment problems, so waiting periods may need to be paired with other incentives to do so.</li>
+<li>We estimated 0.3% (95% CI: 0.1% to 1.1%) for Model 8 and 12% (95% CI: 11% to 14%) for Model 7 using an agent to classify a random sample of transcripts and research jobs (taking more samples from the projects that used more compute). This covers almost all of our research jobs and all of our transcripts except transcripts from (1) tools outside our primary AI R&amp;D platform and (2) restricted-access projects outside AI R&amp;D. Both estimates also exclude compute used to continue evaluating each model and training new versions (which our policy allows) because the amount of training and evaluation shifts over time and would make the two models harder to compare.</li>
+<li>We checked this using an agent to trace how each dataset and training environment was made and whether the new model contributed to it. This covers our new synthetic pretraining data, our new fine-tuning datasets, and the training environments in a recent test run.</li>
+</ol></div>
+</section>
+<footer class="source-box"><span>内容来自原作者；中文为乔木风格改写，非逐字翻译。</span><div><a href="https://www.anthropic.com/news/piloting-a-speed-limit" target="_blank" rel="noopener noreferrer">打开原文 ↗</a><a href="https://x.com/AnthropicAI/status/2135163825662177436" target="_blank" rel="noopener noreferrer">相关链接 ↗</a></div></footer>
+</article>
+</main>
+<footer class="site-footer"><span>海外创始人长文 · 乔木中文改写<br>中文圈专栏单独更新 · 中国标准时间（UTC+8）</span><nav class="footer-links" aria-label="页尾导航"><a href="/feed.xml">全文 RSS ↗</a><a href="/feed-zh.xml">中文圈 RSS ↗</a><a href="/archive">全部文章</a><a href="/about">关于</a></nav></footer>
+
+
+<div id="reader-preferences" class="reader-preferences" hidden role="dialog" aria-label="阅读设置">
+  <div class="reader-pref-head"><strong>阅读设置</strong><button type="button" class="reader-pref-reset" data-reader-reset>恢复默认</button></div>
+  <div class="reader-pref-row"><span>背景</span><div class="reader-pref-seg" role="group" aria-label="背景">
+    <button type="button" data-pref="paper" data-value="light">浅色</button>
+    <button type="button" data-pref="paper" data-value="sepia">护眼</button>
+    <button type="button" data-pref="paper" data-value="dark">深色</button>
+  </div></div>
+  <div class="reader-pref-row"><span>字体</span><div class="reader-pref-seg" role="group" aria-label="字体">
+    <button type="button" data-pref="font" data-value="default">系统默认</button>
+    <button type="button" data-pref="font" data-value="sans">思源黑体</button>
+    <button type="button" data-pref="font" data-value="serif">思源宋体</button>
+    <button type="button" data-pref="font" data-value="kai">霞鹜文楷</button>
+  </div></div>
+  <div class="reader-pref-row"><span>字号</span><div class="reader-pref-size reader-pref-seg" role="group" aria-label="字号">
+    <button type="button" data-reader-font-step="-1" aria-label="减小字号">A−</button>
+    <output id="reader-font-size-value">17</output>
+    <button type="button" data-reader-font-step="1" aria-label="增大字号">A+</button>
+  </div></div>
+  <div class="reader-pref-row"><span>行距</span><div class="reader-pref-seg" role="group" aria-label="行距">
+    <button type="button" data-pref="lineHeight" data-value="1.7">紧凑</button>
+    <button type="button" data-pref="lineHeight" data-value="1.9">适中</button>
+    <button type="button" data-pref="lineHeight" data-value="2.1">宽松</button>
+  </div></div>
+  <div class="reader-pref-row"><span>版心宽度</span><div class="reader-pref-seg" role="group" aria-label="版心宽度">
+    <button type="button" data-pref="measure" data-value="60">窄栏</button>
+    <button type="button" data-pref="measure" data-value="70">标准栏</button>
+    <button type="button" data-pref="measure" data-value="80">宽栏</button>
+  </div></div>
+</div>
+
+<script data-source="/static/app.ef01dbfe2d5d.js">/* D · progressive visual-journal reader. No framework, no content rewriting. */
+(() => {
+  'use strict';
+  const $ = (selector, root = document) => root.querySelector(selector);
+  const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
+  const readerMemory = new Map();
+  const mediaBound = new WeakSet();
+  const nextFrame = callback => requestAnimationFrame(callback);
+  const safeFocus = element => { if (element?.isConnected) element.focus({preventScroll: true}); };
+  const THEME_COLORS = { light: '#fffefa', sepia: '#f6efe0', dark: '#20241e' };
+  const READER_PREF_DEFAULTS = { fontSize: 17, lineHeight: 1.9, measure: 70, font: 'default', paper: 'light' };
+  const READER_FONTS = { default: '系统默认', sans: '思源黑体', serif: '思源宋体', kai: '霞鹜文楷' };
+  const READER_FONT_HREF = {
+    sans: 'https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&display=swap',
+    serif: 'https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&display=swap',
+    kai: 'https://fontsapi.zeoseven.com/292/main/result.css',
+  };
+  const READER_LINE_HEIGHTS = [1.7, 1.9, 2.1];
+  const READER_MEASURES = { 60: '36em', 70: '39em', 80: '42em' };
+  function currentTheme() { return document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light'; }
+  function currentPaper() {
+    if (currentTheme() === 'dark') return 'dark';
+    return document.documentElement.dataset.paper === 'sepia' ? 'sepia' : 'light';
+  }
+  function paintTheme() {
+    const paper = currentPaper();
+    const dark = paper === 'dark';
+    const button = $('#theme-btn');
+    if (button) {
+      button.setAttribute('aria-pressed', String(dark));
+      button.setAttribute('aria-label', dark ? '切换为亮色主题' : '切换为暗色主题');
+    }
+    $('meta[name="theme-color"]')?.setAttribute('content', THEME_COLORS[paper] || THEME_COLORS.light);
+  }
+  function paintPaper(paper) {
+    const next = ['light', 'sepia', 'dark'].includes(paper) ? paper : 'light';
+    document.documentElement.dataset.theme = next === 'dark' ? 'dark' : 'light';
+    if (next === 'sepia') document.documentElement.dataset.paper = 'sepia';
+    else delete document.documentElement.dataset.paper;
+    try { localStorage.setItem('xn.theme', document.documentElement.dataset.theme); } catch {}
+    paintTheme();
+    return next;
+  }
+  function applyPaper(paper, { persist = true } = {}) {
+    const style = document.createElement('style');
+    style.textContent = '*,*::before,*::after{transition:none!important}';
+    document.head.append(style);
+    const next = paintPaper(paper);
+    if (persist) {
+      readerPrefs = { ...readerPrefs, paper: next };
+      persistReaderPrefs();
+    }
+    renderReaderPrefs();
+    void document.documentElement.offsetHeight;
+    nextFrame(() => nextFrame(() => style.remove()));
+  }
+  function readJSON(key, fallback) {
+    try {
+      const raw = localStorage.getItem(key);
+      if (!raw) return fallback;
+      const parsed = JSON.parse(raw);
+      return parsed && typeof parsed === 'object' ? parsed : fallback;
+    } catch { return fallback; }
+  }
+  function nearestStep(value, steps) {
+    return steps.reduce((best, step) => (Math.abs(step - value) < Math.abs(best - value) ? step : best), steps[0]);
+  }
+  function clampNumber(value, min, max, fallback) {
+    const n = Number(value);
+    return Number.isFinite(n) ? Math.min(max, Math.max(min, n)) : fallback;
+  }
+  function normalizeReaderPrefs(raw = {}) {
+    const source = raw && typeof raw === 'object' ? raw : {};
+    return {
+      fontSize: clampNumber(source.fontSize, 14, 24, READER_PREF_DEFAULTS.fontSize),
+      lineHeight: nearestStep(clampNumber(source.lineHeight, 1.6, 2.2, READER_PREF_DEFAULTS.lineHeight), READER_LINE_HEIGHTS),
+      measure: nearestStep(clampNumber(source.measure, 56, 84, READER_PREF_DEFAULTS.measure), Object.keys(READER_MEASURES).map(Number)),
+      font: READER_FONTS[source.font] ? source.font : READER_PREF_DEFAULTS.font,
+      paper: ['light', 'sepia', 'dark'].includes(source.paper) ? source.paper : READER_PREF_DEFAULTS.paper,
+    };
+  }
+  const savedReader = readJSON('xn.reader', null);
+  let readerPrefs = normalizeReaderPrefs(savedReader || {});
+  if (!savedReader) readerPrefs.paper = currentTheme() === 'dark' ? 'dark' : 'light';
+  function persistReaderPrefs() {
+    try { localStorage.setItem('xn.reader', JSON.stringify(readerPrefs)); } catch {}
+  }
+  function loadReaderFont(font) {
+    const href = READER_FONT_HREF[font];
+    if (!href || document.getElementById('xn-reader-font-' + font)) return;
+    const already = [...document.querySelectorAll('link[rel="stylesheet"]')].some(link => (link.getAttribute('href') || '') === href);
+    if (already) return;
+    const el = document.createElement('link');
+    el.rel = 'stylesheet';
+    el.href = href;
+    el.id = 'xn-reader-font-' + font;
+    document.head.append(el);
+  }
+  function applyReaderPrefs() {
+    readerPrefs = normalizeReaderPrefs(readerPrefs);
+    const root = document.documentElement;
+    root.style.setProperty('--reader-font-size', readerPrefs.fontSize + 'px');
+    root.style.setProperty('--reader-line-height', readerPrefs.lineHeight.toFixed(1));
+    root.style.setProperty('--reader-measure', READER_MEASURES[readerPrefs.measure] || READER_MEASURES[70]);
+    root.style.setProperty('--reader-paragraph-gap', '1.18em');
+    if (readerPrefs.font === 'default') delete root.dataset.readerFont;
+    else root.dataset.readerFont = readerPrefs.font;
+    loadReaderFont(readerPrefs.font);
+    paintPaper(readerPrefs.paper);
+    renderReaderPrefs();
+  }
+  function renderReaderPrefs() {
+    const panel = $('#reader-preferences');
+    if (!panel) return;
+    const size = $('#reader-font-size-value');
+    if (size) size.textContent = String(readerPrefs.fontSize);
+    const current = { ...readerPrefs, paper: currentPaper() };
+    $$('#reader-preferences [data-pref]').forEach(btn => {
+      const name = btn.dataset.pref;
+      const value = name === 'font' || name === 'paper' ? btn.dataset.value : Number(btn.dataset.value);
+      btn.setAttribute('aria-pressed', String(current[name] === value));
+    });
+    $$('[data-reader-prefs-toggle]').forEach(btn => {
+      btn.setAttribute('aria-expanded', String(!panel.hidden));
+    });
+  }
+  function positionReaderPrefs(toggle) {
+    const panel = $('#reader-preferences');
+    if (!panel || !toggle) return;
+    const rect = toggle.getBoundingClientRect();
+    const width = Math.min(panel.offsetWidth || 360, window.innerWidth - 24);
+    let left = rect.right - width;
+    if (left < 12) left = 12;
+    if (left + width > window.innerWidth - 12) left = Math.max(12, window.innerWidth - width - 12);
+    let top = rect.bottom + 8;
+    panel.style.left = left + 'px';
+    panel.style.top = top + 'px';
+    const height = panel.getBoundingClientRect().height;
+    if (top + height > window.innerHeight - 12) {
+      panel.style.top = Math.max(12, rect.top - height - 8) + 'px';
+    }
+  }
+  function prefsHost() {
+    const sheet = $('#reader-sheet');
+    return sheet?.open ? sheet : document.body;
+  }
+  function setReaderPrefsOpen(open, toggle) {
+    const panel = $('#reader-preferences');
+    if (!panel) return;
+    if (open) prefsHost().append(panel);
+    panel.hidden = !open;
+    if (open) {
+      if (panel.parentElement !== prefsHost()) prefsHost().append(panel);
+      positionReaderPrefs(toggle || $('[data-reader-prefs-toggle][aria-expanded="true"]') || $('[data-reader-prefs-toggle]'));
+    }
+    renderReaderPrefs();
+  }
+  function setReaderPref(name, value) {
+    if (name === 'paper') {
+      readerPrefs = { ...readerPrefs, paper: value };
+      persistReaderPrefs();
+      applyPaper(value, { persist: false });
+      renderReaderPrefs();
+      return;
+    }
+    readerPrefs = normalizeReaderPrefs({ ...readerPrefs, [name]: value });
+    persistReaderPrefs();
+    applyReaderPrefs();
+    renderReaderPrefs();
+  }
+  paintTheme();
+  applyReaderPrefs();
+  $('#theme-btn')?.addEventListener('click', () => {
+    setReaderPref('paper', currentTheme() === 'dark' ? 'light' : 'dark');
+  });
+  document.addEventListener('click', event => {
+    const toggle = event.target.closest('[data-reader-prefs-toggle]');
+    if (toggle) {
+      const panel = $('#reader-preferences');
+      const opening = Boolean(panel?.hidden);
+      setReaderPrefsOpen(opening, toggle);
+      event.preventDefault();
+      return;
+    }
+    const step = event.target.closest('[data-reader-font-step]');
+    if (step) {
+      setReaderPref('fontSize', readerPrefs.fontSize + Number(step.dataset.readerFontStep));
+      return;
+    }
+    const reset = event.target.closest('[data-reader-reset]');
+    if (reset) {
+      readerPrefs = { ...READER_PREF_DEFAULTS };
+      persistReaderPrefs();
+      applyReaderPrefs();
+      renderReaderPrefs();
+      return;
+    }
+    const pref = event.target.closest('#reader-preferences [data-pref]');
+    if (pref) {
+      const name = pref.dataset.pref;
+      setReaderPref(name, name === 'font' || name === 'paper' ? pref.dataset.value : Number(pref.dataset.value));
+      return;
+    }
+    const panel = $('#reader-preferences');
+    if (panel && !panel.hidden && !event.target.closest('#reader-preferences')) setReaderPrefsOpen(false);
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key !== 'Escape') return;
+    const panel = $('#reader-preferences');
+    if (!panel || panel.hidden) return;
+    event.preventDefault();
+    event.stopPropagation();
+    setReaderPrefsOpen(false);
+  }, true);
+  window.addEventListener('resize', () => {
+    const panel = $('#reader-preferences');
+    if (panel && !panel.hidden) positionReaderPrefs($('[data-reader-prefs-toggle][aria-expanded="true"]'));
+  });
+
+  // Filter the existing static cards; content and native links work without JS.
+  const discovery = $('[data-discovery]');
+  if (discovery) {
+    const grid = $('[data-news-grid]');
+    const cards = $$('.news-card', grid);
+    const search = $('#story-search');
+    const clear = $('[data-clear-search]');
+    const empty = $('[data-search-empty]');
+    const normalize = value => value.normalize('NFKC').toLocaleLowerCase().trim();
+    const index = cards.map(card => normalize(card.dataset.search || ''));
+    let kind = 'all', layout = discovery.dataset.defaultView;
+    function render(writeURL = true) {
+      const terms = normalize(search.value).split(/\s+/).filter(Boolean);
+      let count = 0;
+      cards.forEach((card, i) => {
+        card.hidden = !(kind === 'all' || card.dataset.kind === kind) || !terms.every(term => index[i].includes(term));
+        if (!card.hidden) count++;
+      });
+      grid.dataset.layout = layout;
+      grid.classList.toggle('is-filtered', kind !== 'all' || terms.length > 0);
+      $$('[data-filter]', discovery).forEach(button => button.setAttribute('aria-pressed', String(button.dataset.filter === kind)));
+      $$('[data-layout]', discovery).forEach(button => button.setAttribute('aria-pressed', String(button.dataset.layout === layout)));
+      $('[data-result-count]').textContent = count === cards.length ? `${count} 篇文章 · 最新在前` : `找到 ${count} 篇 · 共 ${cards.length} 篇`;
+      clear.hidden = !search.value;
+      empty.hidden = count !== 0;
+      $('[data-empty-description]').textContent = search.value.trim() ? `试试更短的关键词，或清除「${search.value.trim()}」与类型筛选。` : '这个类型暂时没有文章，试试查看全部内容。';
+      if (writeURL) {
+        const url = new URL(location.href);
+        for (const [key, value] of [['q', search.value.trim()], ['type', kind === 'all' ? '' : kind], ['view', layout === discovery.dataset.defaultView ? '' : layout]]) {
+          if (value) url.searchParams.set(key, value); else url.searchParams.delete(key);
+        }
+        history.replaceState(history.state, '', url.pathname + url.search + url.hash);
+      }
+    }
+    function restore() {
+      if (location.pathname.startsWith('/a/')) return;
+      const params = new URLSearchParams(location.search);
+      search.value = params.get('q') || '';
+      kind = ['text', 'video'].includes(params.get('type')) ? params.get('type') : 'all';
+      layout = ['journal', 'list'].includes(params.get('view')) ? params.get('view') : discovery.dataset.defaultView;
+      render(false);
+    }
+    search.addEventListener('input', () => render());
+    clear.addEventListener('click', () => { search.value = ''; render(); search.focus(); });
+    $$('[data-filter]', discovery).forEach(button => button.addEventListener('click', () => { kind = button.dataset.filter; render(); }));
+    $$('[data-layout]', discovery).forEach(button => button.addEventListener('click', () => { layout = button.dataset.layout; render(); }));
+    $('[data-reset-filters]').addEventListener('click', () => { kind = 'all'; search.value = ''; render(); search.focus(); });
+    window.addEventListener('popstate', restore);
+    discovery.hidden = false;
+    restore();
+  }
+  function suspendMedia(root) {
+    $$('video,audio', root).forEach(media => { try { media.pause(); } catch {} });
+    $$('iframe[src]', root).forEach(frame => {
+      frame.dataset.pausedSrc = frame.getAttribute('src');
+      frame.removeAttribute('src');
+    });
+  }
+  function resumeEmbeds(root) {
+    $$('iframe[data-paused-src]', root).forEach(frame => {
+      frame.setAttribute('src', frame.dataset.pausedSrc);
+      delete frame.dataset.pausedSrc;
+    });
+  }
+  function bindMedia(root) {
+    $$('img,video,audio', root).forEach(media => {
+      if (mediaBound.has(media)) return;
+      mediaBound.add(media);
+      const figure = media.closest('.media-figure');
+      const notice = figure && $('.media-error', figure);
+      let bufferingTimer = null, requestedPlayback = false;
+      function clearBuffering() {
+        clearTimeout(bufferingTimer); bufferingTimer = null;
+        if (notice?.dataset.mediaState === 'buffering') notice.hidden = true;
+      }
+      const failed = () => {
+        requestedPlayback = false; clearBuffering();
+        const cover = media.closest('[data-cover]');
+        if (cover) cover.closest('.news-card')?.classList.add('media-failed');
+        if (figure) {
+          if (notice) {
+            notice.textContent = /^(VIDEO|AUDIO)$/.test(media.tagName)
+              ? '此处暂时无法播放，请通过下方原文链接观看或收听。'
+              : '图片未能载入，请通过下方原文链接查看。';
+            notice.dataset.mediaState = 'failed'; notice.hidden = false;
+          }
+          media.hidden = true;
+          if (media.tagName === 'VIDEO') {
+            const poster = $('[data-video-fallback]', figure);
+            if (poster) poster.hidden = false;
+          }
+        }
+      };
+      media.addEventListener('error', failed);
+      if (/^(VIDEO|AUDIO)$/.test(media.tagName)) {
+        const armBuffering = () => {
+          if (!requestedPlayback || bufferingTimer || media.hidden) return;
+          bufferingTimer = setTimeout(() => {
+            bufferingTimer = null;
+            if (notice && figure.isConnected && requestedPlayback && !media.hidden && !media.closest('[hidden]')) {
+              notice.textContent = '外部媒体暂未能继续播放，可通过下方原文链接观看或收听。';
+              notice.dataset.mediaState = 'buffering'; notice.hidden = false;
+            }
+          }, 10000);
+        };
+        media.addEventListener('play', () => { requestedPlayback = true; armBuffering(); });
+        media.addEventListener('waiting', armBuffering);
+        media.addEventListener('stalled', armBuffering);
+        media.addEventListener('playing', clearBuffering);
+        ['pause', 'ended', 'emptied'].forEach(name => media.addEventListener(name, () => {
+          requestedPlayback = false; clearBuffering();
+        }));
+      }
+      if (media.tagName === 'IMG' && media.complete && media.naturalWidth === 0) failed();
+    });
+  }
+  bindMedia(document);
+
+  // Accessible manual-activation tabs; no JS leaves both complete sections and links intact.
+  function enhanceReader(article, scroller, onView) {
+    const tablist = $('[data-tabs]', article);
+    if (!tablist) return null;
+    const tabs = $$('[data-view]', tablist);
+    const panels = $$('[data-reader-panel]', article);
+    const id = article.dataset.articleId;
+    const memory = readerMemory.get(id) || {positions: {}, view: 'rewrite'};
+    readerMemory.set(id, memory);
+    const isWindow = scroller === window;
+    const getTop = () => isWindow ? window.scrollY : scroller.scrollTop;
+    const setTop = value => { if (isWindow) window.scrollTo(0, value); else scroller.scrollTop = value; };
+    const toolbar = tablist.closest('.reader-tabs');
+    const position = $('.reading-position', toolbar);
+    const progress = $('progress', toolbar);
+    const percent = $('[data-reading-percent]', toolbar);
+    let progressFrame = null;
+    function updateProgress() {
+      progressFrame = null;
+      if (!article.isConnected || !progress) return;
+      const panel = panels.find(item => !item.hidden);
+      if (!panel) return;
+      const viewport = isWindow ? window.innerHeight : scroller.clientHeight;
+      const origin = isWindow ? 0 : scroller.getBoundingClientRect().top;
+      const top = panel.getBoundingClientRect().top - origin;
+      const distance = panel.getBoundingClientRect().height - viewport + toolbar.offsetHeight;
+      const value = distance <= 0 ? (top < viewport ? 100 : 0) : Math.round(Math.max(0, Math.min(1, (toolbar.offsetHeight - top) / distance)) * 100);
+      progress.value = value;
+      percent.textContent = value + '%';
+    }
+    function scheduleProgress() { if (progressFrame == null) progressFrame = nextFrame(updateProgress); }
+    if (position) position.hidden = false;
+    scroller.addEventListener('scroll', scheduleProgress, {passive: true});
+    window.addEventListener('resize', scheduleProgress);
+    article.addEventListener('load', scheduleProgress, true);
+    const observer = typeof ResizeObserver === 'function' ? new ResizeObserver(scheduleProgress) : null;
+    panels.forEach(panel => observer?.observe(panel));
+    const toolbarTop = () => Math.max(0, toolbar.getBoundingClientRect().top + getTop() - (isWindow ? 0 : scroller.getBoundingClientRect().top));
+    let view = null, generation = 0;
+    article.classList.add('reader-enhanced');
+    tablist.setAttribute('role', 'tablist');
+    tabs.forEach(tab => {
+      tab.setAttribute('role', 'tab');
+      tab.setAttribute('aria-controls', tab.dataset.view);
+    });
+    panels.forEach(panel => {
+      panel.setAttribute('role', 'tabpanel');
+      panel.setAttribute('tabindex', '0');
+      panel.setAttribute('aria-labelledby', 'tab-' + panel.dataset.readerPanel);
+    });
+    function remember() { if (view) memory.positions[view] = getTop(); memory.view = view; }
+    function show(next, {initial = false, updateURL = true} = {}) {
+      if (!['rewrite', 'original'].includes(next) || view === next) return;
+      const thisGeneration = ++generation;
+      if (view) {
+        remember();
+        const old = panels.find(panel => panel.dataset.readerPanel === view);
+        if (old) suspendMedia(old);
+      }
+      view = next;
+      memory.view = next;
+      panels.forEach(panel => {
+        panel.hidden = panel.dataset.readerPanel !== next;
+        if (!panel.hidden) resumeEmbeds(panel);
+        else suspendMedia(panel);
+      });
+      tabs.forEach(tab => {
+        const selected = tab.dataset.view === next;
+        tab.setAttribute('aria-selected', String(selected));
+        tab.setAttribute('tabindex', selected ? '0' : '-1');
+      });
+      if (updateURL) onView(next);
+      const saved = memory.positions[next];
+      // First rewrite starts at its title; first original starts at the visible tab bar.
+      if (!initial || next === 'original' || saved != null) {
+        nextFrame(() => {
+          if (thisGeneration === generation && article.isConnected) setTop(saved ?? toolbarTop());
+        });
+      }
+      scheduleProgress();
+    }
+    tabs.forEach(tab => tab.addEventListener('click', event => {
+      if (event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return;
+      event.preventDefault();
+      show(tab.dataset.view);
+    }));
+    tablist.addEventListener('keydown', event => {
+      const index = tabs.indexOf(document.activeElement);
+      if (index < 0) return;
+      if (event.key === ' ') { event.preventDefault(); show(tabs[index].dataset.view); return; }
+      let target = null;
+      if (event.key === 'ArrowRight') target = tabs[(index + 1) % tabs.length];
+      if (event.key === 'ArrowLeft') target = tabs[(index - 1 + tabs.length) % tabs.length];
+      if (event.key === 'Home') target = tabs[0];
+      if (event.key === 'End') target = tabs.at(-1);
+      if (target) { event.preventDefault(); safeFocus(target); }
+    });
+    show(location.hash === '#original' ? 'original' : 'rewrite', {initial: true, updateURL: false});
+    bindMedia(article);
+    return {show, remember, dispose() {
+      scroller.removeEventListener('scroll', scheduleProgress);
+      window.removeEventListener('resize', scheduleProgress);
+      article.removeEventListener('load', scheduleProgress, true);
+      observer?.disconnect();
+      if (progressFrame != null) cancelAnimationFrame(progressFrame);
+    }};
+  }
+  function replaceViewURL(view) {
+    const url = new URL(location.href);
+    url.hash = view === 'original' ? 'original' : 'rewrite';
+    history.replaceState(history.state, '', url.pathname + url.search + url.hash);
+  }
+  const directArticle = $('.site-main > [data-article-id]');
+  if (directArticle) {
+    const direct = enhanceReader(directArticle, window, replaceViewURL);
+    window.addEventListener('hashchange', () => direct?.show(location.hash === '#original' ? 'original' : 'rewrite', {updateURL: false}));
+    window.addEventListener('pagehide', () => { direct?.remember(); suspendMedia(directArticle); });
+  }
+
+  const sheet = $('#reader-sheet');
+  const grid = $('[data-news-grid]');
+  if (!sheet || !grid) return;
+  const scroll = $('.sheet-scroll', sheet);
+  const closeButton = $('[data-close-sheet]', sheet);
+  const pageRoots = $$('.site-header,.site-main,.site-footer');
+  const listTitle = document.title;
+  const listCanonical = $('link[rel="canonical"]')?.href;
+  const cache = new Map();
+  let active = null, controller = null, viewController = null, sequence = 0;
+  const canAnimate = !window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+  history.scrollRestoration = 'manual';
+  const sheetState = () => history.state?.xnewsSheet;
+  const safePath = path => /^\/a\/[a-z0-9-]+\/?$/.test(path);
+  const prefetching = new Map();
+  const readerURLs = new Map($$('[data-open-reader]', grid).map(a => [new URL(a.href, location.href).pathname, a.dataset.readerSrc]));
+  const requestURL = path => readerURLs.get(path) || path;
+  // Warm only a link the reader shows intent to open; never preload media or all stories.
+  function prefetchArticle(event) {
+    if (event.type === 'pointerover' && event.pointerType === 'touch') return;
+    const connection = navigator.connection;
+    if (connection?.saveData || /(^|-)2g$/.test(connection?.effectiveType || '')) return;
+    const anchor = event.target.closest?.('[data-open-reader]');
+    if (!anchor) return;
+    const url = new URL(anchor.href, location.href), path = url.pathname;
+    if (url.origin !== location.origin || !safePath(path) || cache.has(path) || prefetching.has(path) || prefetching.size >= 2) return;
+    const abort = new AbortController();
+    const timer = setTimeout(() => abort.abort(), 8000);
+    const promise = fetch(requestURL(path), {signal: abort.signal, priority: 'low', headers: {'Accept': 'text/html'}})
+      .then(response => { if (!response.ok) throw new Error('Prefetch failed'); return response.text(); })
+      .then(html => {
+        const raw = new DOMParser().parseFromString(html, 'text/html').querySelector('[data-article-id]');
+        if (!raw || '/a/' + raw.dataset.articleId !== path.replace(/\/$/, '')) return null;
+        cache.set(path, html);
+        if (cache.size > 12) cache.delete(cache.keys().next().value);
+        return html;
+      }).catch(() => null).finally(() => { clearTimeout(timer); if (prefetching.get(path)?.promise === promise) prefetching.delete(path); });
+    prefetching.set(path, {promise, abort});
+  }
+  grid.addEventListener('pointerover', prefetchArticle);
+  grid.addEventListener('focusin', prefetchArticle);
+  grid.addEventListener('pointerdown', prefetchArticle);
+  async function readyPrefetch(path) {
+    const pending = prefetching.get(path);
+    if (!pending) return null;
+    let timer;
+    try {
+      // A click is foreground work. Do not inherit an eight-second speculative
+      // request deadline when that request is queued or stalled on a slow link.
+      const ready = await Promise.race([pending.promise, new Promise(resolve => { timer = setTimeout(() => resolve(null), 120); })]);
+      if (!ready) pending.abort.abort();
+      return ready;
+    } finally { clearTimeout(timer); }
+  }
+  function togglePageInert(value) { pageRoots.forEach(element => { element.inert = value; }); }
+  function showSheet(keyboard) {
+    if (sheet.open) return;
+    document.body.classList.add('sheet-open');
+    togglePageInert(true);
+    if (typeof sheet.showModal === 'function') sheet.showModal();
+    else { sheet.setAttribute('open', ''); sheet.classList.add('sheet-fallback'); sheet.setAttribute('role', 'dialog'); sheet.setAttribute('aria-modal', 'true'); }
+    if (!keyboard && canAnimate && typeof sheet.animate === 'function') {
+      sheet.animate([{transform: 'translateY(16px)', opacity: .8}, {transform: 'translateY(0)', opacity: 1}], {duration: 180, easing: 'cubic-bezier(.23,1,.32,1)'});
+    }
+    safeFocus(closeButton);
+  }
+  function loading() {
+    scroll.setAttribute('aria-busy', 'true');
+    scroll.innerHTML = '<div class="sheet-status" role="status"><p>正在打开文章…</p><div aria-hidden="true"><div class="skeleton-title"></div><div class="skeleton-title short"></div><div class="skeleton-line"></div><div class="skeleton-line"></div><div class="skeleton-line short"></div></div></div>';
+    scroll.scrollTop = 0;
+  }
+  function errorState(path, sourceURL) {
+    scroll.removeAttribute('aria-busy');
+    scroll.replaceChildren();
+    const status = document.createElement('section'); status.className = 'sheet-status'; status.setAttribute('role', 'alert');
+    const title = document.createElement('h2'); title.textContent = '文章暂时未能打开';
+    const description = document.createElement('p'); description.textContent = '选刊和阅读位置都还在。可以重试，或打开独立文章页。';
+    const retry = document.createElement('button'); retry.type = 'button'; retry.className = 'retry-button'; retry.textContent = '重试'; retry.addEventListener('click', () => loadArticle(path, sourceURL));
+    const link = document.createElement('a'); link.href = path; link.textContent = '独立文章页 ↗';
+    status.append(title, description, retry, link);
+    if (sourceURL) { const source = document.createElement('a'); source.href = sourceURL; source.target = '_blank'; source.rel = 'noopener noreferrer'; source.textContent = '去原文 ↗'; status.append(source); }
+    scroll.append(status);
+  }
+  async function loadArticle(path, sourceURL = '') {
+    if (!safePath(path)) return;
+    const ownSequence = ++sequence;
+    controller?.abort();
+    viewController?.remember(); viewController?.dispose(); viewController = null;
+    suspendMedia(scroll);
+    loading();
+    controller = new AbortController();
+    const signal = controller.signal;
+    const timeout = setTimeout(() => controller?.signal === signal && controller.abort(), 12000);
+    try {
+      let html = cache.get(path) || await readyPrefetch(path);
+      if (ownSequence !== sequence || !active) return;
+      if (signal.aborted) throw new Error('Article load timed out');
+      if (!html) {
+        const response = await fetch(requestURL(path), {signal, priority: 'high', headers: {'Accept': 'text/html'}});
+        if (!response.ok) throw new Error('HTTP ' + response.status);
+        html = await response.text();
+      }
+      if (ownSequence !== sequence || !active) return;
+      const parsed = new DOMParser().parseFromString(html, 'text/html');
+      const raw = $('[data-article-id]', parsed);
+      if (!raw || '/a/' + raw.dataset.articleId !== path.replace(/\/$/, '')) throw new Error('Article mismatch');
+      cache.set(path, html);
+      if (cache.size > 12) cache.delete(cache.keys().next().value);
+      const article = document.importNode(raw, true);
+      // Set panel visibility before attaching media to the live document.
+      viewController = enhanceReader(article, scroll, view => {
+        replaceViewURL(view);
+        $('[data-sheet-permalink]', sheet).href = location.pathname + location.search + location.hash;
+      });
+      scroll.replaceChildren(article);
+      scroll.removeAttribute('aria-busy');
+      document.title = parsed.title;
+      $('link[rel="canonical"]')?.setAttribute('href', 'https://xnews.qiaomu.ai' + path);
+      $('[data-sheet-permalink]', sheet).href = path + location.hash;
+      nextFrame(() => { if (ownSequence === sequence) bindMedia(article); });
+    } catch (error) {
+      if (ownSequence !== sequence || !active) return;
+      errorState(path, sourceURL);
+    } finally { clearTimeout(timeout); }
+  }
+  function openFromCard(anchor, keyboard) {
+    const url = new URL(anchor.href, location.href);
+    if (url.origin !== location.origin || !safePath(url.pathname)) return false;
+    const state = {path: url.pathname, listURL: location.pathname + location.search + location.hash, listY: window.scrollY, focusId: anchor.id, sourceURL: anchor.dataset.sourceUrl || ''};
+    history.replaceState({...history.state, xnewsList: {url: state.listURL, y: state.listY, focusId: state.focusId}}, '', location.href);
+    history.pushState({xnewsSheet: state}, '', url.pathname);
+    active = state;
+    $('[data-sheet-permalink]', sheet).href = url.pathname;
+    showSheet(keyboard);
+    loadArticle(state.path, state.sourceURL);
+    return true;
+  }
+  function finishClose() {
+    const previous = active;
+    ++sequence;
+    controller?.abort(); controller = null;
+    viewController?.remember(); viewController?.dispose(); viewController = null;
+    suspendMedia(scroll);
+    if (typeof sheet.close === 'function' && sheet.open) sheet.close();
+    sheet.removeAttribute('open'); sheet.classList.remove('sheet-fallback');
+    togglePageInert(false);
+    document.body.classList.remove('sheet-open');
+    scroll.replaceChildren(); scroll.removeAttribute('aria-busy');
+    active = null;
+    document.title = listTitle;
+    if (listCanonical) $('link[rel="canonical"]')?.setAttribute('href', listCanonical);
+    nextFrame(() => {
+      if (active) return;
+      window.scrollTo(0, previous?.listY ?? history.state?.xnewsList?.y ?? 0);
+      safeFocus(document.getElementById(previous?.focusId || history.state?.xnewsList?.focusId || '') || $('.edition-line h1'));
+    });
+  }
+  function requestClose() {
+    if (!active) return;
+    if (sheetState()) history.back(); else finishClose();
+  }
+  grid.addEventListener('click', event => {
+    const anchor = event.target.closest('[data-open-reader]');
+    if (!anchor || event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.altKey || event.shiftKey || anchor.target === '_blank' || anchor.hasAttribute('download')) return;
+    if (openFromCard(anchor, event.detail === 0)) event.preventDefault();
+  });
+  closeButton.addEventListener('click', requestClose);
+  sheet.addEventListener('cancel', event => { event.preventDefault(); requestClose(); });
+  sheet.addEventListener('keydown', event => {
+    if (event.key === 'Escape') { event.preventDefault(); requestClose(); return; }
+    if (event.key !== 'Tab') return;
+    const focusables = $$('a[href],button:not(:disabled),[tabindex="0"],video[controls],audio[controls]', sheet).filter(element => !element.closest('[hidden]'));
+    const first = focusables[0], last = focusables.at(-1);
+    if (event.shiftKey && (document.activeElement === first || document.activeElement === sheet)) { event.preventDefault(); safeFocus(last); }
+    else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); safeFocus(first); }
+  });
+  window.addEventListener('popstate', () => {
+    const state = sheetState();
+    if (state && safePath(state.path)) {
+      active = state;
+      showSheet(true);
+      loadArticle(state.path, state.sourceURL);
+    } else if (active) finishClose();
+  });
+  window.addEventListener('pagehide', () => { viewController?.remember(); suspendMedia(scroll); controller?.abort(); });
+})();
+</script>
+</body>
+</html>
