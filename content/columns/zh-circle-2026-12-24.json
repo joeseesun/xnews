@@ -1,0 +1,215 @@
+{
+  "id": "zh-circle-2026-12-24",
+  "type": "curated_column",
+  "column": "zh-circle",
+  "date": "2026-12-24",
+  "published_at": "2026-12-24T00:00:00+08:00",
+  "ingested_at": "2026-12-24T20:00:00+08:00",
+  "title": "Boris 再谈 Claude Code 云端工作流，五年手工游戏遭 AI 20 分钟逆向引爆争议",
+  "dek": "Claude Code 之父 Boris Cherny 时隔近一年再晒 12 条新工作流，95% 任务转入 Projects 与云端定时运行，引发中文圈热议云端 Agent 与 2027 年形态；同日 GPT-Ada 3D 视频硬刚 World Labs Martel，腾讯混元 Hy4.1 Flash 与 CMU FlashCUA 开源；创作侧一边是 48 小时造恶魔城和 20 分钟小游戏涨粉 10 万，一边是五年纯手工游戏开发者遭 AI 逆向后愤而退圈。",
+  "tags": [
+    "中文圈",
+    "专栏"
+  ],
+  "sources": [
+    {
+      "author": "Max For AI",
+      "handle": "MaxForAI",
+      "url": "https://x.com/MaxForAI/status/2135997849246535980",
+      "published_at": "2026-12-24T07:15:46.000Z"
+    },
+    {
+      "author": "Ding",
+      "handle": "dingyi",
+      "url": "https://x.com/dingyi/status/2135984256392515888",
+      "published_at": "2026-12-24T06:21:46.000Z"
+    },
+    {
+      "author": "宝玉",
+      "handle": "dotey",
+      "url": "https://x.com/dotey/status/2135993548679827766",
+      "published_at": "2026-12-24T06:58:41.000Z"
+    },
+    {
+      "author": "宝玉",
+      "handle": "dotey",
+      "url": "https://x.com/dotey/status/2135992934252093886",
+      "published_at": "2026-12-24T06:56:15.000Z"
+    },
+    {
+      "author": "郭宇 guoyu.eth",
+      "handle": "turingou",
+      "url": "https://x.com/turingou/status/2135987641900494891",
+      "published_at": "2026-12-24T06:35:13.000Z"
+    },
+    {
+      "author": "郭宇 guoyu.eth",
+      "handle": "turingou",
+      "url": "https://x.com/turingou/status/2136012774392345037",
+      "published_at": "2026-12-24T08:15:05.000Z"
+    },
+    {
+      "author": "郭宇 guoyu.eth",
+      "handle": "turingou",
+      "url": "https://x.com/turingou/status/2136002792166715567",
+      "published_at": "2026-12-24T07:35:25.000Z"
+    },
+    {
+      "author": "Jiayuan (JY) Zhang",
+      "handle": "jiayuan_jy",
+      "url": "https://x.com/jiayuan_jy/status/2135812082641883200",
+      "published_at": "2026-12-23T18:57:36.000Z"
+    },
+    {
+      "author": "AB Kuai.Dong",
+      "handle": "_FORAB",
+      "url": "https://x.com/_FORAB/status/2135999075044696266",
+      "published_at": "2026-12-24T07:20:39.000Z"
+    },
+    {
+      "author": "歸藏(guizang.ai)",
+      "handle": "op7418",
+      "url": "https://x.com/op7418/status/2135991930563764303",
+      "published_at": "2026-12-24T06:52:15.000Z"
+    },
+    {
+      "author": "Gorden Sun",
+      "handle": "Gorden_Sun",
+      "url": "https://x.com/Gorden_Sun/status/2135997482450759896",
+      "published_at": "2026-12-24T07:14:19.000Z"
+    },
+    {
+      "author": "Orange AI",
+      "handle": "oran_ge",
+      "url": "https://x.com/oran_ge/status/2135905125940228239",
+      "published_at": "2026-12-24T01:07:19.000Z"
+    },
+    {
+      "author": "Orange AI",
+      "handle": "oran_ge",
+      "url": "https://x.com/oran_ge/status/2135999804132249673",
+      "published_at": "2026-12-24T07:23:32.000Z"
+    },
+    {
+      "author": "LeoChenX",
+      "handle": "leo114119",
+      "url": "https://x.com/leo114119/status/2135978789561934093",
+      "published_at": "2026-12-24T06:00:02.000Z"
+    },
+    {
+      "author": "LeoChenX",
+      "handle": "leo114119",
+      "url": "https://x.com/leo114119/status/2136031636735070318",
+      "published_at": "2026-12-24T09:30:02.000Z"
+    },
+    {
+      "author": "adon",
+      "handle": "F5Adon",
+      "url": "https://x.com/F5Adon/status/2135777195243237570",
+      "published_at": "2026-12-23T16:38:58.000Z"
+    },
+    {
+      "author": "Dongxi 东锡 NLP",
+      "handle": "dongxi_nlp",
+      "url": "https://x.com/dongxi_nlp/status/2135991388290363639",
+      "published_at": "2026-12-24T06:50:06.000Z"
+    },
+    {
+      "author": "阑夕",
+      "handle": "foxshuo",
+      "url": "https://x.com/foxshuo/status/2135979283227054244",
+      "published_at": "2026-12-24T06:02:00.000Z"
+    },
+    {
+      "author": "Sac",
+      "handle": "Saccc_c",
+      "url": "https://x.com/Saccc_c/status/2135989961950364110",
+      "published_at": "2026-12-24T06:44:26.000Z"
+    },
+    {
+      "author": "小互",
+      "handle": "xiaohu",
+      "url": "https://x.com/xiaohu/status/2136037975129805115",
+      "published_at": "2026-12-24T09:55:13.000Z"
+    },
+    {
+      "author": "Leaf Yeah!",
+      "handle": "leaf_sanren",
+      "url": "https://x.com/leaf_sanren/status/2135943380429684771",
+      "published_at": "2026-12-24T03:39:20.000Z"
+    },
+    {
+      "author": "Orange AI",
+      "handle": "oran_ge",
+      "url": "https://x.com/oran_ge/status/2135903585196232895",
+      "published_at": "2026-12-24T01:01:12.000Z"
+    },
+    {
+      "author": "Orange AI",
+      "handle": "oran_ge",
+      "url": "https://x.com/oran_ge/status/2135906761068745149",
+      "published_at": "2026-12-24T01:13:49.000Z"
+    },
+    {
+      "author": "向阳乔木",
+      "handle": "vista8",
+      "url": "https://x.com/vista8/status/2136042536112435357",
+      "published_at": "2026-12-24T10:13:21.000Z"
+    },
+    {
+      "author": "向阳乔木",
+      "handle": "vista8",
+      "url": "https://x.com/vista8/status/2136003011277414722",
+      "published_at": "2026-12-24T07:36:17.000Z"
+    },
+    {
+      "author": "陈大黄",
+      "handle": "realchendahuang",
+      "url": "https://x.com/realchendahuang/status/2135991245864632423",
+      "published_at": "2026-12-24T06:49:32.000Z"
+    },
+    {
+      "author": "Baye",
+      "handle": "waylybaye",
+      "url": "https://x.com/waylybaye/status/2136005542552433078",
+      "published_at": "2026-12-24T07:46:21.000Z"
+    },
+    {
+      "author": "图拉鼎",
+      "handle": "tualatrix",
+      "url": "https://x.com/tualatrix/status/2135987401801793558",
+      "published_at": "2026-12-24T06:34:15.000Z"
+    },
+    {
+      "author": "小弟调调",
+      "handle": "jaywcjlove",
+      "url": "https://x.com/jaywcjlove/status/2135960299853463672",
+      "published_at": "2026-12-24T04:46:34.000Z"
+    },
+    {
+      "author": "小弟调调",
+      "handle": "jaywcjlove",
+      "url": "https://x.com/jaywcjlove/status/2135956243114319902",
+      "published_at": "2026-12-24T04:30:27.000Z"
+    },
+    {
+      "author": "小弟调调",
+      "handle": "jaywcjlove",
+      "url": "https://x.com/jaywcjlove/status/2135976875684159672",
+      "published_at": "2026-12-24T05:52:26.000Z"
+    },
+    {
+      "author": "Ding",
+      "handle": "dingyi",
+      "url": "https://x.com/dingyi/status/2135949084594950421",
+      "published_at": "2026-12-24T04:02:00.000Z"
+    },
+    {
+      "author": "dontbesilent",
+      "handle": "dontbesilent",
+      "url": "https://x.com/dontbesilent/status/2136052479284687171",
+      "published_at": "2026-12-24T10:52:51.000Z"
+    }
+  ],
+  "body_md": "Claude Code 之父 Boris Cherny 凌晨时隔近一年再次长文分享自己的工作流，透露如今 95% 的活都在 Claude Projects 和云端定时任务里跑完，Anthropic 内部大部分代码审查与 PR 审批也已交给 Claude。中文圈一早就被这组经验刷屏，大家顺着聊到了云端自动化、Codex 迟迟缺位的图形界面，以及 2027 年 Coding Agent 会长成什么样。\n\n模型与 3D 赛道今天同样热闹。OpenAI 放出 GPT-Ada 制作的 3D 演示视频，歸藏和 Orange AI 看完直呼震撼，Gorden Sun 甚至觉得李飞飞刚发的 World Labs 新模型 Martel 已经被纯代码路线甩开；开源侧则迎来腾讯混元 Hy4.1 Flash 放权重，以及 CMU 开源的 FlashCUA 把开源模型操作电脑的延迟直接打进百毫秒级。\n\n同一天，AI 创作和传统独立开发的张力也在 IGN 报道里彻底炸开。一名花了五年纯手工打磨赛车游戏的开发者，被 AI 博主 20 分钟逆向出同款丢上 GitHub 后愤而退圈；而在中文时间线上，有人用 Opus 5.6 加 Meshy MCP 48 小时做出兵马俑恶魔城，也有人花 20 分钟做小游戏发抖音涨粉 10 万，热闹背后，产品到底还能去哪找流量成了绕不开的问题。\n\n## Boris 时隔一年再晒 Claude Code 工作流，中文圈热议云端自动化与 2027 年 Agent 形态\n\n#### Max For AI [@MaxForAI](https://x.com/MaxForAI)\n\n下午 3 点多，Max For AI 把 Boris Cherny 凌晨那条超 500 万阅读的长推拆成了 12 条中文要点。过去一年 Boris 最大的变化是从本地开一堆终端并行切窗口，彻底转向「95% 在 Projects 里派发大任务、几乎全在云端跑、全程开 Auto Mode」。\n\n有几条细节很戳工程团队的痛点：给 Claude 配浏览器、模拟器或 Docker 并写进专门的 verify Skill 让它自己验收；把 PRODUCT.md、DESIGN.md、SECURITY.md 放进仓库定边界；用定时任务每周自动清死代码、修不稳定测试、压 CI 耗时。Boris 还提到，Anthropic 内部大部分代码审查、PR 维护和审批已经由 Claude 完成，最后一条更是提醒大家别停留在第一次用大模型的刻板印象里，要主动把「觉得它做不到」的事交给它试。\n\n来源：[Boris 最新 12 条 Claude Code 工作流整理](https://x.com/MaxForAI/status/2135997849246535980)\n\n#### Ding [@dingyi](https://x.com/dingyi)\n\nDing 读完 Boris 的分享，觉得这套打法和自己在 Amp 里的日常几乎一模一样：项目全围绕 Projects 组织、只在云端运行、再配一大批自动化定时任务。他顺口猜了一句，Claude Projects 不少思路可能正是借鉴了 Amp。\n\n来源：[对比 Boris 工作流与 Amp 使用体验](https://x.com/dingyi/status/2135984256392515888)\n\n#### 宝玉 [@dotey](https://x.com/dotey)\n\n宝玉单拎出了 Boris 第 11 条技巧，也就是让 AI 做一段带语音旁白的短视频来解释代码库或复杂概念。他说自己平时也常用这一招，只是提示词不如 Boris 写得精简，顺手把原话抄了出来：「Make an explanatory video with audio narration explaining how the architecture of this repo works. Aim for 15 seconds or so.」\n\n来源：[让 AI 做 15 秒视频讲清代码库架构](https://x.com/dotey/status/2135993548679827766)\n\n#### 宝玉 [@dotey](https://x.com/dotey)\n\n紧接着，宝玉又补了三条对 2027 年 Coding Agent 的预测：云端会进一步普及，越来越多任务直接扔去云上跑，不必一直开着自己电脑；Coding Agent 会更像个人助理，人不用再手动管理 Project 和 Session，只管和几个 Bot 对话发起和跟踪任务；如果说 2026 年大家开始告别 IDE，2027 年默认不再需要人工代码审查也会变成常态。\n\n来源：[对 2027 年 Coding Agent 的三条预测](https://x.com/dotey/status/2135992934252093886)\n\n#### 郭宇 guoyu.eth [@turingou](https://x.com/turingou)\n\n郭宇转发 Boris 的帖子，说这也是自己今年下半年以来的工作方式。不过聊到云端体验，他转头吐槽了 Codex：都已经过去半年了，Codex 的云端环境依然没有一个好用的图形界面，看不懂团队为什么好像一直不太重视这件事。\n\n![郭宇分享自己的云端 AI 工作方式](https://pbs.twimg.com/media/HaSNb_ya0AAdzHq.jpg)\n\n来源：[呼应云端工作流](https://x.com/turingou/status/2135987641900494891) / [吐槽 Codex 云端缺少好用 GUI](https://x.com/turingou/status/2136012774392345037)\n\n#### 郭宇 guoyu.eth [@turingou](https://x.com/turingou)\n\n滑雪不到两周回到东京，郭宇坦言又有点倦怠。模型更新实在太快，一趟旅行回来就堆了一堆没追完的新闻和新模型，像 skydive 因为不支持云端，他至今还没真正用上。一边盘算明年什么事值得继续做，他一边定下收尾目标：先把手里所有垂直化的个人助理发完，今年上线产品正好凑齐 30 个。\n\n来源：[聊模型更新倦怠与年内 30 个产品目标](https://x.com/turingou/status/2136002792166715567)\n\n#### Jiayuan (JY) Zhang [@jiayuan_jy](https://x.com/jiayuan_jy)\n\n顺着「和 Bot 聊着干活」的趋势，Jiayuan 抛出一个很现实的交互困扰：用 Bot 类产品时，上一条还在聊话题 A，下一条临时切去话题 B，过会儿再绕回话题 A，上下文聊着聊着难道不会串线吗？\n\n来源：[讨论 Bot 产品多话题对话串线问题](https://x.com/jiayuan_jy/status/2135812082641883200)\n\n## 模型与 3D 路线正面交锋：GPT-Ada 硬刚 World Labs，混元 Hy4.1 Flash 与 FlashCUA 开源\n\n#### AB Kuai.Dong [@_FORAB](https://x.com/_FORAB)\n\nAB Kuai.Dong 盘了一遍过去 24 小时的密度：OpenAI 连发 GPT-Ada 和 6.2 Cyber，Anthropic 紧跟着放出 Claude Opus 5.6，另一边 SpaceX 星舰完成首次一二级完整回收，特斯拉无人车 Cybercab 也正式交付车主。一句话总结，人类的一切都在肉眼可见地加速。\n\n来源：[盘点过去一天的科技密集节点](https://x.com/_FORAB/status/2135999075044696266)\n\n#### 歸藏(guizang.ai) [@op7418](https://x.com/op7418)\n\n歸藏第一时间转发了 OpenAI 公布的 GPT-Ada 3D 内容生成演示视频，评价很直接：质量非常好。\n\n来源：[转发 GPT-Ada 3D 内容演示视频](https://x.com/op7418/status/2135991930563764303)\n\n#### Gorden Sun [@Gorden_Sun](https://x.com/Gorden_Sun)\n\n李飞飞创办、已被 AMD 收购的 World Labs 发布了 Martel 模型，主打单张图片生成持久且一定程度可编辑的 3D 场景。但 Gorden Sun 看完相当冷淡，直言已经没什么意义了，因为 GPT-Ada 纯靠代码搭建出来的 3D 效果比这条路线厉害得多。\n\n来源：[对比 World Labs Martel 与 GPT-Ada 3D 路线](https://x.com/Gorden_Sun/status/2135997482450759896)\n\n#### Orange AI [@oran_ge](https://x.com/oran_ge)\n\n上午看到 GPT-Ada 的 3D 协作演示，Orange AI 给出的判断更加激进：「视频模型结束了，大一统时代来临。」他觉得这类可交互 3D 内容最好的体验设备可能是 VR，还补了一句「这一次可能是真的」。\n\n来源：[看 GPT-Ada 演示判断大一统与 VR 体验](https://x.com/oran_ge/status/2135905125940228239)\n\n#### Orange AI [@oran_ge](https://x.com/oran_ge)\n\n下午聊回国内市场，Orange AI 指出虽然通用大模型仍有差距，但在多模态领域国内已基本领先全球，越来越多出海音视频 AI 产品开始反过来重视国内，本质上拼的还是供应链优势。他顺带宣布 ListenHub 正式开通国内站点，服务器放在国内更稳更快，同时集成 22 个国产模型，网页端和给 Agent 用的 API 都能一键接入。\n\n![ListenHub 开启国内站点并接入 22 个国产模型](https://pbs.twimg.com/media/HaSWO0ZaEAAGJ6v.jpg)\n\n来源：[谈国内多模态供应链优势与 ListenHub 国内站](https://x.com/oran_ge/status/2135999804132249673)\n\n#### LeoChenX [@leo114119](https://x.com/leo114119)\n\n开源模型今天也有大动作。LeoChenX 拆解了腾讯混元 Hy4.1 Flash 的开源权重：总参 220B、激活仅 12B，支持 1M 上下文原生多模态，单任务成本压到 3 毛 3；官方内部榜跑出 58.5 分，贴着 DeepSeek-V4.1-Flash-1214 和自家旗舰 Hy4，成本便宜了 7 倍和 20 倍，电脑操作基准 OSWorld 2.1 也涨到 74.9%。他也提醒别光看数字：完整权重 440GB 需要 8 卡部署，采用自定义许可，真实手感仍要等社区实测。\n\n![腾讯混元 Hy4.1 Flash 开源评测数据](https://pbs.twimg.com/media/HaR-UM6bUAAbeW2.jpg)\n\n来源：[拆解腾讯混元 Hy4.1 Flash 开源权重](https://x.com/leo114119/status/2135978789561934093)\n\n#### LeoChenX [@leo114119](https://x.com/leo114119)\n\n傍晚 LeoChenX 又挖出 CMU 开源的 FlashCUA 实测报告。这套方案不改权重、不重训，光靠量化、融合内核和推测解码，单卡 B300 跑 Qwen4-35B-A3B 就能把每轮延迟压到约 100 毫秒，操盘电脑速度比 OpenAI Skydive 快 130%（219ms 对比 504ms）。他翻完原文还补了一个被新闻漏掉的关键数据：DeepSeek-V4.1-Flash-1214 在 OSWorld-50 上拿到 87.6% 成功率，直接打平 Skydive default 且速度快了近一半；Qwen4 最快但成功率 75.8% 低一截。目前门槛是得自备 1 到 4 张 B300，不过开源能把实时电脑操作延迟打到这个份上，后续降本很值得期待。\n\n![CMU FlashCUA 开源电脑操作速度与成功率对比](https://pbs.twimg.com/media/HaSbCBYbAAAfAjV.jpg)\n\n来源：[解读 CMU FlashCUA 与开源电脑操作对比](https://x.com/leo114119/status/2136031636735070318)\n\n#### adon [@F5Adon](https://x.com/F5Adon)\n\n模型阵营的口水战也没停。adon 梳理了 Hermes Agent 联合创始人 Teknium 公开喊话 Andrej Karpathy 的全过程：Karpathy 感慨 2009 年玩推特时大家友好聊技术，如今却满是攻击与阴谋论；Teknium 直接回怼说变的不是推特而是 Karpathy 自己。adon 拉出时间线：3 月开源 AutoResearch 让普通人单卡训模型，5 月加入 Anthropic 研究用 Claude 加速预训练，12 月 Anthropic 却限制外部用户用新一代 Opus 做预训练研究。Teknium 那句「如果你坦诚说爱开源但更爱前沿算力资源，大家反而能理解」说得相当扎心。\n\n来源：[梳理 Teknium 公开追问 Karpathy 开源立场](https://x.com/F5Adon/status/2135777195243237570)\n\n#### Dongxi 东锡 NLP [@dongxi_nlp](https://x.com/dongxi_nlp)\n\n这两天研究圈各种「大结果」「大水军」「大上桌」理论满天飞，Dongxi 东锡 NLP 出来泼了盆冷水：所有这类理论说到底都是想走捷径的「大捷径理论」，最后只会变成「大弯路理论」。他表态支持「大严肃理论」，劝大家还是严肃认真做科研。\n\n来源：[呼吁回到大严肃理论认真做科研](https://x.com/dongxi_nlp/status/2135991388290363639)\n\n## AI 创作与独立开发冰火两重天：48 小时造恶魔城、20 分钟小游戏涨粉 10 万，与五年手工开发者的退场\n\n#### 阑夕 [@foxshuo](https://x.com/foxshuo)\n\n下午，阑夕转述了 IGN 报道的一起火药味十足的冲突。独立开发者 Rozz 花了 5 年做一款赛车游戏，在开发日志里自豪地写明自己既不靠 Vibe Coding 也不用 Token，全凭热情和努力。一名 AI 博主刷到后觉得被暗讽了，直接把 Steam Demo 喂给 AI，20 分钟逆向出同款免费发上 GitHub，还跑到对方主页留言嘲讽「为什么要浪费 5 年时间」。\n\nRozz 看到后心态崩盘，当场宣布退出游戏行业。事情发酵成公愤后，双方同时遭到两拨人网暴，AI 博主被人肉后下架了山寨仓库，却依然拒不认错，称自己只是想给不愿看清未来的人「一点小小的教训」。阑夕叹了一句，AI 生成和独立创作之间的矛盾迟早会以更激烈的方式爆发。\n\n来源：[转述五年纯手工游戏遭 AI 逆向事件](https://x.com/foxshuo/status/2135979283227054244)\n\n#### Sac [@Saccc_c](https://x.com/Saccc_c)\n\n另一边，AI 做游戏的生产效率确实还在狂飙。Sac 晒出自己用 Opus 5.6 搭配 Meshy MCP 在 48 小时内做出的浏览器恶魔城游戏，题材选的是秦始皇与兵马俑，改编自真实史料，已经放到 qingmian.dev 上供大家直接点开试玩。\n\n来源：[Opus 5.6 加 Meshy MCP 48 小时做兵马俑游戏](https://x.com/Saccc_c/status/2135989961950364110)\n\n#### 小互 [@xiaohu](https://x.com/xiaohu)\n\n经典的「鹈鹕骑自行车」测试题今天也被玩出了新高度。小互放出一段由 Opus 5.6 纯代码生成的「鹈鹕自行车比赛」动画，不仅画面全靠代码画出来，连里面的声音和背景配乐都是用 Python 数学公式直接合成，没有用任何现成录音素材。\n\n来源：[Opus 5.6 纯代码生成带数学合成配乐的鹈鹕比赛](https://x.com/xiaohu/status/2136037975129805115)\n\n#### Leaf Yeah! [@leaf_sanren](https://x.com/leaf_sanren)\n\n如果说前面还在拼创意，Leaf Yeah! 直接晒出了流量账本：花 20 分钟做的小游戏发到抖音，涨了 10 万粉，还真收到抖音运营私信，邀请参与类似小游戏的「抖音小站」流量扶持，顺势安利大家趁红利还在抓紧入场。\n\n来源：[20 分钟小游戏发抖音涨粉 10 万与抖音小站扶持](https://x.com/leaf_sanren/status/2135943380429684771)\n\n#### Orange AI [@oran_ge](https://x.com/oran_ge)\n\n但热闹归热闹，Orange AI 一早连发两条冷思考。回应刘小排「为什么自媒体都在发视频而不是发产品」时，他说现在单纯发产品已经快没流量了，社交媒体进入大奇观时代，真正的产品究竟该去哪里分发成了难题。随后他又转述了 levelsio 的扎心比喻：大家纷纷晒自己 AI 编程做出来的游戏，就像在群里晒自家小孩的照片，别人出于礼貌点个赞，过一阵子就无人在意，因为人只在意自己的小孩。\n\n来源：[谈大奇观时代的产品分发难题](https://x.com/oran_ge/status/2135903585196232895) / [转述 levelsio 吐槽 AI 小游戏像晒自家小孩](https://x.com/oran_ge/status/2135906761068745149)\n\n#### 向阳乔木 [@vista8](https://x.com/vista8)\n\n傍晚，向阳乔木分享了一条 AJ 安利给他的极简视频生成提示词，实测效果很稳：先指定在 Renoise 里调用 MCP 用 Kling 4.5 做一支好作品，再追问三个问题，这个领域世界上最好的是什么、我们和他们有什么不同、基于这两点应该怎么做。他也补充说，把 Renoise 换成即梦或其他支持 MCP、CLI 的工具同样适用。\n\n来源：[分享极简三问视频生成提示词](https://x.com/vista8/status/2136042536112435357)\n\n#### 向阳乔木 [@vista8](https://x.com/vista8)\n\n下午他还翻到一个只有 94k 参数的专用 HTML 提取小模型 webxtract，最新版在 2600 份 HTML 文档上重训并在 1400 个页面盲测，零依赖、中位延迟只有 4 毫秒，能抽纯文本、Markdown、图片、代码块和脚注。乔木直接夸了一句「牛逼，打算吸收学习过来」。\n\n![webxtract 94k 专用 HTML 处理模型说明](https://pbs.twimg.com/media/HaSbWy-bQAA0AQy.jpg)\n\n来源：[推荐 94k 专用 HTML 处理小模型 webxtract](https://x.com/vista8/status/2136003011277414722)\n\n#### 陈大黄 [@realchendahuang](https://x.com/realchendahuang)\n\n陈大黄继续更新土豆姐 @poteto 常用 Prompt 系列第六弹，四条都是给熟手用的实操句：先不套现成规则模板直接干活，踩坑重复了再总结成规则；给参考图让 AI 改完自己截图逐项对齐；定期扫描最近提交找出重复造轮子和过时代码并沉淀成检查规则；最后让 AI 用大白话汇报离开期间的进展，只留需要自己拍板的事项和利弊。\n\n![土豆姐常用 Prompt 第六弹整理卡片](https://pbs.twimg.com/media/HaSQooMbkAAfdb0.jpg)\n\n来源：[整理土豆姐常用 Prompt 第六弹](https://x.com/realchendahuang/status/2135991245864632423)\n\n## 小工具\n\n**webxtract**：向阳乔木推荐的 94k 参数专用 HTML 提取小模型，零依赖、中位延迟 4 毫秒，支持把网页干净地转为纯文本、Markdown 或 HTML 并保留图片、代码块与脚注。\n\n[https://webxtract.taekim.dev/](https://webxtract.taekim.dev/)\n[发现者原帖](https://x.com/vista8/status/2136003011277414722)\n\n**DAMA**：Baye 维护的图片隐私自动打码工具，今天更新加入了一键替换聊天截图头像的功能，晒对话记录更省心。\n\n[https://getdama.app](https://getdama.app)\n[发现者原帖](https://x.com/waylybaye/status/2136005542552433078)\n\n**One Switch 2.1**：图拉鼎更新的 macOS 菜单栏快捷开关合集，2.1 版本一次性新增反转滚动方向、充电保护和隐藏菜单栏三个实用开关。\n\n[https://fireball.studio/oneswitch/](https://fireball.studio/oneswitch/)\n[发现者原帖](https://x.com/tualatrix/status/2135987401801793558)\n\n**CodeNomad**：小弟调调分享的 Rust 编写 OpenCode 多平台桌面客户端，把多项目、AI 对话、任务、Git 变更和远程开发环境整合进统一图形工作台。\n\n[https://github.com/NeuralNomadsAI/CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad)\n[发现者原帖](https://x.com/jaywcjlove/status/2135960299853463672)\n\n**Ordivo**：小弟调调分享的 macOS 原生智能文件整理工具，主打尽量在本地完成 AI 文件识别、自动分类重命名、查重和照片整理，无需订阅。\n\n[https://github.com/csmunozgonzalez/ordivo](https://github.com/csmunozgonzalez/ordivo)\n[发现者原帖](https://x.com/jaywcjlove/status/2135956243114319902)\n\n**FireVoice**：小弟调调分享的纯本地 AI 语音工作站，集成文字转语音、声音克隆、语音输入、视频配音和语音转文字，无需把声音上传云端。\n\n[https://github.com/fabwaseem/firevoice](https://github.com/fabwaseem/firevoice)\n[发现者原帖](https://x.com/jaywcjlove/status/2135976875684159672)\n\n**Rex 插件生态目录**：Ding 发现的新版 Rex 插件生态目录站点，比早先版本更美观直观。\n\n[https://rexplugins.dev/](https://rexplugins.dev/)\n[发现者原帖](https://x.com/dingyi/status/2135949084594950421)\n\n**口播剪辑 7 个开源 Skill**：dontbesilent 开源的短视频口播工作流套件，包含自动剪静音气口、生成章节导航条、顶部透明信息动画、逐字稿节奏检查、标题封面开头、平台合规风控与同题爆款数据提取。\n\n[发现者原帖](https://x.com/dontbesilent/status/2136052479284687171)\n"
+}
