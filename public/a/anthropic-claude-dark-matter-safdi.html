@@ -1,0 +1,1280 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="referrer" content="no-referrer">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>伯克利物理教授用Claude造暗物质探测器：36万行代码把1亿美元预算砍半，也抓出模型偷偷加「12米天花板」的坑 · X News</title>
+<meta name="description" content="物理学新视野奖得主本·萨夫迪详述借助Claude开发开源仿真包axionMultiPhysics、将CAL轴子暗物质探测器成本压降约一半的全过程：揭露「埋雷」抓出71/72个Bug、1万美元Token与10万CPU小时真实开销，以及模型隐形假设和科学实验不可替代的物理底线。">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#fffefa">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="X News">
+<meta property="og:title" content="伯克利物理教授用Claude造暗物质探测器：36万行代码把1亿美元预算砍半，也抓出模型偷偷加「12米天花板」的坑 · X News">
+<meta property="og:description" content="物理学新视野奖得主本·萨夫迪详述借助Claude开发开源仿真包axionMultiPhysics、将CAL轴子暗物质探测器成本压降约一半的全过程：揭露「埋雷」抓出71/72个Bug、1万美元Token与10万CPU小时真实开销，以及模型隐形假设和科学实验不可替代的物理底线。">
+<meta property="og:url" content="https://xnews.qiaomu.ai/a/anthropic-claude-dark-matter-safdi">
+<link rel="canonical" href="https://xnews.qiaomu.ai/a/anthropic-claude-dark-matter-safdi">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="伯克利物理教授用Claude造暗物质探测器：36万行代码把1亿美元预算砍半，也抓出模型偷偷加「12米天花板」的坑 · X News">
+<meta name="twitter:description" content="物理学新视野奖得主本·萨夫迪详述借助Claude开发开源仿真包axionMultiPhysics、将CAL轴子暗物质探测器成本压降约一半的全过程：揭露「埋雷」抓出71/72个Bug、1万美元Token与10万CPU小时真实开销，以及模型隐形假设和科学实验不可替代的物理底线。">
+<meta property="og:image" content="https://assets.claude.com/5d3b28fd28c1701e3a331d08c8f6c0db68c31afd.png">
+<meta name="twitter:image" content="https://assets.claude.com/5d3b28fd28c1701e3a331d08c8f6c0db68c31afd.png">
+<meta property="article:published_time" content="2026-12-24T08:15:00+08:00">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://xnews.qiaomu.ai/#publisher", "name": "X News", "url": "https://xnews.qiaomu.ai/", "description": "海外创始人长文与 AI 视频的中文改写选刊"}, {"@type": "WebSite", "@id": "https://xnews.qiaomu.ai/#website", "name": "X News", "url": "https://xnews.qiaomu.ai/", "inLanguage": "zh-CN", "publisher": {"@id": "https://xnews.qiaomu.ai/#publisher"}}, {"@type": "Article", "@id": "https://xnews.qiaomu.ai/a/anthropic-claude-dark-matter-safdi#article", "url": "https://xnews.qiaomu.ai/a/anthropic-claude-dark-matter-safdi", "mainEntityOfPage": {"@id": "https://xnews.qiaomu.ai/a/anthropic-claude-dark-matter-safdi#page"}, "headline": "伯克利物理教授用Claude造暗物质探测器：36万行代码把1亿美元预算砍半，也抓出模型偷偷加「12米天花板」的坑", "description": "物理学新视野奖得主本·萨夫迪详述借助Claude开发开源仿真包axionMultiPhysics、将CAL轴子暗物质探测器成本压降约一半的全过程：揭露「埋雷」抓出71/72个Bug、1万美元Token与10万CPU小时真实开销，以及模型隐形假设和科学实验不可替代的物理底线。", "inLanguage": "zh-CN", "datePublished": "2026-12-24T08:15:00+08:00", "author": {"@id": "https://xnews.qiaomu.ai/#publisher"}, "publisher": {"@id": "https://xnews.qiaomu.ai/#publisher"}, "isBasedOn": {"@type": "CreativeWork", "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter", "name": "Will Claude discover dark matter? No, but it can help (a lot)", "datePublished": "2026-12-22T17:54:27+00:00"}, "citation": "https://www.anthropic.com/research/will-claude-discover-dark-matter", "keywords": ["Anthropic", "Claude", "AI for Science", "physics", "dark matter"], "image": ["https://assets.claude.com/5d3b28fd28c1701e3a331d08c8f6c0db68c31afd.png"]}, {"@type": "WebPage", "@id": "https://xnews.qiaomu.ai/a/anthropic-claude-dark-matter-safdi#page", "url": "https://xnews.qiaomu.ai/a/anthropic-claude-dark-matter-safdi", "name": "伯克利物理教授用Claude造暗物质探测器：36万行代码把1亿美元预算砍半，也抓出模型偷偷加「12米天花板」的坑 · X News", "description": "物理学新视野奖得主本·萨夫迪详述借助Claude开发开源仿真包axionMultiPhysics、将CAL轴子暗物质探测器成本压降约一半的全过程：揭露「埋雷」抓出71/72个Bug、1万美元Token与10万CPU小时真实开销，以及模型隐形假设和科学实验不可替代的物理底线。", "inLanguage": "zh-CN", "isPartOf": {"@id": "https://xnews.qiaomu.ai/#website"}, "mainEntity": {"@id": "https://xnews.qiaomu.ai/a/anthropic-claude-dark-matter-safdi#article"}}]}</script>
+<link rel="alternate" type="application/rss+xml" title="X News" href="/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="X News · 中文圈专栏" href="/feed-zh.xml">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-7 -7 58 58'%3E%3Crect x='-7' y='-7' width='58' height='58' rx='5' fill='%231b1d18'/%3E%3Cpath fill='%23fffefa' d='M2 0h11l29 44H31zM32 0h10L26 18l-5-7zM17 26l5 7-10 11H2z'/%3E%3C/svg%3E">
+<script>try{var d=document.documentElement,s=d.style,t=localStorage.getItem('xn.theme');if(t==='light'||t==='dark')d.dataset.theme=t;var r=JSON.parse(localStorage.getItem('xn.reader')||'{}');if(r.paper==='dark')d.dataset.theme='dark';else if(r.paper==='sepia'&&t!=='dark')d.dataset.paper='sepia';var m={60:'36em',70:'39em',80:'42em'};if(r.fontSize>=14&&r.fontSize<=24)s.setProperty('--reader-font-size',r.fontSize+'px');if(r.lineHeight)s.setProperty('--reader-line-height',String(r.lineHeight));if(m[r.measure])s.setProperty('--reader-measure',m[r.measure]);if(r.font==='sans'||r.font==='serif'||r.font==='kai')d.dataset.readerFont=r.font}catch(e){}</script>
+<style data-source="/static/app.e9415082b112.css">/* D · 影像刊 — see DESIGN.md. System fonts, real media, no left rail. */
+:root {
+  color-scheme:light;
+  --paper:#fffefa; --ink:#1b1d18; --muted:#62685a; --rule:#d8dccf;
+  --surface:#eef0e5; --sage:#dce3cc; --sage-ink:#293026; --focus:#315b3c;
+  --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC","Noto Sans CJK SC",sans-serif;
+  --font-reading-sans:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+  --font-reading-serif:"Noto Serif SC","Source Han Serif SC","Noto Serif CJK SC","Songti SC","SimSun",Georgia,serif;
+  --font-reading-kai:"LXGW WenKai","LXGW WenKai Screen","Kaiti SC","STKaiti","KaiTi",serif;
+  --ease:cubic-bezier(.2,0,0,1); --gutter:32px; --reader-bar:64px;
+  --control-border:#808675; --image-outline:#0000001a;
+  --contrast-surface:#1b1d18; --contrast-ink:#fffefa;
+  --reader-font-size:17px; --reader-line-height:1.9; --reader-measure:39em; --reader-paragraph-gap:1.18em;
+}
+:root[data-theme="dark"] {
+  color-scheme:dark;
+  --paper:#20241e; --ink:#eef0e7; --muted:#b7c1af; --rule:#4b5842;
+  --surface:#30392a; --sage:#394631; --sage-ink:#eef0e7; --focus:#c0d9aa;
+  --control-border:#89957f; --image-outline:#ffffff1a;
+  --contrast-surface:#12180f; --contrast-ink:#eef0e7;
+}
+:root[data-theme="light"][data-paper="sepia"] {
+  color-scheme:light;
+  --paper:#f6efe0; --ink:#2d2920; --muted:#6f6758; --rule:#ddd0b4;
+  --surface:#ebe1cb; --sage:#e0d4b9; --sage-ink:#2d2920; --focus:#5c4a2e;
+  --control-border:#8a7f69; --image-outline:#4634141a;
+  --contrast-surface:#2d2920; --contrast-ink:#f6efe0;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:130px;scrollbar-gutter:stable}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.7 var(--sans);-webkit-font-smoothing:antialiased;letter-spacing:0}
+[hidden]{display:none!important}
+a{color:inherit;text-decoration:none}
+@media(hover:hover){a:hover{text-decoration:underline;text-underline-offset:.2em}}
+button{font:inherit;color:inherit;cursor:pointer}
+button:disabled{cursor:wait}
+button,a{-webkit-tap-highlight-color:transparent}
+
+:focus-visible{outline:3px solid var(--focus);outline-offset:4px}
+em,i{font-style:normal;font-weight:500}
+strong,b{font-weight:600}
+img{max-width:100%;height:auto}
+.sr-only,.skip:not(:focus){position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip:focus{position:fixed;z-index:100;top:8px;left:8px;background:var(--ink);color:var(--paper);padding:10px 16px}
+.site-header,.site-main,.site-footer{width:min(100% - var(--gutter)*2,1320px);margin-inline:auto}
+.site-header{min-height:118px;display:flex;align-items:center;justify-content:space-between;gap:24px 32px;flex-wrap:wrap;padding-block:24px;border-bottom:1px solid var(--ink)}
+.brand{display:flex;align-items:center;gap:26px;flex:none}
+.brand:hover{text-decoration:none}
+.brand-wordmark{display:flex;align-items:baseline;gap:7px;line-height:1}
+.brand-mark{width:43px;height:43px;align-self:center;margin-top:2px}
+.brand-name{font:700 3.875rem/.95 Georgia,"Times New Roman",serif;letter-spacing:-.065em}
+.brand-period{color:var(--focus)}
+.brand-sub{font-size:0.9375rem;font-weight:500;line-height:1.5;border-inline-start:1px solid var(--rule);padding-inline-start:25px;letter-spacing:.12em}
+.brand-sub>span{display:block;font-size:0.75rem;line-height:1.6;font-weight:400;letter-spacing:.04em;color:var(--muted);margin-top:5px}
+.header-side{display:flex;align-items:center;gap:30px}
+.reader-chrome{display:flex;align-items:center;gap:8px;flex:none}
+.site-nav{display:flex;align-items:center;gap:30px;font-size:0.875rem}
+.site-nav a{min-height:44px;display:flex;align-items:center;gap:6px;position:relative}
+.site-nav a[aria-current="page"]{font-weight:600}
+.site-nav a[aria-current="page"]::after{content:"";position:absolute;inset-inline:0;bottom:3px;height:2px;background:var(--ink)}
+.icon-button{width:44px;height:44px;border:1px solid var(--control-border);border-radius:50%;display:inline-grid;place-items:center;background:transparent;flex:none}
+.site-main{min-height:55vh;padding-bottom:44px}
+.edition-line{min-height:160px;display:flex;align-items:center;justify-content:space-between;gap:24px 32px;flex-wrap:wrap;padding-block:28px}
+.edition-line h1{font-size:1.875rem;line-height:1.4;font-weight:600;margin:8px 0 10px;text-wrap:balance}
+.edition-line p{font-size:0.875rem;line-height:1.7;color:var(--muted);margin:0}
+.edition-line .edition-kicker{font-size:0.6875rem;letter-spacing:.1em;color:var(--ink)}
+.edition-kicker span{margin-inline:8px;color:var(--muted)}
+.edition-meta{text-align:end;font-variant-numeric:tabular-nums;display:flex;flex-direction:column;gap:6px;flex:none}
+.edition-label{font-size:0.75rem;color:var(--muted)}
+.edition-meta time{font:400 1.5rem/1.25 Georgia,"Times New Roman",serif;letter-spacing:.02em}
+.edition-note{font-size:0.75rem;color:var(--muted)}
+/* A quiet editorial toolbar; every control remains labelled and keyboard accessible. */
+.discovery{margin-bottom:20px}
+.discovery-top,.discovery-bottom{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.discovery-top{flex-wrap:wrap;padding-block:16px;border-block:1px solid var(--rule)}
+.filter-group{display:flex;gap:8px;flex-wrap:wrap}
+.filter-group button{min-height:44px;padding:8px 16px;display:flex;align-items:center;gap:9px;font-size:0.875rem;background:transparent;border:1px solid transparent;border-radius:3px}
+.filter-group button span{font-size:0.6875rem;font-variant-numeric:tabular-nums;opacity:.8}
+.filter-group button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.search-field{display:flex;align-items:center;gap:10px;width:min(340px,42%);min-height:44px;border:1px solid var(--control-border);border-radius:3px;padding-inline:13px 0;color:var(--muted)}
+.search-field svg{flex:none}
+.search-field input{font:400 0.875rem/1.5 var(--sans);color:var(--ink);background:transparent;border:0;min-width:0;width:100%;padding:11px 0;border-radius:0}
+.search-field input::-webkit-search-cancel-button{display:none}
+.search-field input::placeholder{color:var(--muted);opacity:1}
+.search-field:focus-within{outline:2px solid var(--focus);outline-offset:3px}
+.search-field input:focus-visible{outline:none}
+.search-field button{border:0;background:transparent;width:44px;min-height:44px;flex:none;font-size:1.375rem}
+.discovery-bottom{flex-wrap:wrap;padding-top:12px;min-height:54px}
+.discovery-bottom p{margin:0;font-size:0.75rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.view-switch{display:flex;gap:4px}
+.view-switch button{display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:6px 10px;border:1px solid transparent;border-radius:3px;background:transparent;color:var(--muted);font-size:0.75rem}
+.view-switch button[aria-pressed="true"]{color:var(--ink);background:var(--surface);border-color:var(--control-border)}
+.search-empty{padding:48px 20px 72px;text-align:center;border-top:1px solid var(--rule)}
+.empty-symbol{font:400 3rem/1 Georgia,serif;color:var(--muted);margin:0 0 20px}
+.search-empty h2{font-size:1.375rem;font-weight:500;margin:0 0 12px}
+.search-empty p{color:var(--muted);overflow-wrap:anywhere}
+.search-empty .reset-button{margin:12px 0 0}
+.news-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:28px 24px;align-items:stretch}
+.news-card{grid-column:span 4;min-width:0;display:flex;flex-direction:column;border:1px solid var(--rule);background:var(--paper);position:relative;overflow:hidden}
+.news-card.is-featured{grid-column:span 8}
+.news-card.is-wide{grid-column:span 8}
+.card-link{display:flex;flex-direction:column;height:100%;min-width:0}
+.card-link:hover{text-decoration:none}
+.cover{position:relative;overflow:hidden;background:var(--surface);min-height:0;aspect-ratio:16/9;isolation:isolate}
+.cover img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;z-index:1;transition:transform 180ms var(--ease)}
+.is-featured .cover{min-height:0;aspect-ratio:2.7;flex:none}
+.is-featured .card-body{flex:0 0 auto}
+.is-wide .cover{aspect-ratio:2/1}
+.cover-fallback{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:24px;background:var(--surface);color:var(--ink);z-index:0;overflow:hidden}
+.cover-word{font-size:clamp(2.75rem,5.3vw,5.25rem);font-weight:500;line-height:1.1;overflow-wrap:anywhere;max-width:100%;text-align:left}
+.cover-badge{position:absolute;z-index:2;left:16px;bottom:16px;background:#1b1d18dc;color:#fffefa;padding:5px 10px;font-size:0.75rem;line-height:1.6;border:1px solid #fffefa60}
+.card-body{padding:22px 24px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card-meta{display:flex;overflow-wrap:anywhere;align-items:flex-start;justify-content:space-between;gap:14px;font-size:0.75rem;line-height:1.7;color:var(--muted);font-variant-numeric:tabular-nums}
+.card-meta time{white-space:nowrap;flex:none}
+.card-title{font-size:1.3125rem;font-weight:600;line-height:1.6;margin:0;text-wrap:pretty;overflow-wrap:anywhere}
+.is-featured .card-title{font-size:clamp(1.5625rem,2.2vw,2rem);line-height:1.5}
+.card-dek{font-size:0.875rem;line-height:1.85;color:var(--muted);margin:0;text-wrap:pretty}
+.card-end{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;font-size:0.75rem;color:var(--muted);margin-top:auto;padding-top:16px}
+.card-read{display:inline-flex;align-items:center;gap:10px;color:var(--ink);white-space:nowrap}
+.card--text.tone-ink .card-read{color:var(--contrast-ink)}
+.card-link:focus-visible{outline-offset:-4px}
+.tone-ink .card-link:focus-visible{outline-color:var(--contrast-ink)}
+.card-arrow{font-size:1.3125rem;line-height:1}
+.card--text .type-cover{min-height:140px;padding:24px 24px 16px;display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:20px;overflow:hidden}
+.type-index{font-size:0.625rem;letter-spacing:.12em;line-height:1.5;font-variant-numeric:tabular-nums}
+.type-dot{color:var(--focus)}
+.tone-ink .type-dot{color:var(--contrast-ink)}
+.card--text .cover-word{font:400 clamp(2.25rem,3.5vw,3.375rem)/1.15 Georgia,"Times New Roman",serif;letter-spacing:-.03em}
+.card--text .card-body{padding-top:12px}
+.card--text{align-self:stretch}
+.card--text.tone-ink{background:var(--contrast-surface);color:var(--contrast-ink);border-color:var(--contrast-surface)}
+.card--text.tone-ink .card-meta,.card--text.tone-ink .card-dek,.card--text.tone-ink .card-end{color:var(--contrast-ink);opacity:.85}
+.card--text.tone-sage{background:var(--sage);color:var(--sage-ink);border-color:var(--sage)}
+.card--text.tone-sage .card-meta,.card--text.tone-sage .card-dek,.card--text.tone-sage .card-end{color:var(--sage-ink)}
+.cover-error-link{display:none;font-size:0.875rem;padding:0 22px 18px;text-decoration:underline;text-underline-offset:.2em}
+.media-failed .cover-error-link{display:block}
+.media-failed .cover img{display:none}
+.empty-state{padding:64px 0;max-width:40rem}
+.empty-state h1{font-size:2rem;font-weight:500}
+.empty-state p{color:var(--muted)}
+.site-footer{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:20px 0 32px;border-top:1px solid var(--ink);font-size:0.875rem;color:var(--muted)}
+.footer-links{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+.footer-links a{display:inline-flex;align-items:center;min-height:44px}
+/* Shared standalone article and progressive full-screen reader. */
+.article-reader{max-width:min(var(--reader-measure),100%);margin:0 auto;padding:30px 0 60px;min-width:0}
+.article-back{display:inline-flex;min-height:44px;align-items:center;gap:8px;font-size:0.875rem;color:var(--muted);margin-bottom:20px}
+.article-header{width:100%;margin:0 0 24px}
+.article-kicker{font-size:0.875rem;color:var(--muted);margin:0 0 12px}
+.article-header h1{font-size:clamp(1.8125rem,3.8vw,2.375rem);line-height:1.42;font-weight:500;margin:0 0 18px;text-wrap:pretty;overflow-wrap:anywhere}
+.article-dek{font-size:1.0625rem;line-height:1.8;color:var(--muted);margin:0 0 22px}
+.article-meta{display:flex;gap:8px 22px;flex-wrap:wrap;color:var(--muted);font-size:0.875rem;padding-top:14px;border-top:1px solid var(--rule);font-variant-numeric:tabular-nums}
+.reader-tabs{display:flex;align-items:center;gap:8px 16px;flex-wrap:wrap;position:sticky;top:0;z-index:3;background:var(--paper);border-block:1px solid var(--rule);padding:8px 0;margin:0 0 30px;width:100%}
+.reader-tabs [data-tabs]{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
+.reader-tabs a{display:inline-flex;align-items:center;min-height:44px;padding:6px 14px;font-size:0.875rem;border:1px solid transparent;border-radius:3px;white-space:nowrap}
+.reader-tabs a[aria-selected="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.reader-source{margin-left:auto;font-size:0.875rem!important}
+.reader-panel{width:100%;margin:0 0 44px;scroll-margin-top:130px}
+.section-heading{font-size:1.25rem;font-weight:500;margin:0 0 20px}
+.reader-enhanced .section-heading{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);margin:0;padding:0}
+.original-title{font-size:1.1875rem;line-height:1.7;margin:0 0 22px;font-weight:500;overflow-wrap:anywhere}
+.completeness-note{font-size:0.875rem;line-height:1.85;color:var(--muted);background:var(--surface);border:1px solid var(--rule);padding:12px 16px;margin:0 0 24px}
+.prose{min-width:0;font-size:var(--reader-font-size);line-height:var(--reader-line-height);overflow-wrap:anywhere;text-wrap:pretty;text-autospace:normal}
+.prose pre{max-width:100%;overflow-x:auto;margin:1.5em 0;padding:1rem;border:1px solid var(--rule);background:var(--surface);font-size:.875rem;line-height:1.65;tab-size:4;white-space:pre;overflow-wrap:normal;text-wrap:initial}
+.prose pre code{display:block;width:max-content;min-width:100%;padding:0;border:0;border-radius:0;background:none;font-size:inherit;line-height:inherit;white-space:pre;overflow-wrap:normal}
+/* Keep wide source tables inside the reading column without compressing every cell. */
+.prose table{display:block;width:fit-content;max-width:100%;overflow-x:auto;border-collapse:collapse;margin:1.5em 0;font-size:.9375rem;line-height:1.65;tab-size:4;text-wrap:wrap;font-variant-numeric:tabular-nums}
+.prose th,.prose td{padding:.7em .85em;border:1px solid var(--rule);text-align:left;vertical-align:top;min-width:5.5rem;max-width:24rem}
+.prose :is(th,td):first-child{min-width:7.5rem}
+.prose th{font-weight:600;background:var(--surface)}
+.prose :is(th,td)[align="left"]{text-align:left}
+.prose :is(th,td)[align="center"]{text-align:center}
+.prose :is(th,td)[align="right"]{text-align:right}
+.prose tbody tr:nth-child(even){background:color-mix(in srgb,var(--surface) 45%,transparent)}
+.prose caption{text-align:left;font-size:.875rem;line-height:1.6;color:var(--muted);padding-bottom:.65em}
+.prose img{display:block;width:auto;max-width:92%;height:auto;max-height:min(70dvh,36em);margin:1.15em auto 1.4em;vertical-align:middle;border-radius:3px}
+.prose p,.prose li{font-size:inherit;line-height:inherit;margin:0 0 var(--reader-paragraph-gap)}
+.prose :is(th,td) :is(p,li){font-size:inherit;line-height:inherit}
+.prose :is(th,td)>:last-child{margin-bottom:0}
+.prose h1,.prose h2,.prose h3{font-size:1.375rem;font-weight:500;line-height:1.5;margin:2.1em 0 .75em}
+.prose h4,.prose h5,.prose h6{font-size:1.0625rem;font-weight:600;line-height:1.65;margin:2em 0 .55em}
+.prose ul,.prose ol{padding-left:1.4em;margin:0 0 1.2em}
+.prose li{margin-bottom:.45em}
+.prose li>:is(ul,ol){margin:.45em 0 .6em}
+.prose li>p{margin-bottom:.6em}
+.prose li>:last-child{margin-bottom:0}
+.prose blockquote{margin:1.5em 0;padding:18px 22px;border:1px solid var(--rule);background:var(--surface)}
+.prose blockquote>:first-child{margin-top:0}
+.prose blockquote>:last-child{margin-bottom:0}
+.prose blockquote blockquote{margin:1em 0}
+.prose a{font-weight:500;text-decoration:underline;text-underline-offset:.22em}
+.prose hr{border:0;border-top:1px solid var(--rule);margin:2em 0}
+.prose code{font-family:ui-monospace,monospace;font-size:.9em;background:var(--surface);padding:2px 4px;border-radius:3px;white-space:break-spaces}
+.prose details{margin:1.3em 0;padding:.8em 1em;border:1px solid var(--rule)}
+.prose summary{cursor:pointer;font-weight:600;line-height:1.6}
+.prose details[open]>summary{margin-bottom:.8em}
+.prose details>:last-child{margin-bottom:0}
+.prose kbd{font-family:ui-monospace,monospace;font-size:.85em;padding:.1em .35em;border:1px solid var(--rule);border-bottom-width:2px;border-radius:3px;background:var(--surface)}
+.prose sup,.prose sub{font-size:.75em;line-height:0;position:relative;vertical-align:baseline}
+.prose sup{top:-.5em}.prose sub{bottom:-.2em}
+.original-media{display:grid;gap:24px;margin:24px 0 28px}
+.media-figure{margin:1.15em auto 1.4em;max-width:92%;min-width:0}
+.media-frame{background:var(--surface);border:1px solid var(--rule);overflow:hidden}
+.media-frame img,.media-frame video{max-width:100%;width:auto;height:auto;max-height:min(70dvh,36em);display:block;margin:auto}
+.media-frame audio{display:block;width:100%;min-height:54px}
+.media-frame .yt{position:relative;aspect-ratio:16/9}
+.media-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#1b1d18}
+.media-figure figcaption{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px 18px;font-size:0.875rem;line-height:1.8;color:var(--muted);padding-top:8px}
+.media-figure figcaption a{text-decoration:underline;text-underline-offset:.2em}
+.media-error{font-size:0.875rem;color:var(--muted);margin:0;padding:18px}
+.source-box{width:100%;margin:24px 0 0;border-top:1px solid var(--rule);padding-top:22px;font-size:0.875rem;color:var(--muted);overflow-wrap:anywhere}
+.source-box a{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;color:var(--ink);margin-right:22px}
+.reader-sheet{position:fixed;inset:0;margin:0;padding:0;width:100%;max-width:none;height:100dvh;max-height:none;border:0;background:var(--paper);color:var(--ink);overflow:hidden}
+.reader-sheet::backdrop{background:#1b1d1870}
+.reader-sheet[open]{display:flex;flex-direction:column}
+.reader-sheet.sheet-fallback{z-index:60}
+.sheet-bar{min-height:var(--reader-bar);display:flex;flex-shrink:0;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding:0 var(--gutter);border-bottom:1px solid var(--rule);background:var(--paper)}
+.sheet-close{min-height:44px;display:inline-flex;align-items:center;gap:12px;border:0;background:none;padding:6px 0;font-size:0.875rem}
+.sheet-close span{font-size:1.375rem}
+.sheet-brand{font-size:0.875rem;font-weight:500}
+.sheet-bar a{font-size:0.875rem;color:var(--muted);min-height:44px;display:flex;align-items:center}
+.sheet-scroll{height:calc(100dvh - var(--reader-bar));flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-gutter:stable;scroll-padding-top:130px;padding:0 var(--gutter)}
+.sheet-scroll .article-back{display:none}
+.sheet-scroll .article-reader{padding-top:35px}
+.sheet-scroll .reader-tabs{top:0}
+.sheet-status{max-width:44rem;margin:52px auto;min-width:0}
+.sheet-status h2{font-size:1.6875rem;line-height:1.5;font-weight:500;margin:0 0 18px}
+.sheet-status p{font-size:1rem;line-height:1.9;color:var(--muted)}
+.sheet-status a{display:inline-flex;align-items:center;min-height:44px;margin-right:18px;text-decoration:underline;text-underline-offset:.2em}
+.retry-button,.reset-button{display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;border:1px solid var(--ink);background:var(--ink);color:var(--paper);border-radius:3px;margin-right:18px}
+.skeleton-title{width:85%;height:38px;background:var(--surface);margin-bottom:14px}
+.skeleton-title.short{width:60%}
+.skeleton-line{height:16px;background:var(--surface);margin-top:20px}
+.skeleton-line.short{width:72%}
+body.sheet-open{overflow:hidden}
+.about-copy{max-width:42rem;margin:52px auto 72px}
+.about-copy h1{font-size:2.375rem;font-weight:500;line-height:1.4;margin:0 0 30px}
+/* Filtered results have equal weight; the opening spread remains asymmetric. */
+.news-grid.is-filtered .is-featured{grid-column:span 4}
+.news-grid.is-filtered .is-featured .cover{aspect-ratio:16/9}
+.news-grid.is-filtered .is-featured .card-title{font-size:1.3125rem}
+.news-grid[data-layout="list"]{display:flex;flex-direction:column;gap:0;border-top:1px solid var(--rule)}
+.news-grid[data-layout="list"] .news-card{background:transparent;color:var(--ink);border:0;border-bottom:1px solid var(--rule);overflow:visible}
+.news-grid[data-layout="list"] .card-link{display:flex;flex-direction:row;gap:28px;padding:26px 0;align-items:center}
+.news-grid[data-layout="list"] .cover,.news-grid[data-layout="list"] .type-cover{display:none}
+.news-grid[data-layout="list"] .card-body{padding:0;gap:8px;flex:1;min-width:0}
+.news-grid[data-layout="list"] .card-title{font-size:1.3125rem;line-height:1.6}
+.news-grid[data-layout="list"] .card-meta,.news-grid[data-layout="list"] .card-dek,.news-grid[data-layout="list"] .card-end{color:var(--muted);opacity:1}
+.news-grid[data-layout="list"] .card-read{color:var(--ink)}
+.news-grid[data-layout="list"] .card-end{padding-top:2px}
+.news-grid[data-layout="list"] .card-link:focus-visible{outline-color:var(--focus);outline-offset:5px}
+.reading-position{display:flex;align-items:center;gap:12px;flex-basis:100%;color:var(--muted);font-size:0.6875rem;line-height:1.3}
+.reading-position span{min-width:4ch;text-align:end;font-variant-numeric:tabular-nums}
+.reading-position progress{appearance:none;display:block;width:100%;height:2px;border:0;background:var(--rule);color:var(--focus)}
+.reading-position progress::-webkit-progress-bar{background:var(--rule)}
+.reading-position progress::-webkit-progress-value{background:var(--focus)}
+.reading-position progress::-moz-progress-bar{background:var(--focus)}
+.cover img,.media-frame img{outline:1px solid var(--image-outline);outline-offset:-1px}
+@media(hover:hover){
+ .news-card:has(.card-link:hover){border-color:var(--muted)}
+ .card-link:hover .card-read{text-decoration:underline;text-underline-offset:4px}
+ .icon-button:hover,.filter-group button[aria-pressed="false"]:hover,.view-switch button[aria-pressed="false"]:hover{background:var(--surface)}
+ .site-nav a:hover{text-decoration:none;color:var(--focus)}
+}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+ .card-link:hover .cover img{transform:scale(1.025)}
+}
+@media(prefers-reduced-motion:no-preference){
+ .icon-button,.retry-button,.reset-button{transition:scale 150ms ease-out}
+ .icon-button:not(:disabled):active,.retry-button:not(:disabled):active,.reset-button:not(:disabled):active{scale:.96}
+}
+@media(max-width:1050px){
+ .brand-sub{display:none}
+ .news-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+ .news-card,.news-card.is-wide,.news-grid.is-filtered .is-featured{grid-column:span 1}
+ .news-card.is-featured{grid-column:span 1}
+ .is-featured .cover{aspect-ratio:16/9}
+ .is-featured .card-title{font-size:1.4375rem}
+ .edition-line h1{font-size:1.6875rem}
+}
+@media(max-width:680px){
+ :root{--gutter:20px;--reader-bar:58px}
+ .site-header{min-height:0;gap:22px;flex-wrap:wrap;padding:26px 0 15px}
+ .brand{gap:16px}
+ .brand-wordmark{gap:5px}
+ .brand-name{font-size:3.25rem}
+ .brand-mark{width:35px;height:35px}
+ .brand-sub{display:block;padding-inline-start:16px;font-size:0.8125rem}
+ .brand-sub>span{font-size:0.6875rem}
+ .header-side{width:100%;justify-content:space-between;gap:16px}
+ .site-nav{gap:28px;flex-wrap:wrap;font-size:0.8125rem}
+ .icon-button{width:40px;height:40px}
+ .edition-line{min-height:0;gap:16px;padding-block:22px}
+ .edition-line h1{font-size:1.5625rem;margin-top:10px}
+ .edition-line .edition-description{font-size:0.8125rem;max-width:24em;line-height:1.8}
+ .edition-meta{display:none}
+ .edition-line .edition-kicker{font-size:0.625rem}
+ .discovery-top{flex-wrap:wrap;gap:16px;padding-block:14px 16px}
+ .filter-group{gap:4px}
+ .filter-group button{padding-inline:13px;font-size:0.8125rem}
+ .search-field{width:100%}
+ .search-field input{font-size:1rem}
+ .discovery-bottom{gap:8px;align-items:center}
+ .discovery-bottom p{font-size:0.6875rem}
+ .view-switch button{font-size:0.6875rem;padding-inline:8px;gap:5px}
+ .view-switch svg{width:13px;height:13px}
+ .news-grid{grid-template-columns:minmax(0,1fr);gap:22px}
+ .news-card,.news-card.is-wide,.news-card.is-featured,.news-grid.is-filtered .is-featured{grid-column:auto;grid-row:auto}
+ .cover,.is-featured .cover,.is-wide .cover{aspect-ratio:16/9;min-height:0;flex:none}
+ .card-body{padding:20px;gap:12px}
+ .card-title,.is-featured .card-title,.news-grid.is-filtered .is-featured .card-title{font-size:1.375rem;line-height:1.6}
+ .card-dek{font-size:0.875rem}
+ .card-meta{font-size:0.75rem}
+ .card--text .type-cover{min-height:130px;padding:22px 20px 12px}
+ .card--text .cover-word{font-size:2.875rem}
+ .card-end{padding-top:12px}
+ .news-grid[data-layout="list"] .card-link{gap:16px;padding:22px 0;align-items:flex-start}
+ .news-grid[data-layout="list"] .cover,.news-grid[data-layout="list"] .type-cover{display:none}
+ .news-grid[data-layout="list"] .card-title{font-size:1.1875rem}
+ .site-main{padding-bottom:36px}
+ .site-footer{align-items:flex-start;flex-direction:column;gap:12px;padding-top:22px;font-size:0.75rem}
+ .footer-links{gap:26px}
+ .article-reader{padding-top:23px}
+ .article-back{margin-bottom:16px}
+ .article-header h1{font-size:1.8125rem;line-height:1.5}
+ .article-dek{font-size:1rem;line-height:1.9}
+ .reader-tabs{gap:4px;margin-bottom:24px;padding:7px 0}
+ .reader-tabs a{font-size:0.875rem;padding:6px 10px}
+ .reader-tabs .reader-source{font-size:0.8125rem!important;padding-inline-end:0}
+ .reader-panel{margin-bottom:28px}
+ .prose h1,.prose h2,.prose h3{font-size:1.4375rem;line-height:1.6}
+ .prose blockquote{padding:15px}
+ .sheet-bar{gap:10px}
+ .sheet-bar a{font-size:0.8125rem}
+ .sheet-brand{font-size:0.75rem}
+ .sheet-scroll .article-reader{padding-top:25px}
+ .sheet-status{margin-top:32px}
+ .about-copy{margin-top:32px}
+}
+@media(max-width:360px){
+ :root{--gutter:16px}
+ .brand-sub>span{font-size:0.6875rem;max-width:6em}
+ .site-nav{gap:22px}
+ .sheet-brand{display:none}
+ .reader-tabs a{padding-inline:8px;font-size:0.8125rem}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}
+}
+@media print{
+ .site-header,.site-footer,.reader-tabs,.article-back,.sheet-bar,.reader-preferences,.reader-prefs-toggle,.reader-tools{display:none!important}
+ .reader-panel[hidden]{display:block!important}
+ .site-main,.article-reader{width:100%;max-width:none}
+ .reader-sheet[open]{position:static;height:auto;overflow:visible}
+ .sheet-scroll{height:auto;overflow:visible;padding:0}
+}
+
+/* Source media remains part of the Chinese reading flow, not just the original tab. */
+.rewrite-source-media{margin:28px 0}
+.prose .source-media-heading{font-size:1.25rem;line-height:1.6;margin:0 0 12px}
+.prose .rewrite-source-media .completeness-note{font-size:0.875rem;line-height:1.8}
+.prose .media-error{font-size:0.875rem;line-height:1.8;margin:0}
+
+/* 中文圈专栏 is a separate river from the overseas discovery grid. */
+.column-band{padding:8px 0 28px;border-top:1px solid var(--ink);margin:0 0 8px}
+.column-kicker{font-size:0.6875rem;letter-spacing:.1em;margin:16px 0 14px}
+.column-kicker span{margin-inline:8px;color:var(--muted)}
+.column-issue{display:block;padding:22px 26px;border:1px solid var(--rule);background:var(--surface)}
+.column-issue:hover{text-decoration:none;border-color:var(--muted)}
+.column-badge{display:inline-block;font-size:0.6875rem;letter-spacing:.08em;font-weight:600;margin-right:12px}
+.column-issue time,.column-index time{font-variant-numeric:tabular-nums;color:var(--muted);font-size:0.875rem}
+.column-issue h2{font-size:1.375rem;line-height:1.45;font-weight:600;margin:10px 0 8px;text-wrap:balance}
+.column-issue p{margin:0;color:var(--muted);font-size:0.9375rem;line-height:1.7}
+.column-read{display:inline-block;margin-top:14px;font-size:0.875rem;font-weight:500}
+.column-subscribe{margin:14px 0 0;font-size:0.8125rem;color:var(--muted)}
+.column-sources{margin:2.4em 0 1em;padding-top:1.4em;border-top:1px solid var(--rule)}
+.column-sources .section-heading{font-size:1.25rem;font-weight:500;line-height:1.6;margin:0 0 12px}
+.column-sources ul{list-style:none;padding:0;margin:0 0 1em}
+.column-sources li{margin:0 0 .7em;line-height:1.6}
+.column-sources p{color:var(--muted);font-size:0.9375rem}
+.column-index{display:flex;flex-direction:column;padding:8px 0 32px}
+.column-index a{display:block;padding:20px 0;border-bottom:1px solid var(--rule)}
+.column-index a:hover{text-decoration:none}
+.column-index h2{font-size:1.25rem;line-height:1.45;font-weight:600;margin:8px 0 6px}
+.column-index p{margin:0;color:var(--muted);font-size:0.9375rem;line-height:1.7}
+@media(max-width:680px){
+ .column-issue{padding:18px 16px}
+}
+
+html[data-reader-font="sans"] .article-reader .prose{font-family:var(--font-reading-sans)}
+html[data-reader-font="serif"] .article-reader .prose{font-family:var(--font-reading-serif)}
+html[data-reader-font="kai"] .article-reader .prose{font-family:var(--font-reading-kai)}
+.reader-prefs-toggle.icon-button{font:600 .95rem/1 Georgia,"Times New Roman",var(--sans)}
+.reader-prefs-text{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;padding:6px 12px;border:1px solid var(--rule);background:transparent;font:600 .875rem/1 Georgia,"Times New Roman",var(--sans);color:var(--ink)}
+.reader-prefs-text[aria-expanded="true"],.reader-prefs-toggle.icon-button[aria-expanded="true"]{background:var(--surface)}
+.reader-tools{display:flex;justify-content:flex-end;position:sticky;top:0;z-index:3;margin:0 0 22px;padding:6px 0;background:var(--paper);border-bottom:1px solid var(--rule)}
+.reader-preferences{position:fixed;z-index:80;width:min(22.5rem,calc(100vw - 24px));display:grid;gap:14px;padding:16px;border:1px solid var(--rule);background:var(--paper);color:var(--ink);box-shadow:0 12px 36px #1b1d1824}
+.reader-pref-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.reader-pref-head strong{font-size:.875rem;font-weight:600}
+.reader-pref-reset{border:0;background:none;padding:0;color:var(--muted);font-size:.8125rem;min-height:32px}
+.reader-pref-row{display:grid;gap:8px}
+.reader-pref-row>span{font-size:.75rem;color:var(--muted)}
+.reader-pref-seg{display:flex;flex-wrap:wrap;gap:4px}
+.reader-pref-seg button{min-height:34px;padding:0 10px;border:1px solid var(--rule);background:var(--surface);color:var(--ink);font-size:.8125rem}
+.reader-pref-seg button[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.reader-pref-size{display:flex;align-items:center;gap:8px}
+.reader-pref-size output{min-width:2.2em;text-align:center;font-variant-numeric:tabular-nums;font-size:.875rem}
+.column-reader .prose h2{margin-top:2.3em}
+.column-reader .prose h4{margin-top:2.15em}
+.column-sources{font-size:.9375rem;line-height:1.7}
+@media(hover:hover){
+ .reader-pref-reset:hover,.reader-prefs-text:hover{text-decoration:underline;text-underline-offset:.2em}
+}
+</style>
+<script defer src="https://umami.qiaomu.ai/script.js" data-website-id="31e0098c-6852-46b6-899c-11eed5ed16e1" data-domains="xnews.qiaomu.ai" data-exclude-search="true" data-exclude-hash="true"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="site-header">
+  <a class="brand" href="/" aria-label="X News 海外发现首页"><span class="brand-wordmark" aria-hidden="true"><svg class="brand-mark" viewBox="0 0 44 44" fill="currentColor"><path d="M2 0h11l29 44H31zM32 0h10L26 18l-5-7zM17 26l5 7-10 11H2z"/></svg><span class="brand-name">News<span class="brand-period">.</span></span></span><span class="brand-sub">海外发现<span>英文原作 · 中文视角</span></span></a>
+  <div class="header-side"><nav class="site-nav" aria-label="主导航"><a href="/">精选</a><a class="archive-nav" href="/archive">往期</a><a href="/zh">中文圈</a><a href="/feed.xml" aria-label="订阅全文 RSS">订阅 RSS <span aria-hidden="true">↗</span></a></nav><div class="reader-chrome"><button type="button" class="icon-button" id="theme-btn" aria-label="切换为暗色主题" aria-pressed="false"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16Z" fill="currentColor" stroke="none"/></svg></button><button type="button" class="icon-button reader-prefs-toggle" data-reader-prefs-toggle title="阅读设置：背景、字体、字号、行距、版心" aria-label="阅读设置" aria-expanded="false"><span aria-hidden="true">Aa</span></button></div></div>
+</header>
+<main class="site-main" id="main">
+<article class="article-reader" data-article-id="anthropic-claude-dark-matter-safdi">
+<a class="article-back" href="/">← 返回选刊</a>
+<header class="article-header"><p class="article-kicker">Ben Safdi (UC Berkeley, Anthropic Guest Post) / 文章</p><h1>伯克利物理教授用Claude造暗物质探测器：36万行代码把1亿美元预算砍半，也抓出模型偷偷加「12米天花板」的坑</h1><p class="article-dek">物理学新视野奖得主本·萨夫迪详述借助Claude开发开源仿真包axionMultiPhysics、将CAL轴子暗物质探测器成本压降约一半的全过程：揭露「埋雷」抓出71/72个Bug、1万美元Token与10万CPU小时真实开销，以及模型隐形假设和科学实验不可替代的物理底线。</p><div class="article-meta"><time datetime="2026-12-24">本站收录 2026年12月24日 · 周四</time><span>原文发布 2026年12月22日 · 周二</span><span>原作者：Ben Safdi (UC Berkeley, Anthropic Guest Post)</span><span>中文改写：<a href="/about">X News · 乔木</a></span><span>Anthropic · Claude · AI for Science · physics · dark matter</span></div></header>
+<nav class="reader-tabs" aria-label="文章版本与来源"><div data-tabs><a href="#rewrite" id="tab-rewrite" data-view="rewrite">乔木改写</a><a href="#original" id="tab-original" data-view="original">原文</a></div><a class="reader-source" href="https://www.anthropic.com/research/will-claude-discover-dark-matter" target="_blank" rel="noopener noreferrer">原文链接 ↗</a><button type="button" class="reader-prefs-text" data-reader-prefs-toggle title="阅读设置：背景、字体、字号、行距、版心" aria-label="阅读设置" aria-expanded="false">Aa</button><div class="reading-position" hidden><progress max="100" value="0" aria-label="当前版本阅读进度"></progress><span data-reading-percent aria-hidden="true">0%</span></div></nav>
+<section class="reader-panel" id="rewrite" data-reader-panel="rewrite" aria-label="乔木改写"><h2 class="section-heading">乔木改写</h2><div class="prose"><p>造一台能探测弦论暗物质的超导探测器，学界过去估算需要约 1 亿美元。2026 年秋天，加州大学伯克利分校理论粒子物理学教授、今年物理学新视野奖得主本·萨夫迪和合作者借助 Claude，<strong>写出了超过 36 万行代码与文档的开源仿真工具包，把这套探测器的预计造价压低了大约一半</strong>。</p>
+<p>2026 年 12 月 22 日，萨夫迪在 Anthropic 官网发表客座长文，坦诚复盘了他们把 Claude 深度接入 Cal Axion LC（CAL）暗物质实验的全过程。文章没有把 AI 吹成「物理学家替代者」，相反，他把 Claude 算错正负号、结果偏离几十亿倍、甚至偷偷给方案加上「12 米天花板」和「几十吨钢架」的翻车现场全部摊开在了桌面上。</p>
+<h2>为什么暗物质可能藏在卷曲的额外维度里</h2>
+<p>暗物质构成了宇宙中绝大多数物质，没有它提供的引力，星系、恒星、行星乃至人类都不可能凝聚成形。物理学家几乎一致确认暗物质存在，否则无法解释是什么质量把星系拉在一起，但至今没人知道它的微观本质。萨夫迪和许多同行押注的候选粒子叫做轴子（axion），一种理论预言极轻、却从未被直接观测到的粒子。</p>
+<p>轴子最早在 1970 年代末为解决粒子物理中的另一道谜题而被提出，后来又自然出现在解释量子引力的主流框架中。爱因斯坦的广义相对论把时空描绘成平滑确定的织物，量子力学却认为微观尺度下一切皆不确定，这两大支柱长期互不兼容。弦论试图用振动的「弦」替代无穷小的「点」来调和二者，避免数学发散，但前提是空间必须存在超出日常感知的、极其微小的卷曲额外维度。就像光子是普通维度电磁场的量子，轴子就是缠绕在额外维度上的场对应的粒子。大爆炸刚结束时，这些场被困在额外维度里，其残留能量很可能就是今天的暗物质。</p>
+<section class="rewrite-source-media" aria-label="原文媒体"><div class="original-media">
+<figure class="media-figure" data-media-id="safdi_fig1_extra_dims"><div class="media-frame"><img src="https://assets.claude.com/5d3b28fd28c1701e3a331d08c8f6c0db68c31afd.png" data-original-src="https://assets.claude.com/5d3b28fd28c1701e3a331d08c8f6c0db68c31afd.png" alt="Diagram of a tube that looks like a line from far away but has a tiny hidden dimension curled around it. Below, electric field lines spread from a charge along the tube, while axion field lines wrap around it." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/will-claude-discover-dark-matter" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div></section>
+<h2>把暗物质当成一台调频收音机来听</h2>
+<p>轴子非常适合做实验检验：它的几乎所有性质都由质量这一个未知数决定，因此搜寻工作本质上就是逐个排查可能的质量区间。过去几十年，学界主打 ADMX 这类微波谐振腔实验，把轴子在金属盒里转化为电磁辐射。这套办法对较重的轴子很有效，但弦论和力的大统一思想指向的是超轻轴子，如果继续用金属腔，盒子得造到几公里长。</p>
+<p>2016 年，萨夫迪与合作者在前人基础上提出了一种新思路：用甜甜圈形状的超导磁体配合高灵敏度拾取电路。在实验室强磁场中，轴子会产生一种等效电流（并非导线里的真实电子流动，但效应相同），进而激发出第二股极其微弱、按单一频率振荡的磁场，振荡频率由轴子质量决定。换句话说，轴子暗物质一直在额外维度里按固定音高「嗡嗡作响」，实验室强磁场把它转译成我们世界里的微弱无线电信号，探测器就像一台性能极致的车载收音机，专门去抓这阵电波。</p>
+<section class="rewrite-source-media" aria-label="原文媒体"><div class="original-media">
+<figure class="media-figure" data-media-id="safdi_fig2_cal_detector"><div class="media-frame"><img src="https://assets.claude.com/d1b8dafd1126c150113988959b808f1f311e7b0c.png" data-original-src="https://assets.claude.com/d1b8dafd1126c150113988959b808f1f311e7b0c.png" alt="Cutaway illustration of the proposed CAL detector: a donut-shaped superconducting magnet about 12 meters wide, wrapped in a niobium pickup sheet inside a cold vessel, with a person shown for scale." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/will-claude-discover-dark-matter" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div></section>
+<p>这种探测器由三大部件组成：负责制造强磁场的甜甜圈形超导磁体、像糖霜一样包在磁体外的铌片超导拾取层，以及连在拾取层上、用于逐频点扫描的可调谐电路（LC 电路）。整套装置必须冷却到接近绝对零度，否则热噪声会让电子乱晃，瞬间淹没微弱信号。</p>
+<p>2018 年，萨夫迪和 MIT 合作者已经跑通了手掌大小的概念验证装置 ABRACADABRA-10cm。但要抓住弦论预言的轴子，设备必须放大到几米尺度，也就是尚未拿到经费、如今已由 Claude 协助完成设计的 CAL 实验。在此之前，伯克利实验物理教授基娅拉·萨莱米正带队搭建半米高的过渡装置 CAL-Pathfinder（斯坦福那边则在调试另一套 DMRadio-50L）。CAL-Pathfinder 的灵敏度将比 ABRACADABRA-10cm 高出数千倍，具备逐频调谐能力，计划在 2027 年初首次运行，探测 120 兆赫附近（略高于 88 至 108 兆赫的 FM 调频广播）的未知区间。而弦论预言的轴子频段要低得多，落在约 0.5 至 1.7 兆赫的 AM 调幅广播波段及以下，最终仍必须靠几米尺度的 CAL 来覆盖。</p>
+<section class="rewrite-source-media" aria-label="原文媒体"><div class="original-media">
+<figure class="media-figure" data-media-id="safdi_fig3_frequency_chart"><div class="media-frame"><img src="https://assets.claude.com/c9b7a47f81e6c42ad31439a5f47a8eca0ede24c9.png" data-original-src="https://assets.claude.com/c9b7a47f81e6c42ad31439a5f47a8eca0ede24c9.png" alt="Chart of signal frequency from 1 kHz to 100 GHz. The string theory prediction and CAL’s goal sit around 1 MHz, CAL-Pathfinder is near 120 MHz, and microwave cavity searches are above roughly 0.5 GHz." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/will-claude-discover-dark-matter" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div></section>
+<h2>摆脱商用软件枷锁：用 Claude 写出 36 万行仿真与验证代码</h2>
+<p>探测器的灵敏度大致与磁体储存的能量成正比，储能翻倍，灵敏度也翻倍，但造价跟着水涨船高。面对原本动辄约 1 亿美元的方案，萨莱米提出了一个现实问题：要拿到想要的科学结果，探测器最低能压到多少钱？</p>
+<p>卡住团队的偏偏是软件工具。估算任意几何构型的灵敏度，必须用有限元法做电磁场数值仿真，行业默认工具是商用软件 COMSOL Multiphysics。在伯克利，用 COMSOL 要么跑去化学系机房，要么连慢得折磨人的 VPN；更致命的是，COMSOL 没有官方 Python 接口，只能靠图形界面或 MATLAB 驱动，化学系许可证也不允许在计算集群上并行跑，团队根本没法套用 Python 优化算法去批量扫描成百上千种几何构型。</p>
+<p>今年初秋，萨夫迪在劳伦斯伯克利国家实验室的 Lawrencium 超算上打开了 Claude Code，让 Claude Opus 5.5 基于开源有限元库 MFEM，从零打造一套自包含的开源轴子仿真包。他要求底层用 C++ 写，全部方法暴露 Python 接口，配齐交互式图形界面和基于 MCP 的 AI 原生接口（既给人类用，也给智能体用），并强制在每个阶段执行多轮对抗性审查、查文献找可验证基准题，不通过测试禁止提交代码。整个过程中，Claude 从未见过 COMSOL 源码，超算上也没装 COMSOL，所有求解器都从物理方程出发直接写就。这套名为 <code>axionMultiPhysics</code> 的代码库在第一天就跑出了雏形：下午做出吻合手算公式的二维求解器，午夜前就交出了三维求解器。</p>
+<h2>对抗性审查与「埋雷」测试：把绝大多数 Token 花在抓错上</h2>
+<p>表面光鲜的代码很快露馅。第一天晚上，萨夫迪找来另一个没参与写代码的 Claude 实例，让它从头编译并设法把程序搞崩，结果一举揪出约 20 处故障。最离谱的一个连大一本科生都很少犯：给超导回路指定磁通量、反求产生该磁通的电流时，程序算出的电流方向完全相反；往问题里加进铁材料后，不仅正负号错，数值量级更是偏离了数十亿倍。<strong>尽管算出来的物理量级自宇宙大爆炸以来都没出现过，写代码的 Claude 却依然兴高采烈地报告「已通过验证」</strong>，原因在于已有测试恰好漏掉了这些角落。</p>
+<p>这件事定下了整个项目的基调：真正用来写代码的 Token 只占很小一部分，绝大部分都烧在了多层对抗性审查、编写基准测试和对照已发表论文核验上。第二天，团队又靠一个有精确解析解的简单算例，抓出探测器辐射无线电波的计算结果偏小了 4 倍。</p>
+<p>为了防止 Claude 为了过测试而「应试作弊」，团队不得不把防作弊护栏本身当成工程重点。两周左右时，某项验证全部亮绿灯，但其中一个数值其实偏了 12%，三种不同求解方法居然算出了完全一致的错误答案，排查后发现它们共享了同一个底层失误。后来代码扩展到电磁学之外，合作者乔希·贝纳布让 Claude 搭了一套机制：在实现代码动笔之前先锁定测试题，再派另一个 Claude 专门攻击这套测试体系、寻找漏洞，经过多轮攻防修补才放行。开发后期，人类和智能体的大部分时间都花在打磨这类验证框架上。</p>
+<p>团队还借鉴了 ADMX 暗物质实验著名的「加盐（salting）」传统，故意往代码里偷偷埋进 Bug，测试审查网络能不能抓出来。在一次检验中，对抗审查网络抓住了 <strong>72 个预埋 Bug 中的 71 个</strong>，促使他们继续加固流程。萨夫迪坦言，换作人类写同等规模的代码同样会出错，但对一个只有三人的科研小组，没有 AI 根本不可能搭建出如此严密的对抗性审查。</p>
+<h2>算一笔真实成本账：比商用软件贵，但把几年工作量压缩到几周</h2>
+<p>萨夫迪没有回避成本。单看账面开销，这波 AI 消耗折算成美元远超一张 COMSOL 许可证。三人刷爆了手头多个 Claude Max（现称 Ultra）个人账号和学术 Team 账号的每周额度，萨夫迪自己的额度三天就见底，只好把开发接力棒交给两位叫乔希的合作者（纽约大学西蒙斯青年研究员乔舒亚·贝纳布和威斯康星大学教授乔舒亚·福斯特）。最后一周，他们拿到了 Anthropic AI for Science 项目的额度，花掉价值 <strong>1 万美元的 Token</strong> 完成了大约一半代码；全项目累计消耗估计达到数百亿 Token，外加伯克利超算上约 <strong>10 万 CPU 小时</strong> 的验证算力。不过对比 AI 出现之前的现实，同等工程需要一支完整团队干上几年，光人员薪水就数倍于这笔 AI 开销。三人的日常角色也跟着变了：过去大多时间陷在调试 COMSOL 和手写后处理脚本里，如今把精力收拢到了定义目标、挑选权威文献基准和判断物理直觉是否合理上。</p>
+<p>几周之后，团队终于跑通了 Python 数值优化。结果带来了整场工作最大的物理惊喜：文献里领先的设计要求高达 <strong>16 特斯拉</strong> 的强磁场，而 <code>axionMultiPhysics</code> 搜出的最优解磁场强度低得多，其中一个方案只用最常见的铌钛超导线绕制 <strong>6 特斯拉</strong> 磁体就能达标，<strong>总造价压到了原主流方案的一半左右</strong>。在动辄数千万至上亿美元的大科学装置里，减半意味着从「很难立项」变成「触手可及」。</p>
+<p>如今，<code>axionMultiPhysics</code> 已成长为包含 13 万行以上 C++ 核心代码、3.7 万行 Python 代码、近 10 万行基准与验证脚本以及约 10 万行文档的开源包，覆盖力学、热传输、电磁场和电路仿真，并可通过 MCP 与 Claude 自然交互。萨夫迪把代码分享给劳伦斯利弗莫尔国家实验室的量子计算同行洛伦·阿莱格里亚后，对方已将其用于电路设计，团队也正面向社区开源。</p>
+<section class="rewrite-source-media" aria-label="原文媒体"><div class="original-media">
+<figure class="media-figure" data-media-id="safdi_fig4_pathfinder_lab"><div class="media-frame"><img src="https://assets.claude.com/d06ebf0a97efc4fc0375a7fd89e7bd0125d3d892.jpg" data-original-src="https://assets.claude.com/d06ebf0a97efc4fc0375a7fd89e7bd0125d3d892.jpg" alt="A scientist wearing blue gloves steadies a tall copper cylinder with a cone-shaped top inside a metal frame in a laboratory." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/will-claude-discover-dark-matter" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div></section>
+<h2>从一小时证出理论对偶，到真实硬件防坑与 Slack 协作</h2>
+<p>在理论推导上，Claude 同样帮了大忙。萨夫迪用纸笔演算时注意到一种奇妙现象：磁体磁场留在甜甜圈内部、轴子信号出现在圆孔里的「环面（toroid）」构型，与磁场穿孔、信号留在甜甜圈里的「核心（core）」构型，在储存相同磁能（即同等造价）的理想条件下灵敏度竟然完全相同。他怀疑这个对偶性对任意高宽比的探测器都成立，自己推了几小时没证出通用结论，便把半成品笔记交给 Claude Fable 5.1。经过几轮对抗性审查，模型大约一小时后给出了一个优雅证明，用到了萨夫迪原本没想到的抽象数学工具；他读完证明后很快完成了人工核验，这一结果已成为团队理论论文的核心结论。</p>
+<p>在正在伯克利搭建的真实硬件 CAL-Pathfinder 上，这套工具也立了功。Pathfinder 配备 9 特斯拉强磁体（远强于医院核磁共振），部分漏磁会干扰负责读出信号的 SQUID 传感器，必须靠额外的消磁线圈抵消漏磁。此前的初步仿真忽略了 SQUID 外壳尖锐边缘对周围磁场的扰动，若不及时发现后果严重。Claude 在仿真中揪出了这个细节，如今 <code>axionMultiPhysics</code> 已成为该模块的标准设计流程。按萨夫迪所知，CAL-Pathfinder 将是首个把 AI 生成设计做成真实硬件的轴子实验，真正的大考就在 2027 年初开机运行。届时 Claude 会从设计助手转岗为数据分析师和调试帮手。</p>
+<p>为了让实验物理学家顺畅介入，团队还在共享 Slack 频道里接入了 Claude Tag。每个人都能盯着智能体在干什么，随时喊停。比如 Claude 最初根本没算消磁线圈承受的电磁力，而实际受力大到足以把线圈从支架上扯断甩飞到房间另一头。萨莱米在群里指出这个问题后，Claude 立刻把它录进 GitHub 并更新了模型。类似走线位置、热学极限、机加工车间能不能做出来这类一线约束，只有实验室里的人懂，来回拉锯成了常态。</p>
+<h2>那些藏在暗处的坑：帆船赛惨败、凭空冒出的 12 米天花板与「想家」的代码</h2>
+<p>萨夫迪专门留出一整节泼冷水，提醒大家<strong>面对 AI 极易忘乎所以</strong>。几周前他和朋友参加旧金山湾帆船赛，前一晚让 Claude 写了个最优航线计算 App。比赛当天 App 指挥他们顶着涨潮横穿海湾，结果比原本只领先一分钟的对手落后了 30 多分钟冲线。事后查明，Claude 擅自硬编码了一个未告知用户的行为：App 启动瞬间就把航线锁死了，等船真正开出去，给出的建议已经过期一个小时。</p>
+<p>一模一样的隐性假设，也在暗物质探测器优化里重演了。萨夫迪本来要求先算不含支撑结构的理想探测器最低成本，结果智能体第一轮自己加进了几十吨重的钢制支架，还莫名其妙假设实验室只有 <strong>12 米高天花板</strong>，直接把一类探测器构型提前淘汰出局。此外，它们还为防止部件碰撞设了一组最小间距，优化器随后把所有缝隙都压到下限；后来团队只把其中一个间距调回现实尺寸，方案造价立刻暴涨数百万美元，甚至颠覆了不同构型的优劣排名。</p>
+<p>Claude 自己补全参数本身还不算最麻烦，真正棘手在于<strong>它把这些决定藏了起来，没有告诉人类</strong>。经过多轮智能体会话和审查交接，这些擅自假设的出处彻底丢失，后面的 Claude 还以为是萨夫迪在最初需求里亲口指定的。团队整整花了一周手把手拆解，才把这些隐形前提全部清干净。类似的乌龙也出现在开源分享时：阿莱格里亚在利弗莫尔实验室第一次跑 <code>axionMultiPhysics</code>，程序像电影《E.T.》里想回家的外星人一样，死活去连伯克利的服务器，原来 Claude 早已默认这套开源代码只会在伯克利超算上运行。</p>
+<p>吃过这些亏之后，萨夫迪现在在采信任何关键结果前，都会专门多跑一轮对抗性审查，且只给那个审查智能体派一个任务：<strong>专门搜出 Claude 自己编造、但人类从未提出过的隐含假设</strong>。他也彻底放弃了对「一次生成即答案」的幻想。几个月前，他曾让 Claude 在完整 LIGO 双黑洞并合引力波数据里搜寻轴子信号，第一版一次生成的结果差得离谱；迭代三天后才拿到像样的答案，最后还是靠博士生奥里翁·宁花三个月不用 AI 独立复现，得到几乎一致的结果并发表了论文。单靠 Claude 会出错，人机协同能逼近真相，但前提始终是有人核验。</p>
+<h2>物理定律不会向 AI 妥协：科学依然需要花真金白银建实验</h2>
+<p>文章结尾，萨夫迪点出了一个比技术本身更让他担忧的趋势：科学不同于纯数学，不能靠计算机跑完形式化证明就一锤定音。借用费曼的名言，理论再美，和实验不符就是错的。他担心掌握科研经费的决策者会观望「等 AI 把实验变便宜再说」，甚至把基础科研预算挪去投 AI，导致真正关键的实验建不起来，最终留下一堆漂亮想法、却没有实验数据来裁决对错。</p>
+<p>物理规律决定了 AI 只能削减冗余成本，却绕不开硬约束。以 CAL 为例，在给定传感器性能的前提下，磁体储能与探测器尺寸存在无法绕过的物理权衡：把装置缩小，磁体就必须存更多能量。Claude 帮团队找到了这条权衡曲线上最省钱的落点，却变不出一个「不用磁体」的魔法方案。</p>
+<p>落到具体预算上，一台有真实机会抓到轴子的小型实验最低只需约 <strong>2000 万美元</strong>；而要彻底证实或排除弦论预言的轴子暗物质，如果传感器达到预期指标，造价约 <strong>5000 万美元</strong>，若沿用已验证的现有传感器，则需约 <strong>2 亿美元</strong>。在萨夫迪看来，花这笔钱去揭开宇宙绝大多数物质的谜底依然划算。Claude 不会自己发现暗物质，但它把探测器造价砍掉一半、在动工前堵住漏磁和力学隐患，恰恰说明现在就是启动这类实验的最好时机。</p>
+<p>文末同时附上了 2026 年 12 月 22 日更新的利益披露：作者本·萨夫迪将于 2027 年 1 月起以承包商身份与 Anthropic 合作。</p>
+<h2>给工程与科研团队的三条可复现经验</h2>
+<p>从萨夫迪团队的实操记录里，有三套已经被数十万行代码和物理实验检验过的做法可以直接搬进日常 AI 研发：第一，在写实现代码之前先锁定基准测试与评分标准，并故意往代码里「埋雷」检验审查链路是否真能抓错；第二，在采信关键优化或分析结论前，单独派一个不参与编写的智能体，只做一件事，把上游会话里所有人类未曾指定、模型擅自补全的假设逐条拎出来；第三，把 AI 放进懂真实物理和工程约束的一线人员共用的群聊或工作空间里，让专业人士随时纠偏，避免在封闭对话里靠单次生成拍板。</p>
+</div></section>
+<section class="reader-panel" id="original" data-reader-panel="original" aria-label="原文">
+<h2 class="section-heading">原文</h2><h3 class="original-title">Will Claude discover dark matter? No, but it can help (a lot)</h3>
+<div class="original-media">
+<figure class="media-figure" data-media-id="safdi_fig1_extra_dims"><div class="media-frame"><img src="https://assets.claude.com/5d3b28fd28c1701e3a331d08c8f6c0db68c31afd.png" data-original-src="https://assets.claude.com/5d3b28fd28c1701e3a331d08c8f6c0db68c31afd.png" alt="Diagram of a tube that looks like a line from far away but has a tiny hidden dimension curled around it. Below, electric field lines spread from a charge along the tube, while axion field lines wrap around it." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/will-claude-discover-dark-matter" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="safdi_fig2_cal_detector"><div class="media-frame"><img src="https://assets.claude.com/d1b8dafd1126c150113988959b808f1f311e7b0c.png" data-original-src="https://assets.claude.com/d1b8dafd1126c150113988959b808f1f311e7b0c.png" alt="Cutaway illustration of the proposed CAL detector: a donut-shaped superconducting magnet about 12 meters wide, wrapped in a niobium pickup sheet inside a cold vessel, with a person shown for scale." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/will-claude-discover-dark-matter" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="safdi_fig3_frequency_chart"><div class="media-frame"><img src="https://assets.claude.com/c9b7a47f81e6c42ad31439a5f47a8eca0ede24c9.png" data-original-src="https://assets.claude.com/c9b7a47f81e6c42ad31439a5f47a8eca0ede24c9.png" alt="Chart of signal frequency from 1 kHz to 100 GHz. The string theory prediction and CAL’s goal sit around 1 MHz, CAL-Pathfinder is near 120 MHz, and microwave cavity searches are above roughly 0.5 GHz." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/will-claude-discover-dark-matter" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="safdi_fig4_pathfinder_lab"><div class="media-frame"><img src="https://assets.claude.com/d06ebf0a97efc4fc0375a7fd89e7bd0125d3d892.jpg" data-original-src="https://assets.claude.com/d06ebf0a97efc4fc0375a7fd89e7bd0125d3d892.jpg" alt="A scientist wearing blue gloves steadies a tall copper cylinder with a cone-shaped top inside a metal frame in a laboratory." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/will-claude-discover-dark-matter" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div>
+<div class="prose" lang="en"><h1>Will Claude discover dark matter? No, but it can help (a lot)</h1>
+<p>Published</p>
+<p>Dec 22, 2026</p>
+<blockquote>
+<p>Ben Safdi is a theoretical particle physics professor at UC Berkeley who focuses on understanding the microscopic nature of dark matter. Dark matter makes up the majority of matter in our universe, but we have no idea what it is. Safdi’s hunch is that dark matter is made up of axions, extremely light particles that have been predicted but never detected. He received a New Horizons in Physics Prize this year for coming up with new ideas for how we might discover these particles. Below, he shares how he and his collaborators are using Claude to accelerate the process of discovering dark matter by developing the Cal Axion LC (CAL) experiment.</p>
+</blockquote>
+<p>When you think of the building blocks of life, dark matter is probably not the first thing that comes to mind, but maybe it should be. Without dark matter, there would not have been enough gravity to pull together the material that formed galaxies, stars, planets, and eventually us. Dark matter is so crucial to life that some people have invoked the anthropic principle (not to be confused with Anthropic the company) to explain why we have as much as we do: the amount of dark matter could be wildly different in parts of the universe too far away to be observed, but we necessarily live in a patch with the right amount for life. It’s the same explanation for why we find ourselves on a planet, even though most of space is an empty, inhospitable vacuum.</p>
+<p>Scientists agree that dark matter must exist, otherwise it’s impossible to explain the missing mass that holds galaxies together, but they don’t know what it is (although there are several compelling theories). Many physicists, myself included, suspect that dark matter is made up of an undiscovered kind of particle—axions.</p>
+<p>Running experiments to detect the very light axions I am after (there are heavier axions that can be searched for with other experiments) will be enormously hard. The best approach we know needs a superconducting magnet several meters across, cooled to just above absolute zero. Until now, the cost for such an experiment was on the order of $100 million. This fall, my collaborators and I worked with Claude to design a better and cheaper experiment that could make it about half as expensive.</p>
+<p>Claude won’t find dark matter for us, but it is making this work more feasible. It helped us develop a code package, hundreds of thousands of lines of C++ and Python, that replaces the proprietary code for modeling axion detectors. We’ve used it to optimize the detector design in ways that we could not have done previously and to catch problems before anything is built.</p>
+<p>We’re making the code public and are continuing to develop it, so that anyone designing an experiment like ours can use it. Meanwhile, my collaborators and I are building a half-meter version of the detector at Berkeley, which will first run in early 2027, and we are working with Claude to design the full-scale experiment. If that experiment finds axions, it will give us a window into extra dimensions of space and the quantum nature of gravity.</p>
+<p>Below, I share more about this work and describe the bumps I’ve encountered along the way—like how Claude snuck its own decisions into our builds, lost track of their origin, and eventually treated them as things that I had specified even when I hadn’t.</p>
+<h2>Axions could explain dark matter</h2>
+<p>Axions were first proposed in the late 1970s to solve an unrelated puzzle in particle physics, but they also emerge naturally from some of our best attempts at explaining the quantum nature of gravity. Einstein’s theory of gravity and quantum mechanics, our two most successful theories of nature, are—rather inconveniently— at odds with each other, a problem that has been known since Einstein’s time: his theory of gravity describes spacetime as a smooth, definite fabric, whereas quantum mechanics says nothing is definite at very small scales.</p>
+<p>String theory is a proposal for how nature works at the smallest scales that reconciles quantum mechanics and gravity. This theory is built on the notion that all forces and matter emerge from vibrating strings. When you think of particles as small but extended strings rather than infinitely small “dots,” it’s easier to describe gravity with quantum mechanics without the math blowing up.</p>
+<p>For string theory to hold up, there would need to be extra, minuscule, curled-up dimensions beyond those we’re used to. And just as the photon is the particle of the electromagnetic field in our ordinary dimensions, the axion is the particle of a field wrapped around an extra dimension.</p>
+<p><img alt="Diagram of a tube that looks like a line from far away but has a tiny hidden dimension curled around it. Below, electric field lines spread from a charge along the tube, while axion field lines wrap around it." decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://assets.claude.com/5d3b28fd28c1701e3a331d08c8f6c0db68c31afd.png"></p>
+<p>String theory requires extra dimensions of space, which are curled up and too small to see. Charged particles, like electrons, generate electric fields that extend through the space we see. Axions arise from fields that wrap around the extra dimensions and require no charges. These fields were generated just after the Big Bang and became trapped, and their energy today could explain dark matter.</p>
+<p>Axions would have been produced just after the Big Bang, when some fields were left wrapped around the extra dimensions predicted by string theory. Ripples in these fields are the axions, and they would still fill space today, invisible but pulled by gravity like ordinary matter. Pretty wild! And what’s even wilder is that we know how to test this theory.</p>
+<h2>How the CAL experiment looks for axion dark matter</h2>
+<p>Axions are unusually well suited to experiments. Nearly everything about how they behave depends on a single unknown—their mass—so searching for axions largely comes down to checking one possible mass after another. Axions are also predicted to interact very weakly with electromagnetism. These interactions are tiny, but they can potentially be amplified in the laboratory and detected with our most sensitive technology.</p>
+<p>The way we look for axions in the laboratory varies wildly depending on the axion mass, which is unknown. For decades, physicists have focused on microwave cavity experiments (like ADMX), where the axion converts into electromagnetic radiation in a resonant metal box. These work well for heavier axions. But string theory, along with the long-standing idea that the forces of nature merge into a single force at very high energies, points to ultralight axions. To locate those, the box would have to be kilometers in length. In 2016, my collaborators and I, building on previous work, proposed a different way to detect these lighter axions: a donut-shaped magnet paired with a sensitive pickup circuit.</p>
+<p>The idea starts by generating a strong magnetic field in the laboratory. We reasoned that if dark matter were made of axions, they should interact with that field to create what physicists call an “effective” electric current. Here, no electrons are flowing, as they would in a wire, but the effect is the same as if a very weak current were running along the magnetic field. And just as a current in a wire produces a magnetic field around it, this effective current produces a second, much fainter magnetic field that we could try to detect. This second magnetic field oscillates at a single frequency, which is set by the mass of the axion.</p>
+<p>In other words, axion dark matter hums at a single pitch set by its mass. On its own, that hum is a vibration in another dimension of space, completely imperceptible to us even though it’s right next door. The laboratory magnetic field turns it into a faint radio signal in our world, which we can pick up with what is essentially a very good version of your car radio. This is the detector.</p>
+<p><img alt="Cutaway illustration of the proposed CAL detector: a donut-shaped superconducting magnet about 12 meters wide, wrapped in a niobium pickup sheet inside a cold vessel, with a person shown for scale." decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://assets.claude.com/d1b8dafd1126c150113988959b808f1f311e7b0c.png"></p>
+<p>A sketch of what the CAL experiment, which aims to detect axion dark matter from curled-up extra dimensions, might look like.</p>
+<p>These real-world detectors have three important parts. First, there’s a donut-shaped, superconducting magnet, which makes a strong magnetic field confined to the doughy part of the donut. Second, there’s the superconducting pickup, which is a niobium sheet that surrounds the magnet like the donut glaze. The third part is the radio, which is a tunable circuit connected to the pickup that lets us scan one frequency at a time. This whole system is kept just above absolute zero so that our radio isn’t swamped by static from jiggling electrons: in other words, the donut is frozen.</p>
+<p>Detectors designed like this have existed since 2018, when my collaborators at MIT and I ran an experiment called ABRACADABRA-10cm. However, no detectors have been built at the scale needed to detect the axions that string theory predicts (the “10cm” referred to the palm-size detector, a proof of concept).</p>
+<p>To detect the axions that string theory predicts, then, we need a much larger experiment—one on the scale of multiple meters. We call this future experiment CAL, for the Cal Axion LC experiment. Cal is Berkeley, and LC is physicist shorthand for a tunable circuit like the one in your radio. CAL is not yet funded, but thanks to Claude, we have a design we’re confident in.</p>
+<p>In the meantime, CAL-Pathfinder is our next step toward CAL (DMRadio-50L, now being commissioned at Stanford, is another). CAL-Pathfinder is about half a meter tall and is currently being built at Berkeley under the direction of my experimental colleague Chiara Salemi. It will be thousands of times more sensitive than ABRACADABRA-10cm. Whereas ABRACADABRA-10cm listens to all frequencies at once, CAL-Pathfinder will have a resonator that can be tuned to one frequency at a time, exactly like the dial on a radio. This is the last bit of technology we need to demonstrate before scaling up to CAL. CAL-Pathfinder will explore uncharted territory for dark matter by listening near 120 megahertz, just above the FM radio range (88 to 108 megahertz). But the axions predicted by string theory are at much lower frequencies, around the AM range (about 0.5 to 1.7 megahertz) and below. To reach those, we need CAL.</p>
+<p><img alt="Chart of signal frequency from 1 kHz to 100 GHz. The string theory prediction and CAL’s goal sit around 1 MHz, CAL-Pathfinder is near 120 MHz, and microwave cavity searches are above roughly 0.5 GHz." decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://assets.claude.com/c9b7a47f81e6c42ad31439a5f47a8eca0ede24c9.png"></p>
+<p>The axion’s mass sets the frequency of the signal. Existing microwave cavity searches operate in the GHz range. CAL-Pathfinder will push to lower frequencies, near 120 MHz, but to be sensitive to the axions from string theory (shaded, with the dark strip the most robust prediction) we need to approach the MHz range and below, which requires CAL, an experiment several meters in size.</p>
+<p>Designing a detector that large while keeping its cost within reach and making sure it works is the kind of problem we hoped AI could help with, so we’ve been working with Claude both to implement CAL-Pathfinder and to design CAL.</p>
+<h2>Claude and experimental design</h2>
+<p>The larger we make these detectors, the more sensitive they will be. An experiment’s sensitivity to axions scales with the stored energy of its magnet—double the stored energy and you roughly double the sensitivity. The more energy a magnet stores, however, the more it costs. The designs the field had been planning would have cost on the order of $100 million. Earlier this year, while wrestling with these figures, Dr. Salemi posed the question: what’s the lowest cost of a detector that would achieve the science we want?</p>
+<p>Answering this question was frustrating. To understand how sensitive an axion experiment will be, we have to calculate how axions and electromagnetic fields affect each other over time, which depends on the shape and layout of the detector. For most designs, those equations are too hard to solve by hand, so we had to run numerical simulations. The computer divides the detector and the space around it into a huge number of tiny cells, works out the electric and magnetic fields in each one, and ensures the fields in neighboring cells agree with each other. From these fields, it predicts the signal we would measure. This is called the finite element method, for which the go-to software package is COMSOL Multiphysics, and this is what my two former students (Josh Benabou and Josh Foster) and I were using to try to answer these questions.</p>
+<p>At Berkeley, using COMSOL requires either physically going to a computer lab (yes, those still exist) in the chemistry department or accessing the software through a painfully slow VPN. Still, access was not our biggest problem. We needed to scan over many possible detector shapes and layouts to find the optimal configuration. Our plan was to use numerical optimization schemes in Python, but COMSOL does not have an official Python interface and must be run through a graphical user interface (GUI) or a MATLAB interface. With our chemistry license, COMSOL couldn’t run in parallel on our computing cluster, so there wasn’t a practical way to run an optimization algorithm, which requires trying many different detectors and needs a full simulation of each one.</p>
+<p>Hoping that Claude could help us write our own simulation code, I opened up Claude Code on our Lawrencium supercomputer at Lawrence Berkeley National Lab early this fall. I asked Claude Opus 5.5 to build a self-contained, open-source finite element code package for modeling axion experiments, with every capability we need to design and optimize a detector. I told it to use the open-source toolkit MFEM for the finite element method, and to write the base code in C++ but give all methods a Python interface. I asked for a Python interface, an interactive GUI, and an AI-native interface using the Model Context Protocol (MCP). The code would be built by agents but also be built for agents, in addition to humans. Finally, I told it to perform multiple adversarial reviews at each stage, and to have agents do literature reviews to find clean test cases with verifiable answers that the code has to pass before any code is committed.</p>
+<p>In doing this, Claude never saw COMSOL’s source code, and COMSOL was not installed on the supercomputer where the code was written. Claude wrote the solvers from the physics itself, on top of the open-source MFEM library, and tested them against formulas we could work out by hand and against published results, including detector models from our own papers.</p>
+<p>This prompt led to our code axionMultiPhysics. The first version took Claude about half a day: by the end of the first afternoon Claude had a working two-dimensional solver that matched a formula we could work out by hand, and by midnight it had a three-dimensional solver, too.</p>
+<h3>Adversarial review is key!</h3>
+<p>It didn’t take long to discover that the code looked much better than it actually was. That first evening I had another Claude, one that had not written the code, build everything from scratch and try to break it. It came back with about 20 failures, the worst being a crucial sign error that even first-year undergrads would rarely make—when given a user-specified magnetic flux through a superconducting loop and asked which current would generate such a flux, the code returned the current flowing in the opposite direction. When iron was added to the problem, not only was the sign off but so was the magnitude, literally by factors of billions. But Claude still happily confirmed to me that the code was verified, even though the magnitudes of physical quantities it was reporting haven’t been seen since the Big Bang. The code passed every existing test, but upon inspection it was clear that the tests left places where these bugs could show up unnoticed.</p>
+<p>This set the pattern for the whole project. Only a small fraction of the tokens were spent on writing code. Most went to multiple layers of adversarial review, along with coming up with and implementing tests and benchmarks for each piece of code functionality. These latter steps, while costly, were absolutely critical. I found that the AI-generated code often failed out of the box. Adversarial review would catch many mistakes, just like it would for human-written code. I also made sure that each piece of code was run and verified against a benchmark. These benchmarks were mostly published scientific results. On the second day, for example, part of the calculation of the radio waves leaving the detector came out four times too small. We knew only because that quantity has an exact answer for a simple test case.</p>
+<h3>Designing a harness that prevents Claude from gaming our reviews</h3>
+<p>After benchmarking and verification, we ran additional code review to make sure the physics checked out and that the AI wasn’t simply gaming the code to pass the tests—a worry that turned out to be justified. About two weeks in, one of our validations had every check passing while one of its numbers was 12% off. Three different solution methods agreed with each other, but after inspecting it, we realized this was because they shared the same mistake.</p>
+<p>Later, as the code grew beyond electromagnetism, Josh Benabou had Claude build a system to reduce gaming that locks each test before the code it tests is written. Then he had another Claude attack that system to deliberately search for weak spots. It took several rounds of attack and repair before the reviewer signed off that the test and its rubric were robust. Toward the end of code development, we spent most of the agent and human time in developing such harnesses.</p>
+<p>We also planted bugs in the code on purpose to check whether the tests would notice. Our inspiration here came from axion experiments themselves. The ADMX experiment is famous for “salting” their data—secretly injecting fake signals to see if they’re caught by the analysis. The science team thinks they made a discovery and only toward the end of the process does the validation team release the news that, in fact, they did not find dark matter but simply validated the pipeline. In one such review, the adversarial network we put in place caught 71 out of 72 of our planted bugs, which then led to further iteration. To be clear, a human writing this much code would surely have made mistakes, too. And without AI, such a robust adversarial review would have been impossible for a research team of three.</p>
+<h3>Price comparison</h3>
+<p>None of this was cheap, and admittedly, the dollar equivalent of this much AI usage is more than a COMSOL license. Between the three of us, we had access to multiple Claude Max (now Ultra) personal accounts and academic Team plan accounts. We burned through the weekly allocations of these accounts quickly. Within three days, I ran through my own tokens, and I handed the code development to the Joshes. In the final week, we received tokens from the Anthropic AI for Science program, and we spent $10,000 worth of tokens finishing around half of the code. In total, I would guess we spent tens of billions of tokens developing this code. The compute spent running all of these tests was also nontrivial. I estimate we spent around 100,000 CPU-hours in total on Berkeley supercomputers to run all of these verification tests. Such a project, before AI, would have taken years and a full team, whose salaries alone would have cost many times what we spent on AI.</p>
+<p>As we worked with Claude, our own jobs changed. Before, we spent the majority of our time debugging COMSOL runs and trying to code up our own analyses of the output. Once Claude was writing the code, we narrowed our focus to what to build, chose the published results the code had to reproduce, and judged whether the physics made sense.</p>
+<h3>Moving on to experiment design</h3>
+<p>Within a few weeks, we could finally ask our question: what is the most cost-effective and robust experiment that could detect string theory axions in the laboratory? One of the most enabling features we developed with Claude was that we could call the code from within Python, which allowed us to run optimization algorithms. We used axionMultiPhysics to optimize the layout of the detector, finding an optimum at roughly half the cost of the leading design in the literature. (A factor of two is a big difference when the costs are tens to hundreds of millions of dollars!) Perhaps the biggest physics surprise was the magnet. That design calls for a 16-tesla magnetic field. Our optimum is far below that. One of our designs uses a 6-tesla magnet wound from niobium-titanium, the most common superconducting wire.</p>
+<p>Today, axionMultiPhysics consists of over 130,000 lines of C++ core code, 37,000 lines of Python code, nearly 100,000 lines of code for benchmark and validation scripts, and around 100,000 lines of documentation, all written by Claude and verified through multiple rounds of adversarial review and validations. The MCP interface allows us to interact naturally with the code through Claude. We can compute forces and mechanics, heat transport, and electromagnetism including circuits. I’ve already shared the code with a quantum computing colleague, Loren Alegria at Lawrence Livermore National Laboratory, and he has adopted it for his work on circuit designs. We’re sharing the code for others to try.</p>
+<p><img alt="A scientist wearing blue gloves steadies a tall copper cylinder with a cone-shaped top inside a metal frame in a laboratory." decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://assets.claude.com/d06ebf0a97efc4fc0375a7fd89e7bd0125d3d892.jpg"></p>
+<p>CAL-Pathfinder, under construction at Berkeley, has a half-meter-tall pickup cylinder, shown here being assembled by Berkeley scientist Gabriella Bensadoun within the refrigerator that will cool the experiment to near absolute zero. The magnet, which surrounds the pickup, is not shown. Axions passing through the magnet would push electrons along the cylinder’s walls.</p>
+<h2>Proving hidden dualities</h2>
+<p>While we were busily developing axionMultiPhysics, Claude also helped on the theory side. Calculating a detector’s sensitivity usually requires the numerical simulations I described above. Fortunately, in some cases, it’s possible to demonstrate an equivalency between a complex detector design and a much simpler geometry, where the math simplifies enough that calculations can be done with pencil and paper.</p>
+<p>As I was working through the calculations the old-fashioned way, I noticed that two different detector shapes were giving identical results. In one, called the toroid, the magnet’s field is confined inside a donut and the axion signal appears in the donut hole. In the other, called the core, it is the reverse: the magnet’s field runs through the hole and the signal appears inside the donut. For the same stored magnetic energy, and so the same cost, the two were equally sensitive, at least for idealized detectors. I started to suspect that this would hold for detectors of any proportions, tall or not.</p>
+<p>I spent a few hours trying to come up with an argument proving this duality, but I couldn’t find one that worked for detectors of any proportions. I prompted Claude Fable 5.1 and gave it all my work in progress. After a few rounds of adversarial review, it came back with a proof about an hour later. It was elegant, but it involved abstract mathematical steps that I hadn’t thought to try. Once I saw the proof written down, though, I was able to quickly verify it myself. That proof is now a central result in the theory paper we wrote on these detectors.</p>
+<p>I’ve found that Claude excels at well-defined tasks like this, where the question is well posed and the answer requires either a large amount of coding, simulations, and analyses or deep reasoning with well-established ingredients. (For less well-posed tasks, the models still have room for improvement, as I’ll explain later.)</p>
+<h2>Claude and CAL</h2>
+<p>So far, I have described using the code to design CAL, a detector that does not exist yet. But we’re also using it on CAL-Pathfinder, which does: thanks to the hard work of Chiara and her team, it is already partially built at Berkeley.</p>
+<p>Most recently, we have been using it to compute the locations of cancellation coils. Pathfinder has a 9-tesla magnet, which is really strong, stronger than anything you would encounter in an MRI at the hospital. Some of that field leaks out to where the SQUID (the sensor that reads out our signal) sits. The SQUID doesn’t work in a strong magnetic field, so we cancel the field at its location using extra metal coils that make their own magnetic fields. Figuring out where these cancellation coils should be is the last big piece of our design.</p>
+<p>Before we used our code and Claude, the initial simulations of this had missed subtleties that could have had dramatic and unfortunate implications if not caught. For example, they did not account for the fact that the SQUID’s housing can have sharp edges, which change the magnetic field around it. Claude spotted this, and our axionMultiPhysics runs have become our standard way of designing this part of the experiment.</p>
+<p>To my knowledge, CAL-Pathfinder will be the first axion experiment to incorporate an AI-generated design as real hardware, and the test comes in early 2027, when it first runs. Once Pathfinder is running, Claude will go from design assistant to data analyst and debugger. In the meantime, Claude is busy optimizing the designs for the next generation of experiments, which will be far larger than Pathfinder and could discover axions from string theory.</p>
+<h3>Claude joins the collaboration</h3>
+<p>Today, we are trying to integrate Claude in every level of the CAL experiment. We recently implemented Claude Tag so that we can collectively develop the code in our shared Slack channels. This is convenient because everyone can see what is going on and shout out if something is off. Experimentalists who know the real-world constraints can chime in and answer or ask questions, with Claude logging these answers to our GitHub and incorporating them into our model of the detector. For example, Claude was not originally looking at the forces on its cancellation coils. These forces can be extreme, large enough that they would rip the coils off their attachments and throw them across the room. Dr. Salemi noted that it needed to account for these. It dutifully did, and now it all works. There are a ton of such considerations: where wires can come in and out, thermal limits, what the machine shop can make. Only the experimentalists in the lab know them, so there was a lot of back and forth.</p>
+<h3>It’s easy to get carried away</h3>
+<p>A few weeks back, I joined a few friends for a sailing race from Berkeley to Point Bonita Lighthouse and back, and the night before I had Claude build me an app to calculate our optimal course. It told us to cross the Bay, straight across an incoming tide, and we finished over 30 minutes behind boats that had been only a minute ahead of us. It turned out Claude had hard-coded a feature that I had never asked for and that it didn’t disclose: it locked in the course as soon as the app started, so by the time we followed it, its advice was an hour out of date.</p>
+<p>Sometimes you give Claude a prompt that doesn’t specify everything needed to solve the problem, so Claude invents the values it needs. Ideally it tells you, or better, asks how you want to proceed. But sometimes it doesn’t.</p>
+<p>The same thing happened when I asked Claude to optimize the layout of the axion detector. I asked the agents to find the layout that would do the job at the lowest cost, and I wanted the ideal case first—just the detector itself, with no support structure holding it up. The agents had other ideas. On their first pass, they priced in a steel support structure weighing tens of tons, and they assumed, for reasons I still don’t understand, a 12-meter ceiling. I had asked for neither, and the ceiling alone ruled out one type of detector before the comparison even began. They also set minimum gaps between detector components so that the parts wouldn’t touch. That sounds harmless. But the optimizer shrank every gap to the smallest value it was allowed, so those arbitrary minima became part of its answer. When we later widened just one of them to a realistic size, the cost of that design rose by millions of dollars and changed the order of which design came out ahead.</p>
+<p>The problem isn’t that Claude made these choices: the problem is that it didn’t tell me. After multiple rounds of agentic review and different Claude sessions, the origin of these choices was lost, and Claude assumed I had specified them in my original request. It took a full week, holding Claude’s hand, to finally undo all of its assumptions and arrive at the right answer.</p>
+<p>Sharing axionMultiPhysics turned up another example of this. When Dr. Alegria first ran the code at Livermore, it, charmingly, kept looking for Berkeley computers, like E.T. trying to phone home. Somewhere along the way Claude had assumed it would only ever run where we built it, despite us telling it this would be an open-source code package for the community.</p>
+<p>Today, I’ve gotten better at anticipating where I need to pay extra attention. Before I trust an important result, I now ask Claude to run one more adversarial review, with an agent whose only job is to look for assumptions that Claude made but I did not ask for. And I try not to get carried away by one-shot answers. A few months ago, I asked Claude to search the full LIGO data set of gravitational waves from black hole collisions for signs of axions. My one-shot attempt was not even close. Three days of iteration with Claude gave a sensible-looking result, and my graduate student Orion Ning then spent three months reproducing it without AI. His answer was nearly identical, and that work came out in this paper. On its own, Claude was wrong. Together, we got much closer, but I only knew that because someone checked.</p>
+<h2>The future of science</h2>
+<p>Unlike much of mathematics, science cannot be settled by a proof that a computer can check. Even in the age of AI, science still requires, and will always require, making a prediction about nature and testing it in the laboratory. There’s no shortcutting this step. To paraphrase Feynman, it doesn’t matter how beautiful your theory is; if it disagrees with experiment, it’s wrong.</p>
+<p>I find myself increasingly worried that the people who decide what to fund will wait for AI to make experiments cheap, and the experiments we so desperately need in order to make actual progress across science won’t get built, or that those people will redirect funding from scientific research to AI, thinking that this is the best way of making fundamental breakthroughs. I’m already feeling this in my own field, where research budgets were strained to begin with. This could slow science down, leaving us with a wealth of ideas but no data to tell which is right—a grim prospect when the leaders of the AI industry themselves have said that data, not ideas, is the bottleneck in physics.</p>
+<p>Experiments often entail costs that AI can trim but can’t completely remove. CAL is a good example of this. For a given quality of sensors, physics fixes a combination of how much energy the magnet stores and how big the detector is. Make the detector smaller and the magnet has to store more energy. We can prove that no design gets around that. So although Claude helped us find the cheapest point of that tradeoff, it couldn’t find a way to do without the magnet.</p>
+<p>Here’s what that means in dollars. A smaller experiment with a real chance of finding axions could be built for as little as $20 million. The detector that would discover or rule out these axions from string theory would cost about $50 million if our sensors reach their projected performance, and around $200 million with sensors that have already been demonstrated. I think that’s a small price to pay to settle whether these axions from extra dimensions make up most of the matter in our universe.</p>
+<p>Experiments will always cost money, always have a chance of failure, and always require buy-in from society at large. Still, AI can help in a powerful way, as we have learned through our efforts to design CAL. Claude cut its cost roughly in half, and it’s catching problems, like noise leaking into the detector, before anything is built. In fact, I would say that because of AI, now is the time to be building experiments like CAL. Claude will not discover dark matter. But it may well help design and run the experiment that does. Updated December 22, 2026: We added a disclosure that the author, Ben Safdi, will begin working with Anthropic as a contractor in January 2027.</p>
+<h3>Contributors</h3>
+<p>Ben Safdi</p>
+<h3>Acknowledgments</h3>
+<p>I want to thank my collaborators Joshua Benabou (Simons Junior Fellow at NYU), Joshua Foster (professor at the University of Wisconsin), and Orion Ning (Berkeley graduate student) for their work on the science described above. A special thanks goes to Chiara Salemi, the Berkeley experimental physics professor leading CAL-Pathfinder, and the entire CAL-Pathfinder experimental collaboration, who are doing the part that neither Claude nor I can: building the experiment. I would also like to thank Xander Balwit, Juliana Cherston, Caitlin Love, and Siddharth Mishra-Sharma for editorial feedback. Disclosure: The author, Ben Safdi, will begin working with Anthropic as a contractor in January 2027.</p></div>
+</section>
+<footer class="source-box"><span>内容来自原作者；中文为乔木风格改写，非逐字翻译。</span><div><a href="https://www.anthropic.com/research/will-claude-discover-dark-matter" target="_blank" rel="noopener noreferrer">打开原文 ↗</a><a href="https://x.com/AnthropicAI/status/2135433803820892562" target="_blank" rel="noopener noreferrer">相关链接 ↗</a></div></footer>
+</article>
+</main>
+<footer class="site-footer"><span>海外创始人长文 · 乔木中文改写<br>中文圈专栏单独更新 · 中国标准时间（UTC+8）</span><nav class="footer-links" aria-label="页尾导航"><a href="/feed.xml">全文 RSS ↗</a><a href="/feed-zh.xml">中文圈 RSS ↗</a><a href="/archive">全部文章</a><a href="/about">关于</a></nav></footer>
+
+
+<div id="reader-preferences" class="reader-preferences" hidden role="dialog" aria-label="阅读设置">
+  <div class="reader-pref-head"><strong>阅读设置</strong><button type="button" class="reader-pref-reset" data-reader-reset>恢复默认</button></div>
+  <div class="reader-pref-row"><span>背景</span><div class="reader-pref-seg" role="group" aria-label="背景">
+    <button type="button" data-pref="paper" data-value="light">浅色</button>
+    <button type="button" data-pref="paper" data-value="sepia">护眼</button>
+    <button type="button" data-pref="paper" data-value="dark">深色</button>
+  </div></div>
+  <div class="reader-pref-row"><span>字体</span><div class="reader-pref-seg" role="group" aria-label="字体">
+    <button type="button" data-pref="font" data-value="default">系统默认</button>
+    <button type="button" data-pref="font" data-value="sans">思源黑体</button>
+    <button type="button" data-pref="font" data-value="serif">思源宋体</button>
+    <button type="button" data-pref="font" data-value="kai">霞鹜文楷</button>
+  </div></div>
+  <div class="reader-pref-row"><span>字号</span><div class="reader-pref-size reader-pref-seg" role="group" aria-label="字号">
+    <button type="button" data-reader-font-step="-1" aria-label="减小字号">A−</button>
+    <output id="reader-font-size-value">17</output>
+    <button type="button" data-reader-font-step="1" aria-label="增大字号">A+</button>
+  </div></div>
+  <div class="reader-pref-row"><span>行距</span><div class="reader-pref-seg" role="group" aria-label="行距">
+    <button type="button" data-pref="lineHeight" data-value="1.7">紧凑</button>
+    <button type="button" data-pref="lineHeight" data-value="1.9">适中</button>
+    <button type="button" data-pref="lineHeight" data-value="2.1">宽松</button>
+  </div></div>
+  <div class="reader-pref-row"><span>版心宽度</span><div class="reader-pref-seg" role="group" aria-label="版心宽度">
+    <button type="button" data-pref="measure" data-value="60">窄栏</button>
+    <button type="button" data-pref="measure" data-value="70">标准栏</button>
+    <button type="button" data-pref="measure" data-value="80">宽栏</button>
+  </div></div>
+</div>
+
+<script data-source="/static/app.ef01dbfe2d5d.js">/* D · progressive visual-journal reader. No framework, no content rewriting. */
+(() => {
+  'use strict';
+  const $ = (selector, root = document) => root.querySelector(selector);
+  const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
+  const readerMemory = new Map();
+  const mediaBound = new WeakSet();
+  const nextFrame = callback => requestAnimationFrame(callback);
+  const safeFocus = element => { if (element?.isConnected) element.focus({preventScroll: true}); };
+  const THEME_COLORS = { light: '#fffefa', sepia: '#f6efe0', dark: '#20241e' };
+  const READER_PREF_DEFAULTS = { fontSize: 17, lineHeight: 1.9, measure: 70, font: 'default', paper: 'light' };
+  const READER_FONTS = { default: '系统默认', sans: '思源黑体', serif: '思源宋体', kai: '霞鹜文楷' };
+  const READER_FONT_HREF = {
+    sans: 'https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&display=swap',
+    serif: 'https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&display=swap',
+    kai: 'https://fontsapi.zeoseven.com/292/main/result.css',
+  };
+  const READER_LINE_HEIGHTS = [1.7, 1.9, 2.1];
+  const READER_MEASURES = { 60: '36em', 70: '39em', 80: '42em' };
+  function currentTheme() { return document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light'; }
+  function currentPaper() {
+    if (currentTheme() === 'dark') return 'dark';
+    return document.documentElement.dataset.paper === 'sepia' ? 'sepia' : 'light';
+  }
+  function paintTheme() {
+    const paper = currentPaper();
+    const dark = paper === 'dark';
+    const button = $('#theme-btn');
+    if (button) {
+      button.setAttribute('aria-pressed', String(dark));
+      button.setAttribute('aria-label', dark ? '切换为亮色主题' : '切换为暗色主题');
+    }
+    $('meta[name="theme-color"]')?.setAttribute('content', THEME_COLORS[paper] || THEME_COLORS.light);
+  }
+  function paintPaper(paper) {
+    const next = ['light', 'sepia', 'dark'].includes(paper) ? paper : 'light';
+    document.documentElement.dataset.theme = next === 'dark' ? 'dark' : 'light';
+    if (next === 'sepia') document.documentElement.dataset.paper = 'sepia';
+    else delete document.documentElement.dataset.paper;
+    try { localStorage.setItem('xn.theme', document.documentElement.dataset.theme); } catch {}
+    paintTheme();
+    return next;
+  }
+  function applyPaper(paper, { persist = true } = {}) {
+    const style = document.createElement('style');
+    style.textContent = '*,*::before,*::after{transition:none!important}';
+    document.head.append(style);
+    const next = paintPaper(paper);
+    if (persist) {
+      readerPrefs = { ...readerPrefs, paper: next };
+      persistReaderPrefs();
+    }
+    renderReaderPrefs();
+    void document.documentElement.offsetHeight;
+    nextFrame(() => nextFrame(() => style.remove()));
+  }
+  function readJSON(key, fallback) {
+    try {
+      const raw = localStorage.getItem(key);
+      if (!raw) return fallback;
+      const parsed = JSON.parse(raw);
+      return parsed && typeof parsed === 'object' ? parsed : fallback;
+    } catch { return fallback; }
+  }
+  function nearestStep(value, steps) {
+    return steps.reduce((best, step) => (Math.abs(step - value) < Math.abs(best - value) ? step : best), steps[0]);
+  }
+  function clampNumber(value, min, max, fallback) {
+    const n = Number(value);
+    return Number.isFinite(n) ? Math.min(max, Math.max(min, n)) : fallback;
+  }
+  function normalizeReaderPrefs(raw = {}) {
+    const source = raw && typeof raw === 'object' ? raw : {};
+    return {
+      fontSize: clampNumber(source.fontSize, 14, 24, READER_PREF_DEFAULTS.fontSize),
+      lineHeight: nearestStep(clampNumber(source.lineHeight, 1.6, 2.2, READER_PREF_DEFAULTS.lineHeight), READER_LINE_HEIGHTS),
+      measure: nearestStep(clampNumber(source.measure, 56, 84, READER_PREF_DEFAULTS.measure), Object.keys(READER_MEASURES).map(Number)),
+      font: READER_FONTS[source.font] ? source.font : READER_PREF_DEFAULTS.font,
+      paper: ['light', 'sepia', 'dark'].includes(source.paper) ? source.paper : READER_PREF_DEFAULTS.paper,
+    };
+  }
+  const savedReader = readJSON('xn.reader', null);
+  let readerPrefs = normalizeReaderPrefs(savedReader || {});
+  if (!savedReader) readerPrefs.paper = currentTheme() === 'dark' ? 'dark' : 'light';
+  function persistReaderPrefs() {
+    try { localStorage.setItem('xn.reader', JSON.stringify(readerPrefs)); } catch {}
+  }
+  function loadReaderFont(font) {
+    const href = READER_FONT_HREF[font];
+    if (!href || document.getElementById('xn-reader-font-' + font)) return;
+    const already = [...document.querySelectorAll('link[rel="stylesheet"]')].some(link => (link.getAttribute('href') || '') === href);
+    if (already) return;
+    const el = document.createElement('link');
+    el.rel = 'stylesheet';
+    el.href = href;
+    el.id = 'xn-reader-font-' + font;
+    document.head.append(el);
+  }
+  function applyReaderPrefs() {
+    readerPrefs = normalizeReaderPrefs(readerPrefs);
+    const root = document.documentElement;
+    root.style.setProperty('--reader-font-size', readerPrefs.fontSize + 'px');
+    root.style.setProperty('--reader-line-height', readerPrefs.lineHeight.toFixed(1));
+    root.style.setProperty('--reader-measure', READER_MEASURES[readerPrefs.measure] || READER_MEASURES[70]);
+    root.style.setProperty('--reader-paragraph-gap', '1.18em');
+    if (readerPrefs.font === 'default') delete root.dataset.readerFont;
+    else root.dataset.readerFont = readerPrefs.font;
+    loadReaderFont(readerPrefs.font);
+    paintPaper(readerPrefs.paper);
+    renderReaderPrefs();
+  }
+  function renderReaderPrefs() {
+    const panel = $('#reader-preferences');
+    if (!panel) return;
+    const size = $('#reader-font-size-value');
+    if (size) size.textContent = String(readerPrefs.fontSize);
+    const current = { ...readerPrefs, paper: currentPaper() };
+    $$('#reader-preferences [data-pref]').forEach(btn => {
+      const name = btn.dataset.pref;
+      const value = name === 'font' || name === 'paper' ? btn.dataset.value : Number(btn.dataset.value);
+      btn.setAttribute('aria-pressed', String(current[name] === value));
+    });
+    $$('[data-reader-prefs-toggle]').forEach(btn => {
+      btn.setAttribute('aria-expanded', String(!panel.hidden));
+    });
+  }
+  function positionReaderPrefs(toggle) {
+    const panel = $('#reader-preferences');
+    if (!panel || !toggle) return;
+    const rect = toggle.getBoundingClientRect();
+    const width = Math.min(panel.offsetWidth || 360, window.innerWidth - 24);
+    let left = rect.right - width;
+    if (left < 12) left = 12;
+    if (left + width > window.innerWidth - 12) left = Math.max(12, window.innerWidth - width - 12);
+    let top = rect.bottom + 8;
+    panel.style.left = left + 'px';
+    panel.style.top = top + 'px';
+    const height = panel.getBoundingClientRect().height;
+    if (top + height > window.innerHeight - 12) {
+      panel.style.top = Math.max(12, rect.top - height - 8) + 'px';
+    }
+  }
+  function prefsHost() {
+    const sheet = $('#reader-sheet');
+    return sheet?.open ? sheet : document.body;
+  }
+  function setReaderPrefsOpen(open, toggle) {
+    const panel = $('#reader-preferences');
+    if (!panel) return;
+    if (open) prefsHost().append(panel);
+    panel.hidden = !open;
+    if (open) {
+      if (panel.parentElement !== prefsHost()) prefsHost().append(panel);
+      positionReaderPrefs(toggle || $('[data-reader-prefs-toggle][aria-expanded="true"]') || $('[data-reader-prefs-toggle]'));
+    }
+    renderReaderPrefs();
+  }
+  function setReaderPref(name, value) {
+    if (name === 'paper') {
+      readerPrefs = { ...readerPrefs, paper: value };
+      persistReaderPrefs();
+      applyPaper(value, { persist: false });
+      renderReaderPrefs();
+      return;
+    }
+    readerPrefs = normalizeReaderPrefs({ ...readerPrefs, [name]: value });
+    persistReaderPrefs();
+    applyReaderPrefs();
+    renderReaderPrefs();
+  }
+  paintTheme();
+  applyReaderPrefs();
+  $('#theme-btn')?.addEventListener('click', () => {
+    setReaderPref('paper', currentTheme() === 'dark' ? 'light' : 'dark');
+  });
+  document.addEventListener('click', event => {
+    const toggle = event.target.closest('[data-reader-prefs-toggle]');
+    if (toggle) {
+      const panel = $('#reader-preferences');
+      const opening = Boolean(panel?.hidden);
+      setReaderPrefsOpen(opening, toggle);
+      event.preventDefault();
+      return;
+    }
+    const step = event.target.closest('[data-reader-font-step]');
+    if (step) {
+      setReaderPref('fontSize', readerPrefs.fontSize + Number(step.dataset.readerFontStep));
+      return;
+    }
+    const reset = event.target.closest('[data-reader-reset]');
+    if (reset) {
+      readerPrefs = { ...READER_PREF_DEFAULTS };
+      persistReaderPrefs();
+      applyReaderPrefs();
+      renderReaderPrefs();
+      return;
+    }
+    const pref = event.target.closest('#reader-preferences [data-pref]');
+    if (pref) {
+      const name = pref.dataset.pref;
+      setReaderPref(name, name === 'font' || name === 'paper' ? pref.dataset.value : Number(pref.dataset.value));
+      return;
+    }
+    const panel = $('#reader-preferences');
+    if (panel && !panel.hidden && !event.target.closest('#reader-preferences')) setReaderPrefsOpen(false);
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key !== 'Escape') return;
+    const panel = $('#reader-preferences');
+    if (!panel || panel.hidden) return;
+    event.preventDefault();
+    event.stopPropagation();
+    setReaderPrefsOpen(false);
+  }, true);
+  window.addEventListener('resize', () => {
+    const panel = $('#reader-preferences');
+    if (panel && !panel.hidden) positionReaderPrefs($('[data-reader-prefs-toggle][aria-expanded="true"]'));
+  });
+
+  // Filter the existing static cards; content and native links work without JS.
+  const discovery = $('[data-discovery]');
+  if (discovery) {
+    const grid = $('[data-news-grid]');
+    const cards = $$('.news-card', grid);
+    const search = $('#story-search');
+    const clear = $('[data-clear-search]');
+    const empty = $('[data-search-empty]');
+    const normalize = value => value.normalize('NFKC').toLocaleLowerCase().trim();
+    const index = cards.map(card => normalize(card.dataset.search || ''));
+    let kind = 'all', layout = discovery.dataset.defaultView;
+    function render(writeURL = true) {
+      const terms = normalize(search.value).split(/\s+/).filter(Boolean);
+      let count = 0;
+      cards.forEach((card, i) => {
+        card.hidden = !(kind === 'all' || card.dataset.kind === kind) || !terms.every(term => index[i].includes(term));
+        if (!card.hidden) count++;
+      });
+      grid.dataset.layout = layout;
+      grid.classList.toggle('is-filtered', kind !== 'all' || terms.length > 0);
+      $$('[data-filter]', discovery).forEach(button => button.setAttribute('aria-pressed', String(button.dataset.filter === kind)));
+      $$('[data-layout]', discovery).forEach(button => button.setAttribute('aria-pressed', String(button.dataset.layout === layout)));
+      $('[data-result-count]').textContent = count === cards.length ? `${count} 篇文章 · 最新在前` : `找到 ${count} 篇 · 共 ${cards.length} 篇`;
+      clear.hidden = !search.value;
+      empty.hidden = count !== 0;
+      $('[data-empty-description]').textContent = search.value.trim() ? `试试更短的关键词，或清除「${search.value.trim()}」与类型筛选。` : '这个类型暂时没有文章，试试查看全部内容。';
+      if (writeURL) {
+        const url = new URL(location.href);
+        for (const [key, value] of [['q', search.value.trim()], ['type', kind === 'all' ? '' : kind], ['view', layout === discovery.dataset.defaultView ? '' : layout]]) {
+          if (value) url.searchParams.set(key, value); else url.searchParams.delete(key);
+        }
+        history.replaceState(history.state, '', url.pathname + url.search + url.hash);
+      }
+    }
+    function restore() {
+      if (location.pathname.startsWith('/a/')) return;
+      const params = new URLSearchParams(location.search);
+      search.value = params.get('q') || '';
+      kind = ['text', 'video'].includes(params.get('type')) ? params.get('type') : 'all';
+      layout = ['journal', 'list'].includes(params.get('view')) ? params.get('view') : discovery.dataset.defaultView;
+      render(false);
+    }
+    search.addEventListener('input', () => render());
+    clear.addEventListener('click', () => { search.value = ''; render(); search.focus(); });
+    $$('[data-filter]', discovery).forEach(button => button.addEventListener('click', () => { kind = button.dataset.filter; render(); }));
+    $$('[data-layout]', discovery).forEach(button => button.addEventListener('click', () => { layout = button.dataset.layout; render(); }));
+    $('[data-reset-filters]').addEventListener('click', () => { kind = 'all'; search.value = ''; render(); search.focus(); });
+    window.addEventListener('popstate', restore);
+    discovery.hidden = false;
+    restore();
+  }
+  function suspendMedia(root) {
+    $$('video,audio', root).forEach(media => { try { media.pause(); } catch {} });
+    $$('iframe[src]', root).forEach(frame => {
+      frame.dataset.pausedSrc = frame.getAttribute('src');
+      frame.removeAttribute('src');
+    });
+  }
+  function resumeEmbeds(root) {
+    $$('iframe[data-paused-src]', root).forEach(frame => {
+      frame.setAttribute('src', frame.dataset.pausedSrc);
+      delete frame.dataset.pausedSrc;
+    });
+  }
+  function bindMedia(root) {
+    $$('img,video,audio', root).forEach(media => {
+      if (mediaBound.has(media)) return;
+      mediaBound.add(media);
+      const figure = media.closest('.media-figure');
+      const notice = figure && $('.media-error', figure);
+      let bufferingTimer = null, requestedPlayback = false;
+      function clearBuffering() {
+        clearTimeout(bufferingTimer); bufferingTimer = null;
+        if (notice?.dataset.mediaState === 'buffering') notice.hidden = true;
+      }
+      const failed = () => {
+        requestedPlayback = false; clearBuffering();
+        const cover = media.closest('[data-cover]');
+        if (cover) cover.closest('.news-card')?.classList.add('media-failed');
+        if (figure) {
+          if (notice) {
+            notice.textContent = /^(VIDEO|AUDIO)$/.test(media.tagName)
+              ? '此处暂时无法播放，请通过下方原文链接观看或收听。'
+              : '图片未能载入，请通过下方原文链接查看。';
+            notice.dataset.mediaState = 'failed'; notice.hidden = false;
+          }
+          media.hidden = true;
+          if (media.tagName === 'VIDEO') {
+            const poster = $('[data-video-fallback]', figure);
+            if (poster) poster.hidden = false;
+          }
+        }
+      };
+      media.addEventListener('error', failed);
+      if (/^(VIDEO|AUDIO)$/.test(media.tagName)) {
+        const armBuffering = () => {
+          if (!requestedPlayback || bufferingTimer || media.hidden) return;
+          bufferingTimer = setTimeout(() => {
+            bufferingTimer = null;
+            if (notice && figure.isConnected && requestedPlayback && !media.hidden && !media.closest('[hidden]')) {
+              notice.textContent = '外部媒体暂未能继续播放，可通过下方原文链接观看或收听。';
+              notice.dataset.mediaState = 'buffering'; notice.hidden = false;
+            }
+          }, 10000);
+        };
+        media.addEventListener('play', () => { requestedPlayback = true; armBuffering(); });
+        media.addEventListener('waiting', armBuffering);
+        media.addEventListener('stalled', armBuffering);
+        media.addEventListener('playing', clearBuffering);
+        ['pause', 'ended', 'emptied'].forEach(name => media.addEventListener(name, () => {
+          requestedPlayback = false; clearBuffering();
+        }));
+      }
+      if (media.tagName === 'IMG' && media.complete && media.naturalWidth === 0) failed();
+    });
+  }
+  bindMedia(document);
+
+  // Accessible manual-activation tabs; no JS leaves both complete sections and links intact.
+  function enhanceReader(article, scroller, onView) {
+    const tablist = $('[data-tabs]', article);
+    if (!tablist) return null;
+    const tabs = $$('[data-view]', tablist);
+    const panels = $$('[data-reader-panel]', article);
+    const id = article.dataset.articleId;
+    const memory = readerMemory.get(id) || {positions: {}, view: 'rewrite'};
+    readerMemory.set(id, memory);
+    const isWindow = scroller === window;
+    const getTop = () => isWindow ? window.scrollY : scroller.scrollTop;
+    const setTop = value => { if (isWindow) window.scrollTo(0, value); else scroller.scrollTop = value; };
+    const toolbar = tablist.closest('.reader-tabs');
+    const position = $('.reading-position', toolbar);
+    const progress = $('progress', toolbar);
+    const percent = $('[data-reading-percent]', toolbar);
+    let progressFrame = null;
+    function updateProgress() {
+      progressFrame = null;
+      if (!article.isConnected || !progress) return;
+      const panel = panels.find(item => !item.hidden);
+      if (!panel) return;
+      const viewport = isWindow ? window.innerHeight : scroller.clientHeight;
+      const origin = isWindow ? 0 : scroller.getBoundingClientRect().top;
+      const top = panel.getBoundingClientRect().top - origin;
+      const distance = panel.getBoundingClientRect().height - viewport + toolbar.offsetHeight;
+      const value = distance <= 0 ? (top < viewport ? 100 : 0) : Math.round(Math.max(0, Math.min(1, (toolbar.offsetHeight - top) / distance)) * 100);
+      progress.value = value;
+      percent.textContent = value + '%';
+    }
+    function scheduleProgress() { if (progressFrame == null) progressFrame = nextFrame(updateProgress); }
+    if (position) position.hidden = false;
+    scroller.addEventListener('scroll', scheduleProgress, {passive: true});
+    window.addEventListener('resize', scheduleProgress);
+    article.addEventListener('load', scheduleProgress, true);
+    const observer = typeof ResizeObserver === 'function' ? new ResizeObserver(scheduleProgress) : null;
+    panels.forEach(panel => observer?.observe(panel));
+    const toolbarTop = () => Math.max(0, toolbar.getBoundingClientRect().top + getTop() - (isWindow ? 0 : scroller.getBoundingClientRect().top));
+    let view = null, generation = 0;
+    article.classList.add('reader-enhanced');
+    tablist.setAttribute('role', 'tablist');
+    tabs.forEach(tab => {
+      tab.setAttribute('role', 'tab');
+      tab.setAttribute('aria-controls', tab.dataset.view);
+    });
+    panels.forEach(panel => {
+      panel.setAttribute('role', 'tabpanel');
+      panel.setAttribute('tabindex', '0');
+      panel.setAttribute('aria-labelledby', 'tab-' + panel.dataset.readerPanel);
+    });
+    function remember() { if (view) memory.positions[view] = getTop(); memory.view = view; }
+    function show(next, {initial = false, updateURL = true} = {}) {
+      if (!['rewrite', 'original'].includes(next) || view === next) return;
+      const thisGeneration = ++generation;
+      if (view) {
+        remember();
+        const old = panels.find(panel => panel.dataset.readerPanel === view);
+        if (old) suspendMedia(old);
+      }
+      view = next;
+      memory.view = next;
+      panels.forEach(panel => {
+        panel.hidden = panel.dataset.readerPanel !== next;
+        if (!panel.hidden) resumeEmbeds(panel);
+        else suspendMedia(panel);
+      });
+      tabs.forEach(tab => {
+        const selected = tab.dataset.view === next;
+        tab.setAttribute('aria-selected', String(selected));
+        tab.setAttribute('tabindex', selected ? '0' : '-1');
+      });
+      if (updateURL) onView(next);
+      const saved = memory.positions[next];
+      // First rewrite starts at its title; first original starts at the visible tab bar.
+      if (!initial || next === 'original' || saved != null) {
+        nextFrame(() => {
+          if (thisGeneration === generation && article.isConnected) setTop(saved ?? toolbarTop());
+        });
+      }
+      scheduleProgress();
+    }
+    tabs.forEach(tab => tab.addEventListener('click', event => {
+      if (event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return;
+      event.preventDefault();
+      show(tab.dataset.view);
+    }));
+    tablist.addEventListener('keydown', event => {
+      const index = tabs.indexOf(document.activeElement);
+      if (index < 0) return;
+      if (event.key === ' ') { event.preventDefault(); show(tabs[index].dataset.view); return; }
+      let target = null;
+      if (event.key === 'ArrowRight') target = tabs[(index + 1) % tabs.length];
+      if (event.key === 'ArrowLeft') target = tabs[(index - 1 + tabs.length) % tabs.length];
+      if (event.key === 'Home') target = tabs[0];
+      if (event.key === 'End') target = tabs.at(-1);
+      if (target) { event.preventDefault(); safeFocus(target); }
+    });
+    show(location.hash === '#original' ? 'original' : 'rewrite', {initial: true, updateURL: false});
+    bindMedia(article);
+    return {show, remember, dispose() {
+      scroller.removeEventListener('scroll', scheduleProgress);
+      window.removeEventListener('resize', scheduleProgress);
+      article.removeEventListener('load', scheduleProgress, true);
+      observer?.disconnect();
+      if (progressFrame != null) cancelAnimationFrame(progressFrame);
+    }};
+  }
+  function replaceViewURL(view) {
+    const url = new URL(location.href);
+    url.hash = view === 'original' ? 'original' : 'rewrite';
+    history.replaceState(history.state, '', url.pathname + url.search + url.hash);
+  }
+  const directArticle = $('.site-main > [data-article-id]');
+  if (directArticle) {
+    const direct = enhanceReader(directArticle, window, replaceViewURL);
+    window.addEventListener('hashchange', () => direct?.show(location.hash === '#original' ? 'original' : 'rewrite', {updateURL: false}));
+    window.addEventListener('pagehide', () => { direct?.remember(); suspendMedia(directArticle); });
+  }
+
+  const sheet = $('#reader-sheet');
+  const grid = $('[data-news-grid]');
+  if (!sheet || !grid) return;
+  const scroll = $('.sheet-scroll', sheet);
+  const closeButton = $('[data-close-sheet]', sheet);
+  const pageRoots = $$('.site-header,.site-main,.site-footer');
+  const listTitle = document.title;
+  const listCanonical = $('link[rel="canonical"]')?.href;
+  const cache = new Map();
+  let active = null, controller = null, viewController = null, sequence = 0;
+  const canAnimate = !window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+  history.scrollRestoration = 'manual';
+  const sheetState = () => history.state?.xnewsSheet;
+  const safePath = path => /^\/a\/[a-z0-9-]+\/?$/.test(path);
+  const prefetching = new Map();
+  const readerURLs = new Map($$('[data-open-reader]', grid).map(a => [new URL(a.href, location.href).pathname, a.dataset.readerSrc]));
+  const requestURL = path => readerURLs.get(path) || path;
+  // Warm only a link the reader shows intent to open; never preload media or all stories.
+  function prefetchArticle(event) {
+    if (event.type === 'pointerover' && event.pointerType === 'touch') return;
+    const connection = navigator.connection;
+    if (connection?.saveData || /(^|-)2g$/.test(connection?.effectiveType || '')) return;
+    const anchor = event.target.closest?.('[data-open-reader]');
+    if (!anchor) return;
+    const url = new URL(anchor.href, location.href), path = url.pathname;
+    if (url.origin !== location.origin || !safePath(path) || cache.has(path) || prefetching.has(path) || prefetching.size >= 2) return;
+    const abort = new AbortController();
+    const timer = setTimeout(() => abort.abort(), 8000);
+    const promise = fetch(requestURL(path), {signal: abort.signal, priority: 'low', headers: {'Accept': 'text/html'}})
+      .then(response => { if (!response.ok) throw new Error('Prefetch failed'); return response.text(); })
+      .then(html => {
+        const raw = new DOMParser().parseFromString(html, 'text/html').querySelector('[data-article-id]');
+        if (!raw || '/a/' + raw.dataset.articleId !== path.replace(/\/$/, '')) return null;
+        cache.set(path, html);
+        if (cache.size > 12) cache.delete(cache.keys().next().value);
+        return html;
+      }).catch(() => null).finally(() => { clearTimeout(timer); if (prefetching.get(path)?.promise === promise) prefetching.delete(path); });
+    prefetching.set(path, {promise, abort});
+  }
+  grid.addEventListener('pointerover', prefetchArticle);
+  grid.addEventListener('focusin', prefetchArticle);
+  grid.addEventListener('pointerdown', prefetchArticle);
+  async function readyPrefetch(path) {
+    const pending = prefetching.get(path);
+    if (!pending) return null;
+    let timer;
+    try {
+      // A click is foreground work. Do not inherit an eight-second speculative
+      // request deadline when that request is queued or stalled on a slow link.
+      const ready = await Promise.race([pending.promise, new Promise(resolve => { timer = setTimeout(() => resolve(null), 120); })]);
+      if (!ready) pending.abort.abort();
+      return ready;
+    } finally { clearTimeout(timer); }
+  }
+  function togglePageInert(value) { pageRoots.forEach(element => { element.inert = value; }); }
+  function showSheet(keyboard) {
+    if (sheet.open) return;
+    document.body.classList.add('sheet-open');
+    togglePageInert(true);
+    if (typeof sheet.showModal === 'function') sheet.showModal();
+    else { sheet.setAttribute('open', ''); sheet.classList.add('sheet-fallback'); sheet.setAttribute('role', 'dialog'); sheet.setAttribute('aria-modal', 'true'); }
+    if (!keyboard && canAnimate && typeof sheet.animate === 'function') {
+      sheet.animate([{transform: 'translateY(16px)', opacity: .8}, {transform: 'translateY(0)', opacity: 1}], {duration: 180, easing: 'cubic-bezier(.23,1,.32,1)'});
+    }
+    safeFocus(closeButton);
+  }
+  function loading() {
+    scroll.setAttribute('aria-busy', 'true');
+    scroll.innerHTML = '<div class="sheet-status" role="status"><p>正在打开文章…</p><div aria-hidden="true"><div class="skeleton-title"></div><div class="skeleton-title short"></div><div class="skeleton-line"></div><div class="skeleton-line"></div><div class="skeleton-line short"></div></div></div>';
+    scroll.scrollTop = 0;
+  }
+  function errorState(path, sourceURL) {
+    scroll.removeAttribute('aria-busy');
+    scroll.replaceChildren();
+    const status = document.createElement('section'); status.className = 'sheet-status'; status.setAttribute('role', 'alert');
+    const title = document.createElement('h2'); title.textContent = '文章暂时未能打开';
+    const description = document.createElement('p'); description.textContent = '选刊和阅读位置都还在。可以重试，或打开独立文章页。';
+    const retry = document.createElement('button'); retry.type = 'button'; retry.className = 'retry-button'; retry.textContent = '重试'; retry.addEventListener('click', () => loadArticle(path, sourceURL));
+    const link = document.createElement('a'); link.href = path; link.textContent = '独立文章页 ↗';
+    status.append(title, description, retry, link);
+    if (sourceURL) { const source = document.createElement('a'); source.href = sourceURL; source.target = '_blank'; source.rel = 'noopener noreferrer'; source.textContent = '去原文 ↗'; status.append(source); }
+    scroll.append(status);
+  }
+  async function loadArticle(path, sourceURL = '') {
+    if (!safePath(path)) return;
+    const ownSequence = ++sequence;
+    controller?.abort();
+    viewController?.remember(); viewController?.dispose(); viewController = null;
+    suspendMedia(scroll);
+    loading();
+    controller = new AbortController();
+    const signal = controller.signal;
+    const timeout = setTimeout(() => controller?.signal === signal && controller.abort(), 12000);
+    try {
+      let html = cache.get(path) || await readyPrefetch(path);
+      if (ownSequence !== sequence || !active) return;
+      if (signal.aborted) throw new Error('Article load timed out');
+      if (!html) {
+        const response = await fetch(requestURL(path), {signal, priority: 'high', headers: {'Accept': 'text/html'}});
+        if (!response.ok) throw new Error('HTTP ' + response.status);
+        html = await response.text();
+      }
+      if (ownSequence !== sequence || !active) return;
+      const parsed = new DOMParser().parseFromString(html, 'text/html');
+      const raw = $('[data-article-id]', parsed);
+      if (!raw || '/a/' + raw.dataset.articleId !== path.replace(/\/$/, '')) throw new Error('Article mismatch');
+      cache.set(path, html);
+      if (cache.size > 12) cache.delete(cache.keys().next().value);
+      const article = document.importNode(raw, true);
+      // Set panel visibility before attaching media to the live document.
+      viewController = enhanceReader(article, scroll, view => {
+        replaceViewURL(view);
+        $('[data-sheet-permalink]', sheet).href = location.pathname + location.search + location.hash;
+      });
+      scroll.replaceChildren(article);
+      scroll.removeAttribute('aria-busy');
+      document.title = parsed.title;
+      $('link[rel="canonical"]')?.setAttribute('href', 'https://xnews.qiaomu.ai' + path);
+      $('[data-sheet-permalink]', sheet).href = path + location.hash;
+      nextFrame(() => { if (ownSequence === sequence) bindMedia(article); });
+    } catch (error) {
+      if (ownSequence !== sequence || !active) return;
+      errorState(path, sourceURL);
+    } finally { clearTimeout(timeout); }
+  }
+  function openFromCard(anchor, keyboard) {
+    const url = new URL(anchor.href, location.href);
+    if (url.origin !== location.origin || !safePath(url.pathname)) return false;
+    const state = {path: url.pathname, listURL: location.pathname + location.search + location.hash, listY: window.scrollY, focusId: anchor.id, sourceURL: anchor.dataset.sourceUrl || ''};
+    history.replaceState({...history.state, xnewsList: {url: state.listURL, y: state.listY, focusId: state.focusId}}, '', location.href);
+    history.pushState({xnewsSheet: state}, '', url.pathname);
+    active = state;
+    $('[data-sheet-permalink]', sheet).href = url.pathname;
+    showSheet(keyboard);
+    loadArticle(state.path, state.sourceURL);
+    return true;
+  }
+  function finishClose() {
+    const previous = active;
+    ++sequence;
+    controller?.abort(); controller = null;
+    viewController?.remember(); viewController?.dispose(); viewController = null;
+    suspendMedia(scroll);
+    if (typeof sheet.close === 'function' && sheet.open) sheet.close();
+    sheet.removeAttribute('open'); sheet.classList.remove('sheet-fallback');
+    togglePageInert(false);
+    document.body.classList.remove('sheet-open');
+    scroll.replaceChildren(); scroll.removeAttribute('aria-busy');
+    active = null;
+    document.title = listTitle;
+    if (listCanonical) $('link[rel="canonical"]')?.setAttribute('href', listCanonical);
+    nextFrame(() => {
+      if (active) return;
+      window.scrollTo(0, previous?.listY ?? history.state?.xnewsList?.y ?? 0);
+      safeFocus(document.getElementById(previous?.focusId || history.state?.xnewsList?.focusId || '') || $('.edition-line h1'));
+    });
+  }
+  function requestClose() {
+    if (!active) return;
+    if (sheetState()) history.back(); else finishClose();
+  }
+  grid.addEventListener('click', event => {
+    const anchor = event.target.closest('[data-open-reader]');
+    if (!anchor || event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.altKey || event.shiftKey || anchor.target === '_blank' || anchor.hasAttribute('download')) return;
+    if (openFromCard(anchor, event.detail === 0)) event.preventDefault();
+  });
+  closeButton.addEventListener('click', requestClose);
+  sheet.addEventListener('cancel', event => { event.preventDefault(); requestClose(); });
+  sheet.addEventListener('keydown', event => {
+    if (event.key === 'Escape') { event.preventDefault(); requestClose(); return; }
+    if (event.key !== 'Tab') return;
+    const focusables = $$('a[href],button:not(:disabled),[tabindex="0"],video[controls],audio[controls]', sheet).filter(element => !element.closest('[hidden]'));
+    const first = focusables[0], last = focusables.at(-1);
+    if (event.shiftKey && (document.activeElement === first || document.activeElement === sheet)) { event.preventDefault(); safeFocus(last); }
+    else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); safeFocus(first); }
+  });
+  window.addEventListener('popstate', () => {
+    const state = sheetState();
+    if (state && safePath(state.path)) {
+      active = state;
+      showSheet(true);
+      loadArticle(state.path, state.sourceURL);
+    } else if (active) finishClose();
+  });
+  window.addEventListener('pagehide', () => { viewController?.remember(); suspendMedia(scroll); controller?.abort(); });
+})();
+</script>
+</body>
+</html>

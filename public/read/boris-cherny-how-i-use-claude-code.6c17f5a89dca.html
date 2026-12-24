@@ -1,0 +1,137 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><title>Claude Code创始人最新12条用法：95%工作迁入Projects、全云端无人值守，自己已很少开命令行 · X News</title><meta name="robots" content="noindex"></head><body><article class="article-reader" data-article-id="boris-cherny-how-i-use-claude-code">
+<a class="article-back" href="/">← 返回选刊</a>
+<header class="article-header"><p class="article-kicker">X · @bcherny / 长帖 / 视频</p><h1>Claude Code创始人最新12条用法：95%工作迁入Projects、全云端无人值守，自己已很少开命令行</h1><p class="article-dek">鲍里斯·切尔尼公开2026年底最新Claude Code工作流：放弃多标签本地终端，全面切换云端与Auto Mode，用嵌套verify技能做端到端验收、定时例程清债、仓库内维护产品与安全原则文档，并把多数代码评审和性能优化交给Opus 5.6。</p><div class="article-meta"><time datetime="2026-12-24">本站收录 2026年12月24日 · 周四</time><span>原文发布 2026年12月23日 · 周三</span><span>原作者：Boris Cherny (Creator of Claude Code, Anthropic)</span><span>中文改写：<a href="/about">X News · 乔木</a></span><span>Anthropic · Claude Code · Boris Cherny · AI coding · developer workflow</span></div></header>
+<nav class="reader-tabs" aria-label="文章版本与来源"><div data-tabs><a href="#rewrite" id="tab-rewrite" data-view="rewrite">乔木改写</a><a href="#original" id="tab-original" data-view="original">原文</a></div><a class="reader-source" href="https://x.com/bcherny/status/2135821781680509089" target="_blank" rel="noopener noreferrer">原文链接 ↗</a><button type="button" class="reader-prefs-text" data-reader-prefs-toggle title="阅读设置：背景、字体、字号、行距、版心" aria-label="阅读设置" aria-expanded="false">Aa</button><div class="reading-position" hidden><progress max="100" value="0" aria-label="当前版本阅读进度"></progress><span data-reading-percent aria-hidden="true">0%</span></div></nav>
+<section class="reader-panel" id="rewrite" data-reader-panel="rewrite" aria-label="乔木改写"><h2 class="section-heading">乔木改写</h2><div class="prose"><p>Claude Code 创始人鲍里斯·切尔尼在 2024 年亲手做出了这款命令行编程工具，但到了 2026 年底，<strong>他自己几乎已经不用 CLI 写代码了</strong>。</p>
+<p>2026 年 12 月 23 日，切尔尼在 X 上发布了 12 条完整工作流清单，详细拆解了自己当下使用 Claude Code 的真实方式。过去一年里，团队陆续上线了大量新功能，底层模型也迭代到了 Opus 5.6，他和 Claude 协作的方式与一年前已经完全不同。</p>
+<h2>告别多标签终端：95% 进 Projects，全部搬上云端</h2>
+<p>切尔尼现在把 95% 的工作放在 Projects 里完成，剩下 5% 交给 Slack 里的 Tag，命令行已经很少打开。以前他习惯开一堆终端标签页，在同一个代码库里检出好几份副本，来回切换去帮卡住的 Claude 解除阻塞。用过这种模式的人都很清楚其中的消耗：注意力被切得支离破碎，大量时间全花在切标签页上，真正思考问题的时间反而变少。</p>
+<p>在 Claude 桌面端的 Code 标签页里新建 Projects 解决了这个痛点。切尔尼现在会同时推进几个项目，直接丢给它们大块任务，比如截图里演示的「构建一个本地出口代理（build a local egress proxy）」。拿到任务后，Claude 会自己编排子智能体分头推进，只有在确实需要人类拍板或协助时才冒泡汇报。单次委托能干完的活远多于过去的单个会话，人也就不用一直守在旁边解堵。他也提醒，团队里依然有不少同事偏爱 CLI，工作流没有唯一标准答案。</p>
+<section class="rewrite-source-media" aria-label="原文媒体"><div class="original-media">
+<figure class="media-figure" data-media-id="boris_cc_fig1_projects"><div class="media-frame"><img src="https://pbs.twimg.com/media/HaPi8oYasAA4hy7.jpg" data-original-src="https://pbs.twimg.com/media/HaPi8oYasAA4hy7.jpg" alt="Projects view in Claude Desktop showing a task to build a local egress proxy" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/bcherny/status/2135821781680509089" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div></section>
+<p>运行环境同样发生了彻底迁移。两年前 Claude Code 最迷人的地方在于本地运行，但长期高强度使用后，痛点接连冒出来：笔记本盖子不能合上，本地要维护一堆代码检出副本，还得记着清理旧的 git worktree，甚至会因为同时跑太多并行 TypeScript 编译进程把电脑直接跑崩。</p>
+<p>大约半年前，切尔尼把几乎全部工作切到了云端，从此再没回头。完成一次初始化配置后，这些麻烦全部消失，Claude 可以在无人值守的状态下连续跑上几小时、几天甚至几周。如今他只在处理纯本地事务时才开本地会话，比如排查家里 Wi-Fi 为什么变慢，或者清理硬盘空间，其余一切全部交给云端。</p>
+<section class="rewrite-source-media" aria-label="原文媒体"><div class="original-media">
+<figure class="media-figure" data-media-id="boris_cc_fig2_cloud"><div class="media-frame"><img src="https://pbs.twimg.com/media/HaPlsVNaYAAjzn8.png" data-original-src="https://pbs.twimg.com/media/HaPlsVNaYAAjzn8.png" alt="Screenshot showing cloud execution setup in Claude Code" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/bcherny/status/2135821781680509089" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div></section>
+<h2>全程开 Auto Mode，把「如何验收」写进代码库</h2>
+<p>以前用 AI 写代码，最磨人的是每次执行命令都要手动点确认。切尔尼现在的做法是所有场景全开 Auto Mode（自动模式）。这套机制会在背后调用第二个 Claude，专门判断某次工具调用是否安全、该不该放行，从而让主智能体连续工作更长时间，不必事事等人类点头。</p>
+<p>Auto Mode 目前免费，且默认包含在所有套餐中。切尔尼评价它现在已经相当靠谱，能放行人类本来也会同意的命令，很少无故拦截。如果它偶尔拦错了，运行 <code>/permissions</code> 告诉它本次放行或以后同类操作永久放行，它会越用越准。相关说明见 <a href="https://claude.com/resources/articles/auto-mode-default-in-claude-code" rel="noopener noreferrer">Auto Mode 官方文章</a>。</p>
+<p>在所有技巧里，有一条从一年前到现在依然最核心：<strong>必须给 Claude 一套能端到端自查结果的手段</strong>。不管是用 Claude 桌面端内置的 iOS 模拟器，还是装上 Claude Chrome 扩展让它直接去点网页，抑或让它启动 Docker 容器跑起完整服务，只要模型能亲自验证自己的改动，就能主动抓出 Bug、测出边界情况、修掉界面视觉不一致的问题。</p>
+<p>切尔尼推荐的具体做法，是在对应的 <code>.claude/skills/</code> 目录下建一个名叫 <code>verify</code> 的技能文件，把验收步骤写清楚。一个代码库里可以放任意多个 <code>verify</code> 技能，甚至支持按目录层级嵌套，Claude 干活时会自己挑出最匹配的那一份。</p>
+<section class="rewrite-source-media" aria-label="原文媒体"><div class="original-media">
+<figure class="media-figure" data-media-id="boris_cc_fig3_verify"><div class="media-frame"><img src="https://pbs.twimg.com/media/HaPovSVawAA5PHR.jpg" data-original-src="https://pbs.twimg.com/media/HaPovSVawAA5PHR.jpg" alt="Screenshot showing Claude Code end-to-end verification setup" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/bcherny/status/2135821781680509089" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div></section>
+<h2>用定时例程接管杂活，把提示词从「监工」改成「同事」</h2>
+<p>切尔尼每周都大量依赖 Routines（定时例程）去扫尾各种维护型工作，不用人去盯着检查。他列出的高频例程涵盖清理死代码、对应用做模糊测试以抓崩溃、内联已经全量上线的实验分支、修复时好时坏的不稳定测试、优化 CI 速度、压缩打包体积、同步更新文档等。启动例程也很简单，直接跟 Claude 或 Slack 里的 Tag 说一声就行，没必要花半天去雕琢完美提示词，模型能听懂意图。</p>
+<p>这种变化直接反映在写提示词的方式上。用早期模型时，你必须把步骤拆得极细，一步步发指令并紧盯进度，否则结果就会跑偏。现在面对新一代模型，切尔尼直接像交代同事一样只给高层目标。以修不稳定测试为例，他给出了反面和正面两条对照：</p>
+<ul>
+<li>反面提示词：去审计 <code>tests/unit/</code> 里的每一个单元测试，每个跑 5 遍找出不稳定的测试，把结果写进 <code>results.txt</code>，再开一个新智能体检查每条结果，最后把清单发我确认，由我告诉你该修哪些。</li>
+<li>正面提示词：找出并修掉我们所有不稳定测试的根因，用 CI 里的数据定位它们，做得彻底一点，每周跑一次。</li>
+</ul>
+<h2>补齐上下文的两块拼图：MCP 与写在仓库里的原则文档</h2>
+<p>当 Claude 做出错误判断或只盯着局部细节看时，切尔尼每次都会反问自己一个问题：如果换作人类来做这个决定，还缺哪些上下文？顺着这个思路，他现在在每个会话里都给 Claude Code 接上了同一批常用工作工具的 MCP，包括 GitHub、Datadog、Slack、BigQuery、Google Docs 等，让模型看到的全局信息和自己保持一致。配置入口位于 <a href="https://claude.ai/code#settings/plugins/yours" rel="noopener noreferrer">Claude Code 插件设置页</a>。</p>
+<p>除了外部工具，切尔尼发现另一类越来越关键的上下文，是团队做产品时遵守的底层原则。他已经开始在代码库里固定维护三份文档：<code>docs/PRODUCT.md</code>（产品原则）、<code>docs/DESIGN.md</code>（设计原则）和 <code>docs/SECURITY.md</code>（安全与威胁模型）。这样一来，模型会按团队自己的规矩办事，而不会套用它脑子里默认的产品习惯。</p>
+<p>这三份文档里，<strong>威胁模型（threat models）的收益最直观</strong>。如果不写清楚团队真正担心的安全边界在哪里，Claude 往往会按最坏情况去设防，导致方案过度保守；把安全关注点白纸黑字写进 <code>SECURITY.md</code> 之后，它的权衡和决策质量会明显提高。</p>
+<h2>代码评审、性能优化与白板式讲解全部交给 Claude</h2>
+<p>在 Anthropic 内部，目前绝大多数代码评审、PR 托管（修测试、修构建、回应评审意见直到合入主干）以及 PR 批准，都已经由 Claude 自动完成。切尔尼指出，这不仅替工程师卸下了评审负担，还意外提升了代码可靠性与质量，因为 Claude 看代码比人类更细致。使用者可以按需指定投入强度，比如在会话里跑 <code>/code-review medium</code>，追求省钱和速度就选 <code>low</code>。切尔尼本人把所有评审都接进了 CI，也有人习惯留在本地或云端 Code 会话里触发。具体实践可参考 <a href="https://claude.dev/blog/solving-code-review-at-anthropic/" rel="noopener noreferrer">Anthropic 内部代码评审博客</a> 和 <a href="https://claude.com/product/code-review" rel="noopener noreferrer">Claude Code Review 产品页</a>。</p>
+<p>从 Opus 4.8 开始，切尔尼发现 Claude 在性能优化上变得非常强。他把这套能力用在了压缩 CI 耗时、瘦身前端包体积和提升产品响应速度上。关键在于把优化任务和前面的端到端验证结合起来，让模型自己做性能剖析、自己改代码、自己跑验收。他分享了两条常用指令：让 Claude「把 CI 第 90 百分位耗时压到 5 分钟以内，并每周持续调优」，或者「让点击蓝色按钮后的页面加载时间降到 500 毫秒以内，不断迭代测试直到达标」。</p>
+<p>接手陌生代码库或让 Claude 搭复杂系统时，切尔尼很喜欢让它生成交互式制品（interactive artifacts）和讲解视频来快速建立全局认知。他形容这种体验像和同事一起站在白板前结对讨论，看完还能继续追问模型为什么做某个架构取舍、核心模块怎么运转。这些制品他经常直接贴进代码评审里，或者发给同事对齐技术方案。他在帖子里附上了其中一个开源仓库的演示视频和 <a href="https://claude.ai/code/cshk_01VZTty5FLrbx8apND1fHQ1ZV71VoPrsZAZu2qhLPSMsGz" rel="noopener noreferrer">示例链接</a>。</p>
+<section class="rewrite-source-media" aria-label="原文媒体"><div class="original-media">
+<figure class="media-figure" data-media-id="boris_cc_vid4_artifact"><div class="media-frame"><video controls playsinline preload="none" src="https://video.twimg.com/amplify_video/2135817256907292672/vid/avc1/1920x1080/tTZjmUU4xNEZ_S6n.mp4" poster="https://pbs.twimg.com/amplify_video_thumb/2135817256907292672/img/a--PcOziuyGiVqBS.jpg" data-original-poster="https://pbs.twimg.com/amplify_video_thumb/2135817256907292672/img/a--PcOziuyGiVqBS.jpg" aria-label="原帖视频"></video><img class="video-poster-fallback" data-video-fallback src="https://pbs.twimg.com/amplify_video_thumb/2135817256907292672/img/a--PcOziuyGiVqBS.jpg" alt="原视频封面" loading="lazy" hidden><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖视频 · 外部播放</span><a href="https://x.com/bcherny/status/2135821781680509089" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div></section>
+<h2>最后一条最容易踩的坑：还在用两年前的尺度派活</h2>
+<p>切尔尼把「敢于提自己觉得太难的需求」留到了最后，认为这是绝大多数人最容易用错的地方。很多开发者至今还沿用刚接触大模型时的派活习惯，但模型每隔几个月就在跳级，<strong>如今能交给 Opus 5.6 干的活，和当年 Opus 4 能接的小任务已经完全不是一个量级</strong>。</p>
+<p>他给出的升级对照非常直接：与其只让它修一条挂掉的测试，不如让它修掉全部测试并长期维持绿灯；与其让它修一个孤立的 Bug，不如让它去盯用户反馈队列，逐条修复并验证；与其让它写系统里的一个小模块，不如让它直接设计并搭起整套系统，只在关键架构决策点把人类拉进来拍板。如果当下它还做不到，过一两个月换新模型再试一次，往往会有意外收获。</p>
+<h2>现在就能照着改的三步动作</h2>
+<p>如果团队目前还停留在「本地开终端、手敲细粒度步骤、人工逐条点确认」的用法，可以从三件阻力最小的事先切过去：第一，在仓库的 <code>.claude/skills/</code> 下补一份 <code>verify</code> 技能，配好能让智能体自测的容器或浏览器环境；第二，在代码库里建起 <code>docs/PRODUCT.md</code>、<code>docs/DESIGN.md</code> 和 <code>docs/SECURITY.md</code>，先把产品规范和安全边界讲透；第三，挑一项每周都要做的脏活（比如修 CI 不稳定测试或清理死代码），改用高层目标配定时例程跑起来，再逐步把任务范围放大到整个模块。</p>
+</div></section>
+<section class="reader-panel" id="original" data-reader-panel="original" aria-label="原文">
+<h2 class="section-heading">原文</h2><h3 class="original-title">This is how I use Claude Code today</h3>
+<div class="original-media">
+<figure class="media-figure" data-media-id="boris_cc_fig1_projects"><div class="media-frame"><img src="https://pbs.twimg.com/media/HaPi8oYasAA4hy7.jpg" data-original-src="https://pbs.twimg.com/media/HaPi8oYasAA4hy7.jpg" alt="Projects view in Claude Desktop showing a task to build a local egress proxy" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/bcherny/status/2135821781680509089" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="boris_cc_fig2_cloud"><div class="media-frame"><img src="https://pbs.twimg.com/media/HaPlsVNaYAAjzn8.png" data-original-src="https://pbs.twimg.com/media/HaPlsVNaYAAjzn8.png" alt="Screenshot showing cloud execution setup in Claude Code" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/bcherny/status/2135821781680509089" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="boris_cc_fig3_verify"><div class="media-frame"><img src="https://pbs.twimg.com/media/HaPovSVawAA5PHR.jpg" data-original-src="https://pbs.twimg.com/media/HaPovSVawAA5PHR.jpg" alt="Screenshot showing Claude Code end-to-end verification setup" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/bcherny/status/2135821781680509089" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="boris_cc_vid4_artifact"><div class="media-frame"><video controls playsinline preload="none" src="https://video.twimg.com/amplify_video/2135817256907292672/vid/avc1/1920x1080/tTZjmUU4xNEZ_S6n.mp4" poster="https://pbs.twimg.com/amplify_video_thumb/2135817256907292672/img/a--PcOziuyGiVqBS.jpg" data-original-poster="https://pbs.twimg.com/amplify_video_thumb/2135817256907292672/img/a--PcOziuyGiVqBS.jpg" aria-label="原帖视频"></video><img class="video-poster-fallback" data-video-fallback src="https://pbs.twimg.com/amplify_video_thumb/2135817256907292672/img/a--PcOziuyGiVqBS.jpg" alt="原视频封面" loading="lazy" hidden><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖视频 · 外部播放</span><a href="https://x.com/bcherny/status/2135821781680509089" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div>
+<div class="prose" lang="en"><p>I created Claude Code in 2024. Since then, the team has shipped so many new features, and the model has become way more capable.</p>
+<p>A lot has changed since the last time I shared how I use Claude Code. The way I use it now is different than how I used it a year ago.</p>
+<p>So here goes. This is how I use Claude Code today.</p>
+<h2>1/ I do 95% of my work in Projects, and 5% in Tag</h2>
+<p>In the past, I used a bunch of terminal tabs with many checkouts of the same repo, cycling between them to keep my Claudes unblocked. But those of us used to working like that know it can become tedious: it fragments your attention, and you spend all your time switching between tabs rather than doing the work.</p>
+<p>Projects help with this, and are my favorite way to write code these days. I work on a few Projects at a time, and I give them big tasks (like "build a local egress proxy" in the screenshot). Claude then orchestrates subagents to do the work, and bubbles up to me when it needs help. It does more work at a time than a single session would have, so I don't need to constantly unblock it.</p>
+<p>When I'm not using Projects, I use Tag in Slack. I don't use CLI much anymore, though many colleagues still prefer it. There's no one size fits all approach -- everyone is different.</p>
+<p>To try it, create a project from the Code tab in the Claude desktop app.</p>
+<p><img alt="Projects view in Claude Desktop showing a task to build a local egress proxy" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HaPi8oYasAA4hy7.jpg"></p>
+<h2>2/ I run everything in the cloud</h2>
+<p>Two years ago, the magic of Claude Code was that it ran locally. But over time, I hit a bunch of pain points: I had to keep my laptop open, I had to maintain multiple local checkouts and remember to clean up old git worktrees, I had to deal with my laptop crashing from too many parallel tsc's.</p>
+<p>About six months ago I switched all my work to running in the cloud and haven't looked back. After a bit of setup, the pain was gone, and Claude could run for hours, days, and weeks unattended without me having to babysit it.</p>
+<p>I still use local sessions for local-only tasks (eg. debugging slow wifi, cleaning up my hard drive), but everything else happens in the cloud.</p>
+<p><img alt="Screenshot showing cloud execution setup in Claude Code" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HaPlsVNaYAAjzn8.png"></p>
+<h2>3/ I use auto mode for everything</h2>
+<p>If you get tired of clicking yes, yes, yes when Claude asks you whether it can run a command, auto mode is the answer. It uses a second Claude to decide whether or not a tool call should be allowed. It lets Claude run for much longer without needing you to babysit it.</p>
+<p>Auto mode is free, and included by default with all plans. These days, it is quite good at allowing the commands you would have allowed without rejecting commands unnecessarily.</p>
+<p>It also gets smarter the more you use it. When auto mode does block something it shouldn't have, run /permissions to tell auto mode to allow it this time, or every time going forward.</p>
+<p>Link: https://claude.com/resources/articles/auto-mode-default-in-claude-code</p>
+<h2>4/ I give Claude a way to check its work</h2>
+<p>This might be the one tip that is still as relevant today as it was a year ago.</p>
+<p>It's super important that Claude has a way to test its work end-to-end, whether that's the iOS simulator built into the Claude Desktop app, or the Claude Chrome extension so it can click around your website, or a way to start a Docker container with your service running.</p>
+<p>Your results will be way better if Claude can verify its work. That way it can spot bugs, test edge cases, and fix visual inconsistencies.</p>
+<p>The best way to do this is to create a skill called "verify" with instructions. Put the skill in the relevant .claude/skills/ folder. You can have as many of these as you want in your codebase, and they can even nest. Claude will know to reach for the right one.</p>
+<p><img alt="Screenshot showing Claude Code end-to-end verification setup" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HaPovSVawAA5PHR.jpg"></p>
+<h2>5/ I use routines a ton</h2>
+<p>Routines are a way for Claude to do work on a schedule, without you having to check in. I use routines for a whole bunch of maintenance-style tasks every week:</p>
+<ul>
+<li>Deleting dead code</li>
+<li>Fuzzing the app to find crashes</li>
+<li>Inlining shipped experiments</li>
+<li>Fixing flaky tests</li>
+<li>Optimizing CI speed</li>
+<li>Reducing bundle size</li>
+<li>Keeping docs up to date</li>
+<li>etc.</li>
+</ul>
+<p>To start a routine, just ask Claude or Tag. You don't have to spend a long time crafting the perfect prompt -- Claude will get what you mean.</p>
+<h2>6/ I tell Claude what I want, but am not too prescriptive</h2>
+<p>With older models you had to tell Claude exactly what you want, step by step, and to monitor progress carefully. If you didn't, it would not do what you want it to.</p>
+<p>Nowadays, just give Claude a high level prompt the way you would a coworker. For example, say you want Claude to fix your flaky tests.</p>
+<p>Bad prompt: "audit every unit test in tests/unit/ and run them 5 times to find flaky tests. record results in results.txt. then start a new agent to check each result. then give me the list so I can confirm and tell you which tests to fix."</p>
+<p>Good prompt: "fix the root causes for all our flakies. use the data from ci to find flakes. be exhaustive. do it weekly."</p>
+<h2>7/ I give Claude my tools and MCPs</h2>
+<p>Often when Claude makes the wrong call or isn't looking at the big picture, it's because it doesn't have enough context. In each case, I ask: what is the context Claude would have needed to do this better?</p>
+<p>Over time, I've ended up with a few MCPs that Claude Code has access to in every session: Github, Datadog, Slack, BigQuery, Google Docs, and a few others. These are the tools we use at work, and by giving them to Claude, it sees the same context I do.</p>
+<p>Configure your MCPs here: https://claude.ai/code#settings/plugins/yours</p>
+<h2>8/ I document product principles, design principles, and threat models in the code</h2>
+<p>Another piece of context that I have been finding increasingly important are the set of principles we use to build each product. I have started experimenting with putting these in my repos:</p>
+<ul>
+<li>docs/PRODUCT.md</li>
+<li>docs/DESIGN.md</li>
+<li>docs/SECURITY.md</li>
+</ul>
+<p>These are a useful way to share principles between team members and Claude, so that the model does things our way rather than the way it assumes a product should work.</p>
+<p>Threat models are especially useful, since without them, Claude can assume the worst and be overly conservative. By clearly documenting what you care about from a security point of view, Claude tends to make much better decisions.</p>
+<h2>9/ I automate my code review, stewarding, and approvals</h2>
+<p>At Anthropic, most of our code reviews, stewarding (fixing tests and builds and resolving review comments so that a PR can land), and PR approvals are done by Claude. This not only reduces the review burden for people, but somewhat surprisingly, it also improves reliability and quality, since Claude's reviews are more thorough than a person's would have been.</p>
+<p>You can decide what effort level to use, or run review in your session with "/code-review medium" (or whatever effort). For a cheap and fast review use low effort. Personally I run all my reviews in CI, but some people prefer doing it as part of their Code session.</p>
+<p>More about how we do it here: https://claude.dev/blog/solving-code-review-at-anthropic/</p>
+<p>More about Code Review: https://claude.com/product/code-review</p>
+<h2>10/ I use Claude to optimize all the things</h2>
+<p>Since Opus 4.8, I've found Claude to be excellent at optimization. I use this all over the place, from speeding up CI time, to reducing bundle sizes, to improving product performance. It's especially important to combine this with #4, so Claude can profile and test its work end to end.</p>
+<p>Examples:</p>
+<ul>
+<li>"optimize 90th percentile ci time to be &lt;5 mins, and keep tuning it weekly"</li>
+<li>"make it so when I click the blue button the page loads in &lt;500ms. keep iterating and testing till you hit that"</li>
+</ul>
+<h2>11/ I love asking Claude for explanatory videos and artifacts</h2>
+<p>When I work in new codebases or have Claude build complex systems, I like using interactive artifacts and videos to get a high level understanding of the code. Claude is really good at generating these! It feels like pairing with someone on a whiteboard. I can ask follow-up questions so Claude can explain tradeoffs, key decisions, core systems, etc.</p>
+<p>I often include these artifacts in code reviews and share them with coworkers to discuss technical designs, too.</p>
+<p>Here's an example from one of my open source repos: https://claude.ai/code/cshk_01VZTty5FLrbx8apND1fHQ1ZV71VoPrsZAZu2qhLPSMsGz</p>
+<h2>12/ I ask Claude for things that I think are too hard</h2>
+<p>Ok, final tip, and this is one I think people get wrong the most. Many of us use LLMs the same way we did when we started. But the thing is, Claude is getting smarter every couple of months, each time a new model comes out! The kind of work you can ask Opus 5.6 for looks nothing like the small tasks that Opus 4 could do.</p>
+<p>The next time you prompt Claude, try to ask it for an even bigger version of what you want it to do. Instead of fixing a test, have it fix all the tests and keep them fixed. Instead of fixing a bug, have it monitor your feedback queue and fix and verify each bug. Instead of building a small part of a system, have it design and build the whole thing, keeping you in the loop on key architectural decisions so you can guide it.</p>
+<p>And if Claude can't do it yet, just try again in a month or two. You might be pleasantly surprised.</p>
+<p>Hope this was helpful! What are your tips for using Claude Code?</p></div>
+</section>
+<footer class="source-box"><span>内容来自原作者；中文为乔木风格改写，非逐字翻译。</span><div><a href="https://x.com/bcherny/status/2135821781680509089" target="_blank" rel="noopener noreferrer">打开原文 ↗</a></div></footer>
+</article></body></html>
