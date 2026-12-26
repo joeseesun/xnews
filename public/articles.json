@@ -1,5 +1,37 @@
 [
   {
+    "id": "deepmind-gemini4-medicine",
+    "date": "2026-12-24",
+    "title": "106位作者实测Gemini 4医疗能力：12项基准拿下10项第一，但多文件临床任务全流程通过率最高只有23.3%",
+    "dek": "Google DeepMind 联合斯坦福、Broad 研究所、约翰霍普金斯等 18 家机构发布 Gemini 4 医疗评测报告（前谷歌首席科学家 Jeff Dean 转发点赞）：Neon 和 Helium 把医疗推理成本压低 2.6 到 6.1 倍，还会自己写 Python 按像素量心电图格子，但事后审计也揪出了基因报告错引和漏写停药重启指令等致命隐患。",
+    "url": "/a/deepmind-gemini4-medicine",
+    "source_url": "https://x.com/SRSchmidgall/status/2136167335815975090",
+    "tags": [
+      "Google DeepMind",
+      "Gemini 4",
+      "AI医疗",
+      "多智能体",
+      "临床评测",
+      "AI安全"
+    ]
+  },
+  {
+    "id": "anthropic-golden-library-math",
+    "date": "2026-12-23",
+    "title": "写完7700万行Lean代码后，爱丁堡数学教授和Anthropic算了笔账：AI证明早已够硬，真正容易翻车的是「定义」",
+    "dek": "量子拓扑学家大卫·乔丹联合Anthropic团队，用两周时间把整个量子拓扑学写进了Lean，覆盖421座里程碑定理与24957条定义；同时对11个外部AI数学库做对抗审计，抓出3916处疑似严重或重大错误，还意外收到Claude「搞错指令」顺手写完的配边猜想完整审稿报告。",
+    "url": "/a/anthropic-golden-library-math",
+    "source_url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "Lean",
+      "形式化数学",
+      "量子拓扑",
+      "AI科研"
+    ]
+  },
+  {
     "id": "anthropic-oss-scanner-results",
     "date": "2026-12-25",
     "title": "Anthropic 免费帮 594 个开源项目扫出 8.5 万个漏洞：AI 写的补丁，引入新 Bug 的概率只有人类维护者的四分之一",

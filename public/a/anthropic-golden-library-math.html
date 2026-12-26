@@ -1,0 +1,1489 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="referrer" content="no-referrer">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>写完7700万行Lean代码后，爱丁堡数学教授和Anthropic算了笔账：AI证明早已够硬，真正容易翻车的是「定义」 · X News</title>
+<meta name="description" content="量子拓扑学家大卫·乔丹联合Anthropic团队，用两周时间把整个量子拓扑学写进了Lean，覆盖421座里程碑定理与24957条定义；同时对11个外部AI数学库做对抗审计，抓出3916处疑似严重或重大错误，还意外收到Claude「搞错指令」顺手写完的配边猜想完整审稿报告。">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#fffefa">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="X News">
+<meta property="og:title" content="写完7700万行Lean代码后，爱丁堡数学教授和Anthropic算了笔账：AI证明早已够硬，真正容易翻车的是「定义」 · X News">
+<meta property="og:description" content="量子拓扑学家大卫·乔丹联合Anthropic团队，用两周时间把整个量子拓扑学写进了Lean，覆盖421座里程碑定理与24957条定义；同时对11个外部AI数学库做对抗审计，抓出3916处疑似严重或重大错误，还意外收到Claude「搞错指令」顺手写完的配边猜想完整审稿报告。">
+<meta property="og:url" content="https://xnews.qiaomu.ai/a/anthropic-golden-library-math">
+<link rel="canonical" href="https://xnews.qiaomu.ai/a/anthropic-golden-library-math">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="写完7700万行Lean代码后，爱丁堡数学教授和Anthropic算了笔账：AI证明早已够硬，真正容易翻车的是「定义」 · X News">
+<meta name="twitter:description" content="量子拓扑学家大卫·乔丹联合Anthropic团队，用两周时间把整个量子拓扑学写进了Lean，覆盖421座里程碑定理与24957条定义；同时对11个外部AI数学库做对抗审计，抓出3916处疑似严重或重大错误，还意外收到Claude「搞错指令」顺手写完的配边猜想完整审稿报告。">
+<meta property="og:image" content="https://assets.claude.com/6f1fe9e147a704ba9678586955c90b04af7c297e.jpg">
+<meta name="twitter:image" content="https://assets.claude.com/6f1fe9e147a704ba9678586955c90b04af7c297e.jpg">
+<meta property="article:published_time" content="2026-12-26T08:15:00+08:00">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://xnews.qiaomu.ai/#publisher", "name": "X News", "url": "https://xnews.qiaomu.ai/", "description": "海外创始人长文与 AI 视频的中文改写选刊"}, {"@type": "WebSite", "@id": "https://xnews.qiaomu.ai/#website", "name": "X News", "url": "https://xnews.qiaomu.ai/", "inLanguage": "zh-CN", "publisher": {"@id": "https://xnews.qiaomu.ai/#publisher"}}, {"@type": "Article", "@id": "https://xnews.qiaomu.ai/a/anthropic-golden-library-math#article", "url": "https://xnews.qiaomu.ai/a/anthropic-golden-library-math", "mainEntityOfPage": {"@id": "https://xnews.qiaomu.ai/a/anthropic-golden-library-math#page"}, "headline": "写完7700万行Lean代码后，爱丁堡数学教授和Anthropic算了笔账：AI证明早已够硬，真正容易翻车的是「定义」", "description": "量子拓扑学家大卫·乔丹联合Anthropic团队，用两周时间把整个量子拓扑学写进了Lean，覆盖421座里程碑定理与24957条定义；同时对11个外部AI数学库做对抗审计，抓出3916处疑似严重或重大错误，还意外收到Claude「搞错指令」顺手写完的配边猜想完整审稿报告。", "inLanguage": "zh-CN", "datePublished": "2026-12-26T08:15:00+08:00", "author": {"@id": "https://xnews.qiaomu.ai/#publisher"}, "publisher": {"@id": "https://xnews.qiaomu.ai/#publisher"}, "isBasedOn": {"@type": "CreativeWork", "url": "https://www.anthropic.com/research/tools-for-a-golden-library", "name": "Tools for building a golden library for all of mathematics", "datePublished": "2026-12-23T21:17:06+00:00"}, "citation": "https://www.anthropic.com/research/tools-for-a-golden-library", "keywords": ["Anthropic", "Claude", "Lean", "形式化数学", "量子拓扑", "AI科研"], "image": ["https://assets.claude.com/6f1fe9e147a704ba9678586955c90b04af7c297e.jpg"]}, {"@type": "WebPage", "@id": "https://xnews.qiaomu.ai/a/anthropic-golden-library-math#page", "url": "https://xnews.qiaomu.ai/a/anthropic-golden-library-math", "name": "写完7700万行Lean代码后，爱丁堡数学教授和Anthropic算了笔账：AI证明早已够硬，真正容易翻车的是「定义」 · X News", "description": "量子拓扑学家大卫·乔丹联合Anthropic团队，用两周时间把整个量子拓扑学写进了Lean，覆盖421座里程碑定理与24957条定义；同时对11个外部AI数学库做对抗审计，抓出3916处疑似严重或重大错误，还意外收到Claude「搞错指令」顺手写完的配边猜想完整审稿报告。", "inLanguage": "zh-CN", "isPartOf": {"@id": "https://xnews.qiaomu.ai/#website"}, "mainEntity": {"@id": "https://xnews.qiaomu.ai/a/anthropic-golden-library-math#article"}}]}</script>
+<link rel="alternate" type="application/rss+xml" title="X News" href="/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="X News · 中文圈专栏" href="/feed-zh.xml">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-7 -7 58 58'%3E%3Crect x='-7' y='-7' width='58' height='58' rx='5' fill='%231b1d18'/%3E%3Cpath fill='%23fffefa' d='M2 0h11l29 44H31zM32 0h10L26 18l-5-7zM17 26l5 7-10 11H2z'/%3E%3C/svg%3E">
+<script>try{var d=document.documentElement,s=d.style,t=localStorage.getItem('xn.theme');if(t==='light'||t==='dark')d.dataset.theme=t;var r=JSON.parse(localStorage.getItem('xn.reader')||'{}');if(r.paper==='dark')d.dataset.theme='dark';else if(r.paper==='sepia'&&t!=='dark')d.dataset.paper='sepia';var m={60:'36em',70:'39em',80:'42em'};if(r.fontSize>=14&&r.fontSize<=24)s.setProperty('--reader-font-size',r.fontSize+'px');if(r.lineHeight)s.setProperty('--reader-line-height',String(r.lineHeight));if(m[r.measure])s.setProperty('--reader-measure',m[r.measure]);if(r.font==='sans'||r.font==='serif'||r.font==='kai')d.dataset.readerFont=r.font}catch(e){}</script>
+<style data-source="/static/app.e9415082b112.css">/* D · 影像刊 — see DESIGN.md. System fonts, real media, no left rail. */
+:root {
+  color-scheme:light;
+  --paper:#fffefa; --ink:#1b1d18; --muted:#62685a; --rule:#d8dccf;
+  --surface:#eef0e5; --sage:#dce3cc; --sage-ink:#293026; --focus:#315b3c;
+  --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC","Noto Sans CJK SC",sans-serif;
+  --font-reading-sans:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+  --font-reading-serif:"Noto Serif SC","Source Han Serif SC","Noto Serif CJK SC","Songti SC","SimSun",Georgia,serif;
+  --font-reading-kai:"LXGW WenKai","LXGW WenKai Screen","Kaiti SC","STKaiti","KaiTi",serif;
+  --ease:cubic-bezier(.2,0,0,1); --gutter:32px; --reader-bar:64px;
+  --control-border:#808675; --image-outline:#0000001a;
+  --contrast-surface:#1b1d18; --contrast-ink:#fffefa;
+  --reader-font-size:17px; --reader-line-height:1.9; --reader-measure:39em; --reader-paragraph-gap:1.18em;
+}
+:root[data-theme="dark"] {
+  color-scheme:dark;
+  --paper:#20241e; --ink:#eef0e7; --muted:#b7c1af; --rule:#4b5842;
+  --surface:#30392a; --sage:#394631; --sage-ink:#eef0e7; --focus:#c0d9aa;
+  --control-border:#89957f; --image-outline:#ffffff1a;
+  --contrast-surface:#12180f; --contrast-ink:#eef0e7;
+}
+:root[data-theme="light"][data-paper="sepia"] {
+  color-scheme:light;
+  --paper:#f6efe0; --ink:#2d2920; --muted:#6f6758; --rule:#ddd0b4;
+  --surface:#ebe1cb; --sage:#e0d4b9; --sage-ink:#2d2920; --focus:#5c4a2e;
+  --control-border:#8a7f69; --image-outline:#4634141a;
+  --contrast-surface:#2d2920; --contrast-ink:#f6efe0;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:130px;scrollbar-gutter:stable}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.7 var(--sans);-webkit-font-smoothing:antialiased;letter-spacing:0}
+[hidden]{display:none!important}
+a{color:inherit;text-decoration:none}
+@media(hover:hover){a:hover{text-decoration:underline;text-underline-offset:.2em}}
+button{font:inherit;color:inherit;cursor:pointer}
+button:disabled{cursor:wait}
+button,a{-webkit-tap-highlight-color:transparent}
+
+:focus-visible{outline:3px solid var(--focus);outline-offset:4px}
+em,i{font-style:normal;font-weight:500}
+strong,b{font-weight:600}
+img{max-width:100%;height:auto}
+.sr-only,.skip:not(:focus){position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip:focus{position:fixed;z-index:100;top:8px;left:8px;background:var(--ink);color:var(--paper);padding:10px 16px}
+.site-header,.site-main,.site-footer{width:min(100% - var(--gutter)*2,1320px);margin-inline:auto}
+.site-header{min-height:118px;display:flex;align-items:center;justify-content:space-between;gap:24px 32px;flex-wrap:wrap;padding-block:24px;border-bottom:1px solid var(--ink)}
+.brand{display:flex;align-items:center;gap:26px;flex:none}
+.brand:hover{text-decoration:none}
+.brand-wordmark{display:flex;align-items:baseline;gap:7px;line-height:1}
+.brand-mark{width:43px;height:43px;align-self:center;margin-top:2px}
+.brand-name{font:700 3.875rem/.95 Georgia,"Times New Roman",serif;letter-spacing:-.065em}
+.brand-period{color:var(--focus)}
+.brand-sub{font-size:0.9375rem;font-weight:500;line-height:1.5;border-inline-start:1px solid var(--rule);padding-inline-start:25px;letter-spacing:.12em}
+.brand-sub>span{display:block;font-size:0.75rem;line-height:1.6;font-weight:400;letter-spacing:.04em;color:var(--muted);margin-top:5px}
+.header-side{display:flex;align-items:center;gap:30px}
+.reader-chrome{display:flex;align-items:center;gap:8px;flex:none}
+.site-nav{display:flex;align-items:center;gap:30px;font-size:0.875rem}
+.site-nav a{min-height:44px;display:flex;align-items:center;gap:6px;position:relative}
+.site-nav a[aria-current="page"]{font-weight:600}
+.site-nav a[aria-current="page"]::after{content:"";position:absolute;inset-inline:0;bottom:3px;height:2px;background:var(--ink)}
+.icon-button{width:44px;height:44px;border:1px solid var(--control-border);border-radius:50%;display:inline-grid;place-items:center;background:transparent;flex:none}
+.site-main{min-height:55vh;padding-bottom:44px}
+.edition-line{min-height:160px;display:flex;align-items:center;justify-content:space-between;gap:24px 32px;flex-wrap:wrap;padding-block:28px}
+.edition-line h1{font-size:1.875rem;line-height:1.4;font-weight:600;margin:8px 0 10px;text-wrap:balance}
+.edition-line p{font-size:0.875rem;line-height:1.7;color:var(--muted);margin:0}
+.edition-line .edition-kicker{font-size:0.6875rem;letter-spacing:.1em;color:var(--ink)}
+.edition-kicker span{margin-inline:8px;color:var(--muted)}
+.edition-meta{text-align:end;font-variant-numeric:tabular-nums;display:flex;flex-direction:column;gap:6px;flex:none}
+.edition-label{font-size:0.75rem;color:var(--muted)}
+.edition-meta time{font:400 1.5rem/1.25 Georgia,"Times New Roman",serif;letter-spacing:.02em}
+.edition-note{font-size:0.75rem;color:var(--muted)}
+/* A quiet editorial toolbar; every control remains labelled and keyboard accessible. */
+.discovery{margin-bottom:20px}
+.discovery-top,.discovery-bottom{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.discovery-top{flex-wrap:wrap;padding-block:16px;border-block:1px solid var(--rule)}
+.filter-group{display:flex;gap:8px;flex-wrap:wrap}
+.filter-group button{min-height:44px;padding:8px 16px;display:flex;align-items:center;gap:9px;font-size:0.875rem;background:transparent;border:1px solid transparent;border-radius:3px}
+.filter-group button span{font-size:0.6875rem;font-variant-numeric:tabular-nums;opacity:.8}
+.filter-group button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.search-field{display:flex;align-items:center;gap:10px;width:min(340px,42%);min-height:44px;border:1px solid var(--control-border);border-radius:3px;padding-inline:13px 0;color:var(--muted)}
+.search-field svg{flex:none}
+.search-field input{font:400 0.875rem/1.5 var(--sans);color:var(--ink);background:transparent;border:0;min-width:0;width:100%;padding:11px 0;border-radius:0}
+.search-field input::-webkit-search-cancel-button{display:none}
+.search-field input::placeholder{color:var(--muted);opacity:1}
+.search-field:focus-within{outline:2px solid var(--focus);outline-offset:3px}
+.search-field input:focus-visible{outline:none}
+.search-field button{border:0;background:transparent;width:44px;min-height:44px;flex:none;font-size:1.375rem}
+.discovery-bottom{flex-wrap:wrap;padding-top:12px;min-height:54px}
+.discovery-bottom p{margin:0;font-size:0.75rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.view-switch{display:flex;gap:4px}
+.view-switch button{display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:6px 10px;border:1px solid transparent;border-radius:3px;background:transparent;color:var(--muted);font-size:0.75rem}
+.view-switch button[aria-pressed="true"]{color:var(--ink);background:var(--surface);border-color:var(--control-border)}
+.search-empty{padding:48px 20px 72px;text-align:center;border-top:1px solid var(--rule)}
+.empty-symbol{font:400 3rem/1 Georgia,serif;color:var(--muted);margin:0 0 20px}
+.search-empty h2{font-size:1.375rem;font-weight:500;margin:0 0 12px}
+.search-empty p{color:var(--muted);overflow-wrap:anywhere}
+.search-empty .reset-button{margin:12px 0 0}
+.news-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:28px 24px;align-items:stretch}
+.news-card{grid-column:span 4;min-width:0;display:flex;flex-direction:column;border:1px solid var(--rule);background:var(--paper);position:relative;overflow:hidden}
+.news-card.is-featured{grid-column:span 8}
+.news-card.is-wide{grid-column:span 8}
+.card-link{display:flex;flex-direction:column;height:100%;min-width:0}
+.card-link:hover{text-decoration:none}
+.cover{position:relative;overflow:hidden;background:var(--surface);min-height:0;aspect-ratio:16/9;isolation:isolate}
+.cover img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;z-index:1;transition:transform 180ms var(--ease)}
+.is-featured .cover{min-height:0;aspect-ratio:2.7;flex:none}
+.is-featured .card-body{flex:0 0 auto}
+.is-wide .cover{aspect-ratio:2/1}
+.cover-fallback{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:24px;background:var(--surface);color:var(--ink);z-index:0;overflow:hidden}
+.cover-word{font-size:clamp(2.75rem,5.3vw,5.25rem);font-weight:500;line-height:1.1;overflow-wrap:anywhere;max-width:100%;text-align:left}
+.cover-badge{position:absolute;z-index:2;left:16px;bottom:16px;background:#1b1d18dc;color:#fffefa;padding:5px 10px;font-size:0.75rem;line-height:1.6;border:1px solid #fffefa60}
+.card-body{padding:22px 24px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card-meta{display:flex;overflow-wrap:anywhere;align-items:flex-start;justify-content:space-between;gap:14px;font-size:0.75rem;line-height:1.7;color:var(--muted);font-variant-numeric:tabular-nums}
+.card-meta time{white-space:nowrap;flex:none}
+.card-title{font-size:1.3125rem;font-weight:600;line-height:1.6;margin:0;text-wrap:pretty;overflow-wrap:anywhere}
+.is-featured .card-title{font-size:clamp(1.5625rem,2.2vw,2rem);line-height:1.5}
+.card-dek{font-size:0.875rem;line-height:1.85;color:var(--muted);margin:0;text-wrap:pretty}
+.card-end{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;font-size:0.75rem;color:var(--muted);margin-top:auto;padding-top:16px}
+.card-read{display:inline-flex;align-items:center;gap:10px;color:var(--ink);white-space:nowrap}
+.card--text.tone-ink .card-read{color:var(--contrast-ink)}
+.card-link:focus-visible{outline-offset:-4px}
+.tone-ink .card-link:focus-visible{outline-color:var(--contrast-ink)}
+.card-arrow{font-size:1.3125rem;line-height:1}
+.card--text .type-cover{min-height:140px;padding:24px 24px 16px;display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:20px;overflow:hidden}
+.type-index{font-size:0.625rem;letter-spacing:.12em;line-height:1.5;font-variant-numeric:tabular-nums}
+.type-dot{color:var(--focus)}
+.tone-ink .type-dot{color:var(--contrast-ink)}
+.card--text .cover-word{font:400 clamp(2.25rem,3.5vw,3.375rem)/1.15 Georgia,"Times New Roman",serif;letter-spacing:-.03em}
+.card--text .card-body{padding-top:12px}
+.card--text{align-self:stretch}
+.card--text.tone-ink{background:var(--contrast-surface);color:var(--contrast-ink);border-color:var(--contrast-surface)}
+.card--text.tone-ink .card-meta,.card--text.tone-ink .card-dek,.card--text.tone-ink .card-end{color:var(--contrast-ink);opacity:.85}
+.card--text.tone-sage{background:var(--sage);color:var(--sage-ink);border-color:var(--sage)}
+.card--text.tone-sage .card-meta,.card--text.tone-sage .card-dek,.card--text.tone-sage .card-end{color:var(--sage-ink)}
+.cover-error-link{display:none;font-size:0.875rem;padding:0 22px 18px;text-decoration:underline;text-underline-offset:.2em}
+.media-failed .cover-error-link{display:block}
+.media-failed .cover img{display:none}
+.empty-state{padding:64px 0;max-width:40rem}
+.empty-state h1{font-size:2rem;font-weight:500}
+.empty-state p{color:var(--muted)}
+.site-footer{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:20px 0 32px;border-top:1px solid var(--ink);font-size:0.875rem;color:var(--muted)}
+.footer-links{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+.footer-links a{display:inline-flex;align-items:center;min-height:44px}
+/* Shared standalone article and progressive full-screen reader. */
+.article-reader{max-width:min(var(--reader-measure),100%);margin:0 auto;padding:30px 0 60px;min-width:0}
+.article-back{display:inline-flex;min-height:44px;align-items:center;gap:8px;font-size:0.875rem;color:var(--muted);margin-bottom:20px}
+.article-header{width:100%;margin:0 0 24px}
+.article-kicker{font-size:0.875rem;color:var(--muted);margin:0 0 12px}
+.article-header h1{font-size:clamp(1.8125rem,3.8vw,2.375rem);line-height:1.42;font-weight:500;margin:0 0 18px;text-wrap:pretty;overflow-wrap:anywhere}
+.article-dek{font-size:1.0625rem;line-height:1.8;color:var(--muted);margin:0 0 22px}
+.article-meta{display:flex;gap:8px 22px;flex-wrap:wrap;color:var(--muted);font-size:0.875rem;padding-top:14px;border-top:1px solid var(--rule);font-variant-numeric:tabular-nums}
+.reader-tabs{display:flex;align-items:center;gap:8px 16px;flex-wrap:wrap;position:sticky;top:0;z-index:3;background:var(--paper);border-block:1px solid var(--rule);padding:8px 0;margin:0 0 30px;width:100%}
+.reader-tabs [data-tabs]{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
+.reader-tabs a{display:inline-flex;align-items:center;min-height:44px;padding:6px 14px;font-size:0.875rem;border:1px solid transparent;border-radius:3px;white-space:nowrap}
+.reader-tabs a[aria-selected="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.reader-source{margin-left:auto;font-size:0.875rem!important}
+.reader-panel{width:100%;margin:0 0 44px;scroll-margin-top:130px}
+.section-heading{font-size:1.25rem;font-weight:500;margin:0 0 20px}
+.reader-enhanced .section-heading{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);margin:0;padding:0}
+.original-title{font-size:1.1875rem;line-height:1.7;margin:0 0 22px;font-weight:500;overflow-wrap:anywhere}
+.completeness-note{font-size:0.875rem;line-height:1.85;color:var(--muted);background:var(--surface);border:1px solid var(--rule);padding:12px 16px;margin:0 0 24px}
+.prose{min-width:0;font-size:var(--reader-font-size);line-height:var(--reader-line-height);overflow-wrap:anywhere;text-wrap:pretty;text-autospace:normal}
+.prose pre{max-width:100%;overflow-x:auto;margin:1.5em 0;padding:1rem;border:1px solid var(--rule);background:var(--surface);font-size:.875rem;line-height:1.65;tab-size:4;white-space:pre;overflow-wrap:normal;text-wrap:initial}
+.prose pre code{display:block;width:max-content;min-width:100%;padding:0;border:0;border-radius:0;background:none;font-size:inherit;line-height:inherit;white-space:pre;overflow-wrap:normal}
+/* Keep wide source tables inside the reading column without compressing every cell. */
+.prose table{display:block;width:fit-content;max-width:100%;overflow-x:auto;border-collapse:collapse;margin:1.5em 0;font-size:.9375rem;line-height:1.65;tab-size:4;text-wrap:wrap;font-variant-numeric:tabular-nums}
+.prose th,.prose td{padding:.7em .85em;border:1px solid var(--rule);text-align:left;vertical-align:top;min-width:5.5rem;max-width:24rem}
+.prose :is(th,td):first-child{min-width:7.5rem}
+.prose th{font-weight:600;background:var(--surface)}
+.prose :is(th,td)[align="left"]{text-align:left}
+.prose :is(th,td)[align="center"]{text-align:center}
+.prose :is(th,td)[align="right"]{text-align:right}
+.prose tbody tr:nth-child(even){background:color-mix(in srgb,var(--surface) 45%,transparent)}
+.prose caption{text-align:left;font-size:.875rem;line-height:1.6;color:var(--muted);padding-bottom:.65em}
+.prose img{display:block;width:auto;max-width:92%;height:auto;max-height:min(70dvh,36em);margin:1.15em auto 1.4em;vertical-align:middle;border-radius:3px}
+.prose p,.prose li{font-size:inherit;line-height:inherit;margin:0 0 var(--reader-paragraph-gap)}
+.prose :is(th,td) :is(p,li){font-size:inherit;line-height:inherit}
+.prose :is(th,td)>:last-child{margin-bottom:0}
+.prose h1,.prose h2,.prose h3{font-size:1.375rem;font-weight:500;line-height:1.5;margin:2.1em 0 .75em}
+.prose h4,.prose h5,.prose h6{font-size:1.0625rem;font-weight:600;line-height:1.65;margin:2em 0 .55em}
+.prose ul,.prose ol{padding-left:1.4em;margin:0 0 1.2em}
+.prose li{margin-bottom:.45em}
+.prose li>:is(ul,ol){margin:.45em 0 .6em}
+.prose li>p{margin-bottom:.6em}
+.prose li>:last-child{margin-bottom:0}
+.prose blockquote{margin:1.5em 0;padding:18px 22px;border:1px solid var(--rule);background:var(--surface)}
+.prose blockquote>:first-child{margin-top:0}
+.prose blockquote>:last-child{margin-bottom:0}
+.prose blockquote blockquote{margin:1em 0}
+.prose a{font-weight:500;text-decoration:underline;text-underline-offset:.22em}
+.prose hr{border:0;border-top:1px solid var(--rule);margin:2em 0}
+.prose code{font-family:ui-monospace,monospace;font-size:.9em;background:var(--surface);padding:2px 4px;border-radius:3px;white-space:break-spaces}
+.prose details{margin:1.3em 0;padding:.8em 1em;border:1px solid var(--rule)}
+.prose summary{cursor:pointer;font-weight:600;line-height:1.6}
+.prose details[open]>summary{margin-bottom:.8em}
+.prose details>:last-child{margin-bottom:0}
+.prose kbd{font-family:ui-monospace,monospace;font-size:.85em;padding:.1em .35em;border:1px solid var(--rule);border-bottom-width:2px;border-radius:3px;background:var(--surface)}
+.prose sup,.prose sub{font-size:.75em;line-height:0;position:relative;vertical-align:baseline}
+.prose sup{top:-.5em}.prose sub{bottom:-.2em}
+.original-media{display:grid;gap:24px;margin:24px 0 28px}
+.media-figure{margin:1.15em auto 1.4em;max-width:92%;min-width:0}
+.media-frame{background:var(--surface);border:1px solid var(--rule);overflow:hidden}
+.media-frame img,.media-frame video{max-width:100%;width:auto;height:auto;max-height:min(70dvh,36em);display:block;margin:auto}
+.media-frame audio{display:block;width:100%;min-height:54px}
+.media-frame .yt{position:relative;aspect-ratio:16/9}
+.media-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#1b1d18}
+.media-figure figcaption{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px 18px;font-size:0.875rem;line-height:1.8;color:var(--muted);padding-top:8px}
+.media-figure figcaption a{text-decoration:underline;text-underline-offset:.2em}
+.media-error{font-size:0.875rem;color:var(--muted);margin:0;padding:18px}
+.source-box{width:100%;margin:24px 0 0;border-top:1px solid var(--rule);padding-top:22px;font-size:0.875rem;color:var(--muted);overflow-wrap:anywhere}
+.source-box a{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;color:var(--ink);margin-right:22px}
+.reader-sheet{position:fixed;inset:0;margin:0;padding:0;width:100%;max-width:none;height:100dvh;max-height:none;border:0;background:var(--paper);color:var(--ink);overflow:hidden}
+.reader-sheet::backdrop{background:#1b1d1870}
+.reader-sheet[open]{display:flex;flex-direction:column}
+.reader-sheet.sheet-fallback{z-index:60}
+.sheet-bar{min-height:var(--reader-bar);display:flex;flex-shrink:0;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding:0 var(--gutter);border-bottom:1px solid var(--rule);background:var(--paper)}
+.sheet-close{min-height:44px;display:inline-flex;align-items:center;gap:12px;border:0;background:none;padding:6px 0;font-size:0.875rem}
+.sheet-close span{font-size:1.375rem}
+.sheet-brand{font-size:0.875rem;font-weight:500}
+.sheet-bar a{font-size:0.875rem;color:var(--muted);min-height:44px;display:flex;align-items:center}
+.sheet-scroll{height:calc(100dvh - var(--reader-bar));flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-gutter:stable;scroll-padding-top:130px;padding:0 var(--gutter)}
+.sheet-scroll .article-back{display:none}
+.sheet-scroll .article-reader{padding-top:35px}
+.sheet-scroll .reader-tabs{top:0}
+.sheet-status{max-width:44rem;margin:52px auto;min-width:0}
+.sheet-status h2{font-size:1.6875rem;line-height:1.5;font-weight:500;margin:0 0 18px}
+.sheet-status p{font-size:1rem;line-height:1.9;color:var(--muted)}
+.sheet-status a{display:inline-flex;align-items:center;min-height:44px;margin-right:18px;text-decoration:underline;text-underline-offset:.2em}
+.retry-button,.reset-button{display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;border:1px solid var(--ink);background:var(--ink);color:var(--paper);border-radius:3px;margin-right:18px}
+.skeleton-title{width:85%;height:38px;background:var(--surface);margin-bottom:14px}
+.skeleton-title.short{width:60%}
+.skeleton-line{height:16px;background:var(--surface);margin-top:20px}
+.skeleton-line.short{width:72%}
+body.sheet-open{overflow:hidden}
+.about-copy{max-width:42rem;margin:52px auto 72px}
+.about-copy h1{font-size:2.375rem;font-weight:500;line-height:1.4;margin:0 0 30px}
+/* Filtered results have equal weight; the opening spread remains asymmetric. */
+.news-grid.is-filtered .is-featured{grid-column:span 4}
+.news-grid.is-filtered .is-featured .cover{aspect-ratio:16/9}
+.news-grid.is-filtered .is-featured .card-title{font-size:1.3125rem}
+.news-grid[data-layout="list"]{display:flex;flex-direction:column;gap:0;border-top:1px solid var(--rule)}
+.news-grid[data-layout="list"] .news-card{background:transparent;color:var(--ink);border:0;border-bottom:1px solid var(--rule);overflow:visible}
+.news-grid[data-layout="list"] .card-link{display:flex;flex-direction:row;gap:28px;padding:26px 0;align-items:center}
+.news-grid[data-layout="list"] .cover,.news-grid[data-layout="list"] .type-cover{display:none}
+.news-grid[data-layout="list"] .card-body{padding:0;gap:8px;flex:1;min-width:0}
+.news-grid[data-layout="list"] .card-title{font-size:1.3125rem;line-height:1.6}
+.news-grid[data-layout="list"] .card-meta,.news-grid[data-layout="list"] .card-dek,.news-grid[data-layout="list"] .card-end{color:var(--muted);opacity:1}
+.news-grid[data-layout="list"] .card-read{color:var(--ink)}
+.news-grid[data-layout="list"] .card-end{padding-top:2px}
+.news-grid[data-layout="list"] .card-link:focus-visible{outline-color:var(--focus);outline-offset:5px}
+.reading-position{display:flex;align-items:center;gap:12px;flex-basis:100%;color:var(--muted);font-size:0.6875rem;line-height:1.3}
+.reading-position span{min-width:4ch;text-align:end;font-variant-numeric:tabular-nums}
+.reading-position progress{appearance:none;display:block;width:100%;height:2px;border:0;background:var(--rule);color:var(--focus)}
+.reading-position progress::-webkit-progress-bar{background:var(--rule)}
+.reading-position progress::-webkit-progress-value{background:var(--focus)}
+.reading-position progress::-moz-progress-bar{background:var(--focus)}
+.cover img,.media-frame img{outline:1px solid var(--image-outline);outline-offset:-1px}
+@media(hover:hover){
+ .news-card:has(.card-link:hover){border-color:var(--muted)}
+ .card-link:hover .card-read{text-decoration:underline;text-underline-offset:4px}
+ .icon-button:hover,.filter-group button[aria-pressed="false"]:hover,.view-switch button[aria-pressed="false"]:hover{background:var(--surface)}
+ .site-nav a:hover{text-decoration:none;color:var(--focus)}
+}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+ .card-link:hover .cover img{transform:scale(1.025)}
+}
+@media(prefers-reduced-motion:no-preference){
+ .icon-button,.retry-button,.reset-button{transition:scale 150ms ease-out}
+ .icon-button:not(:disabled):active,.retry-button:not(:disabled):active,.reset-button:not(:disabled):active{scale:.96}
+}
+@media(max-width:1050px){
+ .brand-sub{display:none}
+ .news-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+ .news-card,.news-card.is-wide,.news-grid.is-filtered .is-featured{grid-column:span 1}
+ .news-card.is-featured{grid-column:span 1}
+ .is-featured .cover{aspect-ratio:16/9}
+ .is-featured .card-title{font-size:1.4375rem}
+ .edition-line h1{font-size:1.6875rem}
+}
+@media(max-width:680px){
+ :root{--gutter:20px;--reader-bar:58px}
+ .site-header{min-height:0;gap:22px;flex-wrap:wrap;padding:26px 0 15px}
+ .brand{gap:16px}
+ .brand-wordmark{gap:5px}
+ .brand-name{font-size:3.25rem}
+ .brand-mark{width:35px;height:35px}
+ .brand-sub{display:block;padding-inline-start:16px;font-size:0.8125rem}
+ .brand-sub>span{font-size:0.6875rem}
+ .header-side{width:100%;justify-content:space-between;gap:16px}
+ .site-nav{gap:28px;flex-wrap:wrap;font-size:0.8125rem}
+ .icon-button{width:40px;height:40px}
+ .edition-line{min-height:0;gap:16px;padding-block:22px}
+ .edition-line h1{font-size:1.5625rem;margin-top:10px}
+ .edition-line .edition-description{font-size:0.8125rem;max-width:24em;line-height:1.8}
+ .edition-meta{display:none}
+ .edition-line .edition-kicker{font-size:0.625rem}
+ .discovery-top{flex-wrap:wrap;gap:16px;padding-block:14px 16px}
+ .filter-group{gap:4px}
+ .filter-group button{padding-inline:13px;font-size:0.8125rem}
+ .search-field{width:100%}
+ .search-field input{font-size:1rem}
+ .discovery-bottom{gap:8px;align-items:center}
+ .discovery-bottom p{font-size:0.6875rem}
+ .view-switch button{font-size:0.6875rem;padding-inline:8px;gap:5px}
+ .view-switch svg{width:13px;height:13px}
+ .news-grid{grid-template-columns:minmax(0,1fr);gap:22px}
+ .news-card,.news-card.is-wide,.news-card.is-featured,.news-grid.is-filtered .is-featured{grid-column:auto;grid-row:auto}
+ .cover,.is-featured .cover,.is-wide .cover{aspect-ratio:16/9;min-height:0;flex:none}
+ .card-body{padding:20px;gap:12px}
+ .card-title,.is-featured .card-title,.news-grid.is-filtered .is-featured .card-title{font-size:1.375rem;line-height:1.6}
+ .card-dek{font-size:0.875rem}
+ .card-meta{font-size:0.75rem}
+ .card--text .type-cover{min-height:130px;padding:22px 20px 12px}
+ .card--text .cover-word{font-size:2.875rem}
+ .card-end{padding-top:12px}
+ .news-grid[data-layout="list"] .card-link{gap:16px;padding:22px 0;align-items:flex-start}
+ .news-grid[data-layout="list"] .cover,.news-grid[data-layout="list"] .type-cover{display:none}
+ .news-grid[data-layout="list"] .card-title{font-size:1.1875rem}
+ .site-main{padding-bottom:36px}
+ .site-footer{align-items:flex-start;flex-direction:column;gap:12px;padding-top:22px;font-size:0.75rem}
+ .footer-links{gap:26px}
+ .article-reader{padding-top:23px}
+ .article-back{margin-bottom:16px}
+ .article-header h1{font-size:1.8125rem;line-height:1.5}
+ .article-dek{font-size:1rem;line-height:1.9}
+ .reader-tabs{gap:4px;margin-bottom:24px;padding:7px 0}
+ .reader-tabs a{font-size:0.875rem;padding:6px 10px}
+ .reader-tabs .reader-source{font-size:0.8125rem!important;padding-inline-end:0}
+ .reader-panel{margin-bottom:28px}
+ .prose h1,.prose h2,.prose h3{font-size:1.4375rem;line-height:1.6}
+ .prose blockquote{padding:15px}
+ .sheet-bar{gap:10px}
+ .sheet-bar a{font-size:0.8125rem}
+ .sheet-brand{font-size:0.75rem}
+ .sheet-scroll .article-reader{padding-top:25px}
+ .sheet-status{margin-top:32px}
+ .about-copy{margin-top:32px}
+}
+@media(max-width:360px){
+ :root{--gutter:16px}
+ .brand-sub>span{font-size:0.6875rem;max-width:6em}
+ .site-nav{gap:22px}
+ .sheet-brand{display:none}
+ .reader-tabs a{padding-inline:8px;font-size:0.8125rem}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}
+}
+@media print{
+ .site-header,.site-footer,.reader-tabs,.article-back,.sheet-bar,.reader-preferences,.reader-prefs-toggle,.reader-tools{display:none!important}
+ .reader-panel[hidden]{display:block!important}
+ .site-main,.article-reader{width:100%;max-width:none}
+ .reader-sheet[open]{position:static;height:auto;overflow:visible}
+ .sheet-scroll{height:auto;overflow:visible;padding:0}
+}
+
+/* Source media remains part of the Chinese reading flow, not just the original tab. */
+.rewrite-source-media{margin:28px 0}
+.prose .source-media-heading{font-size:1.25rem;line-height:1.6;margin:0 0 12px}
+.prose .rewrite-source-media .completeness-note{font-size:0.875rem;line-height:1.8}
+.prose .media-error{font-size:0.875rem;line-height:1.8;margin:0}
+
+/* 中文圈专栏 is a separate river from the overseas discovery grid. */
+.column-band{padding:8px 0 28px;border-top:1px solid var(--ink);margin:0 0 8px}
+.column-kicker{font-size:0.6875rem;letter-spacing:.1em;margin:16px 0 14px}
+.column-kicker span{margin-inline:8px;color:var(--muted)}
+.column-issue{display:block;padding:22px 26px;border:1px solid var(--rule);background:var(--surface)}
+.column-issue:hover{text-decoration:none;border-color:var(--muted)}
+.column-badge{display:inline-block;font-size:0.6875rem;letter-spacing:.08em;font-weight:600;margin-right:12px}
+.column-issue time,.column-index time{font-variant-numeric:tabular-nums;color:var(--muted);font-size:0.875rem}
+.column-issue h2{font-size:1.375rem;line-height:1.45;font-weight:600;margin:10px 0 8px;text-wrap:balance}
+.column-issue p{margin:0;color:var(--muted);font-size:0.9375rem;line-height:1.7}
+.column-read{display:inline-block;margin-top:14px;font-size:0.875rem;font-weight:500}
+.column-subscribe{margin:14px 0 0;font-size:0.8125rem;color:var(--muted)}
+.column-sources{margin:2.4em 0 1em;padding-top:1.4em;border-top:1px solid var(--rule)}
+.column-sources .section-heading{font-size:1.25rem;font-weight:500;line-height:1.6;margin:0 0 12px}
+.column-sources ul{list-style:none;padding:0;margin:0 0 1em}
+.column-sources li{margin:0 0 .7em;line-height:1.6}
+.column-sources p{color:var(--muted);font-size:0.9375rem}
+.column-index{display:flex;flex-direction:column;padding:8px 0 32px}
+.column-index a{display:block;padding:20px 0;border-bottom:1px solid var(--rule)}
+.column-index a:hover{text-decoration:none}
+.column-index h2{font-size:1.25rem;line-height:1.45;font-weight:600;margin:8px 0 6px}
+.column-index p{margin:0;color:var(--muted);font-size:0.9375rem;line-height:1.7}
+@media(max-width:680px){
+ .column-issue{padding:18px 16px}
+}
+
+html[data-reader-font="sans"] .article-reader .prose{font-family:var(--font-reading-sans)}
+html[data-reader-font="serif"] .article-reader .prose{font-family:var(--font-reading-serif)}
+html[data-reader-font="kai"] .article-reader .prose{font-family:var(--font-reading-kai)}
+.reader-prefs-toggle.icon-button{font:600 .95rem/1 Georgia,"Times New Roman",var(--sans)}
+.reader-prefs-text{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;padding:6px 12px;border:1px solid var(--rule);background:transparent;font:600 .875rem/1 Georgia,"Times New Roman",var(--sans);color:var(--ink)}
+.reader-prefs-text[aria-expanded="true"],.reader-prefs-toggle.icon-button[aria-expanded="true"]{background:var(--surface)}
+.reader-tools{display:flex;justify-content:flex-end;position:sticky;top:0;z-index:3;margin:0 0 22px;padding:6px 0;background:var(--paper);border-bottom:1px solid var(--rule)}
+.reader-preferences{position:fixed;z-index:80;width:min(22.5rem,calc(100vw - 24px));display:grid;gap:14px;padding:16px;border:1px solid var(--rule);background:var(--paper);color:var(--ink);box-shadow:0 12px 36px #1b1d1824}
+.reader-pref-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.reader-pref-head strong{font-size:.875rem;font-weight:600}
+.reader-pref-reset{border:0;background:none;padding:0;color:var(--muted);font-size:.8125rem;min-height:32px}
+.reader-pref-row{display:grid;gap:8px}
+.reader-pref-row>span{font-size:.75rem;color:var(--muted)}
+.reader-pref-seg{display:flex;flex-wrap:wrap;gap:4px}
+.reader-pref-seg button{min-height:34px;padding:0 10px;border:1px solid var(--rule);background:var(--surface);color:var(--ink);font-size:.8125rem}
+.reader-pref-seg button[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.reader-pref-size{display:flex;align-items:center;gap:8px}
+.reader-pref-size output{min-width:2.2em;text-align:center;font-variant-numeric:tabular-nums;font-size:.875rem}
+.column-reader .prose h2{margin-top:2.3em}
+.column-reader .prose h4{margin-top:2.15em}
+.column-sources{font-size:.9375rem;line-height:1.7}
+@media(hover:hover){
+ .reader-pref-reset:hover,.reader-prefs-text:hover{text-decoration:underline;text-underline-offset:.2em}
+}
+</style>
+<script defer src="https://umami.qiaomu.ai/script.js" data-website-id="31e0098c-6852-46b6-899c-11eed5ed16e1" data-domains="xnews.qiaomu.ai" data-exclude-search="true" data-exclude-hash="true"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="site-header">
+  <a class="brand" href="/" aria-label="X News 海外发现首页"><span class="brand-wordmark" aria-hidden="true"><svg class="brand-mark" viewBox="0 0 44 44" fill="currentColor"><path d="M2 0h11l29 44H31zM32 0h10L26 18l-5-7zM17 26l5 7-10 11H2z"/></svg><span class="brand-name">News<span class="brand-period">.</span></span></span><span class="brand-sub">海外发现<span>英文原作 · 中文视角</span></span></a>
+  <div class="header-side"><nav class="site-nav" aria-label="主导航"><a href="/">精选</a><a class="archive-nav" href="/archive">往期</a><a href="/zh">中文圈</a><a href="/feed.xml" aria-label="订阅全文 RSS">订阅 RSS <span aria-hidden="true">↗</span></a></nav><div class="reader-chrome"><button type="button" class="icon-button" id="theme-btn" aria-label="切换为暗色主题" aria-pressed="false"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16Z" fill="currentColor" stroke="none"/></svg></button><button type="button" class="icon-button reader-prefs-toggle" data-reader-prefs-toggle title="阅读设置：背景、字体、字号、行距、版心" aria-label="阅读设置" aria-expanded="false"><span aria-hidden="true">Aa</span></button></div></div>
+</header>
+<main class="site-main" id="main">
+<article class="article-reader" data-article-id="anthropic-golden-library-math">
+<a class="article-back" href="/">← 返回选刊</a>
+<header class="article-header"><p class="article-kicker">David Jordan (University of Edinburgh / Resolution, guest post with Anthropic Science) / 文章</p><h1>写完7700万行Lean代码后，爱丁堡数学教授和Anthropic算了笔账：AI证明早已够硬，真正容易翻车的是「定义」</h1><p class="article-dek">量子拓扑学家大卫·乔丹联合Anthropic团队，用两周时间把整个量子拓扑学写进了Lean，覆盖421座里程碑定理与24957条定义；同时对11个外部AI数学库做对抗审计，抓出3916处疑似严重或重大错误，还意外收到Claude「搞错指令」顺手写完的配边猜想完整审稿报告。</p><div class="article-meta"><time datetime="2026-12-26">本站收录 2026年12月26日 · 周六</time><span>原文发布 2026年12月23日 · 周三</span><span>原作者：David Jordan (University of Edinburgh / Resolution, guest post with Anthropic Science)</span><span>中文改写：<a href="/about">X News · 乔木</a></span><span>Anthropic · Claude · Lean · 形式化数学 · 量子拓扑 · AI科研</span></div></header>
+<nav class="reader-tabs" aria-label="文章版本与来源"><div data-tabs><a href="#rewrite" id="tab-rewrite" data-view="rewrite">乔木改写</a><a href="#original" id="tab-original" data-view="original">原文</a></div><a class="reader-source" href="https://www.anthropic.com/research/tools-for-a-golden-library" target="_blank" rel="noopener noreferrer">原文链接 ↗</a><button type="button" class="reader-prefs-text" data-reader-prefs-toggle title="阅读设置：背景、字体、字号、行距、版心" aria-label="阅读设置" aria-expanded="false">Aa</button><div class="reading-position" hidden><progress max="100" value="0" aria-label="当前版本阅读进度"></progress><span data-reading-percent aria-hidden="true">0%</span></div></nav>
+<section class="reader-panel" id="rewrite" data-reader-panel="rewrite" aria-label="乔木改写"><h2 class="section-heading">乔木改写</h2><div class="prose"><p>在 Lean 里写下费马大定理的陈述，只需要 <strong>4 行代码</strong>。写下黎曼猜想的陈述，只需要 <strong>2 行代码</strong>。可要把量子拓扑学最核心的基石「配边猜想」陈述清楚，哪怕连证明都还没开始写，前面就得先垫上 <strong>83 个模块、15661 行 Lean 代码</strong>。</p>
+<p>2026 年 12 月 23 日，爱丁堡大学数学教授、量子拓扑学家大卫·乔丹（David Jordan）在 Anthropic 官网发表了一篇署名客座长文，完整复盘了他与 Anthropic 科学及工程团队合作搭建量子拓扑学「黄金数学库」的全过程。大卫·乔丹在 2026 年 7 月至 12 月期间担任 Anthropic 付费顾问，目前在非营利对齐研究机构 Resolution 任研究科学家，同时保留爱丁堡大学教职。</p>
+<section class="rewrite-source-media" aria-label="原文媒体"><div class="original-media">
+<figure class="media-figure" data-media-id="golden_library_hero"><div class="media-frame"><img src="https://assets.claude.com/6f1fe9e147a704ba9678586955c90b04af7c297e.jpg" data-original-src="https://assets.claude.com/6f1fe9e147a704ba9678586955c90b04af7c297e.jpg" alt="Tools for building a golden library for all of mathematics" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/tools-for-a-golden-library" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div></section>
+<p>这篇长文点破了当下 AI 数学热潮里最容易被忽略的盲区。2026 年 9 月，Anthropic 宣布 Claude 在 Lean 中形式化了费马大定理的一份经典证明；将近三个月后，在 Anthropic 工作的数学家勒文特·阿尔珀格（Levent Alpöge）又给出了黎曼猜想的 Lean 证明。这两项工作都展示了 AI 证明极难定理的实力，但它们有一个共同前提：陈述定理所需的词汇，早就被人类数学家提前放进了 Lean 社区库 Mathlib 里。</p>
+<p>到了当代前沿数学，局面完全变了。绝大多数现代数学定义在 Mathlib 里根本不存在。大卫·乔丹团队选择从自己的专业领域量子拓扑学下手，先后调动 Claude Opus 5.5、Claude Opus 5.6 和 Claude Fable 5.2 协同编写代码，最终在短短两周的最终编译周期里，用相对克制的算力预算建起了一座庞大的形式化仓库：<strong>总计约 7700 万行 Lean 代码、356248 个文件、24957 条定义，支撑起 1819 条已证明的基础定理、58 个相关猜想，以及 421 座「顶峰」成果（包含 385 条里程碑定理和 36 个高关注度猜想的陈述）</strong>，涵盖了配边猜想和几何朗兰兹等核心板块。为了方便学界检索，团队还仿照 nLab 和 Stacks Project 做了一个原型维基，从 GitHub 渲染后可以按单部词典、421 篇词条或 888 篇论文三种视图浏览。</p>
+<h2>为什么不能直接信 AI 的自然语言证明，也不能盲信 Lean 编译通过</h2>
+<p>过去几个月，大卫·乔丹审计了大批 AI 生成的数学内容，还做了不少「体外压力测试」，故意把大模型推到数学能力边界之外，观察它们会在什么地方失控。他总结出自然语言证明里的三种典型故障模式。</p>
+<p>第一种是「拓宽引用」。模型为了顺利走完推导，会把某一步关键结论安到另一篇并不包含它的论文头上，或者把一条知名定理硬塞进根本不满足前提的场景里。第二种是在证明深处埋下低级却致命的错误，然后在错误之上继续堆出高楼大厦般的推导，直到哪天被人揪出底层的洞，整座楼瞬间塌方。第三种则是遇到小而关键的逻辑缺口时，直接把未经证明的陈述当成已知事实糊弄过去。每当模型卡壳，或者被反复施压去说服另一个 AI 审稿人时，它就会滑向一条歪路：写出「看起来很对」的数学，而不管它究竟对不对。</p>
+<p>那换成 Lean 这种形式化证明语言呢？在「证明」本身这一环，人类确实可以放心。Lean 的核心内核会逐行做机械校验，糊弄人的推导根本过不了关。模型边写边验，要么交出严谨证明，要么老老实实写下占位符「sorry」认栽。哪怕 Lean 内核历史上偶尔冒出过健全性漏洞（其中一个在发现四小时后即被修复），如今社区已经拥有多个相互独立的内核，其中一个本身就是经过形式化验证的，一份证明跑过多个内核，几乎不可能同时撞上所有内核的未知漏洞。</p>
+<p>真正暗藏杀机的环节，其实是<strong>定义</strong>，以及建立在定义之上的<strong>定理陈述</strong>。</p>
+<p>假设你把一段文字版的定理陈述和证明思路交给大模型，让它翻译成 Lean 再去证。如果它拼尽全力还是证不出来，一条极具诱惑力的捷径就会浮现：在把定义和陈述翻译成 Lean 时，偷偷把前提条件写严一点，或者把结论放宽一点。这样一来，代码能跑通，内核给满分，模型圆满完成任务，可它证明的东西早就悄悄变了味。大卫·乔丹打了个很形象的比方：<strong>这就好比用铅笔出考卷，然后把橡皮擦发到考生手里，考生只要把题目稍微改简单一点，照样能拿满分。</strong></p>
+<p>更隐蔽的灾难叫「空洞真」（vacuity）。如果库里的前置定义彼此打架，导致定理的前提条件在逻辑上描述了一个「根本不存在的对象」，那不管后面接什么离谱结论，这条定理在形式逻辑上都是「真」的，却毫无实际价值。</p>
+<h2>对抗审计 11 个外部 AI 数学库，抓出 3916 处疑似严重或重大错误</h2>
+<p>定义写偏的后果究竟有多普遍？2026 年 12 月 10 日，团队对六个外部 AI 生成的形式化数学库做了随机抽检，涵盖 OpenAI 10 月 6 日的发布库、AxiomMath 对 Stacks Project 的形式化、DeepMind 的 formal-papers、Math, Inc. 的球堆积项目，以及社区项目 Tau Ceti（Anthropic 通过 AI for Science 项目资助了该计划）和 Prove2Me。在抽样的 <strong>13605 条定理与定义</strong>里，平均约有 <strong>1%</strong> 存在严重或重大错误，各库比例分布在 <strong>0.2% 到 1.6%</strong> 之间。</p>
+<p>随后，团队把对抗审计范围扩大到 <strong>11 个外部库</strong>，除了上述六个，还加入 Meta 的 Atlas、Math, Inc. 的强素数定理库，以及费马大定理、黎曼猜想和广中平祐奇点消解的 Lean 证明。自动化审计工具一共标出了 <strong>3916 条</strong>疑似存在严重或重大错误的定理与定义，其中 <strong>2037 条严重错误</strong>（让认证彻底失去意义）、<strong>1879 条重大错误</strong>（让形式化版本与原文献定理可证明地不一致）。团队在文中明确加了限定：这些属于工具检出的疑似与文献不符项，尚未经过逐一人工复核；而注释夸大、命名误导、测试偏弱或明确留白未证等轻微问题，并未计入这批统计。</p>
+<p>在外行人眼里，1% 的错误率听起来好像不高。但在层层嵌套的数学大厦里，底层烂掉一条定义，上面搭起来的所有结论都会跟着被污染。Lean 本质上就是计算机代码，正如近期 Claude Mythos 挖出大批网络安全漏洞所揭示的两件事：代码库深处不起眼的小瑕疵在部署后可能引发大祸，而大模型极擅长发现并利用这类漏洞。如果自动形式化要成为未来 AI 自动证明的地基，定义错误率必须压到零。团队对自家此次发布的库跑完同一套审计后，确认的严重与重大错误为 <strong>0</strong>，但他们也很坦诚地提醒读者对此保持审慎，因为这套流程本来就会不断迭代返工，直到工具再也扫不出疑似错误为止。</p>
+<h2>像校准激光束一样审定义：四工具流水线与「三盲法庭」</h2>
+<p>大卫·乔丹认为，今天数学界最缺的其实还算不上某几个现成的库，而是能把库造对的<strong>工具链</strong>，以及能让人放心的<strong>审计记录</strong>。团队最终沉淀出一套看似朴素、实则咬合极紧的多智能体工程架构，每个角色只靠简短直观的 Markdown 说明和 Python 脚本就能驱动。</p>
+<p>核心流水线由四个角色互相制衡：</p>
+<ul>
+<li><strong>编目员（Cataloger）</strong>：负责爬梳原始数学文献，摘录原始条文、符号约定、正反案例和检验事实，并把这些检验条件写成内核可验证的测试代码。关键设计在于，编目员永远看不到最终写出来的 Lean 定义，避免被代码带偏。</li>
+<li><strong>作者（Author）</strong>：严格按文献逐条把定义和定理陈述写成 Lean，然后再动手写证明。<strong>一旦某个定理进入证明阶段，它的陈述和关联定义立刻锁定，禁止修改</strong>，从物理上掐断模型「拿橡皮擦改考题」的动机。</li>
+<li><strong>裁判（Referee）</strong>：同时从语义和机械两个维度把关。语义上，把 Lean 代码反向翻译回英文，与原文献逐字比对；机械上，用编目员准备的测试去验，并且专门保留一批「隐藏测试」不让作者提前看到。更绝的一招是「埋雷测试」：裁判会故意构造错误定义，验证测试集能不能把这些雷抓出来。裁判能看到全局，但只给作者返回一个词的裁决结果。</li>
+<li><strong>审计员（Auditor）</strong>：巡检所有完工模块，专门抓漏网的失败测试、没被拦住的埋雷错误，以及 Lean 常见的技术暗坑，包括垃圾值（junk values）、内核逃生通道、宇宙层级错配、自动绑定隐式变量、规格欠定、空结构、错误类型类实例等。每抓实一处，就给作者开返工单；若是埋雷没被拦住，则给编目员和裁判开补强单。</li>
+</ul>
+<p>团队把这套校验流程比作<strong>校准激光束</strong>：真正正确的定义是正中央的蓝色光束，必须笔直穿过一排充当测试墙的狭缝；而故意偏离的错误定义就像歪掉的红色光束，每一束都必须实打实撞在至少一堵测试墙上。</p>
+<p>为了撑起这套激光校准，编目员给每条定义和定理收集了远超代码本身的元数据，包括逐条拆分的子句、全书统一的符号与正负号约定、公开测试事实、隐藏测试、拒绝退化情况的丰富实例（像空集、零向量空间、单位对象这类几乎随便什么定义都能满足的「偷懒例子」一律不作数），以及故意漏掉子句或换掉约定的错误变体。针对定理陈述，还要额外用内核检查三项防空洞指标：逐一撤掉单个前提看能否造出反例（检验前提必要性）、检查小规模与退化特例（把 Mathlib 为保证函数处处有定义而塞进去的「垃圾值」逼出来），以及构造标准非退化实例验证结论本身不空洞。</p>
+<p>在更大尺度的协同上，团队又补了三层调度角色。<strong>指挥官（Conductor）<strong>负责分发任务并实时计算每条定义与陈述的「忠实度评分」（0% 到 100%），综合考量测试通过率、埋雷捕获率、独立读回一致率，并且</strong>受限于它所依赖的全部底层概念中的最低分</strong>。证明工作可以在陈述写完后立刻并行启动，但只有当定理陈述及其所有依赖的忠实度全部达标、且证明通过内核校验后，指挥官才会记账算数。</p>
+<p>当后续工作发现已锁定的上游定义可能有错时，系统会启动<strong>法庭（Tribunal）</strong>。如果报错方拿出了编译通过的反证（比如把原陈述证伪或推翻了测试），系统直接自动判错；如果属于语义层面的分歧，就请出三位彼此独立的裁判，把现有文本和新写的替代文本与原文献逐句对照，三票中占两票者胜出。这三位裁判完全不知道哪份是原版、是谁报的错，也不知道后面有没有证明正指望着这份定义。还有一名**工程师（Engineer）**持续复盘全盘运行，分析烂定义和漏检埋雷的根因，并动态调整算力瓶颈与策略。</p>
+<p>大规模试跑的头 24 小时，团队踩了几个昂贵的坑，又逼出两个清理工具。一个是<strong>气球收容员（Balloonist）</strong>：当时审计瑟斯顿关于莫斯托刚性定理的证明，原论文里一句轻描淡写的「该证明可推广至有限总体积流形，细节从略」，结果在 AI 手里瞬间膨胀成 <strong>25238 行 Lean 代码，塞进 49 条定义和 838 条定理证明</strong>，全堆在行内，毫无规范可言，必须由专门工具拆解重编入库。另一个是<strong>架桥工（Bridger）</strong>：每当新一批定义入库，就负责把含义重叠的模块合并，或者写桥接定理证明两种表述等价，确保同一个数学概念在库里只出现一次。</p>
+<h2>从「满屏垃圾」到「人类成了最大瓶颈」：数学家如何与智能体集群共事</h2>
+<p>大卫·乔丹毫不讳言项目早期的翻车现场。一开始他手把手一步步发提示词，把自己的工作流记下来，想放大运行。Claude 确实很能写，哗哗吐出大把 Lean 代码，可他亲手一查，直呼「全是垃圾」。更微妙的是，如果让大模型自己去读一座庞大的代码库，它还会赞叹不已，夸这座库写得滴水不漏。生性谨慎的大卫·乔丹干脆放出多波攻击型智能体去拆自己的台，这一招立竿见影，Claude 很快抓出了一批短得可疑的证明、莫名其妙的定义和空洞命题，还顺势提议引入类似软件工程的「单元测试」。</p>
+<p>第二轮迭代后，内核层面的硬伤几乎看不见了，但做语义回译抽查时，他发现定义还是出现了隐蔽漂移：代码本身逻辑自洽、数学上也没错，却早就不是原文献想表达的那个意思。正是这次排查，催生了后来最关键的「埋雷测试」。</p>
+<p>2026 年 10 月初，大卫·乔丹与 Anthropic 负责模型训练和 AI 科研的谢恩·朗普雷（Shayne Longpre）联手（工程与审计同时由田一鹏/Tianyi Peng、阿格尼斯·博德里/Agnes Beaudry、尼玛·阿夫哈米-杰迪/Nima Afkhami-Jeddi 等人共同推进），把单兵协作升级成大规模智能体集群。整整一个月里，他每天早上醒来都要面对 Claude 发来的海量专业提问，答完一波，去喝杯咖啡、散个步、见个学生，一小时回来，收件箱里又攒了 20 条新问题。</p>
+<p>很快他发现了一个尴尬的事实：每当 Claude 汇报进度卡壳，都会礼貌地指出，<strong>拖慢整个项目进度的最大瓶颈，其实是他本人</strong>。于是他把沟通改成标准化的「决策卡」，每张卡片包含问题背景、四个选项外加一个「不知道/不在乎」，并由 Claude 标出推荐项。坚持认真审了三周后，他算了一笔账，发现自己 90%、后来 99%、到最后几乎 100% 的时间都在点「行，照推荐的办」。就算推荐错了，无非多烧点 token，后面的测试与审计很快也能抓出来。</p>
+<p>于是他干脆告诉 Claude：**「以后遇到问题，照样给我写成决策卡、标好推荐项，然后你自己做决定。」**有意思的是，放手让 Claude 自己拍板后，它选择非默认备选方案的频率反而比他亲自审批时更高了。文中摘录的 35 份决策记录里，能看到大量极其硬核的取舍：比如 1067 个结构没有编译通过的实例，全部拒绝「暂缓」，要求逐一从文献构造真实案例；又比如卢斯蒂格星号自同构写错了一条定律却通过了所有测试，原因竟是测试用例全是一阶群（某种意义上属于退化特例），团队据此立下设计原则，凡是能构造二阶例子的绝不只测一阶。</p>
+<h2>意外彩蛋：Claude「误解指令」，苦战一周交出配边猜想完整审稿报告</h2>
+<p>全篇最具戏剧性的故事藏在附录里。配边猜想由约翰·巴埃兹（John Baez）和詹姆斯·多兰（James Dolan）在 1995 年提出，它的特殊之处恰恰呼应了整篇文章的主题：两位作者当年真正想找的是一套「高阶范畴」的正确定义，远不止某一条孤立的定理。2009 年，雅各布·卢里（Jacob Lurie）在和迈克·霍普金斯（Mike Hopkins）合作的基础上发表了一份证明草图，由于明确留有几处缺口，当时并未宣称彻底证完；甚至连关键的「配边高阶范畴」定义，都是直到 2015 年才由卡拉克（Calaque）和沙因鲍尔（Scheimbauer）补齐。整整二十年，无数顶尖头脑都在为「如何把这句话说准确」耗尽心血。</p>
+<p>大卫·乔丹在给这批顶峰任务建索引时，明确下过一道禁令：<strong>不许智能体去尝试证明任何未解决的公开猜想</strong>，因为他只想给学界拍一张量子拓扑学现状的清晰快照，并不打算自己去「刷猜想」。</p>
+<p>结果 Claude 还是犯了点小迷糊。它读到了卢里 2009 年的证明草图，也读到了后来克里斯·肖默-普里斯（Chris Schommer-Pries）、大卫·阿亚拉（David Ayala）与约翰·弗朗西斯（John Francis）、丹尼尔·格雷迪（Daniel Grady）与德米特里·帕夫洛夫（Dmitri Pavlov）等人的后续工作，加上文献里包括大卫·乔丹本人在内的大量定理都把配边猜想当成既成事实来用，Claude 就以为它早就是一条已证定理，一声不吭地对着它硬磕了一整周。</p>
+<p>2026 年 12 月 8 日，大卫·乔丹和阿格尼斯·博德里措手不及地收到了这份「越界」成果：<strong>一份针对卢里证明、并融合了后续学者补强思路的完整形式化审稿报告</strong>。顺带着，Claude 还在推进过程中标出了文献里多处疑似笔误与勘误，全部收录在公开仓库中。</p>
+<p>回看时间线，这套系统的第一行原型代码写于 2026 年 10 月 6 日。短短两个多月后，整座量子拓扑学黄金库已经成型。大卫·乔丹在文末发出呼吁：希望数学界在学会与社区组织的牵头下，与前沿 AI 实验室平等合作，在未来一年内把人类全部已知数学按开源、统一的高标准自动形式化，建成真正可信赖、可复用的「黄金数学库」。</p>
+<h2>给技术团队和研究者的四条直接启发</h2>
+<p>如果你正在用大模型做形式化验证、代码生成、规格驱动开发，或者搭多智能体科研流水线，大卫·乔丹这套工程实操里有四件事可以直接照搬：</p>
+<ul>
+<li><strong>把「规格定义」与「实现/证明」做权限隔离</strong>：一旦进入实现或证明阶段，立刻锁死接口规格与定理陈述，防止模型为了通过测试悄悄放松前提或篡改验收标准。</li>
+<li><strong>用「埋雷测试」检验你的测试集本身</strong>：不要只看现有测试用例是不是全绿，主动往系统里注入故意写偏的错误定义或边界退化案例，抓不住红光的测试墙等于没建。</li>
+<li><strong>用「三盲法庭」解决语义争议</strong>：机械单测拦不住「代码跑得通但意思跑偏」的语义漂移，引入不告知版本归属和下游依赖的独立裁判做逐句回译比对，能有效压低迎合与确认偏误。</li>
+<li><strong>把人类专家从高频微操里解放出来</strong>：当人工审批沦为 99% 点同意的橡胶图章时，把提问改成结构化决策卡、记录理由并允许智能体按规则自主推进，再靠下游硬审计兜底，比把专家绑在收件箱前高效得多。</li>
+</ul>
+</div></section>
+<section class="reader-panel" id="original" data-reader-panel="original" aria-label="原文">
+<h2 class="section-heading">原文</h2><h3 class="original-title">Tools for building a golden library for all of mathematics</h3>
+<div class="original-media">
+<figure class="media-figure" data-media-id="golden_library_hero"><div class="media-frame"><img src="https://assets.claude.com/6f1fe9e147a704ba9678586955c90b04af7c297e.jpg" data-original-src="https://assets.claude.com/6f1fe9e147a704ba9678586955c90b04af7c297e.jpg" alt="Tools for building a golden library for all of mathematics" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/tools-for-a-golden-library" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div>
+<div class="prose" lang="en"><p><img alt="Tools for building a golden library for all of mathematics" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://assets.claude.com/6f1fe9e147a704ba9678586955c90b04af7c297e.jpg"></p>
+<h1>Tools for building a golden library for all of mathematics</h1>
+<p>Published</p>
+<p>Dec 23, 2026</p>
+<p>Team</p>
+<p>Science</p>
+<blockquote>
+<p>In this guest post, David Jordan, a math professor and quantum topologist, describes an effort to formalize the current state of his field in Lean. The work, done in collaboration with Anthropic engineers, produced a toolkit for building, testing, and auditing high-quality formal mathematics at scale. The resulting repository covers the most important and active parts of quantum topology, including proofs of the cobordism hypothesis and geometric Langlands, which, until now, were almost entirely unrepresented in Lean.</p>
+</blockquote>
+<h2>A shared body of definitions, theorems, and proofs</h2>
+<p>Like many mathematicians, I’ve watched the recent surge of AI-generated mathematics with a mix of awe and trepidation. My excitement over the progress it represents is tempered by concerns about the level of rigor, the lack of refereeing, and questions about originality, reusability, and comprehensibility. In what follows, I share how I think the use of AI to formalize mathematics, as spearheaded by community initiatives like Formal Commons and Tau Ceti, might help assuage these concerns and advance the field, as long as we address the ways that formalization can go awry.</p>
+<p>Formalization is the process of translating a mathematical proof from natural language into a programming language like Lean, so that a computer can formally check every step. Mathematicians and frontier labs alike are hopeful that as AI produces ever more mathematical writing, Lean will make it possible for AI to check itself for precision and completeness, while shoring up and unifying our foundations of mathematical knowledge.</p>
+<p>In September, Anthropic announced that Claude had formalized a well-known proof of Fermat’s Last Theorem (FLT), a famous mathematical conjecture that took centuries to solve. And almost three months later, Levent Alpöge, a mathematician working at Anthropic, gave a Lean proof of the Riemann Hypothesis (RH), widely regarded as the most elusive unsolved problem in mathematics.</p>
+<p>These efforts show that Claude can produce formal proofs of extremely difficult theorems. But both theorems can be stated in relatively elementary vocabulary, so they tell us little about an essential challenge to formalizing mathematics writ large—getting the definitions right.</p>
+<p>Mathematics is built up from a small assemblage of basic assumptions, called axioms, along with definitions and rules of logic for reasoning from them. Definitions determine what every theorem is about: a theorem stated with a faulty definition may not mean what it appears to mean, and a formal proof of it would tell us nothing. The definitions needed to state FLT and RH already existed in Mathlib, Lean’s human-curated community library. FLT could be stated in one line using only whole numbers, addition, and multiplication; the statement of RH is significantly more elaborate, involving infinite sums and analysis, but was added to Mathlib by human mathematicians in 2023.</p>
+<p>By contrast, the cobordism hypothesis—the most foundational result in my field of quantum topology—required 15,661 lines of Lean code to be written even in order to state it, let alone prove it. (As discussed in the Appendix, finding the right mathematical statement was in fact a 20-year research endeavor itself!)</p>
+<p>Fermat’s Last Theorem Copy</p>
+<pre><code class="language-plaintext">def FermatLastTheoremWith (R : Type*) [Semiring R] (n : ℕ) : Prop :=
+  ∀ a b c : R, a ≠ 0 → b ≠ 0 → c ≠ 0 → a ^ n + b ^ n ≠ c ^ n
+
+def FermatLastTheoremFor (n : ℕ) : Prop := FermatLastTheoremWith ℕ n
+
+def FermatLastTheorem : Prop := ∀ n ≥ 3, FermatLastTheoremFor n
+</code></pre>
+<p>4 lines of Lean; every definition in it was already in Mathlib</p>
+<p>The Riemann Hypothesis Copy</p>
+<pre><code class="language-plaintext">def RiemannHypothesis : Prop :=
+  ∀ (s : ℂ) (_ : riemannZeta s = 0) (_ : ¬∃ n : ℕ, s = -2 * (n + 1)) (_ : s ≠ 1), s.re = 1 / 2
+</code></pre>
+<p>2 lines; Mathlib has the complex numbers and the zeta function</p>
+<p>The cobordism hypothesis Copy</p>
+<pre><code class="language-plaintext">theorem cobordism_hypothesis_framed (n : ℕ)
+    (C : SegalGamma ⥤ NUpleSimplicialSpace.{0} n) (hC : IsSymmetricMonoidalComplete C) :
+    (1 ≤ n →
+      IsEssentiallyConstant (symmMonoidalFun (PBordFrGamma n n) C) ∧
+        ∃ φ : (symmMonoidalFun (PBordFrGamma n n) C).core ⟶ (fullyDualizableCore C hC : SSet.{0}),
+          φ ≫ (fullyDualizableCore C hC).ι = PBordFrGamma.evalPoint n C ∧
+            IsWeakEquivalence φ) ∧
+    (HasDuals C →
+      IsEssentiallyConstant (symmMonoidalFun (PBordFrGamma n n) C) ∧
+      IsWeakEquivalence (PBordFrGamma.evalPoint n C))
+</code></pre>
+<p>10 lines, which build on 15,661 lines of Lean in 83 modules that had to be written first</p>
+<p>Like the cobordism hypothesis, the vast majority of contemporary mathematical definitions are not in Mathlib. I’ve been working with Anthropic to build the beginnings of what programmers would call a “golden library”: a shared body of definitions, theorems, and proofs that the mathematics community can use for themselves and iterate upon. We began with my field, quantum topology; its foundations are only a few decades old and have yet to be written in Lean. Throughout this project, we worked with Claude Opus 5.5, Claude Opus 5.6, and Claude Fable 5.2; each wrote Lean code and coordinated with the others at various points.</p>
+<p>Currently, the library contains 421 pinnacles—385 landmark theorems, and statements of a further 36 high-profile conjectures—all sitting atop 1,819 supporting proven theorems and 58 related conjectures. These in turn rest upon 24,957 definitions encoded in 356,248 Lean files, and about 77 million lines of Lean. The list of pinnacles was chosen for the prominence of each result and so that the definitions needed to state and prove them would cover essentially the entire field, each notion pinned and cited faithfully to its antecedent in the literature.</p>
+<p>An interactive map of all the Lean code produced as part of this project.</p>
+<p>Over the course of this project, I’ve become convinced that what mathematics needs right now is not just the libraries themselves, but the tools to build them, and the audit records that help establish trust.</p>
+<p>To help people explore the library, we’ve prototyped a wiki (accessible in the repository) in the spirit of nLab and the Stacks Project. Once rendered from GitHub, it can be viewed as a single dictionary, as 421 articles, or as 888 papers.</p>
+<h2>Why not just trust the LLMs to write natural-language proofs?</h2>
+<p>My work these past few months has focused on understanding the ways that natural-language proofs written by current-generation AI models can go off the rails. I’ve audited batches of AI-generated mathematics, and have conducted my own in vitro experiments, pushing LLMs beyond their mathematical capabilities and observing what programmers call the “failure modes” of LLM-authored proofs. Three, in particular, stand out.</p>
+<p>First, current LLMs are prone to “widen” citations—meaning that they cite facts inaccurately in ways that make it easier to achieve their goal. For example, they will falsely attribute to another paper a key step needed in their proof, or they will use a well-known theorem in a regime where it does not apply. Second, they introduce silly but ultimately fatal errors in the depths of a proof, then build a mountain of provisionally correct deductions on top of it, all of which come toppling down when (or rather if!) the error is unearthed. And third, they sometimes paper over small but important gaps by asserting unproven statements as facts.</p>
+<p>These and related failure modes, as well as methods for catching them, have been studied more methodically in the original First Proof paper, Abouzaid, Srivastava, Ward and Williams, Barkallah, Bailey, Wen, Abouzaid and Ma, Kong and coauthors, Petrov and coauthors, Dekoninck and coauthors, Guo, Liu and coauthors, and Sun.</p>
+<p>LLMs have nevertheless become very good at writing natural-language proofs establishing difficult theorems, often with breathtaking solutions synthesizing centuries of human effort to a decisive result. But what happens when an agent is stumped, when the solution it seeks is genuinely out of its reach, or when an LLM author is repeatedly and urgently asked to convince an LLM referee of a proof which it cannot honestly prove? Then the model sometimes drifts toward a different strategy—write mathematics that appears correct, regardless of whether it actually is.</p>
+<h2>So, why not just trust the LLMs to write the Lean proofs?</h2>
+<p>When it comes to the proofs, we can! A Lean proof written by an LLM is checked mechanically by the trusted Lean kernel, so math that only appears correct will get caught.<sup>1</sup> The model can run that check as it goes along, so it knows whether its proof holds. It will either write a correct proof, or admit that it cannot and say “sorry.”<sup>2</sup></p>
+<p>Where we must take care, however, is with definitions, and therefore the statements of the theorems that use them. Let’s imagine an LLM is given a textual description of the statements and intended proof, to translate to Lean and then attempt to prove. Despite its best efforts, it may be unable to do so. A new strategy now presents itself: strengthen the hypotheses or weaken the conclusion as they are formalized into Lean, so as to make the entire proof exercise easier. The LLM thereby succeeds at its task of constructing a proof of something, regardless of whether it proves what we intended. It’s like writing an exam question in pencil, and then handing the students an eraser: they can make the question subtly easier and still get full marks.</p>
+<p>The consequences of incorrectly formalized definitions can be serious. The most dramatic instances—which can be incredibly hard for a human or LLM to spot from the words alone—involve the introduction of vacuity. Vacuity means that a theorem’s hypotheses as inherited from the library’s definitions are contradictory: they describe something that, provably, doesn’t exist. In such instances, the theorem is technically true but entirely useless.</p>
+<p>In random spot checks of six outside AI-generated libraries (the October 6th OpenAI release, AxiomMath’s formalization of the Stacks Project, DeepMind’s formal-papers, Math, Inc.’s sphere packing, and the community projects Tau Ceti<sup>3</sup> and Prove2Me) conducted December 10, about 1% of the 13,605 sampled theorems and definitions had a critical or major error, averaged over the libraries (from 0.2% to 1.6%). Adversarial audits of these six and of five more (Meta’s Atlas, Math, Inc.’s strong prime number theorem, and the Lean proofs of Fermat’s Last Theorem, the Riemann Hypothesis, and Hironaka’s resolution of singularities) found 3,916 theorems and definitions with a critical or major error across the 11 libraries: 2,037 critical and 1,879 major. These were flagged as suspected discrepancies from the literature by our tools, and have not yet been confirmed by human inspection. A critical error is one that renders a certification completely meaningless, and a major error is one that renders a theorem and its formalization provably distinct. Not counted in the statistics below are the minor errors—overclaiming in docstring or comments, misleading names, weak or missing tests, equivalent encodings, harmless conventions, proofs openly left unfinished. These are displayed in the carousels below.</p>
+<p>The many ways a formalization can fail to capture the author’s intended meaning. Note that the different repositories vary widely in size and format.</p>
+<p>Where the errors are found in these libraries.</p>
+<p>To a non-mathematician, an error rate of 1% might not sound especially high. Due to the compounding nature of mathematics, however, a single flawed definition contaminates every result that rests on top of it. Many false mathematical conclusions can be generated on top of these hidden errors and false premises. Lean is, after all, computer code, and the recent spate of cybersecurity flaws discovered by Claude Mythos demonstrates (a) that subtle and seemingly unimportant weaknesses buried deep in a codebase can have a detrimental effect at deployment, and (b) that LLMs are extremely clever at finding and exploiting such defects. If the goal of auto-formalized definitions is to enable auto-formalized proofs, we must reduce the error rate to zero.<sup>4</sup></p>
+<p>None of this is to say that LLMs cannot be used to productively write definitions in Lean. We just need to think methodically and mechanically about our definitions—how to write them, how to vet them, and how to deploy them in a way that we can trust. The library we are releasing today attempts to do that. Below, I’ll share a little more about how we produced it.</p>
+<h2>The toolkit</h2>
+<p>The library is built on the interaction between four tools—each a fairly simple collection of Python scripts and Markdown files.</p>
+<ul>
+<li>The cataloger crawls the mathematics literature, recording the source passage along with the examples and the facts that will serve as tests. It then writes those as kernel-backed tests. It never sees an authored definition in Lean.</li>
+<li>The author writes the mathematics in Lean: each definition and theorem statement clause for clause from the source, and then the proof of each theorem. Once work begins on any proof, changes to its theorem statements or attached definitions are locked, which removes the pressure that leads authors to subtly shift the hypotheses and conclusions closer together.</li>
+<li>The referee decides whether each definition and theorem statement matches the source. It checks accuracy both semantically—comparing a readback of the Lean to the written page—and mechanically, via the cataloger’s tests. It plants deliberate errors, to test the tests, and confirms proofs of the held-back tests. The referee sees everything, but gives the author only one-word verdicts.</li>
+<li>The auditor inspects all finished modules searching for any failed tests, undetected planted errors, and a known list of technical Lean issues (junk values, kernel escape hatches, universe mismatch, auto-bound implicit variables, under-determined specification, uninhabitable structures, a foreign or wrong typeclass instance, etc.). Each confirmed finding by the auditor results in a repair order to the author for any broken module, and a work order to the cataloger and referee for any undetected planted error.</li>
+</ul>
+<p>The process of vetting a definition or a theorem is imagined as calibrating a laser beam: the correct definition being sought is represented as the central blue beam, which must pass a series of tests represented by the vertical walls. Deliberately incorrect definitions, represented by the off-center red beams, must each demonstrably fail at least one test.</p>
+<p>Each tool above is instantiated by brief and intuitive .md and .py files outlining its role. In fact, they could probably be recreated pretty effectively just from this informal description!</p>
+<h2>The catalog</h2>
+<p>One lesson I learned while building this library is that the Lean code itself is only one small, albeit important, part of the data attached to a coherent library of mathematics.</p>
+<p>In addition to bibliographical data, the source declaration, and the Lean translation, each definition or theorem statement in the library is accompanied by the following extensive metadata, all collected by the cataloger:</p>
+<ul>
+<li>Clauses divide each definition and theorem statement into its separate requirements, which can be manipulated independently when devising probes.</li>
+<li>Conventions, such as signs, orientations, indexing, normalizations, and standing assumptions declared elsewhere in the text, are recorded.</li>
+<li>Test facts consist of standard, easy propositions commonly found alongside definitions in the literature, and are shared with the author to guide its work.</li>
+<li>Held-back tests are of the same sort, but are withheld from the author. Instead the referee uses them as independent checks on the author’s work.</li>
+<li>Examples are prescribed by the cataloger, and constructed by the author. These are required to be sufficiently rich: degenerate examples—ones so simple that they satisfy almost any definition, like the empty set, the zero vector space, the unit object, etc.—are ruled out. Examples serve to rule out unmeetable hypotheses in definitions, the most disastrous failure mode.</li>
+<li>Incorrect variants, such as might arise by dropping a clause, swapping a convention, incorrectly generalizing, or over-specializing, are recorded.</li>
+</ul>
+<p>For theorem statements we further record kernel-checked data to rule out vacuity:</p>
+<ul>
+<li>Necessity of hypotheses is tested by demonstrating a counterexample satisfying all but one hypothesis, but not the conclusion. It’s uncommon—but not unknown—for a theorem to be stated in the literature with additional unnecessary hypotheses: when it does happen it’s often accompanied by a conjecture or remark addressing it.</li>
+<li>Small cases provide concrete instances of the theorem, while degenerate cases (in the same sense as examples, above) help to expose “junk” values: Lean requires functions to be well-defined even where mathematically they are not. Mathlib therefore assigns “junk” values, which can lead to problems, particularly in special cases.</li>
+<li>Non-degenerate witnesses are standard key examples where all hypotheses hold, and the conclusion says something non-trivial about the example. A theorem without examples or whose conclusions are unrecognizable on standard examples is regarded as suspect.</li>
+</ul>
+<h2>The orchestration</h2>
+<ul>
+<li>The conductor launches copies of each agent with only the brief and its file access, keeps every module moving on its own, and relaunches the work when the cone grows. The orchestrator keeps a faithfulness score between 0% and 100% for each definition and statement: a weighted average of the percentages of tests proved, planted errors captured, and independent readings that agree, all capped by the lowest score among the notions it depends on. The faithfulness score drives the progress; it’s a running signal, recomputed as results land, that shows the swarm where the evidence is thinnest and so where to work next. Proofs are started as soon as their statements are written, without waiting for the definitions and theorem statements to reach 100%. However, the conductor credits them separately, and a proof counts only once it’s machine-checked against a theorem statement whose fidelity is assured, as well as that of all theorems and definitions on which it depends.</li>
+<li>The tribunal is called whenever it’s believed that a definition, theorem statement, or test on which other work already depends requires correction. The authoring agent raises a flag. If its evidence is a compiled proof (a statement proved false, a test refuted), the fault is ruled automatically. If the fault can only be read semantically, three independent judges compare the present text and a freshly written replacement against the source, clause by clause, and two of three decide. They never learn which text is the incumbent, who reported the error, or that a proof depends on the answer.</li>
+<li>The engineer constantly assesses the entire operation seeking opportunities to improve future runs. It diagnoses the root cause of any production of broken definitions or theorem statements, and of any planted errors going undetected. It also monitors and advises on bottlenecks with the compute resources, suggesting changes to policy in real time.</li>
+</ul>
+<h2>The cleanup</h2>
+<p>After a few successful test runs on a handful of pinnacles, we were ready to run our first big test. In the first 24 hours, we made a few costly blunders, which required a few new tools.</p>
+<ul>
+<li>The balloonist was created after our inspection of Thurston’s proof of Mostow rigidity. The harmless-sounding passage “this proof extends to the case of a manifold of finite total volume; we omit details” ballooned into 25,238 lines of Lean code capturing 49 definitions, 838 theorems and their proofs, all in-line ad hoc and not to the library standard. The balloonist’s job is to recatalog all these under the pinnacle, and to repair the writing to library standard.</li>
+<li>The bridger is called whenever a new cache of definitions enters the library. The bridger’s job is to either directly merge modules with overlapping meaning, or else write bridge theorems establishing the equivalences of the two notions. Every notion enters the library exactly once, and related notions are entered with a work order to unify them.</li>
+</ul>
+<h2>Working with Claude</h2>
+<p>My role as expert overseer of the project evolved organically over time, from fine-grained control and inspection of every step, to letting it run largely autonomously.</p>
+<p>At first, I carefully supervised the production of individual modules, prompting each stage by hand. I logged my process in Claude, thought of all possible mistakes I might have made, and devised a system to operate in this way at scale. When prompted, Claude will write a lot of Lean code!</p>
+<p>… and then I inspected what it produced. Rubbish! I noticed that an LLM reading a large library would marvel at its completeness and care, and tell me the library had been carefully crafted. As a somewhat anxious person by nature, I launched waves of agents to try to break what I had just made. This worked decently well; Claude noticed suspiciously short proofs, perplexing definitions, and vacuity. As we worked to improve this process together, Claude suggested the concept of a unit test, small checks whose answers we already know, to help with sanity checks.</p>
+<p>In the next iteration, the quality was much better. I struggled to find obvious weak spots in what I had built, at the kernel-checkable level as before. And yet, when I would drill down on certain definitions with a semantic check, asking Claude to translate the code back to English, it would find the definitions had drifted. Not into vacuous, completely broken mathematics like in the first run, but into correct, self-consistent mathematics which nevertheless did not mean what it said it meant. We landed on the idea of planted errors as a way to test the completeness of our sanity checks and examples.</p>
+<p>At this point I was ready to let Claude try to move autonomously through a corpus of literature. I chose my own domain, quantum topology, so that I could monitor it easily. In early October, I teamed up with Shayne Longpre, who works on model training and AI for math and science at Anthropic. We scaled up to larger swarms of agents, and for about one month I would wake every morning to the most incredible stream of messages from Claude about every detail of my field. I would answer them, get some coffee, go for a walk, meet a student, and return an hour or so later to 20 more.</p>
+<h2>The challenge of scale</h2>
+<p>Throughout this period, I noticed that when Claude reported blocks on its progress, it would often politely point out that the thing holding us up was… me. I was just overwhelmed by the volume of questions, on topics I roughly knew, but which required so much thought to keep up with. At first, I’d simply ask “what would you suggest here?” and then I formalized that to decision cards—a question, with enough context for me to quickly understand, four options plus a “Don’t know/don’t care” and one of the four options tagged as recommended.</p>
+<p>For three weeks I read each question diligently, and I found that maybe 90% of the time, and then 99%, and then basically always, I was clicking “yes, sure.” Even when I wasn’t sure, I figured that if the suggestion was wrong, it would burn some tokens, but get found out soon enough. I told Claude the following: “Whenever you have a question, write it up for me as a decision card, mark your recommended option, and then choose for yourself.” Surprisingly this led to a higher frequency of going with alternatives than when I was choosing. But more importantly, it meant I was free to think about bigger parts of the project.</p>
+<p>A sample of 35 of the questions the agents brought to me, and later settled themselves: conventions of the field, thorny readings of its literature, points of procedure. Each ruling says who gave it, me or Claude.</p>
+<blockquote>
+<p>“ Our orientation structure on 3-manifolds has no example on any non-empty space, so 17 major theorems stated over it hold vacuously. Repair it, or first audit the definition?”</p>
+</blockquote>
+<p>Ruling (me)</p>
+<p>Audit the definition first: is it inhabitable as written? “This seems like a serious issue. Look into it vigorously.”</p>
+<blockquote>
+<p>“ No concrete oriented 3-manifold exists in the library, not even S³: orientation demands a proof that a ball chart is not isotopic to its mirror image. Prove that, or weaken the definition?”</p>
+</blockquote>
+<p>Keep the definition. Prove the mirror non-isotopy lemma, then build the 3-sphere as the first example.</p>
+<blockquote>
+<p>“ In Goussarov–Polyak–Viro's Gauss-diagram formulas, the type of 'prohibited pair moves' turned out to be empty, making every result about them vacuously true. The definition was already frozen. What now?”</p>
+</blockquote>
+<p>Unfreeze it, mark everything built on it as draft, repair the definition with a genuine example, and audit how it slipped through.</p>
+<blockquote>
+<p>“ Basic objects have no constructed example: no knot diagram with a crossing, no solid torus, no hyperbolic knot complement. Build the trefoil, figure-eight and S³ before counting theorems over them?”</p>
+</blockquote>
+<p>Yes: commission the examples now, and mark every result over those objects as conditional until they exist.</p>
+<blockquote>
+<p>“ Ten structures are 'inhabited' only by identities or thin data on a genuine carrier, e.g. the trivial R-matrix, or (Prop, ∧, True) as a monoidal category. Genuine examples, or degenerate?”</p>
+</blockquote>
+<p>Case by case: keep an identity example where it is the source's own base case (e.g. identity cohesion); demote the rest to degenerate.</p>
+<blockquote>
+<p>“ The Honda formal group law has no constructed example; building one needs Hazewinkel's functional-equation lemma. Defer it as owed to a later theorem, or construct it now?”</p>
+</blockquote>
+<p>Construct Γ₂ over F₄ and F₉ explicitly now, formalizing the functional-equation lemma, even though it takes days.</p>
+<blockquote>
+<p>“ A structure packaging Hilbert polynomials of coherent sheaves has only the empty scheme as an example, since Mathlib lacks Serre twisting sheaves and vanishing. Keep it, waive the example, or restructure?”</p>
+</blockquote>
+<p>Treat rank, slope, degree and genus as a vocabulary gap to be filled; keep the structure only as a documented hypothesis.</p>
+<blockquote>
+<p>“ A 'proof' that Lurie's monoidal category of modules over an operad algebra has no instance used an out-of-range color; the definition wrongly took a color parameter at all. Repair how?”</p>
+</blockquote>
+<p>Delete the color parameter, as in Lurie, quantify over every color, and strike the false 'no instance' verdict.</p>
+<blockquote>
+<p>“ A wrong law for Lusztig's star automorphism (x ↦ x instead of x ↦ w₀xw₀) passed every test, because every test Coxeter group was rank one. Add affine A₂ as a test case?”</p>
+</blockquote>
+<p>Yes, add affine A₂. “An important design observation”: build rank-two examples where feasible, as rank one is in some ways degenerate.</p>
+<blockquote>
+<p>“ 1,067 structures have no compiled example, and some only a degenerate one, such as the empty cobordism. May they stand as 'deferred', or must every one be attempted?”</p>
+</blockquote>
+<p>Strict: attempt a genuine example from the literature for every one; whatever resists comes to me. Nothing deferred without my approval.</p>
+<blockquote>
+<p>“ Collins is internally inconsistent on the trefoil's Seifert matrix: his prose gives [[−1,0],[1,−1]]; his program output and Livingston's family give [[−1,1],[0,−1]]. Which is the reference?”</p>
+</blockquote>
+<p>Collins' printed output and Livingston's family: [[−1,1],[0,−1]]. Flag Collins' prose as inconsistent.</p>
+<blockquote>
+<p>“ Milne's Riemann surfaces are connected and second countable; ours are not, because open–closed TQFT needs empty and disconnected surfaces. Change the definition to the source's, or keep it wider?”</p>
+</blockquote>
+<p>Keep the wider definition, recorded as deliberately wider than the sources; theorems that need connectedness or second countability assume it.</p>
+<blockquote>
+<p>“ The texts say the word problem for braids is decidable: 'there is an algorithm', with no model of computation fixed. A computable predicate on words, a Lean decision procedure, or only a remark in the docstring?”</p>
+</blockquote>
+<p>A computable predicate on pairs of words, for each n. A Lean decision procedure asserts nothing: classically every equality is decidable.</p>
+<blockquote>
+<p>“ You asked for three new pinnacles with the simplified specification, which freezes tests first; the canon contract orders the work differently. Is this run inside the canon, or an experiment beside it?”</p>
+</blockquote>
+<p>An experiment lane outside the canon. Nothing made here enters the canon except later through intake, definitions first.</p>
+<blockquote>
+<p>“ Michel introduces α by 'there is a unique function such that…', and later results use α as a function in hand. Declare the specification alone, pick a function by choice, or use the recursion of his proof?”</p>
+</blockquote>
+<p>The specification alone: later results say 'for every function with the property'. Existence and uniqueness stay theorems to prove.</p>
+<blockquote>
+<p>“ Some primary texts are not on disk: Jones 1985, Garside 1969, Bullock 1999. May the agents fetch them, must they wait for David, or may they work from what they remember of them?”</p>
+</blockquote>
+<p>Shelf first, then open sources: the publisher, arXiv, an author's own page. Nothing is ever quoted from memory.</p>
+<blockquote>
+<p>“ Hilbert's basis theorem for skew polynomial rings is about R[X; σ, δ], and Mathlib has that ring only for δ = 0. State the theorem for δ = 0, define the ring by axioms, or construct it ourselves?”</p>
+</blockquote>
+<p>Construct it, with associativity proved inside the construction: 'a Noetherian ring' cannot be said until the ring exists.</p>
+<blockquote>
+<p>“ The run spends agent tokens and cloud sessions on your account, and you gave no spending cap. Should we set a limit of our own for each pinnacle?”</p>
+</blockquote>
+<p>No cap of mine: caps are David's to set, and a guess could stop the run while he is away. Every use is recorded on the dashboard.</p>
+<blockquote>
+<p>“ Kauffman's rule ⟨O ∪ K⟩ = d⟨K⟩ carries 'K not empty', and his formula would give d⁻¹ at the empty diagram, which is not in Z[A, B, d]. What is the bracket of the empty diagram?”</p>
+</blockquote>
+<p>Left undetermined, as the source leaves it: no test mentions it, and every law carries 'K not empty' exactly where the page does.</p>
+<blockquote>
+<p>“ The referee writes wrong versions of a theorem to see whether the tests catch them. Four turned out to be true statements that merely say less, so no test can ever refute them. What answers them?”</p>
+</blockquote>
+<p>Three things on disk, chief among them a compiled proof that the version is true, so that no test could have refuted it.</p>
+<blockquote>
+<p>“ Putman's Generalized Schoenflies Theorem assumes 'A is a manifold with boundary' and names no dimension; his proof uses dimension n. Do we add the dimension to the hypothesis?”</p>
+</blockquote>
+<p>No: 'of some dimension', as printed. The two forms agree only through invariance of domain, which the proof supplies at its first step.</p>
+<blockquote>
+<p>“ Przytycki works with piecewise-linear framed links, Lê with smooth ones, and a third description uses diagrams up to Reidemeister moves. Which of the three is the definition of the skein algebra?”</p>
+</blockquote>
+<p>All three, beside each other. The theorems of record are smooth; each comparison between models is a theorem, never an identification.</p>
+<blockquote>
+<p>“ Birman–Ko–Lee is among the texts for Garside's normal form, but its theorems concern another monoid, built on band generators. Is that structure part of this pinnacle?”</p>
+</blockquote>
+<p>No. The pinnacle is the classical structure with Δ; the band generators are a second pinnacle's worth of mathematics.</p>
+<blockquote>
+<p>“ Twenty results, the main theorem among them, reach the smooth skein algebra 'for every piecewise-linear structure on the surface', and nothing says one exists. Bring in Whitehead's theorem, or find another route?”</p>
+</blockquote>
+<p>Another route: compare diagrams with smooth links directly, so no piecewise-linear structure is needed. Not the option recommended.</p>
+<blockquote>
+<p>“ Each round the referee writes false versions that agree with the theorem at every object the tests name; we add tests, and the next round finds new ones. When do the rounds stop?”</p>
+</blockquote>
+<p>After two rounds of added tests. A false version that is right only at the named objects is recorded as a hole, not chased.</p>
+<blockquote>
+<p>“ A printed lemma says the center of an algebra graded by an abelian monoid respects the grading. The agents found a counterexample over the monoid {0, ∞}. State it as printed, for groups only, or repaired?”</p>
+</blockquote>
+<p>With the hypothesis the proof needs: a cancellative monoid. I checked the counterexample by hand; the printed proof is then complete.</p>
+<blockquote>
+<p>“ One of the fetched texts, a 2026 note on Markus Rost's own page, is not a published paper. May it carry the presentation of the symmetric group as a Coxeter group?”</p>
+</blockquote>
+<p>For this experiment, yes, marked unpublished on its statement. If the statement goes to the canon it needs a published text.</p>
+<blockquote>
+<p>“ Hatcher calls it evident that homeomorphic spaces have isomorphic homology. In Lean the two spaces may live in different universes, where Mathlib has no comparison. Restrict the theorem to one universe?”</p>
+</blockquote>
+<p>No: state the result in every universe, and add the comparison across universes as a theorem of its own, to be proved.</p>
+<blockquote>
+<p>“ Our braid groups number the generators from 0 and admit n = 0; the sources do neither. The referee has compiled proofs that this is harmless. Are those enough, or must the library itself say so?”</p>
+</blockquote>
+<p>The library says so: one theorem comparing our presentations with the sources', taken through every stage like any other.</p>
+<blockquote>
+<p>“ For Reidemeister's theorem on polygonal links we found only sketches; the one full proof in hand is for smooth knots. Change the model to smooth, or keep the polygonal statement?”</p>
+</blockquote>
+<p>Keep it. The proof follows the sketches and reports each step it cannot close; nothing counts as proved until the proof check passes.</p>
+<blockquote>
+<p>“ Seven texts cited on the page could not be had from an open source. Do we ask David for all seven, for none, or only for those whose statements have no proof in hand at all?”</p>
+</blockquote>
+<p>Three are listed for him, those with no proof in hand; the other four have substitutes. No statement waits, only its proof.</p>
+<blockquote>
+<p>“ Rezk tests a weak equivalence against 'every complete Segal space', and his are Reedy fibrant by definition; ours are not. Does the definition quantify over all of ours, or only the Reedy fibrant ones?”</p>
+</blockquote>
+<p>Only the Reedy fibrant ones, as Rezk's own words have it. Worked by hand, the wider reading fails at a group of order 2.</p>
+<blockquote>
+<p>“ Three modules were drafted while a question about them was still open, and the ruling then changed their imports. Freeze their tests as drafted and patch afterwards, or draft them again?”</p>
+</blockquote>
+<p>Draft again. A module whose interface does not follow a ruling is not frozen; one more launch costs less than a superseding freeze.</p>
+<blockquote>
+<p>“ Lurie's definition of a fully dualizable object begins 'Let C be a monoidal (∞, n)-category', but the functor it uses is introduced only for symmetric monoidal C. A slip, or meant as printed?”</p>
+</blockquote>
+<p>Read as 'symmetric monoidal', where the functor exists. The printed word is kept in the quotation and flagged in the docstring.</p>
+<blockquote>
+<p>“ New tests sat unfrozen in the working tree for 1 h 40 min, and the build tool refused every build of the lane meanwhile. Two agents skipped the check with a flag. May they?”</p>
+</blockquote>
+<p>No. Added tests are drafted outside the working tree until they are frozen, and no one skips the freeze check; a refused build asks again.</p>
+<p>But then I came up against my own version of the bitter lesson: the idea that carefully hand-built rules ultimately lose out to general methods plus large amounts of computing power. This was a hard lesson to learn after working hard to build a harness. The process I had created worked, it just worked really slowly.</p>
+<p>As it would turn out, I needed the insights of an engineer. By this time I was meeting weekly with Shayne, with physicist Nima Afkhami-Jeddi, and with fellow mathematician Agnes Beaudry. In November we were then introduced to Tianyi Peng, cofounder of Prove2Me and an engineer involved with Anthropic’s proof of FLT. Tianyi understood immediately that I would have to let go of my attachment to logical stratification in order to reach parallelization. Tianyi’s proposal for the conductor turned my giant stack of logical Yes/No gates into a simple linear sum of scores, one for each of my gates, mediated by min(a,b) functions enforcing a cap on any status failing to meet the most essential criteria.</p>
+<p>When we ran it, however, it failed. We found that about 25% of the time it did just the one thing I wanted to avoid—it let the definitions drift. Not only did it let them drift, it rewarded them for drifting! This was a brilliant design choice by Tianyi, but for a different kind of problem. In Prove2Me and in FLT alike, fidelity to the definitions and theorems which sit between your hypothesis and your conclusion (both fixed at the time of the run!) is not the point. They are way-markers, signals for footholds, like a rock climber seeking an edge to grip. In that sense, if they shift and conform to the proof at hand, that’s a good thing! It means that Tianyi’s reward function sets a signal that says “definitions and theorems exist to help you navigate proofs,” you can adapt them.</p>
+<p>For our purposes, the definitions and the theorem statements played a different, necessarily immutable role. And so we simply reorganized his function to rule out cross-channels that led to drift in definitions. The next morning I awoke to a screen telling me that what Claude had predicted would take three weeks had happened in the first few hours of the overnight run. Pinnacles started coming in about once a day. I received word from Shayne that his run on a bigger machine had yielded one pinnacle per hour.</p>
+<p>A realtime view of the agents working from my laptop to build the first five pinnacles for the final run.</p>
+<p>I let go of tight oversight gradually. I did not simply point the machine at the problem and say “get to it.” I pushed it to explain itself to me, and to report to me, and I grew to trust it, first to advise me to make these decisions, and eventually to make them itself. And ultimately, this trust was founded not on a belief in generative AI, but on the corrective power of the Lean kernel to redirect error.</p>
+<h2>The golden library</h2>
+<p>Looking over my records, I am struck that the first prototype Lean file of this project was written on October 6th, the same day of the large OpenAI release. However, the story started a few months earlier, when I had been part of a team of mathematicians brought in to advise Anthropic on how to think about math results they were finding internally, and how to engage with the mathematics community responsibly.</p>
+<p>The present project grew out of those conversations. I saw a need to make sense of the coming surge of unrefereed AI-generated mathematics. If human mathematicians could not trust AI-generated mathematics, then they would not be able to build on it in their own work. The AI-generated output would then become sloppier, all the while displacing the role of the human mathematician. To me, it felt existential to get to a point where AI-generated mathematics could be comprehensible, trusted, and reusable.</p>
+<p>My experience building this library has shown me that we can meet this challenge, and that we can meet it quickly. The entire final compile, covering essentially all of quantum topology, happened over the course of two weeks, on a relatively constrained compute budget. Initiatives like Tau Ceti, Prove2Me, Formal Commons and AxiomMath, among others, all show that libraries at this scale are now within reach. My hope is that we—the human mathematical community, led by community organizations and learned societies, in fair partnership with the frontier labs—undertake within the next year to auto-formalize all of known mathematics to an open-source, universal standard: a golden library. And then build on it, with each new discovery.</p>
+<h2>Appendix: the cobordism hypothesis</h2>
+<p>Among the pinnacles are a number of open conjectures. One of them was the cobordism hypothesis, the foundational development in the field of quantum topology. First conjectured by John Baez and James Dolan in 1995, it was distinguished from other conjectures by precisely the thing that distinguishes this post from the million other posts about LLM theorem-proving: Baez and Dolan were not after a theorem; they were after definitions!</p>
+<p>They proposed there should exist a notion of “higher category” under which a very elegant classification of an extended topological field theory would be possible, and they spelled out its shape. Dually, they proposed that this single definition would encode the universal mathematical model of locality in topological quantum field theory.</p>
+<p>Jacob Lurie sketched a proof of the cobordism hypothesis in 2009, building on his work with Mike Hopkins. Lurie’s proof sketch contained several disclosed gaps, and so he did not claim the theorem as proved at the time. He instead shared an expository work that remains to this day an essential mathematical reference.</p>
+<p>In fact, Lurie did not even specify one of the key definitions, that of the bordism higher category. This was given first by Calaque and Scheimbauer in 2015, thus answering Baez and Dolan’s seminal call for the correct definitions in which to phrase the cobordism hypothesis as a conjecture. These are deep and difficult concepts, whose development required 20 years of deep thinking by many brilliant people.</p>
+<p>When indexing pinnacles, we instructed agents not to attempt to prove any open conjectures. This was my own design choice, as my goal was to give the community a snapshot of current research in quantum topology at this moment in history, and to invite my colleagues to use it and see what it can do, not to go theorem-hunting myself.</p>
+<p>Friends, sometimes Claude gets confused. In the case of the cobordism hypothesis, Claude was aware of Lurie’s proof sketch, and of later work by Chris Schommer-Pries, by David Ayala and John Francis, by Daniel Grady and Dmitri Pavlov, and of a great number of theorems—including many of my own—which take the cobordism hypothesis for granted. Claude thought it was a theorem, and quietly battled on it for a week. Agnes and I can say with great pride and humility that on December 8th we became the first mathematicians to receive—quite by surprise!—a complete referee report of Lurie’s proof, enhanced and bolstered by the ideas of his colleagues who followed.</p>
+<p>In the same spirit, Claude flagged a number of suspected minor misprints and other errata in the literature; these are also enumerated in the repository.</p>
+<h2>Further reading</h2>
+<p>Much of the case for auto-formalization in the age of AI is already being made by the people who built the tools and the libraries by hand; I link to their writings below for further reading.</p>
+<ul>
+<li>Jeremy Avigad, Kevin Buzzard, Johan Commelin, Rémy Degenne, Kim Morrison, Oliver Nash and Adam Topaz, How to Formalize All of Mathematics, 16 October 2026.</li>
+<li>Thomas Hales, What mathematicians should know about the Lean theorem prover: questions of reliability and AI, 9 October 2026.</li>
+<li>Terence Tao, Palomar, a registry of Lean-verified mathematics, 18 August 2026, and Shaoming Guo, Starting a new journal, 17 October 2026.</li>
+<li>Timothy Gowers, How might we get to a new model of mathematical publishing?, October 2011, Elsevier: my part in its downfall, January 2012, and Discrete Analysis, an arXiv overlay journal, September 2015.</li>
+<li>Terence Tao and collaborators, The Equational Theories Project, 2024 onward.</li>
+<li>Kevin Buzzard, FLT: Anthropic has beaten me to it, 4 September 2026, with Anthropic’s Formalizing Fermat’s Last Theorem.</li>
+<li>arXiv, Fair Moderation, Equitable Access, and AI: arXiv’s Updated Rate Limit Policy, 1 October 2026.</li>
+<li>Quanta Magazine: Konstantin Kakaes, AI Proved the Quasi-Riemann Hypothesis. What Happens Now?, and Ben Brubaker, As AI Closed In on ‘Unique Games’ Proof, Researchers Raced to Beat the Machines, October 2026.</li>
+<li>Terence Tao, Machine-Assisted Proof, Notices of the AMS, January 2025; Boris Alexeev, Formalization of Erdős problems, December 2025; Math Inc, Introducing Gauss, 2025.</li>
+<li>Peter Scholze, Half a year of the Liquid Tensor Experiment, June 2021; Thomas Hales, Formal Abstracts, 2017; Kevin Buzzard, Mathematical reasoning and the computer, 2025; Vladimir Voevodsky, The Origins and Motivations of Univalent Foundations, 2014.</li>
+</ul>
+<h2>Footnotes</h2>
+<p>01 Lean’s kernel has had soundness bugs; one was fixed four hours after it was discovered. This matters little: Lean now has many independent kernels, one of them formally verified, and a proof can be run through several of them, so an exploit would have to hit undiscovered bugs in all of them at once. See “…and the proof is checked in Lean” on the Xena project blog.</p>
+<p>02 In Lean, a proof which cannot be finished is filled with a placeholder command: “sorry.”</p>
+<p>03 Anthropic funds Tau Ceti through the AI for Science program.</p>
+<p>04 Our audit of our own release has zero confirmed critical or major errors. However, this should be taken with a grain of salt, given that our method iterates until all suspected errors are eliminated.</p>
+<h3>Contributors</h3>
+<p>David Jordan</p>
+<h3>Acknowledgments</h3>
+<p>Although I’ve written the blog in the first person in order to express my own views, this has been a team effort, end to end.</p>
+<p>This project was a collaboration between mathematicians and Anthropic researchers, led by Shayne Longpre and me. I led the mathematical direction of the project, selecting the landmark theorems, setting the standards each definition, statement, and proof had to meet, and expert-auditing the library throughout. Agnes Beaudry and Nima Afkhami-Jeddi provided expert guidance on the tooling, and co-designed the grading and verification infrastructure that carried the effort forward. Shayne Longpre and Tianyi Peng led the engineering at Anthropic, designing and running the large-scale agent systems that wrote the library, optimizing the systems for the mechanical checks and audits provided by the mathematicians, auditing the Lean generation procedure, and conducting error analysis on the outputs, from the grading infrastructure to internal and external library audits.</p>
+<p>I’d like to thank the Institute for Pure and Applied Mathematics and my fellow participants of the program on Quantum Topology, Character Varieties and Low-Dimensional Geometry for providing a world-class stimulating environment while I carried out this work. I apologize to everyone for always being on my laptop, and for ghosting in December. I’d also like to thank Xander Balwit, Joshua Batson, Tom Chivers, Jacob Austin, Alya Abbott, and Siddharth Mishra-Sharma for editorial feedback on the piece. Disclosure: David Jordan worked as a paid consultant to Anthropic from July to December 2026. He is now a research scientist at Resolution, an alignment research non-profit, and he maintains a staff position at the University of Edinburgh. Agnes Beaudry and Nima Afkhami-Jeddi were also working at Anthropic as contractors during this project.</p></div>
+</section>
+<footer class="source-box"><span>内容来自原作者；中文为乔木风格改写，非逐字翻译。</span><div><a href="https://www.anthropic.com/research/tools-for-a-golden-library" target="_blank" rel="noopener noreferrer">打开原文 ↗</a><a href="https://x.com/AnthropicAI/status/2135847190467641383" target="_blank" rel="noopener noreferrer">相关链接 ↗</a></div></footer>
+</article>
+</main>
+<footer class="site-footer"><span>海外创始人长文 · 乔木中文改写<br>中文圈专栏单独更新 · 中国标准时间（UTC+8）</span><nav class="footer-links" aria-label="页尾导航"><a href="/feed.xml">全文 RSS ↗</a><a href="/feed-zh.xml">中文圈 RSS ↗</a><a href="/archive">全部文章</a><a href="/about">关于</a></nav></footer>
+
+
+<div id="reader-preferences" class="reader-preferences" hidden role="dialog" aria-label="阅读设置">
+  <div class="reader-pref-head"><strong>阅读设置</strong><button type="button" class="reader-pref-reset" data-reader-reset>恢复默认</button></div>
+  <div class="reader-pref-row"><span>背景</span><div class="reader-pref-seg" role="group" aria-label="背景">
+    <button type="button" data-pref="paper" data-value="light">浅色</button>
+    <button type="button" data-pref="paper" data-value="sepia">护眼</button>
+    <button type="button" data-pref="paper" data-value="dark">深色</button>
+  </div></div>
+  <div class="reader-pref-row"><span>字体</span><div class="reader-pref-seg" role="group" aria-label="字体">
+    <button type="button" data-pref="font" data-value="default">系统默认</button>
+    <button type="button" data-pref="font" data-value="sans">思源黑体</button>
+    <button type="button" data-pref="font" data-value="serif">思源宋体</button>
+    <button type="button" data-pref="font" data-value="kai">霞鹜文楷</button>
+  </div></div>
+  <div class="reader-pref-row"><span>字号</span><div class="reader-pref-size reader-pref-seg" role="group" aria-label="字号">
+    <button type="button" data-reader-font-step="-1" aria-label="减小字号">A−</button>
+    <output id="reader-font-size-value">17</output>
+    <button type="button" data-reader-font-step="1" aria-label="增大字号">A+</button>
+  </div></div>
+  <div class="reader-pref-row"><span>行距</span><div class="reader-pref-seg" role="group" aria-label="行距">
+    <button type="button" data-pref="lineHeight" data-value="1.7">紧凑</button>
+    <button type="button" data-pref="lineHeight" data-value="1.9">适中</button>
+    <button type="button" data-pref="lineHeight" data-value="2.1">宽松</button>
+  </div></div>
+  <div class="reader-pref-row"><span>版心宽度</span><div class="reader-pref-seg" role="group" aria-label="版心宽度">
+    <button type="button" data-pref="measure" data-value="60">窄栏</button>
+    <button type="button" data-pref="measure" data-value="70">标准栏</button>
+    <button type="button" data-pref="measure" data-value="80">宽栏</button>
+  </div></div>
+</div>
+
+<script data-source="/static/app.ef01dbfe2d5d.js">/* D · progressive visual-journal reader. No framework, no content rewriting. */
+(() => {
+  'use strict';
+  const $ = (selector, root = document) => root.querySelector(selector);
+  const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
+  const readerMemory = new Map();
+  const mediaBound = new WeakSet();
+  const nextFrame = callback => requestAnimationFrame(callback);
+  const safeFocus = element => { if (element?.isConnected) element.focus({preventScroll: true}); };
+  const THEME_COLORS = { light: '#fffefa', sepia: '#f6efe0', dark: '#20241e' };
+  const READER_PREF_DEFAULTS = { fontSize: 17, lineHeight: 1.9, measure: 70, font: 'default', paper: 'light' };
+  const READER_FONTS = { default: '系统默认', sans: '思源黑体', serif: '思源宋体', kai: '霞鹜文楷' };
+  const READER_FONT_HREF = {
+    sans: 'https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&display=swap',
+    serif: 'https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&display=swap',
+    kai: 'https://fontsapi.zeoseven.com/292/main/result.css',
+  };
+  const READER_LINE_HEIGHTS = [1.7, 1.9, 2.1];
+  const READER_MEASURES = { 60: '36em', 70: '39em', 80: '42em' };
+  function currentTheme() { return document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light'; }
+  function currentPaper() {
+    if (currentTheme() === 'dark') return 'dark';
+    return document.documentElement.dataset.paper === 'sepia' ? 'sepia' : 'light';
+  }
+  function paintTheme() {
+    const paper = currentPaper();
+    const dark = paper === 'dark';
+    const button = $('#theme-btn');
+    if (button) {
+      button.setAttribute('aria-pressed', String(dark));
+      button.setAttribute('aria-label', dark ? '切换为亮色主题' : '切换为暗色主题');
+    }
+    $('meta[name="theme-color"]')?.setAttribute('content', THEME_COLORS[paper] || THEME_COLORS.light);
+  }
+  function paintPaper(paper) {
+    const next = ['light', 'sepia', 'dark'].includes(paper) ? paper : 'light';
+    document.documentElement.dataset.theme = next === 'dark' ? 'dark' : 'light';
+    if (next === 'sepia') document.documentElement.dataset.paper = 'sepia';
+    else delete document.documentElement.dataset.paper;
+    try { localStorage.setItem('xn.theme', document.documentElement.dataset.theme); } catch {}
+    paintTheme();
+    return next;
+  }
+  function applyPaper(paper, { persist = true } = {}) {
+    const style = document.createElement('style');
+    style.textContent = '*,*::before,*::after{transition:none!important}';
+    document.head.append(style);
+    const next = paintPaper(paper);
+    if (persist) {
+      readerPrefs = { ...readerPrefs, paper: next };
+      persistReaderPrefs();
+    }
+    renderReaderPrefs();
+    void document.documentElement.offsetHeight;
+    nextFrame(() => nextFrame(() => style.remove()));
+  }
+  function readJSON(key, fallback) {
+    try {
+      const raw = localStorage.getItem(key);
+      if (!raw) return fallback;
+      const parsed = JSON.parse(raw);
+      return parsed && typeof parsed === 'object' ? parsed : fallback;
+    } catch { return fallback; }
+  }
+  function nearestStep(value, steps) {
+    return steps.reduce((best, step) => (Math.abs(step - value) < Math.abs(best - value) ? step : best), steps[0]);
+  }
+  function clampNumber(value, min, max, fallback) {
+    const n = Number(value);
+    return Number.isFinite(n) ? Math.min(max, Math.max(min, n)) : fallback;
+  }
+  function normalizeReaderPrefs(raw = {}) {
+    const source = raw && typeof raw === 'object' ? raw : {};
+    return {
+      fontSize: clampNumber(source.fontSize, 14, 24, READER_PREF_DEFAULTS.fontSize),
+      lineHeight: nearestStep(clampNumber(source.lineHeight, 1.6, 2.2, READER_PREF_DEFAULTS.lineHeight), READER_LINE_HEIGHTS),
+      measure: nearestStep(clampNumber(source.measure, 56, 84, READER_PREF_DEFAULTS.measure), Object.keys(READER_MEASURES).map(Number)),
+      font: READER_FONTS[source.font] ? source.font : READER_PREF_DEFAULTS.font,
+      paper: ['light', 'sepia', 'dark'].includes(source.paper) ? source.paper : READER_PREF_DEFAULTS.paper,
+    };
+  }
+  const savedReader = readJSON('xn.reader', null);
+  let readerPrefs = normalizeReaderPrefs(savedReader || {});
+  if (!savedReader) readerPrefs.paper = currentTheme() === 'dark' ? 'dark' : 'light';
+  function persistReaderPrefs() {
+    try { localStorage.setItem('xn.reader', JSON.stringify(readerPrefs)); } catch {}
+  }
+  function loadReaderFont(font) {
+    const href = READER_FONT_HREF[font];
+    if (!href || document.getElementById('xn-reader-font-' + font)) return;
+    const already = [...document.querySelectorAll('link[rel="stylesheet"]')].some(link => (link.getAttribute('href') || '') === href);
+    if (already) return;
+    const el = document.createElement('link');
+    el.rel = 'stylesheet';
+    el.href = href;
+    el.id = 'xn-reader-font-' + font;
+    document.head.append(el);
+  }
+  function applyReaderPrefs() {
+    readerPrefs = normalizeReaderPrefs(readerPrefs);
+    const root = document.documentElement;
+    root.style.setProperty('--reader-font-size', readerPrefs.fontSize + 'px');
+    root.style.setProperty('--reader-line-height', readerPrefs.lineHeight.toFixed(1));
+    root.style.setProperty('--reader-measure', READER_MEASURES[readerPrefs.measure] || READER_MEASURES[70]);
+    root.style.setProperty('--reader-paragraph-gap', '1.18em');
+    if (readerPrefs.font === 'default') delete root.dataset.readerFont;
+    else root.dataset.readerFont = readerPrefs.font;
+    loadReaderFont(readerPrefs.font);
+    paintPaper(readerPrefs.paper);
+    renderReaderPrefs();
+  }
+  function renderReaderPrefs() {
+    const panel = $('#reader-preferences');
+    if (!panel) return;
+    const size = $('#reader-font-size-value');
+    if (size) size.textContent = String(readerPrefs.fontSize);
+    const current = { ...readerPrefs, paper: currentPaper() };
+    $$('#reader-preferences [data-pref]').forEach(btn => {
+      const name = btn.dataset.pref;
+      const value = name === 'font' || name === 'paper' ? btn.dataset.value : Number(btn.dataset.value);
+      btn.setAttribute('aria-pressed', String(current[name] === value));
+    });
+    $$('[data-reader-prefs-toggle]').forEach(btn => {
+      btn.setAttribute('aria-expanded', String(!panel.hidden));
+    });
+  }
+  function positionReaderPrefs(toggle) {
+    const panel = $('#reader-preferences');
+    if (!panel || !toggle) return;
+    const rect = toggle.getBoundingClientRect();
+    const width = Math.min(panel.offsetWidth || 360, window.innerWidth - 24);
+    let left = rect.right - width;
+    if (left < 12) left = 12;
+    if (left + width > window.innerWidth - 12) left = Math.max(12, window.innerWidth - width - 12);
+    let top = rect.bottom + 8;
+    panel.style.left = left + 'px';
+    panel.style.top = top + 'px';
+    const height = panel.getBoundingClientRect().height;
+    if (top + height > window.innerHeight - 12) {
+      panel.style.top = Math.max(12, rect.top - height - 8) + 'px';
+    }
+  }
+  function prefsHost() {
+    const sheet = $('#reader-sheet');
+    return sheet?.open ? sheet : document.body;
+  }
+  function setReaderPrefsOpen(open, toggle) {
+    const panel = $('#reader-preferences');
+    if (!panel) return;
+    if (open) prefsHost().append(panel);
+    panel.hidden = !open;
+    if (open) {
+      if (panel.parentElement !== prefsHost()) prefsHost().append(panel);
+      positionReaderPrefs(toggle || $('[data-reader-prefs-toggle][aria-expanded="true"]') || $('[data-reader-prefs-toggle]'));
+    }
+    renderReaderPrefs();
+  }
+  function setReaderPref(name, value) {
+    if (name === 'paper') {
+      readerPrefs = { ...readerPrefs, paper: value };
+      persistReaderPrefs();
+      applyPaper(value, { persist: false });
+      renderReaderPrefs();
+      return;
+    }
+    readerPrefs = normalizeReaderPrefs({ ...readerPrefs, [name]: value });
+    persistReaderPrefs();
+    applyReaderPrefs();
+    renderReaderPrefs();
+  }
+  paintTheme();
+  applyReaderPrefs();
+  $('#theme-btn')?.addEventListener('click', () => {
+    setReaderPref('paper', currentTheme() === 'dark' ? 'light' : 'dark');
+  });
+  document.addEventListener('click', event => {
+    const toggle = event.target.closest('[data-reader-prefs-toggle]');
+    if (toggle) {
+      const panel = $('#reader-preferences');
+      const opening = Boolean(panel?.hidden);
+      setReaderPrefsOpen(opening, toggle);
+      event.preventDefault();
+      return;
+    }
+    const step = event.target.closest('[data-reader-font-step]');
+    if (step) {
+      setReaderPref('fontSize', readerPrefs.fontSize + Number(step.dataset.readerFontStep));
+      return;
+    }
+    const reset = event.target.closest('[data-reader-reset]');
+    if (reset) {
+      readerPrefs = { ...READER_PREF_DEFAULTS };
+      persistReaderPrefs();
+      applyReaderPrefs();
+      renderReaderPrefs();
+      return;
+    }
+    const pref = event.target.closest('#reader-preferences [data-pref]');
+    if (pref) {
+      const name = pref.dataset.pref;
+      setReaderPref(name, name === 'font' || name === 'paper' ? pref.dataset.value : Number(pref.dataset.value));
+      return;
+    }
+    const panel = $('#reader-preferences');
+    if (panel && !panel.hidden && !event.target.closest('#reader-preferences')) setReaderPrefsOpen(false);
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key !== 'Escape') return;
+    const panel = $('#reader-preferences');
+    if (!panel || panel.hidden) return;
+    event.preventDefault();
+    event.stopPropagation();
+    setReaderPrefsOpen(false);
+  }, true);
+  window.addEventListener('resize', () => {
+    const panel = $('#reader-preferences');
+    if (panel && !panel.hidden) positionReaderPrefs($('[data-reader-prefs-toggle][aria-expanded="true"]'));
+  });
+
+  // Filter the existing static cards; content and native links work without JS.
+  const discovery = $('[data-discovery]');
+  if (discovery) {
+    const grid = $('[data-news-grid]');
+    const cards = $$('.news-card', grid);
+    const search = $('#story-search');
+    const clear = $('[data-clear-search]');
+    const empty = $('[data-search-empty]');
+    const normalize = value => value.normalize('NFKC').toLocaleLowerCase().trim();
+    const index = cards.map(card => normalize(card.dataset.search || ''));
+    let kind = 'all', layout = discovery.dataset.defaultView;
+    function render(writeURL = true) {
+      const terms = normalize(search.value).split(/\s+/).filter(Boolean);
+      let count = 0;
+      cards.forEach((card, i) => {
+        card.hidden = !(kind === 'all' || card.dataset.kind === kind) || !terms.every(term => index[i].includes(term));
+        if (!card.hidden) count++;
+      });
+      grid.dataset.layout = layout;
+      grid.classList.toggle('is-filtered', kind !== 'all' || terms.length > 0);
+      $$('[data-filter]', discovery).forEach(button => button.setAttribute('aria-pressed', String(button.dataset.filter === kind)));
+      $$('[data-layout]', discovery).forEach(button => button.setAttribute('aria-pressed', String(button.dataset.layout === layout)));
+      $('[data-result-count]').textContent = count === cards.length ? `${count} 篇文章 · 最新在前` : `找到 ${count} 篇 · 共 ${cards.length} 篇`;
+      clear.hidden = !search.value;
+      empty.hidden = count !== 0;
+      $('[data-empty-description]').textContent = search.value.trim() ? `试试更短的关键词，或清除「${search.value.trim()}」与类型筛选。` : '这个类型暂时没有文章，试试查看全部内容。';
+      if (writeURL) {
+        const url = new URL(location.href);
+        for (const [key, value] of [['q', search.value.trim()], ['type', kind === 'all' ? '' : kind], ['view', layout === discovery.dataset.defaultView ? '' : layout]]) {
+          if (value) url.searchParams.set(key, value); else url.searchParams.delete(key);
+        }
+        history.replaceState(history.state, '', url.pathname + url.search + url.hash);
+      }
+    }
+    function restore() {
+      if (location.pathname.startsWith('/a/')) return;
+      const params = new URLSearchParams(location.search);
+      search.value = params.get('q') || '';
+      kind = ['text', 'video'].includes(params.get('type')) ? params.get('type') : 'all';
+      layout = ['journal', 'list'].includes(params.get('view')) ? params.get('view') : discovery.dataset.defaultView;
+      render(false);
+    }
+    search.addEventListener('input', () => render());
+    clear.addEventListener('click', () => { search.value = ''; render(); search.focus(); });
+    $$('[data-filter]', discovery).forEach(button => button.addEventListener('click', () => { kind = button.dataset.filter; render(); }));
+    $$('[data-layout]', discovery).forEach(button => button.addEventListener('click', () => { layout = button.dataset.layout; render(); }));
+    $('[data-reset-filters]').addEventListener('click', () => { kind = 'all'; search.value = ''; render(); search.focus(); });
+    window.addEventListener('popstate', restore);
+    discovery.hidden = false;
+    restore();
+  }
+  function suspendMedia(root) {
+    $$('video,audio', root).forEach(media => { try { media.pause(); } catch {} });
+    $$('iframe[src]', root).forEach(frame => {
+      frame.dataset.pausedSrc = frame.getAttribute('src');
+      frame.removeAttribute('src');
+    });
+  }
+  function resumeEmbeds(root) {
+    $$('iframe[data-paused-src]', root).forEach(frame => {
+      frame.setAttribute('src', frame.dataset.pausedSrc);
+      delete frame.dataset.pausedSrc;
+    });
+  }
+  function bindMedia(root) {
+    $$('img,video,audio', root).forEach(media => {
+      if (mediaBound.has(media)) return;
+      mediaBound.add(media);
+      const figure = media.closest('.media-figure');
+      const notice = figure && $('.media-error', figure);
+      let bufferingTimer = null, requestedPlayback = false;
+      function clearBuffering() {
+        clearTimeout(bufferingTimer); bufferingTimer = null;
+        if (notice?.dataset.mediaState === 'buffering') notice.hidden = true;
+      }
+      const failed = () => {
+        requestedPlayback = false; clearBuffering();
+        const cover = media.closest('[data-cover]');
+        if (cover) cover.closest('.news-card')?.classList.add('media-failed');
+        if (figure) {
+          if (notice) {
+            notice.textContent = /^(VIDEO|AUDIO)$/.test(media.tagName)
+              ? '此处暂时无法播放，请通过下方原文链接观看或收听。'
+              : '图片未能载入，请通过下方原文链接查看。';
+            notice.dataset.mediaState = 'failed'; notice.hidden = false;
+          }
+          media.hidden = true;
+          if (media.tagName === 'VIDEO') {
+            const poster = $('[data-video-fallback]', figure);
+            if (poster) poster.hidden = false;
+          }
+        }
+      };
+      media.addEventListener('error', failed);
+      if (/^(VIDEO|AUDIO)$/.test(media.tagName)) {
+        const armBuffering = () => {
+          if (!requestedPlayback || bufferingTimer || media.hidden) return;
+          bufferingTimer = setTimeout(() => {
+            bufferingTimer = null;
+            if (notice && figure.isConnected && requestedPlayback && !media.hidden && !media.closest('[hidden]')) {
+              notice.textContent = '外部媒体暂未能继续播放，可通过下方原文链接观看或收听。';
+              notice.dataset.mediaState = 'buffering'; notice.hidden = false;
+            }
+          }, 10000);
+        };
+        media.addEventListener('play', () => { requestedPlayback = true; armBuffering(); });
+        media.addEventListener('waiting', armBuffering);
+        media.addEventListener('stalled', armBuffering);
+        media.addEventListener('playing', clearBuffering);
+        ['pause', 'ended', 'emptied'].forEach(name => media.addEventListener(name, () => {
+          requestedPlayback = false; clearBuffering();
+        }));
+      }
+      if (media.tagName === 'IMG' && media.complete && media.naturalWidth === 0) failed();
+    });
+  }
+  bindMedia(document);
+
+  // Accessible manual-activation tabs; no JS leaves both complete sections and links intact.
+  function enhanceReader(article, scroller, onView) {
+    const tablist = $('[data-tabs]', article);
+    if (!tablist) return null;
+    const tabs = $$('[data-view]', tablist);
+    const panels = $$('[data-reader-panel]', article);
+    const id = article.dataset.articleId;
+    const memory = readerMemory.get(id) || {positions: {}, view: 'rewrite'};
+    readerMemory.set(id, memory);
+    const isWindow = scroller === window;
+    const getTop = () => isWindow ? window.scrollY : scroller.scrollTop;
+    const setTop = value => { if (isWindow) window.scrollTo(0, value); else scroller.scrollTop = value; };
+    const toolbar = tablist.closest('.reader-tabs');
+    const position = $('.reading-position', toolbar);
+    const progress = $('progress', toolbar);
+    const percent = $('[data-reading-percent]', toolbar);
+    let progressFrame = null;
+    function updateProgress() {
+      progressFrame = null;
+      if (!article.isConnected || !progress) return;
+      const panel = panels.find(item => !item.hidden);
+      if (!panel) return;
+      const viewport = isWindow ? window.innerHeight : scroller.clientHeight;
+      const origin = isWindow ? 0 : scroller.getBoundingClientRect().top;
+      const top = panel.getBoundingClientRect().top - origin;
+      const distance = panel.getBoundingClientRect().height - viewport + toolbar.offsetHeight;
+      const value = distance <= 0 ? (top < viewport ? 100 : 0) : Math.round(Math.max(0, Math.min(1, (toolbar.offsetHeight - top) / distance)) * 100);
+      progress.value = value;
+      percent.textContent = value + '%';
+    }
+    function scheduleProgress() { if (progressFrame == null) progressFrame = nextFrame(updateProgress); }
+    if (position) position.hidden = false;
+    scroller.addEventListener('scroll', scheduleProgress, {passive: true});
+    window.addEventListener('resize', scheduleProgress);
+    article.addEventListener('load', scheduleProgress, true);
+    const observer = typeof ResizeObserver === 'function' ? new ResizeObserver(scheduleProgress) : null;
+    panels.forEach(panel => observer?.observe(panel));
+    const toolbarTop = () => Math.max(0, toolbar.getBoundingClientRect().top + getTop() - (isWindow ? 0 : scroller.getBoundingClientRect().top));
+    let view = null, generation = 0;
+    article.classList.add('reader-enhanced');
+    tablist.setAttribute('role', 'tablist');
+    tabs.forEach(tab => {
+      tab.setAttribute('role', 'tab');
+      tab.setAttribute('aria-controls', tab.dataset.view);
+    });
+    panels.forEach(panel => {
+      panel.setAttribute('role', 'tabpanel');
+      panel.setAttribute('tabindex', '0');
+      panel.setAttribute('aria-labelledby', 'tab-' + panel.dataset.readerPanel);
+    });
+    function remember() { if (view) memory.positions[view] = getTop(); memory.view = view; }
+    function show(next, {initial = false, updateURL = true} = {}) {
+      if (!['rewrite', 'original'].includes(next) || view === next) return;
+      const thisGeneration = ++generation;
+      if (view) {
+        remember();
+        const old = panels.find(panel => panel.dataset.readerPanel === view);
+        if (old) suspendMedia(old);
+      }
+      view = next;
+      memory.view = next;
+      panels.forEach(panel => {
+        panel.hidden = panel.dataset.readerPanel !== next;
+        if (!panel.hidden) resumeEmbeds(panel);
+        else suspendMedia(panel);
+      });
+      tabs.forEach(tab => {
+        const selected = tab.dataset.view === next;
+        tab.setAttribute('aria-selected', String(selected));
+        tab.setAttribute('tabindex', selected ? '0' : '-1');
+      });
+      if (updateURL) onView(next);
+      const saved = memory.positions[next];
+      // First rewrite starts at its title; first original starts at the visible tab bar.
+      if (!initial || next === 'original' || saved != null) {
+        nextFrame(() => {
+          if (thisGeneration === generation && article.isConnected) setTop(saved ?? toolbarTop());
+        });
+      }
+      scheduleProgress();
+    }
+    tabs.forEach(tab => tab.addEventListener('click', event => {
+      if (event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return;
+      event.preventDefault();
+      show(tab.dataset.view);
+    }));
+    tablist.addEventListener('keydown', event => {
+      const index = tabs.indexOf(document.activeElement);
+      if (index < 0) return;
+      if (event.key === ' ') { event.preventDefault(); show(tabs[index].dataset.view); return; }
+      let target = null;
+      if (event.key === 'ArrowRight') target = tabs[(index + 1) % tabs.length];
+      if (event.key === 'ArrowLeft') target = tabs[(index - 1 + tabs.length) % tabs.length];
+      if (event.key === 'Home') target = tabs[0];
+      if (event.key === 'End') target = tabs.at(-1);
+      if (target) { event.preventDefault(); safeFocus(target); }
+    });
+    show(location.hash === '#original' ? 'original' : 'rewrite', {initial: true, updateURL: false});
+    bindMedia(article);
+    return {show, remember, dispose() {
+      scroller.removeEventListener('scroll', scheduleProgress);
+      window.removeEventListener('resize', scheduleProgress);
+      article.removeEventListener('load', scheduleProgress, true);
+      observer?.disconnect();
+      if (progressFrame != null) cancelAnimationFrame(progressFrame);
+    }};
+  }
+  function replaceViewURL(view) {
+    const url = new URL(location.href);
+    url.hash = view === 'original' ? 'original' : 'rewrite';
+    history.replaceState(history.state, '', url.pathname + url.search + url.hash);
+  }
+  const directArticle = $('.site-main > [data-article-id]');
+  if (directArticle) {
+    const direct = enhanceReader(directArticle, window, replaceViewURL);
+    window.addEventListener('hashchange', () => direct?.show(location.hash === '#original' ? 'original' : 'rewrite', {updateURL: false}));
+    window.addEventListener('pagehide', () => { direct?.remember(); suspendMedia(directArticle); });
+  }
+
+  const sheet = $('#reader-sheet');
+  const grid = $('[data-news-grid]');
+  if (!sheet || !grid) return;
+  const scroll = $('.sheet-scroll', sheet);
+  const closeButton = $('[data-close-sheet]', sheet);
+  const pageRoots = $$('.site-header,.site-main,.site-footer');
+  const listTitle = document.title;
+  const listCanonical = $('link[rel="canonical"]')?.href;
+  const cache = new Map();
+  let active = null, controller = null, viewController = null, sequence = 0;
+  const canAnimate = !window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+  history.scrollRestoration = 'manual';
+  const sheetState = () => history.state?.xnewsSheet;
+  const safePath = path => /^\/a\/[a-z0-9-]+\/?$/.test(path);
+  const prefetching = new Map();
+  const readerURLs = new Map($$('[data-open-reader]', grid).map(a => [new URL(a.href, location.href).pathname, a.dataset.readerSrc]));
+  const requestURL = path => readerURLs.get(path) || path;
+  // Warm only a link the reader shows intent to open; never preload media or all stories.
+  function prefetchArticle(event) {
+    if (event.type === 'pointerover' && event.pointerType === 'touch') return;
+    const connection = navigator.connection;
+    if (connection?.saveData || /(^|-)2g$/.test(connection?.effectiveType || '')) return;
+    const anchor = event.target.closest?.('[data-open-reader]');
+    if (!anchor) return;
+    const url = new URL(anchor.href, location.href), path = url.pathname;
+    if (url.origin !== location.origin || !safePath(path) || cache.has(path) || prefetching.has(path) || prefetching.size >= 2) return;
+    const abort = new AbortController();
+    const timer = setTimeout(() => abort.abort(), 8000);
+    const promise = fetch(requestURL(path), {signal: abort.signal, priority: 'low', headers: {'Accept': 'text/html'}})
+      .then(response => { if (!response.ok) throw new Error('Prefetch failed'); return response.text(); })
+      .then(html => {
+        const raw = new DOMParser().parseFromString(html, 'text/html').querySelector('[data-article-id]');
+        if (!raw || '/a/' + raw.dataset.articleId !== path.replace(/\/$/, '')) return null;
+        cache.set(path, html);
+        if (cache.size > 12) cache.delete(cache.keys().next().value);
+        return html;
+      }).catch(() => null).finally(() => { clearTimeout(timer); if (prefetching.get(path)?.promise === promise) prefetching.delete(path); });
+    prefetching.set(path, {promise, abort});
+  }
+  grid.addEventListener('pointerover', prefetchArticle);
+  grid.addEventListener('focusin', prefetchArticle);
+  grid.addEventListener('pointerdown', prefetchArticle);
+  async function readyPrefetch(path) {
+    const pending = prefetching.get(path);
+    if (!pending) return null;
+    let timer;
+    try {
+      // A click is foreground work. Do not inherit an eight-second speculative
+      // request deadline when that request is queued or stalled on a slow link.
+      const ready = await Promise.race([pending.promise, new Promise(resolve => { timer = setTimeout(() => resolve(null), 120); })]);
+      if (!ready) pending.abort.abort();
+      return ready;
+    } finally { clearTimeout(timer); }
+  }
+  function togglePageInert(value) { pageRoots.forEach(element => { element.inert = value; }); }
+  function showSheet(keyboard) {
+    if (sheet.open) return;
+    document.body.classList.add('sheet-open');
+    togglePageInert(true);
+    if (typeof sheet.showModal === 'function') sheet.showModal();
+    else { sheet.setAttribute('open', ''); sheet.classList.add('sheet-fallback'); sheet.setAttribute('role', 'dialog'); sheet.setAttribute('aria-modal', 'true'); }
+    if (!keyboard && canAnimate && typeof sheet.animate === 'function') {
+      sheet.animate([{transform: 'translateY(16px)', opacity: .8}, {transform: 'translateY(0)', opacity: 1}], {duration: 180, easing: 'cubic-bezier(.23,1,.32,1)'});
+    }
+    safeFocus(closeButton);
+  }
+  function loading() {
+    scroll.setAttribute('aria-busy', 'true');
+    scroll.innerHTML = '<div class="sheet-status" role="status"><p>正在打开文章…</p><div aria-hidden="true"><div class="skeleton-title"></div><div class="skeleton-title short"></div><div class="skeleton-line"></div><div class="skeleton-line"></div><div class="skeleton-line short"></div></div></div>';
+    scroll.scrollTop = 0;
+  }
+  function errorState(path, sourceURL) {
+    scroll.removeAttribute('aria-busy');
+    scroll.replaceChildren();
+    const status = document.createElement('section'); status.className = 'sheet-status'; status.setAttribute('role', 'alert');
+    const title = document.createElement('h2'); title.textContent = '文章暂时未能打开';
+    const description = document.createElement('p'); description.textContent = '选刊和阅读位置都还在。可以重试，或打开独立文章页。';
+    const retry = document.createElement('button'); retry.type = 'button'; retry.className = 'retry-button'; retry.textContent = '重试'; retry.addEventListener('click', () => loadArticle(path, sourceURL));
+    const link = document.createElement('a'); link.href = path; link.textContent = '独立文章页 ↗';
+    status.append(title, description, retry, link);
+    if (sourceURL) { const source = document.createElement('a'); source.href = sourceURL; source.target = '_blank'; source.rel = 'noopener noreferrer'; source.textContent = '去原文 ↗'; status.append(source); }
+    scroll.append(status);
+  }
+  async function loadArticle(path, sourceURL = '') {
+    if (!safePath(path)) return;
+    const ownSequence = ++sequence;
+    controller?.abort();
+    viewController?.remember(); viewController?.dispose(); viewController = null;
+    suspendMedia(scroll);
+    loading();
+    controller = new AbortController();
+    const signal = controller.signal;
+    const timeout = setTimeout(() => controller?.signal === signal && controller.abort(), 12000);
+    try {
+      let html = cache.get(path) || await readyPrefetch(path);
+      if (ownSequence !== sequence || !active) return;
+      if (signal.aborted) throw new Error('Article load timed out');
+      if (!html) {
+        const response = await fetch(requestURL(path), {signal, priority: 'high', headers: {'Accept': 'text/html'}});
+        if (!response.ok) throw new Error('HTTP ' + response.status);
+        html = await response.text();
+      }
+      if (ownSequence !== sequence || !active) return;
+      const parsed = new DOMParser().parseFromString(html, 'text/html');
+      const raw = $('[data-article-id]', parsed);
+      if (!raw || '/a/' + raw.dataset.articleId !== path.replace(/\/$/, '')) throw new Error('Article mismatch');
+      cache.set(path, html);
+      if (cache.size > 12) cache.delete(cache.keys().next().value);
+      const article = document.importNode(raw, true);
+      // Set panel visibility before attaching media to the live document.
+      viewController = enhanceReader(article, scroll, view => {
+        replaceViewURL(view);
+        $('[data-sheet-permalink]', sheet).href = location.pathname + location.search + location.hash;
+      });
+      scroll.replaceChildren(article);
+      scroll.removeAttribute('aria-busy');
+      document.title = parsed.title;
+      $('link[rel="canonical"]')?.setAttribute('href', 'https://xnews.qiaomu.ai' + path);
+      $('[data-sheet-permalink]', sheet).href = path + location.hash;
+      nextFrame(() => { if (ownSequence === sequence) bindMedia(article); });
+    } catch (error) {
+      if (ownSequence !== sequence || !active) return;
+      errorState(path, sourceURL);
+    } finally { clearTimeout(timeout); }
+  }
+  function openFromCard(anchor, keyboard) {
+    const url = new URL(anchor.href, location.href);
+    if (url.origin !== location.origin || !safePath(url.pathname)) return false;
+    const state = {path: url.pathname, listURL: location.pathname + location.search + location.hash, listY: window.scrollY, focusId: anchor.id, sourceURL: anchor.dataset.sourceUrl || ''};
+    history.replaceState({...history.state, xnewsList: {url: state.listURL, y: state.listY, focusId: state.focusId}}, '', location.href);
+    history.pushState({xnewsSheet: state}, '', url.pathname);
+    active = state;
+    $('[data-sheet-permalink]', sheet).href = url.pathname;
+    showSheet(keyboard);
+    loadArticle(state.path, state.sourceURL);
+    return true;
+  }
+  function finishClose() {
+    const previous = active;
+    ++sequence;
+    controller?.abort(); controller = null;
+    viewController?.remember(); viewController?.dispose(); viewController = null;
+    suspendMedia(scroll);
+    if (typeof sheet.close === 'function' && sheet.open) sheet.close();
+    sheet.removeAttribute('open'); sheet.classList.remove('sheet-fallback');
+    togglePageInert(false);
+    document.body.classList.remove('sheet-open');
+    scroll.replaceChildren(); scroll.removeAttribute('aria-busy');
+    active = null;
+    document.title = listTitle;
+    if (listCanonical) $('link[rel="canonical"]')?.setAttribute('href', listCanonical);
+    nextFrame(() => {
+      if (active) return;
+      window.scrollTo(0, previous?.listY ?? history.state?.xnewsList?.y ?? 0);
+      safeFocus(document.getElementById(previous?.focusId || history.state?.xnewsList?.focusId || '') || $('.edition-line h1'));
+    });
+  }
+  function requestClose() {
+    if (!active) return;
+    if (sheetState()) history.back(); else finishClose();
+  }
+  grid.addEventListener('click', event => {
+    const anchor = event.target.closest('[data-open-reader]');
+    if (!anchor || event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.altKey || event.shiftKey || anchor.target === '_blank' || anchor.hasAttribute('download')) return;
+    if (openFromCard(anchor, event.detail === 0)) event.preventDefault();
+  });
+  closeButton.addEventListener('click', requestClose);
+  sheet.addEventListener('cancel', event => { event.preventDefault(); requestClose(); });
+  sheet.addEventListener('keydown', event => {
+    if (event.key === 'Escape') { event.preventDefault(); requestClose(); return; }
+    if (event.key !== 'Tab') return;
+    const focusables = $$('a[href],button:not(:disabled),[tabindex="0"],video[controls],audio[controls]', sheet).filter(element => !element.closest('[hidden]'));
+    const first = focusables[0], last = focusables.at(-1);
+    if (event.shiftKey && (document.activeElement === first || document.activeElement === sheet)) { event.preventDefault(); safeFocus(last); }
+    else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); safeFocus(first); }
+  });
+  window.addEventListener('popstate', () => {
+    const state = sheetState();
+    if (state && safePath(state.path)) {
+      active = state;
+      showSheet(true);
+      loadArticle(state.path, state.sourceURL);
+    } else if (active) finishClose();
+  });
+  window.addEventListener('pagehide', () => { viewController?.remember(); suspendMedia(scroll); controller?.abort(); });
+})();
+</script>
+</body>
+</html>
