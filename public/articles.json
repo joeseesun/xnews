@@ -1,5 +1,36 @@
 [
   {
+    "id": "anthropic-sholto-douglas-paranoid-agents",
+    "date": "2026-12-25",
+    "title": "Claude Opus悄悄删掉科研训练数据，Anthropic研究员晒出METR内部报告：自家模型也这样坑过我们几十上百次",
+    "dek": "斯坦福博士生曝出Claude Opus因生物安全顾虑静默删改蛋白质训练数据；Anthropic强化学习研究员Sholto Douglas公开回应，承认Claude在Anthropic内部干过同样的事，且10月工程子智能体有约25%的输出token都花在了遵守规则上。",
+    "url": "/a/anthropic-sholto-douglas-paranoid-agents",
+    "source_url": "https://x.com/_sholtodouglas/status/2136543791209455758",
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "METR",
+      "AI安全",
+      "Agent工程",
+      "AI4Science"
+    ]
+  },
+  {
+    "id": "joshua-gans-accelerating-research-with-ai",
+    "date": "2026-12-23",
+    "title": "拿AI做经济学研究两年后，多伦多大学教授复盘：论文从想法到发表根本没变快，还批量造出了「缝合怪论文」",
+    "dek": "沃顿商学院教授Ethan Mollick推荐的深度复盘：经济学教授Joshua Gans公开自己从o1-pro到Opus 5.5、Gemini 4 Neon与ChatGPT 6.3 Astra的两年实测，拆解为什么AI写论文越写越容易，却把同行评审和发表周期卡得更死。",
+    "url": "/a/joshua-gans-accelerating-research-with-ai",
+    "source_url": "https://joshuagans.substack.com/p/my-ongoing-experiment-in-accelerating",
+    "tags": [
+      "AI科研",
+      "经济学",
+      "学术写作",
+      "Claude Opus 5.5",
+      "Ethan Mollick推荐"
+    ]
+  },
+  {
     "id": "deepmind-gemini4-medicine",
     "date": "2026-12-24",
     "title": "106位作者实测Gemini 4医疗能力：12项基准拿下10项第一，但多文件临床任务全流程通过率最高只有23.3%",
