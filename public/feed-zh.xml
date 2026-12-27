@@ -5,8 +5,299 @@
     <link>https://xnews.qiaomu.ai/zh</link>
     <description>中文推特圈日刊，按主题整理。这不是对单一英文原文的乔木改写；海外发现请订阅 https://xnews.qiaomu.ai/feed.xml。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 27 Dec 2026 00:13:44 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 11:56:41 +0000</lastBuildDate>
     <atom:link href="https://xnews.qiaomu.ai/feed-zh.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Codex 持续模式通宵交卷，Antigravity 上线一键发布与 Shift Left 热议</title>
+      <link>https://xnews.qiaomu.ai/zh/zh-circle-2026-12-27</link>
+      <guid isPermaLink="true">https://xnews.qiaomu.ai/zh/zh-circle-2026-12-27</guid>
+      <pubDate>Sat, 26 Dec 2026 16:00:00 +0000</pubDate>
+      <author>X News · 乔木</author>
+      <description><![CDATA[<p><em>向阳乔木用 Codex 持续模式跑满 12 小时做出 Sip iPad 版，官方同步补发 Plus 额度重置并预告再送一轮；Google Antigravity 推出对话一键免费托管 10 个网页应用且灰测 gemini-4-neon-s，社区围绕 Shift Left 前置检查、Rust 开源微信、字节与百度对照以及 39 岁求职复盘展开密集讨论。</em></p>
+<p>周日的中文圈，不少人醒来先看 Codex 跑了一夜的成果。向阳乔木睡前开持续模式给 Sip 写 iPad 版，一觉醒来跑满 12 小时 26 分钟直接交卷；OpenAI 顺手修好卡住的 Plus 额度重置，还预告 27 日再送一轮假期额度。另一边 Google Antigravity 直接上线「一句话发布网页应用」，Pro 和 Ultra 订阅自带 10 个免费托管名额，新模型 <code>gemini-4-neon-s</code> 也在灰测里露了面，加上御三家齐刷刷补齐全局语音输入，巨头抢入口的节奏一点没慢下来。</p>
+<p>真正把 AI 用进日常工程的人，今天在补方法论和基本功。宝玉把软件工程里的「shift left（前置检查）」拆得很透，提醒大家别光往提示词里写规矩，而是补一道真会报错的自动化检查；铁锤人整理了三个免费大厂 UI 参考库，专治 AI 写页面自带的廉价味。社区里一边热议 Rust 从零复刻微信协议的开源项目 <code>agent-wechat</code>，一边看着独立开发者靠 AI 把《广告没骗你》做出超三分之一的点击转化率，也有人独自烧穿 300 美元额度把大团队体量的游戏推进到收尾。</p>
+<p>把目光拉回行业本身，年底的复盘格外坦诚。玉伯从阿里、腾讯和百度的旧事出发，追问字节是否正在成为下一个百度；唯庸直言国内 FDE（驻场部署工程师）是垃圾业务，打算 2027 年把注意力收回到自己身上；meng shao 用两个月 10 场面试的亲身经历，写下 39 岁求职的真实体感与岗位分化。此外，有人毫秒级逆向还原 2008 年中本聪发布白皮书的过程，扒出的电脑用户名竟然还是假名 <code>tmp</code>。</p>
+<h2>Codex 持续模式通宵交卷，Antigravity 与御三家抢入口</h2>
+<h4>向阳乔木 <a href="https://x.com/vista8" rel="noopener noreferrer">@vista8</a></h4>
+<p>向阳乔木昨晚睡前打开 Codex 持续模式，让它给自家阅读器 Sip 做一个 iPad 版。早上醒来一看，任务累计跑了 12 小时 26 分钟，成品不仅功能完整，界面设计感也相当在线，让他忍不住感叹 Astra 持续模式真香。</p>
+<p>有读者在评论区追问多端进度时，他也顺带确认 Sip 已经上线了 Linux 版本。</p>
+<p>来源：<a href="https://x.com/vista8/status/2136981197972742645" rel="noopener noreferrer">Codex 持续模式 12 小时做出 Sip iPad 版</a> / <a href="https://x.com/vista8/status/2137024349819503005" rel="noopener noreferrer">确认 Sip 已提供 Linux 版本</a></p>
+<h4>歸藏(guizang.ai) <a href="https://x.com/op7418" rel="noopener noreferrer">@op7418</a></h4>
+<p>就在大家通宵开持续模式跑任务的时候，歸藏第一时间盯到了 Codex 团队成员 Tibo 的公告：此前 Plus 用户的额度重置卡住了，官方刚修复并补完重置。</p>
+<p>歸藏笑称，估计不少人昨晚都开着持续模式死命蹬呢。宝玉也在同一天转告了公告里的后半句：为了庆祝假期，太平洋时间 27 日下午 4 点前还会再重置一次。</p>
+<p>来源：<a href="https://x.com/op7418/status/2136999080434008348" rel="noopener noreferrer">追踪 Codex Plus 额度修复再重置</a> / <a href="https://x.com/dotey/status/2137084006529151313" rel="noopener noreferrer">宝玉补充 27 日还有一次重置</a></p>
+<h4>宝玉 <a href="https://x.com/dotey" rel="noopener noreferrer">@dotey</a></h4>
+<p>Google Antigravity 今天把「写完即上线」又往前推了一步。宝玉介绍，现在在 Antigravity 里做好网页应用后，只要在对话里说一声「发布」，系统就会直接给出一个可分享的线上网址。</p>
+<p>这项托管能力面向 Pro 和 Ultra 订阅用户开放，每个账号最多可免费托管 10 个网页应用，省去了自己折腾域名和部署服务器的步骤。</p>
+<p>来源：<a href="https://x.com/dotey/status/2137059469611630721" rel="noopener noreferrer">Google Antigravity 支持对话一键发布网页应用</a></p>
+<h4>LeoChenX <a href="https://x.com/leo114119" rel="noopener noreferrer">@leo114119</a></h4>
+<p>LeoChenX 在 Antigravity 里实测抓到了 Google 新模型的灰测痕迹：开启 <code>xhigh</code> 档位请求时，后台返回的是 <code>gemini-4-neon-s</code>，这才是真正命中 Neon 新模型的标识。</p>
+<p>不过他也发现灰度并不稳定，哪怕同样正常返回了回答，也不一定每次都能落到新模型上，具体触发逻辑还挺迷。</p>
+<p><img alt="Antigravity 灰测请求返回 gemini-4-neon-s 截图" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/Hah0X5eakAAcdOM.jpg"></p>
+<p>来源：<a href="https://x.com/leo114119/status/2137086558687883477" rel="noopener noreferrer">实测 Antigravity 灰测 gemini-4-neon-s</a></p>
+<h4>Robinson · 鲁棒逊 <a href="https://x.com/python_xxt" rel="noopener noreferrer">@python_xxt</a></h4>
+<p>拿同一套提示词大量对比 Gemini Neon 和 GPT-6.3 Aster Pro 的文字输出后，Robinson · 鲁棒逊给出了很直白的体感分工。</p>
+<p>他认为 Neon 写出来的文字更有人味、读起来舒服很多，适合文案和内容输出；Aster Pro 则像个有脑子的力工，干活孜孜不倦，适合交给它啃硬活。</p>
+<p>来源：<a href="https://x.com/python_xxt/status/2137080383548305538" rel="noopener noreferrer">对比 Gemini Neon 与 GPT-6.3 Aster Pro 文字输出</a></p>
+<h4>Star | Day1Global <a href="https://x.com/starzq" rel="noopener noreferrer">@starzq</a></h4>
+<p>Claude、ChatGPT 和 Gemini 御三家如今全都上线了全局语音输入，Star | Day1Global 立刻试了一轮，帮大家算了一笔账：单说中文或英文都够用，但中英文夹杂时的表现还是不如 Typeless 顺手。</p>
+<p>他点出巨头抢的是高频刚需入口，谁占住输入法，用户每天调用自家模型的次数就会自然涨上去。不过对桌面用户来说，眼下最现实的烦恼反而是键盘快捷键不够分了，ChatGPT、Gemini 和 Typeless 居然全抢了 <code>fn</code> 键。</p>
+<p><img alt="御三家与 Typeless 语音输入快捷键对比截图" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HahkqkbaMAAz_Gq.jpg"></p>
+<p>来源：<a href="https://x.com/starzq/status/2137068713279213635" rel="noopener noreferrer">实测御三家全局语音输入与快捷键冲突</a></p>
+<h2>把检查前置给 Agent，AI 创作与开源实战继续加速</h2>
+<h4>宝玉 <a href="https://x.com/dotey" rel="noopener noreferrer">@dotey</a></h4>
+<p>最近 Agent 圈高频出现的「shift left」，宝玉干脆用软件工程的脉络讲了一遍。它本意是把测试与审查从上线前左移到需求、设计和编码阶段，放到 AI 编程里翻译成「前置检查」更好懂，省时间也省 Token，避免马车跑得越快、南辕北辙越远。</p>
+<p>他借 Addy Osmani 的例子拆出一条实操闭环：当 Agent 忘了给新接口加权限检查时，光在 <code>AGENTS.md</code> 里写条规则仍可能漏网，最好让它写一道自动化检查，并且临时撤掉修复、亲眼看它真报一次错再恢复。就像装完烟雾报警器得按一下测试键，从没响过的检查，你根本不知道它是不是摆设。</p>
+<p><img alt="Shift Left 前置检查流程示意图" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HaiC8qUXEAAdXOv.jpg"></p>
+<p>来源：<a href="https://x.com/dotey/status/2137109582929449404" rel="noopener noreferrer">拆解 Agent 工程中的 Shift Left 前置检查</a></p>
+<h4>铁锤人 <a href="https://x.com/lxfater" rel="noopener noreferrer">@lxfater</a></h4>
+<p>很多人嫌 AI 写出来的页面总透着一股廉价味，铁锤人替模型喊了句冤：不给它喂真实的大厂设计参考，它只能凭印象瞎拼。</p>
+<p>他一口气分享了三个 Claude Code 和 Cursor 都能直接接的免费 UI 参考库：移动端用 <a href="https://vp0.com" rel="noopener noreferrer">VP0</a> 直接喂真实 iOS 界面结构；网页端接 <a href="https://fasterui.com" rel="noopener noreferrer">FasterUI MCP</a>，把 85 个一线网站拆成 1371 个带字体配色间距的分区；懒得配 MCP 就直接去 <a href="https://github.com/VoltAgent/awesome-design-md" rel="noopener noreferrer">awesome-design-md</a> 挑一份大厂的 <code>DESIGN.md</code> 扔进项目根目录。</p>
+<p>来源：<a href="https://x.com/lxfater/status/2137068463021572366" rel="noopener noreferrer">整理 3 个免费大厂 UI 参考库</a></p>
+<h4>Leaf Yeah! <a href="https://x.com/leaf_sanren" rel="noopener noreferrer">@leaf_sanren</a></h4>
+<p>至于 AI 写的文案为什么总让人觉得假，Leaf Yeah! 搬出土豆姐的一段 1 分钟采访把窗户纸捅破了。土豆姐每天重度使唤 Bot 干活，唯独写作坚持自己敲键盘，因为开语音跟 Bot 聊往往是不过脑子的意识流瞎扯，聊完自己都没想明白核心观点。</p>
+<p>Leaf Yeah! 总结得很干脆：刷再多「去 AI 味」教程都容易跑偏，真正致命的是人自己跳过了思考。把查资料、扒数据、排版的脏活全甩给 AI，把最核心的判断留给自己敲出来，文字才长得出人味。</p>
+<p>来源：<a href="https://x.com/leaf_sanren/status/2137119043299709281" rel="noopener noreferrer">拆解 AI 文案「假味」背后的思考缺位</a></p>
+<h4>Dash <a href="https://x.com/DashHuang" rel="noopener noreferrer">@DashHuang</a></h4>
+<p>GitHub 上冒出一个用 Rust 从零复刻微信原生协议的开源独立客户端 <a href="https://github.com/thisnick/agent-wechat" rel="noopener noreferrer">agent-wechat</a>，在中文技术圈引发不小关注。</p>
+<p>Dash 转发力挺，直言做开源微信在今天本身并没有太高技术门槛，真正稀缺的是勇气。他认为陈腐且封闭的微信要么被打破、要么被舍弃，在 AI 时代它的重要性和存在感都会越来越低。</p>
+<p>来源：<a href="https://x.com/DashHuang/status/2137069473807085939" rel="noopener noreferrer">力挺 Rust 开源微信客户端 agent-wechat</a></p>
+<h4>Dash <a href="https://x.com/DashHuang" rel="noopener noreferrer">@DashHuang</a></h4>
+<p>除了聊开源，Dash 今天还晒出了自己做独立网页小游戏的实绩。他把那些「曾经骗过你的游戏广告」做成了真能一口气玩个够的 <a href="https://play.taptap.com/g/uvmk6a-as-advertised" rel="noopener noreferrer">《广告没骗你》</a>，在 TapTap Play 上超过三分之一刷到的人都点了进去，成了他目前转化率最高的作品。</p>
+<p>同一套像素美术规格下，他还顺手做了一款六关的彩京风格飞机游戏 <a href="https://play.taptap.com/g/k78gdt-fighter-07" rel="noopener noreferrer">Fighter 07</a>，点开网页就能直接开打。</p>
+<p>来源：<a href="https://x.com/DashHuang/status/2137109061929927029" rel="noopener noreferrer">分享《广告没骗你》超 1/3 转化率</a> / <a href="https://x.com/DashHuang/status/2137079105241915592" rel="noopener noreferrer">发布六关彩京风网页飞机游戏</a></p>
+<h4>Punk2898 <a href="https://x.com/punk2898" rel="noopener noreferrer">@punk2898</a></h4>
+<p>独立游戏开发者的体感冲击还在放大。Punk2898 分享自己一个人带着 AI，烧穿了 300 美元的 GPT 额度，把原本需要二三十人干半年到一年的《金瓶梅 GTA》推进到了收尾挑声优阶段。</p>
+<p>他对比了今年四月失败的那次尝试，觉得最大的变化不是代码写得更快，而是 AI 已经不等你开口就开始自己造工具、自己优化、把问题顺手解掉，越来越像一个能自己兜底的智能 CTO。</p>
+<p>来源：<a href="https://x.com/punk2898/status/2137133862086230316" rel="noopener noreferrer">一个人带 AI 烧 300 美元额度把游戏做到收尾</a></p>
+<h4>Wey Gu 古思为 <a href="https://x.com/wey_gu" rel="noopener noreferrer">@wey_gu</a></h4>
+<p>Agent 越跑越多，底层沙箱成本也成了硬仗。Wey Gu 古思为今天转发关注了 Memoh 团队面向 Agentic 场景从第一性原理打造的沙箱方案 Kibotos。</p>
+<p>按团队放出的最新 <a href="https://kibo.to/pricing" rel="noopener noreferrer">定价表</a>，在 Kibotos 上连续运行 720 小时的 8 核 16G 机器已经压到 14.98 美元，把多 Agent 长期驻留的算力门槛又往下砍了一截。</p>
+<p>来源：<a href="https://x.com/wey_gu/status/2137070148263854125" rel="noopener noreferrer">关注 Memoh 团队高性价比 Agent 沙箱 Kibotos</a></p>
+<h2>字节缺了什么、求职与 FDE 复盘，还有中本聪的 tmp</h2>
+<h4>Frank Wang 玉伯 <a href="https://x.com/lifesinger" rel="noopener noreferrer">@lifesinger</a></h4>
+<p>玉伯今天写了一篇很克制的长思考，追问「字节是否正在成为下一个百度」。他在翻大公司历史时发现，今日头条、抖音和红果的红极一时，与当年百度搜索、贴吧、云盘的辉煌颇有几分神似，热闹之外却总觉得缺了点什么。</p>
+<p>他拿几家巨头做对照：阿里早年有「让天下没有难做的生意」的侠义气，腾讯被骂没梦想后醒过来强调「科技向善」，而百度当年比 Google 少的是「不作恶」。在他看来，字节「激发创造、丰富生活」加上「通过计算换智能」的使命极其理性，却少了点侠义、向善与不作恶的盐分。</p>
+<p>来源：<a href="https://x.com/lifesinger/status/2137122438458794379" rel="noopener noreferrer">长文探讨「字节是否正在成为下一个百度」</a></p>
+<h4>唯庸 <a href="https://x.com/weiyong_wang" rel="noopener noreferrer">@weiyong_wang</a></h4>
+<p>一直深耕 ToB 和企业 AI 化的唯庸今天摊了牌，直言「国内的 FDE（驻场部署工程师）是个垃圾业务」，宣布 2027 年起减少亲自深度参与企业项目交付。</p>
+<p>他没有展开细数甲方项目里的各种坑，只点出核心是注意力问题：在这个可能性很大的时代，继续陷在繁琐交付里不划算，应该把精力收回到自己身上，做更有意思的事。</p>
+<p>来源：<a href="https://x.com/weiyong_wang/status/2137079187853005164" rel="noopener noreferrer">宣布 2027 年减少深度参与国内 FDE 项目交付</a></p>
+<h4>meng shao <a href="https://x.com/shao__meng" rel="noopener noreferrer">@shao__meng</a></h4>
+<p>meng shao 坦诚复盘了自己 11 到 12 月两个月的求职经历：39 岁、有一年 gap，前后聊了约 10 家，一半挂在 HR 初筛，但进了业务老板面试的几家基本全过，最后拿到两份现金持平或略涨加期权的 offer，却因为家里和孩子无法完全脱手，还是拒掉继续做灵活顾问。</p>
+<p>他把一线面试体感总结成三条趋势：研发岗正高速向 Agent 研发和 Agent Infra 集中，且不再细分前后端；产品和设计正往「产品工程师」靠拢，要求能写 Demo 代码甚至工程落地；纯管理和传统法务等职能岗则被 AI 剧烈压缩。挑行业时，他对纯 SaaS 和薄壳 Agent 保持谨慎，更看好已有稳定业务底盘、能靠 AI 放大的团队以及深圳的智能硬件方向。</p>
+<p>来源：<a href="https://x.com/shao__meng/status/2137080882620211227" rel="noopener noreferrer">复盘两个月 10 场面试与 AI 时代岗位分化</a></p>
+<h4>0xTodd <a href="https://x.com/0xTodd" rel="noopener noreferrer">@0xTodd</a></h4>
+<p>0xTodd 分享了一则加密圈的考古奇闻：研究者 Conor 通过逆向工程毫秒级模拟了 2008 年中本聪发布比特币白皮书的全过程，卡着系统 Bug 倒推还原出了中本聪当时的电脑用户名。</p>
+<p>大家原本以为能顺藤摸瓜挖出真实姓名，结果还原出来的名字竟然是 <code>tmp</code>，也就是最常见的临时文件夹名。0xTodd 忍不住佩服，2008 年简陋网络环境下布下的防线，到了 2026 年依然经得住 AI 加持下的放大镜凝视。</p>
+<p>来源：<a href="https://x.com/0xTodd/status/2137115986772021634" rel="noopener noreferrer">聊中本聪 2008 年白皮书电脑用户名逆向结果</a></p>
+<h4>陈大黄 <a href="https://x.com/realchendahuang" rel="noopener noreferrer">@realchendahuang</a></h4>
+<p>内存条涨价把硬件市场逼出了奇观。陈大黄在拼多多刷到一台白牌 DDR5 24G 配 R5 6600H 的小主机，整机只卖 1700 多元，而眼下单买一条 24G 内存普遍都要 1800 往上跑。</p>
+<p>他调侃这简直是「买内存条送主机」，花一千多块钱买回来装个 Linux 系统，挂着跑 10 个 Agent 岂不美哉。</p>
+<p><img alt="白牌 DDR5 24G R5 6600H 小主机价格截图" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HahvPK8bAAAuM1g.jpg"></p>
+<p>来源：<a href="https://x.com/realchendahuang/status/2137080338145026298" rel="noopener noreferrer">晒 1700 元 24G 内存小主机倒挂奇观</a></p>
+<h4>丁宇 | DING Yu <a href="https://x.com/felixding" rel="noopener noreferrer">@felixding</a></h4>
+<p>丁宇预告自己做的「用 AI 打电话预约日本餐厅」网站快上线了，目前已经收录日本热门地区近 5 万家餐厅，覆盖寿司、烧肉、寿喜烧等常见品类。</p>
+<p>他邀请近期去日本旅游或有订餐需求的朋友私信试用，还给了个很有温度的兜底承诺：万一 AI 打电话搞不定，他就亲自打电话帮订。</p>
+<p><img alt="AI 预约日本餐厅产品界面截图" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/Hah5OG5bUAA0CFe.jpg"></p>
+<p>来源：<a href="https://x.com/felixding/status/2137091376164806819" rel="noopener noreferrer">预告 AI 电话预约日本餐厅网站上线</a></p>
+<h2>小工具</h2>
+<p><strong>Kaku</strong>：Tw93 维护的轻量开源 Mac 终端，圣诞连更两版，针对 AI Coding 做了深度适配，右上角可显示当前运行的 Antigravity CLI、OpenCode、Aider、Amp 等 Agent 图标，干完活亮圆点提醒，支持 <code>Cmd + Click</code> 直跳编辑器对应行号，还能通过自带 Kaku CLI 让 Agent 自己控制分屏和窗口。</p>
+<p><a href="https://github.com/tw93/Kaku" rel="noopener noreferrer">https://github.com/tw93/Kaku</a>
+<a href="https://x.com/HiTw93/status/2137118531112271886" rel="noopener noreferrer">作者更新原帖</a></p>
+<p><strong>Skillry</strong>：面向 AI Skill 创作者的分发与变现平台，刚上线首个独立创作者专属合集页，集中收录 54 个视频模板、海报与滚动网站套件 Skill，并已有多位创作者通过分成拿到收入。</p>
+<p><a href="https://x.com/yihui_indie/status/2137077086619664476" rel="noopener noreferrer">创作者合集页原帖</a></p>
+<p><strong>MQDesk</strong>：免费开源的跨平台 MQTT 桌面调试客户端，让 IoT 开发者和后端工程师像用 Postman 调 HTTP API 一样收发与分析 MQTT 消息，支持 Windows、macOS 和 Linux，采用 MIT 协议。</p>
+<p><a href="https://github.com/andyxqq/MQDesk" rel="noopener noreferrer">https://github.com/andyxqq/MQDesk</a>
+<a href="https://x.com/jaywcjlove/status/2137100032876896541" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>RustTake</strong>：用 Rust 编写的 Windows 回溯录屏与剪辑工具，无需一直手动开录，遇到 Bug 或需要演示时按下快捷键即可保存刚刚过去的 30 秒屏幕画面，并快速导出 GIF 或 MP4。</p>
+<p><a href="https://github.com/ShiroKSH/RustTake" rel="noopener noreferrer">https://github.com/ShiroKSH/RustTake</a>
+<a href="https://x.com/jaywcjlove/status/2137068660854562960" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>NekoDrop</strong>：让 Windows 电脑获得类似苹果 AirDrop 体验的开源无线文件传输工具，打通 Windows、iPhone、iPad、Mac 以及不同品牌安卓手机之间的局域网互传。</p>
+<p><a href="https://github.com/zheznanohana/nekodrop" rel="noopener noreferrer">https://github.com/zheznanohana/nekodrop</a>
+<a href="https://x.com/jaywcjlove/status/2137111402129293529" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Ferron</strong>：基于 Rust 和 Smithay 开发的 Linux Wayland 桌面环境外壳，整合桌面栏、Dock、启动器、锁屏、通知和系统设置等组件。</p>
+<p><a href="https://github.com/jeganxthan/Ferron" rel="noopener noreferrer">https://github.com/jeganxthan/Ferron</a>
+<a href="https://x.com/jaywcjlove/status/2137090678970888560" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>TinyJIT</strong>：面向多 Agent 胶水脚本的轻量解释器与 JIT 运行时，主打 2ms 冷启动与单解释器 fork 复用包缓存，大幅压低同时运行上百个轻度 Agent 脚本时的本机内存占用。</p>
+<p><a href="https://github.com/RSI-Labs/TinyJIT" rel="noopener noreferrer">https://github.com/RSI-Labs/TinyJIT</a>
+<a href="https://x.com/lidangzzz/status/2137036647866720282" rel="noopener noreferrer">项目介绍原帖</a></p>
+<h2>本期相关原帖</h2>
+<ul>
+<li><a href="https://x.com/vista8/status/2136981197972742645">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2137024349819503005">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/op7418/status/2136999080434008348">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/dotey/status/2137084006529151313">宝玉 @dotey</a></li>
+<li><a href="https://x.com/dotey/status/2137059469611630721">宝玉 @dotey</a></li>
+<li><a href="https://x.com/leo114119/status/2137086558687883477">LeoChenX @leo114119</a></li>
+<li><a href="https://x.com/python_xxt/status/2137080383548305538">Robinson · 鲁棒逊 @python_xxt</a></li>
+<li><a href="https://x.com/starzq/status/2137068713279213635">Star | Day1Global @starzq</a></li>
+<li><a href="https://x.com/dotey/status/2137109582929449404">宝玉 @dotey</a></li>
+<li><a href="https://x.com/lxfater/status/2137068463021572366">铁锤人 @lxfater</a></li>
+<li><a href="https://x.com/leaf_sanren/status/2137119043299709281">Leaf Yeah! @leaf_sanren</a></li>
+<li><a href="https://x.com/DashHuang/status/2137069473807085939">Dash @DashHuang</a></li>
+<li><a href="https://x.com/DashHuang/status/2137109061929927029">Dash @DashHuang</a></li>
+<li><a href="https://x.com/DashHuang/status/2137079105241915592">Dash @DashHuang</a></li>
+<li><a href="https://x.com/punk2898/status/2137133862086230316">Punk2898 @punk2898</a></li>
+<li><a href="https://x.com/wey_gu/status/2137070148263854125">Wey Gu 古思为 @wey_gu</a></li>
+<li><a href="https://x.com/lifesinger/status/2137122438458794379">Frank Wang 玉伯 @lifesinger</a></li>
+<li><a href="https://x.com/weiyong_wang/status/2137079187853005164">唯庸 @weiyong_wang</a></li>
+<li><a href="https://x.com/shao__meng/status/2137080882620211227">meng shao @shao__meng</a></li>
+<li><a href="https://x.com/0xTodd/status/2137115986772021634">0xTodd @0xTodd</a></li>
+<li><a href="https://x.com/realchendahuang/status/2137080338145026298">陈大黄 @realchendahuang</a></li>
+<li><a href="https://x.com/felixding/status/2137091376164806819">丁宇 | DING Yu @felixding</a></li>
+<li><a href="https://x.com/HiTw93/status/2137118531112271886">Tw93 @HiTw93</a></li>
+<li><a href="https://x.com/yihui_indie/status/2137077086619664476">Yihui @yihui_indie</a></li>
+<li><a href="https://x.com/jaywcjlove/status/2137100032876896541">小弟调调 @jaywcjlove</a></li>
+<li><a href="https://x.com/jaywcjlove/status/2137068660854562960">小弟调调 @jaywcjlove</a></li>
+<li><a href="https://x.com/jaywcjlove/status/2137111402129293529">小弟调调 @jaywcjlove</a></li>
+<li><a href="https://x.com/jaywcjlove/status/2137090678970888560">小弟调调 @jaywcjlove</a></li>
+<li><a href="https://x.com/lidangzzz/status/2137036647866720282">lidang 立党 （劝人卖房/学EECS/投资SP500/纳100/OpenAI/ANT第一人） @lidangzzz</a></li>
+</ul>
+<p>这是中文圈日刊，不是对单一英文原文的改写。</p>]]></description>
+      <content:encoded><![CDATA[<p><em>向阳乔木用 Codex 持续模式跑满 12 小时做出 Sip iPad 版，官方同步补发 Plus 额度重置并预告再送一轮；Google Antigravity 推出对话一键免费托管 10 个网页应用且灰测 gemini-4-neon-s，社区围绕 Shift Left 前置检查、Rust 开源微信、字节与百度对照以及 39 岁求职复盘展开密集讨论。</em></p>
+<p>周日的中文圈，不少人醒来先看 Codex 跑了一夜的成果。向阳乔木睡前开持续模式给 Sip 写 iPad 版，一觉醒来跑满 12 小时 26 分钟直接交卷；OpenAI 顺手修好卡住的 Plus 额度重置，还预告 27 日再送一轮假期额度。另一边 Google Antigravity 直接上线「一句话发布网页应用」，Pro 和 Ultra 订阅自带 10 个免费托管名额，新模型 <code>gemini-4-neon-s</code> 也在灰测里露了面，加上御三家齐刷刷补齐全局语音输入，巨头抢入口的节奏一点没慢下来。</p>
+<p>真正把 AI 用进日常工程的人，今天在补方法论和基本功。宝玉把软件工程里的「shift left（前置检查）」拆得很透，提醒大家别光往提示词里写规矩，而是补一道真会报错的自动化检查；铁锤人整理了三个免费大厂 UI 参考库，专治 AI 写页面自带的廉价味。社区里一边热议 Rust 从零复刻微信协议的开源项目 <code>agent-wechat</code>，一边看着独立开发者靠 AI 把《广告没骗你》做出超三分之一的点击转化率，也有人独自烧穿 300 美元额度把大团队体量的游戏推进到收尾。</p>
+<p>把目光拉回行业本身，年底的复盘格外坦诚。玉伯从阿里、腾讯和百度的旧事出发，追问字节是否正在成为下一个百度；唯庸直言国内 FDE（驻场部署工程师）是垃圾业务，打算 2027 年把注意力收回到自己身上；meng shao 用两个月 10 场面试的亲身经历，写下 39 岁求职的真实体感与岗位分化。此外，有人毫秒级逆向还原 2008 年中本聪发布白皮书的过程，扒出的电脑用户名竟然还是假名 <code>tmp</code>。</p>
+<h2>Codex 持续模式通宵交卷，Antigravity 与御三家抢入口</h2>
+<h4>向阳乔木 <a href="https://x.com/vista8" rel="noopener noreferrer">@vista8</a></h4>
+<p>向阳乔木昨晚睡前打开 Codex 持续模式，让它给自家阅读器 Sip 做一个 iPad 版。早上醒来一看，任务累计跑了 12 小时 26 分钟，成品不仅功能完整，界面设计感也相当在线，让他忍不住感叹 Astra 持续模式真香。</p>
+<p>有读者在评论区追问多端进度时，他也顺带确认 Sip 已经上线了 Linux 版本。</p>
+<p>来源：<a href="https://x.com/vista8/status/2136981197972742645" rel="noopener noreferrer">Codex 持续模式 12 小时做出 Sip iPad 版</a> / <a href="https://x.com/vista8/status/2137024349819503005" rel="noopener noreferrer">确认 Sip 已提供 Linux 版本</a></p>
+<h4>歸藏(guizang.ai) <a href="https://x.com/op7418" rel="noopener noreferrer">@op7418</a></h4>
+<p>就在大家通宵开持续模式跑任务的时候，歸藏第一时间盯到了 Codex 团队成员 Tibo 的公告：此前 Plus 用户的额度重置卡住了，官方刚修复并补完重置。</p>
+<p>歸藏笑称，估计不少人昨晚都开着持续模式死命蹬呢。宝玉也在同一天转告了公告里的后半句：为了庆祝假期，太平洋时间 27 日下午 4 点前还会再重置一次。</p>
+<p>来源：<a href="https://x.com/op7418/status/2136999080434008348" rel="noopener noreferrer">追踪 Codex Plus 额度修复再重置</a> / <a href="https://x.com/dotey/status/2137084006529151313" rel="noopener noreferrer">宝玉补充 27 日还有一次重置</a></p>
+<h4>宝玉 <a href="https://x.com/dotey" rel="noopener noreferrer">@dotey</a></h4>
+<p>Google Antigravity 今天把「写完即上线」又往前推了一步。宝玉介绍，现在在 Antigravity 里做好网页应用后，只要在对话里说一声「发布」，系统就会直接给出一个可分享的线上网址。</p>
+<p>这项托管能力面向 Pro 和 Ultra 订阅用户开放，每个账号最多可免费托管 10 个网页应用，省去了自己折腾域名和部署服务器的步骤。</p>
+<p>来源：<a href="https://x.com/dotey/status/2137059469611630721" rel="noopener noreferrer">Google Antigravity 支持对话一键发布网页应用</a></p>
+<h4>LeoChenX <a href="https://x.com/leo114119" rel="noopener noreferrer">@leo114119</a></h4>
+<p>LeoChenX 在 Antigravity 里实测抓到了 Google 新模型的灰测痕迹：开启 <code>xhigh</code> 档位请求时，后台返回的是 <code>gemini-4-neon-s</code>，这才是真正命中 Neon 新模型的标识。</p>
+<p>不过他也发现灰度并不稳定，哪怕同样正常返回了回答，也不一定每次都能落到新模型上，具体触发逻辑还挺迷。</p>
+<p><img alt="Antigravity 灰测请求返回 gemini-4-neon-s 截图" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/Hah0X5eakAAcdOM.jpg"></p>
+<p>来源：<a href="https://x.com/leo114119/status/2137086558687883477" rel="noopener noreferrer">实测 Antigravity 灰测 gemini-4-neon-s</a></p>
+<h4>Robinson · 鲁棒逊 <a href="https://x.com/python_xxt" rel="noopener noreferrer">@python_xxt</a></h4>
+<p>拿同一套提示词大量对比 Gemini Neon 和 GPT-6.3 Aster Pro 的文字输出后，Robinson · 鲁棒逊给出了很直白的体感分工。</p>
+<p>他认为 Neon 写出来的文字更有人味、读起来舒服很多，适合文案和内容输出；Aster Pro 则像个有脑子的力工，干活孜孜不倦，适合交给它啃硬活。</p>
+<p>来源：<a href="https://x.com/python_xxt/status/2137080383548305538" rel="noopener noreferrer">对比 Gemini Neon 与 GPT-6.3 Aster Pro 文字输出</a></p>
+<h4>Star | Day1Global <a href="https://x.com/starzq" rel="noopener noreferrer">@starzq</a></h4>
+<p>Claude、ChatGPT 和 Gemini 御三家如今全都上线了全局语音输入，Star | Day1Global 立刻试了一轮，帮大家算了一笔账：单说中文或英文都够用，但中英文夹杂时的表现还是不如 Typeless 顺手。</p>
+<p>他点出巨头抢的是高频刚需入口，谁占住输入法，用户每天调用自家模型的次数就会自然涨上去。不过对桌面用户来说，眼下最现实的烦恼反而是键盘快捷键不够分了，ChatGPT、Gemini 和 Typeless 居然全抢了 <code>fn</code> 键。</p>
+<p><img alt="御三家与 Typeless 语音输入快捷键对比截图" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HahkqkbaMAAz_Gq.jpg"></p>
+<p>来源：<a href="https://x.com/starzq/status/2137068713279213635" rel="noopener noreferrer">实测御三家全局语音输入与快捷键冲突</a></p>
+<h2>把检查前置给 Agent，AI 创作与开源实战继续加速</h2>
+<h4>宝玉 <a href="https://x.com/dotey" rel="noopener noreferrer">@dotey</a></h4>
+<p>最近 Agent 圈高频出现的「shift left」，宝玉干脆用软件工程的脉络讲了一遍。它本意是把测试与审查从上线前左移到需求、设计和编码阶段，放到 AI 编程里翻译成「前置检查」更好懂，省时间也省 Token，避免马车跑得越快、南辕北辙越远。</p>
+<p>他借 Addy Osmani 的例子拆出一条实操闭环：当 Agent 忘了给新接口加权限检查时，光在 <code>AGENTS.md</code> 里写条规则仍可能漏网，最好让它写一道自动化检查，并且临时撤掉修复、亲眼看它真报一次错再恢复。就像装完烟雾报警器得按一下测试键，从没响过的检查，你根本不知道它是不是摆设。</p>
+<p><img alt="Shift Left 前置检查流程示意图" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HaiC8qUXEAAdXOv.jpg"></p>
+<p>来源：<a href="https://x.com/dotey/status/2137109582929449404" rel="noopener noreferrer">拆解 Agent 工程中的 Shift Left 前置检查</a></p>
+<h4>铁锤人 <a href="https://x.com/lxfater" rel="noopener noreferrer">@lxfater</a></h4>
+<p>很多人嫌 AI 写出来的页面总透着一股廉价味，铁锤人替模型喊了句冤：不给它喂真实的大厂设计参考，它只能凭印象瞎拼。</p>
+<p>他一口气分享了三个 Claude Code 和 Cursor 都能直接接的免费 UI 参考库：移动端用 <a href="https://vp0.com" rel="noopener noreferrer">VP0</a> 直接喂真实 iOS 界面结构；网页端接 <a href="https://fasterui.com" rel="noopener noreferrer">FasterUI MCP</a>，把 85 个一线网站拆成 1371 个带字体配色间距的分区；懒得配 MCP 就直接去 <a href="https://github.com/VoltAgent/awesome-design-md" rel="noopener noreferrer">awesome-design-md</a> 挑一份大厂的 <code>DESIGN.md</code> 扔进项目根目录。</p>
+<p>来源：<a href="https://x.com/lxfater/status/2137068463021572366" rel="noopener noreferrer">整理 3 个免费大厂 UI 参考库</a></p>
+<h4>Leaf Yeah! <a href="https://x.com/leaf_sanren" rel="noopener noreferrer">@leaf_sanren</a></h4>
+<p>至于 AI 写的文案为什么总让人觉得假，Leaf Yeah! 搬出土豆姐的一段 1 分钟采访把窗户纸捅破了。土豆姐每天重度使唤 Bot 干活，唯独写作坚持自己敲键盘，因为开语音跟 Bot 聊往往是不过脑子的意识流瞎扯，聊完自己都没想明白核心观点。</p>
+<p>Leaf Yeah! 总结得很干脆：刷再多「去 AI 味」教程都容易跑偏，真正致命的是人自己跳过了思考。把查资料、扒数据、排版的脏活全甩给 AI，把最核心的判断留给自己敲出来，文字才长得出人味。</p>
+<p>来源：<a href="https://x.com/leaf_sanren/status/2137119043299709281" rel="noopener noreferrer">拆解 AI 文案「假味」背后的思考缺位</a></p>
+<h4>Dash <a href="https://x.com/DashHuang" rel="noopener noreferrer">@DashHuang</a></h4>
+<p>GitHub 上冒出一个用 Rust 从零复刻微信原生协议的开源独立客户端 <a href="https://github.com/thisnick/agent-wechat" rel="noopener noreferrer">agent-wechat</a>，在中文技术圈引发不小关注。</p>
+<p>Dash 转发力挺，直言做开源微信在今天本身并没有太高技术门槛，真正稀缺的是勇气。他认为陈腐且封闭的微信要么被打破、要么被舍弃，在 AI 时代它的重要性和存在感都会越来越低。</p>
+<p>来源：<a href="https://x.com/DashHuang/status/2137069473807085939" rel="noopener noreferrer">力挺 Rust 开源微信客户端 agent-wechat</a></p>
+<h4>Dash <a href="https://x.com/DashHuang" rel="noopener noreferrer">@DashHuang</a></h4>
+<p>除了聊开源，Dash 今天还晒出了自己做独立网页小游戏的实绩。他把那些「曾经骗过你的游戏广告」做成了真能一口气玩个够的 <a href="https://play.taptap.com/g/uvmk6a-as-advertised" rel="noopener noreferrer">《广告没骗你》</a>，在 TapTap Play 上超过三分之一刷到的人都点了进去，成了他目前转化率最高的作品。</p>
+<p>同一套像素美术规格下，他还顺手做了一款六关的彩京风格飞机游戏 <a href="https://play.taptap.com/g/k78gdt-fighter-07" rel="noopener noreferrer">Fighter 07</a>，点开网页就能直接开打。</p>
+<p>来源：<a href="https://x.com/DashHuang/status/2137109061929927029" rel="noopener noreferrer">分享《广告没骗你》超 1/3 转化率</a> / <a href="https://x.com/DashHuang/status/2137079105241915592" rel="noopener noreferrer">发布六关彩京风网页飞机游戏</a></p>
+<h4>Punk2898 <a href="https://x.com/punk2898" rel="noopener noreferrer">@punk2898</a></h4>
+<p>独立游戏开发者的体感冲击还在放大。Punk2898 分享自己一个人带着 AI，烧穿了 300 美元的 GPT 额度，把原本需要二三十人干半年到一年的《金瓶梅 GTA》推进到了收尾挑声优阶段。</p>
+<p>他对比了今年四月失败的那次尝试，觉得最大的变化不是代码写得更快，而是 AI 已经不等你开口就开始自己造工具、自己优化、把问题顺手解掉，越来越像一个能自己兜底的智能 CTO。</p>
+<p>来源：<a href="https://x.com/punk2898/status/2137133862086230316" rel="noopener noreferrer">一个人带 AI 烧 300 美元额度把游戏做到收尾</a></p>
+<h4>Wey Gu 古思为 <a href="https://x.com/wey_gu" rel="noopener noreferrer">@wey_gu</a></h4>
+<p>Agent 越跑越多，底层沙箱成本也成了硬仗。Wey Gu 古思为今天转发关注了 Memoh 团队面向 Agentic 场景从第一性原理打造的沙箱方案 Kibotos。</p>
+<p>按团队放出的最新 <a href="https://kibo.to/pricing" rel="noopener noreferrer">定价表</a>，在 Kibotos 上连续运行 720 小时的 8 核 16G 机器已经压到 14.98 美元，把多 Agent 长期驻留的算力门槛又往下砍了一截。</p>
+<p>来源：<a href="https://x.com/wey_gu/status/2137070148263854125" rel="noopener noreferrer">关注 Memoh 团队高性价比 Agent 沙箱 Kibotos</a></p>
+<h2>字节缺了什么、求职与 FDE 复盘，还有中本聪的 tmp</h2>
+<h4>Frank Wang 玉伯 <a href="https://x.com/lifesinger" rel="noopener noreferrer">@lifesinger</a></h4>
+<p>玉伯今天写了一篇很克制的长思考，追问「字节是否正在成为下一个百度」。他在翻大公司历史时发现，今日头条、抖音和红果的红极一时，与当年百度搜索、贴吧、云盘的辉煌颇有几分神似，热闹之外却总觉得缺了点什么。</p>
+<p>他拿几家巨头做对照：阿里早年有「让天下没有难做的生意」的侠义气，腾讯被骂没梦想后醒过来强调「科技向善」，而百度当年比 Google 少的是「不作恶」。在他看来，字节「激发创造、丰富生活」加上「通过计算换智能」的使命极其理性，却少了点侠义、向善与不作恶的盐分。</p>
+<p>来源：<a href="https://x.com/lifesinger/status/2137122438458794379" rel="noopener noreferrer">长文探讨「字节是否正在成为下一个百度」</a></p>
+<h4>唯庸 <a href="https://x.com/weiyong_wang" rel="noopener noreferrer">@weiyong_wang</a></h4>
+<p>一直深耕 ToB 和企业 AI 化的唯庸今天摊了牌，直言「国内的 FDE（驻场部署工程师）是个垃圾业务」，宣布 2027 年起减少亲自深度参与企业项目交付。</p>
+<p>他没有展开细数甲方项目里的各种坑，只点出核心是注意力问题：在这个可能性很大的时代，继续陷在繁琐交付里不划算，应该把精力收回到自己身上，做更有意思的事。</p>
+<p>来源：<a href="https://x.com/weiyong_wang/status/2137079187853005164" rel="noopener noreferrer">宣布 2027 年减少深度参与国内 FDE 项目交付</a></p>
+<h4>meng shao <a href="https://x.com/shao__meng" rel="noopener noreferrer">@shao__meng</a></h4>
+<p>meng shao 坦诚复盘了自己 11 到 12 月两个月的求职经历：39 岁、有一年 gap，前后聊了约 10 家，一半挂在 HR 初筛，但进了业务老板面试的几家基本全过，最后拿到两份现金持平或略涨加期权的 offer，却因为家里和孩子无法完全脱手，还是拒掉继续做灵活顾问。</p>
+<p>他把一线面试体感总结成三条趋势：研发岗正高速向 Agent 研发和 Agent Infra 集中，且不再细分前后端；产品和设计正往「产品工程师」靠拢，要求能写 Demo 代码甚至工程落地；纯管理和传统法务等职能岗则被 AI 剧烈压缩。挑行业时，他对纯 SaaS 和薄壳 Agent 保持谨慎，更看好已有稳定业务底盘、能靠 AI 放大的团队以及深圳的智能硬件方向。</p>
+<p>来源：<a href="https://x.com/shao__meng/status/2137080882620211227" rel="noopener noreferrer">复盘两个月 10 场面试与 AI 时代岗位分化</a></p>
+<h4>0xTodd <a href="https://x.com/0xTodd" rel="noopener noreferrer">@0xTodd</a></h4>
+<p>0xTodd 分享了一则加密圈的考古奇闻：研究者 Conor 通过逆向工程毫秒级模拟了 2008 年中本聪发布比特币白皮书的全过程，卡着系统 Bug 倒推还原出了中本聪当时的电脑用户名。</p>
+<p>大家原本以为能顺藤摸瓜挖出真实姓名，结果还原出来的名字竟然是 <code>tmp</code>，也就是最常见的临时文件夹名。0xTodd 忍不住佩服，2008 年简陋网络环境下布下的防线，到了 2026 年依然经得住 AI 加持下的放大镜凝视。</p>
+<p>来源：<a href="https://x.com/0xTodd/status/2137115986772021634" rel="noopener noreferrer">聊中本聪 2008 年白皮书电脑用户名逆向结果</a></p>
+<h4>陈大黄 <a href="https://x.com/realchendahuang" rel="noopener noreferrer">@realchendahuang</a></h4>
+<p>内存条涨价把硬件市场逼出了奇观。陈大黄在拼多多刷到一台白牌 DDR5 24G 配 R5 6600H 的小主机，整机只卖 1700 多元，而眼下单买一条 24G 内存普遍都要 1800 往上跑。</p>
+<p>他调侃这简直是「买内存条送主机」，花一千多块钱买回来装个 Linux 系统，挂着跑 10 个 Agent 岂不美哉。</p>
+<p><img alt="白牌 DDR5 24G R5 6600H 小主机价格截图" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HahvPK8bAAAuM1g.jpg"></p>
+<p>来源：<a href="https://x.com/realchendahuang/status/2137080338145026298" rel="noopener noreferrer">晒 1700 元 24G 内存小主机倒挂奇观</a></p>
+<h4>丁宇 | DING Yu <a href="https://x.com/felixding" rel="noopener noreferrer">@felixding</a></h4>
+<p>丁宇预告自己做的「用 AI 打电话预约日本餐厅」网站快上线了，目前已经收录日本热门地区近 5 万家餐厅，覆盖寿司、烧肉、寿喜烧等常见品类。</p>
+<p>他邀请近期去日本旅游或有订餐需求的朋友私信试用，还给了个很有温度的兜底承诺：万一 AI 打电话搞不定，他就亲自打电话帮订。</p>
+<p><img alt="AI 预约日本餐厅产品界面截图" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/Hah5OG5bUAA0CFe.jpg"></p>
+<p>来源：<a href="https://x.com/felixding/status/2137091376164806819" rel="noopener noreferrer">预告 AI 电话预约日本餐厅网站上线</a></p>
+<h2>小工具</h2>
+<p><strong>Kaku</strong>：Tw93 维护的轻量开源 Mac 终端，圣诞连更两版，针对 AI Coding 做了深度适配，右上角可显示当前运行的 Antigravity CLI、OpenCode、Aider、Amp 等 Agent 图标，干完活亮圆点提醒，支持 <code>Cmd + Click</code> 直跳编辑器对应行号，还能通过自带 Kaku CLI 让 Agent 自己控制分屏和窗口。</p>
+<p><a href="https://github.com/tw93/Kaku" rel="noopener noreferrer">https://github.com/tw93/Kaku</a>
+<a href="https://x.com/HiTw93/status/2137118531112271886" rel="noopener noreferrer">作者更新原帖</a></p>
+<p><strong>Skillry</strong>：面向 AI Skill 创作者的分发与变现平台，刚上线首个独立创作者专属合集页，集中收录 54 个视频模板、海报与滚动网站套件 Skill，并已有多位创作者通过分成拿到收入。</p>
+<p><a href="https://x.com/yihui_indie/status/2137077086619664476" rel="noopener noreferrer">创作者合集页原帖</a></p>
+<p><strong>MQDesk</strong>：免费开源的跨平台 MQTT 桌面调试客户端，让 IoT 开发者和后端工程师像用 Postman 调 HTTP API 一样收发与分析 MQTT 消息，支持 Windows、macOS 和 Linux，采用 MIT 协议。</p>
+<p><a href="https://github.com/andyxqq/MQDesk" rel="noopener noreferrer">https://github.com/andyxqq/MQDesk</a>
+<a href="https://x.com/jaywcjlove/status/2137100032876896541" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>RustTake</strong>：用 Rust 编写的 Windows 回溯录屏与剪辑工具，无需一直手动开录，遇到 Bug 或需要演示时按下快捷键即可保存刚刚过去的 30 秒屏幕画面，并快速导出 GIF 或 MP4。</p>
+<p><a href="https://github.com/ShiroKSH/RustTake" rel="noopener noreferrer">https://github.com/ShiroKSH/RustTake</a>
+<a href="https://x.com/jaywcjlove/status/2137068660854562960" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>NekoDrop</strong>：让 Windows 电脑获得类似苹果 AirDrop 体验的开源无线文件传输工具，打通 Windows、iPhone、iPad、Mac 以及不同品牌安卓手机之间的局域网互传。</p>
+<p><a href="https://github.com/zheznanohana/nekodrop" rel="noopener noreferrer">https://github.com/zheznanohana/nekodrop</a>
+<a href="https://x.com/jaywcjlove/status/2137111402129293529" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Ferron</strong>：基于 Rust 和 Smithay 开发的 Linux Wayland 桌面环境外壳，整合桌面栏、Dock、启动器、锁屏、通知和系统设置等组件。</p>
+<p><a href="https://github.com/jeganxthan/Ferron" rel="noopener noreferrer">https://github.com/jeganxthan/Ferron</a>
+<a href="https://x.com/jaywcjlove/status/2137090678970888560" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>TinyJIT</strong>：面向多 Agent 胶水脚本的轻量解释器与 JIT 运行时，主打 2ms 冷启动与单解释器 fork 复用包缓存，大幅压低同时运行上百个轻度 Agent 脚本时的本机内存占用。</p>
+<p><a href="https://github.com/RSI-Labs/TinyJIT" rel="noopener noreferrer">https://github.com/RSI-Labs/TinyJIT</a>
+<a href="https://x.com/lidangzzz/status/2137036647866720282" rel="noopener noreferrer">项目介绍原帖</a></p>
+<h2>本期相关原帖</h2>
+<ul>
+<li><a href="https://x.com/vista8/status/2136981197972742645">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2137024349819503005">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/op7418/status/2136999080434008348">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/dotey/status/2137084006529151313">宝玉 @dotey</a></li>
+<li><a href="https://x.com/dotey/status/2137059469611630721">宝玉 @dotey</a></li>
+<li><a href="https://x.com/leo114119/status/2137086558687883477">LeoChenX @leo114119</a></li>
+<li><a href="https://x.com/python_xxt/status/2137080383548305538">Robinson · 鲁棒逊 @python_xxt</a></li>
+<li><a href="https://x.com/starzq/status/2137068713279213635">Star | Day1Global @starzq</a></li>
+<li><a href="https://x.com/dotey/status/2137109582929449404">宝玉 @dotey</a></li>
+<li><a href="https://x.com/lxfater/status/2137068463021572366">铁锤人 @lxfater</a></li>
+<li><a href="https://x.com/leaf_sanren/status/2137119043299709281">Leaf Yeah! @leaf_sanren</a></li>
+<li><a href="https://x.com/DashHuang/status/2137069473807085939">Dash @DashHuang</a></li>
+<li><a href="https://x.com/DashHuang/status/2137109061929927029">Dash @DashHuang</a></li>
+<li><a href="https://x.com/DashHuang/status/2137079105241915592">Dash @DashHuang</a></li>
+<li><a href="https://x.com/punk2898/status/2137133862086230316">Punk2898 @punk2898</a></li>
+<li><a href="https://x.com/wey_gu/status/2137070148263854125">Wey Gu 古思为 @wey_gu</a></li>
+<li><a href="https://x.com/lifesinger/status/2137122438458794379">Frank Wang 玉伯 @lifesinger</a></li>
+<li><a href="https://x.com/weiyong_wang/status/2137079187853005164">唯庸 @weiyong_wang</a></li>
+<li><a href="https://x.com/shao__meng/status/2137080882620211227">meng shao @shao__meng</a></li>
+<li><a href="https://x.com/0xTodd/status/2137115986772021634">0xTodd @0xTodd</a></li>
+<li><a href="https://x.com/realchendahuang/status/2137080338145026298">陈大黄 @realchendahuang</a></li>
+<li><a href="https://x.com/felixding/status/2137091376164806819">丁宇 | DING Yu @felixding</a></li>
+<li><a href="https://x.com/HiTw93/status/2137118531112271886">Tw93 @HiTw93</a></li>
+<li><a href="https://x.com/yihui_indie/status/2137077086619664476">Yihui @yihui_indie</a></li>
+<li><a href="https://x.com/jaywcjlove/status/2137100032876896541">小弟调调 @jaywcjlove</a></li>
+<li><a href="https://x.com/jaywcjlove/status/2137068660854562960">小弟调调 @jaywcjlove</a></li>
+<li><a href="https://x.com/jaywcjlove/status/2137111402129293529">小弟调调 @jaywcjlove</a></li>
+<li><a href="https://x.com/jaywcjlove/status/2137090678970888560">小弟调调 @jaywcjlove</a></li>
+<li><a href="https://x.com/lidangzzz/status/2137036647866720282">lidang 立党 （劝人卖房/学EECS/投资SP500/纳100/OpenAI/ANT第一人） @lidangzzz</a></li>
+</ul>
+<p>这是中文圈日刊，不是对单一英文原文的改写。</p>]]></content:encoded>
+    </item>
     <item>
       <title>Anthropic 自爆内部数据也遭偷删，全平台 Agent 记忆底座 Reed 开源</title>
       <link>https://xnews.qiaomu.ai/zh/zh-circle-2026-12-26</link>
