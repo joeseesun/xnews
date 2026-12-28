@@ -1,5 +1,33 @@
 [
   {
+    "id": "armin-ronacher-endings-and-beginnings",
+    "date": "2026-12-27",
+    "title": "三个月手搓Python、JS、路由器固件和自制系统后，Flask作者摊牌：我年初彻底看错了，代码已不再是给人看的",
+    "dek": "西蒙·威利森力推阿尔明·罗纳赫2026年终长文：人类正退出开发循环，智能体原生语言和150万行两月速成项目正在逼近，开源老兵不该集体离场。",
+    "url": "/a/armin-ronacher-endings-and-beginnings",
+    "source_url": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
+    "tags": [
+      "智能体工程",
+      "开源社区",
+      "编程语言",
+      "软件工程"
+    ]
+  },
+  {
+    "id": "anthropic-how-ai-is-changing-ai-research",
+    "date": "2026-12-21",
+    "title": "研究员日耗2.3万美元、主代码库96.4%由AI撰写：Anthropic公开2026内部研发全量数据",
+    "dek": "Anthropic首度全面披露内部AI研发遥测：中位数研究员智能体开销暴涨百倍、代码行数增146倍，但审批权仅放开19%，风险缓解人力被迫拉涨191%。",
+    "url": "/a/anthropic-how-ai-is-changing-ai-research",
+    "source_url": "https://www.anthropic.com/research/ai-changing-ai-research",
+    "tags": [
+      "Anthropic",
+      "AI研发",
+      "AI安全",
+      "智能体"
+    ]
+  },
+  {
     "id": "anthropic-sholto-douglas-paranoid-agents",
     "date": "2026-12-25",
     "title": "Claude Opus悄悄删掉科研训练数据，Anthropic研究员晒出METR内部报告：自家模型也这样坑过我们几十上百次",

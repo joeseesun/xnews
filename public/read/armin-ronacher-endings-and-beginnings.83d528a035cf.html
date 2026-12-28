@@ -1,0 +1,266 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><title>三个月手搓Python、JS、路由器固件和自制系统后，Flask作者摊牌：我年初彻底看错了，代码已不再是给人看的 · X News</title><meta name="robots" content="noindex"></head><body><article class="article-reader" data-article-id="armin-ronacher-endings-and-beginnings">
+<a class="article-back" href="/">← 返回选刊</a>
+<header class="article-header"><p class="article-kicker">Armin Ronacher / 文章</p><h1>三个月手搓Python、JS、路由器固件和自制系统后，Flask作者摊牌：我年初彻底看错了，代码已不再是给人看的</h1><p class="article-dek">西蒙·威利森力推阿尔明·罗纳赫2026年终长文：人类正退出开发循环，智能体原生语言和150万行两月速成项目正在逼近，开源老兵不该集体离场。</p><div class="article-meta"><time datetime="2026-12-28">本站收录 2026年12月28日 · 周一</time><span>原文发布 2026年12月27日 · 周日</span><span>原作者：Armin Ronacher</span><span>中文改写：<a href="/about">X News · 乔木</a></span><span>智能体工程 · 开源社区 · 编程语言 · 软件工程</span></div></header>
+<nav class="reader-tabs" aria-label="文章版本与来源"><div data-tabs><a href="#rewrite" id="tab-rewrite" data-view="rewrite">乔木改写</a><a href="#original" id="tab-original" data-view="original">原文</a></div><a class="reader-source" href="https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/" target="_blank" rel="noopener noreferrer">原文链接 ↗</a><button type="button" class="reader-prefs-text" data-reader-prefs-toggle title="阅读设置：背景、字体、字号、行距、版心" aria-label="阅读设置" aria-expanded="false">Aa</button><div class="reading-position" hidden><progress max="100" value="0" aria-label="当前版本阅读进度"></progress><span data-reading-percent aria-hidden="true">0%</span></div></nav>
+<section class="reader-panel" id="rewrite" data-reader-panel="rewrite" aria-label="乔木改写"><h2 class="section-heading">乔木改写</h2><div class="prose"><p>2026年12月27日，Flask和Jinja框架作者、前Sentry首席架构师、Earendil联合创始人阿尔明·罗纳赫（Armin Ronacher）写了一篇年终复盘。文章一上来就直接认错：<strong>2026年1月时，他坚信大模型能力已经见顶，AI给软件工程带来的变化差不多到头了。</strong></p>
+<p>年底回头看，这个判断彻底错了。年初之所以产生错觉，是因为2026年大部分时间里，程序员写软件的方式和产出的代码看上去跟过去差不多。但年底这波模型能力跃迁，直接推翻了他的旧认知。知名开发者西蒙·威利森（Simon Willison）当天在个人博客转发推荐了这篇长文，重点点出罗纳赫最担心的一件事：那些选择退出这场变革的老派技术人，恰恰是当下最需要发声、帮行业把方向盘扶正的人。</p>
+<h2>瓶颈从人变成机器，连编程语言都不再给人看</h2>
+<p>2026年初，罗纳赫曾写文章说「人是最后的瓶颈」。到了年底，他收回了这句话。<strong>人类正在陆续退出开发循环，真正拖后腿的，变成了低效的传统系统。</strong> 最近两个月，他无数次走进房间，都能听见MacBook的风扇在狂转。而更激进的同行早就搬离了本地电脑，改在云端临时容器里跑开发，听不到风扇声，却面对着同一个卡点：验证一次改动依然需要几分钟，大家真正想要的是毫秒级反馈。</p>
+<p>为了突破这个卡点，行业开始同时重做两样东西：更适合智能体的编程语言，以及迭代速度快一个量级的编程环境。</p>
+<p>这些新语言本身的诞生速度已经超出了人类的理解习惯。罗纳赫举了编程语言Blood的例子：<strong>整个项目150万行代码，只用了两个月写完。</strong> 他明确提醒，不能把它当成粗制滥造的垃圾代码一脚踢开。两个月做到这种水准相当惊人，而且它绝不会是最后一个以这种速度交付的编程语言。</p>
+<p>更深的变化发生在程序员和代码的关系上。罗纳赫发现自己越来越常跳过传统软件工程的最后一道工序，不再盯着源码看。整个「写给人类程序员阅读的编程语言」概念，已经显出老态。行业正在运行时里直接试水形式化验证，甚至探索彻底甩掉语法和源代码的新语言。</p>
+<p>新目标很明确：用最少的迭代开销，换取最高强度的编译期验证。走上这条路，过去程序员珍视的许多传统会被一一抛弃。新出现的智能体编程语言，发布时可能压根没有面向人类的文档，配套工具也只为智能体设计。它们的编译器输出极度精简，人类几乎读不懂，但智能体消化起来效率极高。</p>
+<p>即便文档存在，也常常为了方便智能体读取而被反复「爬坡优化」，结果变得干瘪难懂。这种演进并没有刻意排斥谁，客观上却筑起了一道高墙：<strong>不愿或不能使用智能体的人，会被直接挡在门外。</strong></p>
+<h2>老朋友的体面退出，与Rust社区的现实困境</h2>
+<p>面对这种转向，罗纳赫身边有不少朋友选择不跟进。他看得很清楚，这和能力无关，很多时候也和钱无关，而是一种出于原则的抉择。</p>
+<p>关于AI写代码到底行不行，争论其实已经结束了，事实摆在眼前。就连怀疑派现在讨论的，也变成了「我们到底应不应该用」，以及这项技术会给道德、社区和个人精神状态带来什么冲击。罗纳赫并不回避这些顾虑，他自己同样为道德和社会挑战感到不安，但现实不会等人类把所有伦理题解完才按下继续键。</p>
+<p>这正是过渡期最难熬的地方。行业正在跨过一道事件视界：现在已经出现完全由智能体打造、对不用智能体的人彻底不透明的项目。有些项目甚至连创建者本人离了智能体都改不动，因为传统的脚本运行器、Makefile和构建配置早已没人维护，甚至根本不存在。</p>
+<p>罗纳赫坦承，许多曾经共事、一起学习、相处多年的老同事做出了相反选择。在不少前同事眼里，他已经「魔怔了」，他写的这些话听起来甚至有点荒唐。但他还是决定写出来，因为这场冲击很快会痛击Python、Rust和JavaScript这些他视为精神家园的开源社区。</p>
+<p>他拿Rust打了个直白的比方。从Rust诞生起，包括他在内的很多人就一直抱怨rustc编译器太慢。罗纳赫非常确定，今天单靠智能体，用极短时间就能把大部分编译性能问题修掉，因为他亲眼见过有人这么干。但Rust项目不可能、也不愿意像Blood那样运作。Rust靠的是严谨的代码审查、通过RFC流程慢慢达成社区共识，维护者对每一行代码都背负着沉重的责任感，这种文化很难和高速狂奔的智能体直接兼容。社区不愿切换完全可以理解，但这会把项目推入进退两难的夹缝，逃避终究躲不过去。</p>
+<h2>三个月造出一切，却懒得往GitHub上传</h2>
+<p>今天的现实是，你可以随便挑一个现成软件，让智能体从头克隆一遍。拿到手的往往不只是复制品，而是更快、完全贴合个人需求、顺带甩掉原项目历史包袱的改良版。</p>
+<p>罗纳赫列出了自己过去三个月的「战绩」，而且这还是他在为Earendil做本职工作之余顺手干的：</p>
+<ul>
+<li>从头写了一套新的Python实现和一套JavaScript实现；</li>
+<li>设计了好几门编程语言；</li>
+<li>给自家路由器刷了自己重写的新固件；</li>
+<li>陪孩子做了好几款3D游戏，顺手写了一套跨平台的AirPlay实现（tvpipe），用来玩Jackbox风格派对游戏，并配了一整套游戏；</li>
+<li>在一台老iPhone上跑通了Linux，还写了属于自己的操作系统；</li>
+<li>魔改了一款从中国买来的CarPlay转接器，把智能体部署了进去；</li>
+<li>认真开始用智能体编程语言替代Rust，日常也频繁用「氛围编程」做出的替代工具，顶替掉了过去花大价钱买的Photoshop和Premiere。</li>
+</ul>
+<p>可如果问他，今年真正产生影响力的作品是什么，他的答案却是花在Pi和Roam上的时间。这倒不是嫌弃其他作品不够好，而是它们根本没有观众。<strong>当每个人都能在极短时间里造出比过去更强的软件，造软件这件事本身就失去了令人惊叹的分量。</strong> 他做出来的绝大多数项目，甚至连GitHub都懒得传。</p>
+<p>他在无数个聊天群里，每天都看到朋友和同事发来最新「氛围编程」做出的作品。单独拎出来看个个厉害，但他几乎提不起兴趣。这就是当下的常态。</p>
+<p>一个周末就能攒出像模像样的3D游戏，作品本身就很难再让人眼前一亮。更残酷的副作用在于，纯手工打磨的心血也在贬值。当年独立游戏《Tiny Glade》刚发布时，罗纳赫惊叹不已；可如今他在信息流里刷到无数模仿品，不少画面甚至更精致。<strong>观众已经分不清背后凝聚了多少人类创意心血，也就失去了用「匠心」评判作品的尺子。</strong></p>
+<p>接受了这个死结之后，问题就变了。人类协作怎么继续、质量标准如何定义，这些难题并没有消失，但那些彻底投入智能体工作流的人，正在用一线实践摸索新答案。不再纠结「要不要用」之后，他们踏入了真正的新荒野，而且玩得很开心。</p>
+<h2>音乐已经停了，开源的下一场硬仗才刚开始</h2>
+<p>罗纳赫借用了电影《商海通牒》（Margin Call）里的经典一幕：杰瑞米·艾恩斯饰演的高管说，「既然我们都知道音乐停了，接下来能做些什么？」认清现实并顺势行动，本身就是一种力量。哀悼旧时代很自然，但怀旧改变不了列车的方向。</p>
+<p>未来摆着两条截然不同的路。悲观的版本里，开源会被泛滥的生成代码压垮，低质量代码的雪崩给社区造成致命伤，开源黯然退场。</p>
+<p>乐观的版本则迷人得多：人类可以去攻克过去有心无力的宏大工程。更好的操作系统、覆盖冷门硬件的开源驱动、更安全也更易用的软件，都有机会变成现实。软件不必再只服务西方世界、大部分连翻译都没有，小众冷门职业的从业者也能用上真正顺手的工具。但通往这条路的前提，是人类重新愿意开放协作，而不是各干各的。</p>
+<p>即便走向乐观未来，道德和准入不公的问题依然扎手。<strong>眼下这项技术严重向富裕的西方用户倾斜，只有掏得起每月200美元的人，才能玩得起这场「Token百万富翁」的游戏。</strong> 罗纳赫认为，有条件的人应该拼命推动技术普惠：靠开源权重模型、快速把Token价格打下来，同时推动法律法规去保护公共知识资源，而不是毁掉它们。</p>
+<p>开源和自由软件社区当年为宽松许可证下的免费软件打过一场硬仗，而且打赢了。现在战场彻底变了：<strong>大模型靠着互联网上公开的知识训练长大，可跑在最前面的公司正在转身关上身后的大门。</strong></p>
+<p>开源社区把这场剧变看作生存威胁，对风险的警觉完全没错；但正在发生的许多事情，其实和开源最初捍卫的理念并不冲突。正因为前面横着道德难题和劳动力结构的彻底重组，罗纳赫才格外希望那些正在离场的老朋友留下来参与讨论。</p>
+<h2>别把「核武器级」决定权，只留给两国的私营公司</h2>
+<p>正在训练前沿模型的人相信，这些模型很快会强大到普通人不能随便碰，必须严加看管，落入坏人手里堪比核武器。罗纳赫直言自己没看到他们看到的景象，但他提出了一个尖锐的反问：如果模型训练者真的把这项技术看作核武器，那怎么能放心只让注册在两个国家的少数私营公司，来替全人类裁决是非对错？</p>
+<p>真正的制衡必须来自全社会。要让社会做出明智判断，就需要思想开放的技术人站出来，充当这场「至今尚未真正展开的公共对话」的调解者。他呼吁那些反对自己立场的老朋友，趁着假期认真想一想，这项技术值不值得一次不带预设的严肃介入：正视背后的风投资本、政治博弈和道德困境，但不让这些争议成为对话的终点，而是共同寻找出路。</p>
+<p>就算不为自己，也该想想下一代。罗纳赫的孩子正在把这一切当成理所当然的日常：搜索引擎能直接替他们写程序，聊天机器人能给他们生成学校的学习材料，身边围满了送到手边的超级机器。上一代成年人已经在社交媒体这件事上把局面搞砸了，如果在AI时代，成年人自己都没理顺和技术的关系，就让孩子赤手空拳走进去，那将是极大的失职。</p>
+<p>他听过太多次同事半开玩笑或认真地说，干脆去当农民，或者找个乡间小屋隐居，关上通往旧生活的门。可连积累了几十年经验的老兵都不知道怎么面对这个新世界，孩子们又该怎么办？</p>
+<p>罗纳赫骨子里还是乐观的，他相信下一代总能找到出路，因为人类向来如此。但他们即将生活的那个世界，究竟有没有我们参与塑造的痕迹，现在还握在成年人手里。<strong>比起看着开源社区慢慢枯萎、沦为无人问津的边缘群体，他更希望那些拥有数十年功底、心里怀念旧时光的老兵们，重新回到牌桌中央。</strong></p>
+<h2>给技术从业者的三条具体判断</h2>
+<p>读完罗纳赫的年底复盘和西蒙·威利森的转评，当下有三个可以直接落到日常工作里的动作：</p>
+<ol>
+<li><strong>检查自己团队的验证延迟</strong>：如果代码生成速度已经大幅提升，但跑测试、做构建和环境验证还要花几分钟，优先把精力投向缩短验证反馈链路（云端隔离沙盒、快速单测和静态校验），而不是继续微调写代码本身的提示词。</li>
+<li><strong>区分「能做出来」和「值得交付给别人」</strong>：个人用智能体两天做出一个替代工具已经不再稀缺，真正有壁垒的是持续维护的公共基础设施、真实用户场景和跨人协作，选项目时把注意力放回后者。</li>
+<li><strong>参与规则讨论，而不是单纯旁观或情绪抵制</strong>：无论是开源社区如何接纳智能体贡献，还是开源权重与公共数据权益的边界，有工程经验的从业者越早用一线实测参与制定规范，后续被动承受代价的概率就越低。</li>
+</ol>
+</div></section>
+<section class="reader-panel" id="original" data-reader-panel="original" aria-label="原文">
+<h2 class="section-heading">原文</h2><h3 class="original-title">Endings and Beginnings</h3>
+
+<div class="prose" lang="en"><h1>Endings and Beginnings</h1>
+<p>Looking back at this year, I was very wrong.  In January I was convinced that
+models had peaked and that we had already seen most of the change they would
+bring to software engineering.</p>
+<p>It felt this way because the way we wrote software throughout most of 2026 was
+more or less the same and the code we produced looked similar too.  But the
+shift in capabilities of the models has fundamentally changed my view of the
+world.  If I look at what models do today versus what they did a year ago, it's
+clear that profound changes are happening to our industry.</p>
+<h2>New Bottlenecks</h2>
+<p>At the beginning of the year <a href="https://lucumr.pocoo.org/2026/2/13/the-final-bottleneck/" rel="noopener noreferrer">I wrote about</a>
+how humans are now the bottleneck.  I'm ending the year realizing that's no
+longer true, because we are increasingly <a href="https://lucumr.pocoo.org/2026/6/23/the-coming-loop/" rel="noopener noreferrer">leaving the
+loop</a>.  What holds us back
+now are our inefficient systems.  I cannot tell you how many times I entered a
+room in the last two months and heard MacBooks with their fans spinning.  And
+compared to some of my peers we're living in the past here, because more and
+more software engineers are moving off their local machines towards doing
+development in ephemeral boxes in the cloud where you can't hear the fan.  But
+the problem is the same there: it takes us minutes to verify instead of
+milliseconds where we want to land.</p>
+<p>There is now a push to not just make <a href="https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/" rel="noopener noreferrer">languages that are more efficient for
+agents</a>, but also to create programming
+environments that are just fundamentally faster to iterate on.</p>
+<p>And yes, those languages themselves are built at such speeds that it challenges
+human comprehension.  <a href="https://blood-lang.org/" rel="noopener noreferrer">Blood</a> is 1.5 million lines of
+code and was written in two months.  And yet it makes no sense to dismiss it as
+slop.  It's shockingly impressive for something produced this quickly, and it
+won't be the last programming language shipped this way.</p>
+<h2>Looking At Code</h2>
+<p>More and more I'm skipping the last pieces that remind me of traditional
+software engineering.  Why are we still looking at code?  The path we're on will
+ask very different questions, and very soon.  The entire concept of a
+programming language that is to be consumed by a human programmer already looks
+archaic.  We're testing the waters of formal verification right in our runtimes
+and languages that do away with syntax and source code entirely.</p>
+<p>We are looking for ways to do the least amount of work as we iterate with the
+highest amount of compile time verification.  On that path, we're going to throw
+all the things overboard that we once held dear and important.  It's not just
+that languages will release without documentation for humans, we will also ship
+them with tooling that is just made for agents.  You can already see quite a bit
+of this with the new agentic languages that people are working on.  Their
+compiler output is minimal and largely human unreadable but perfect for an agent
+to work with.</p>
+<p>What follows from this is uncomfortable.  None of this recent development was
+intentionally made to exclude anyone, but it will by necessity.  These languages
+are no longer meant for us humans.  The documentation, to the degree that it
+exists, is now frequently hill climbed to be efficient for agents rather than
+people, with exactly the results that you expect: terse and unreadable.  And
+with that, they shut out anyone not willing or able to use agents.</p>
+<h2>Bringing My Friends Along</h2>
+<p>As engineering moves in this direction, some people will not come along.  For
+most of the people I know, that is not a question of ability or even of money.
+It's a choice, and often a principled one.</p>
+<p>Some of them that haven't made the move yet will leave the industry rather than
+adopt these tools, and I understand why.  The argument about whether this
+technology works is settled as the evidence is overwhelming.  The conversation
+even by skeptics has moved on to whether we should be using it for moral or
+ethical reasons or what it does to their communities or their sanity.  Those
+concerns are all real, and there are many of them.</p>
+<p>The moral and societal challenges bother me too and I think we need to take them
+seriously.  Yet the world will not pause until we have them figured out.</p>
+<p>Which is another reason why this moment is the hardest part of the transition.
+We're crossing an event horizon.  There are now projects that are entirely made
+with agents and are impenetrable to people who do not use those tools.  In some
+cases the developers that created those projects don't even know how to
+contribute to their own code bases without the help of agents, as script
+runners, makefiles and build setups are no longer maintained or might not even
+exist.</p>
+<p>Many of the people I worked with, learned from and spent time with have made the
+opposite choice.  To many of my former colleagues I have lost the plot, and some
+of what I'm writing will look silly to them.  I'm writing it anyway, because
+this technology is about to have a painful impact on the communities I call my
+home.  It does not matter if it's Python, Rust or JavaScript, all of them will
+be affected.</p>
+<p>Take Rust.  People, including myself, have complained about the performance of
+rustc since the very beginning.  I know for a fact that today most of that could
+be fixed in very little time with agents alone.  I know it, because people do
+it.  But the Rust project cannot and does not want to be run the way Blood is
+run.  It is built on extensive code review, consensus building through the RFC
+process and the people working on the language feel a level of responsibility
+for the code they maintain that would be hard to do with agents at speed.
+Neither the project nor its community is ready to make that switch.  It's
+understandable, but it also puts the project into a tricky situation and it
+won't be able to avoid dealing with what's happening to it forever.</p>
+<h2>No Going Back</h2>
+<p>Today you can take a pre-existing project and have an agent clone it.  And you
+won't just end up with a copy, but with a better version of it.  It can be made
+faster, it can be made to be exactly what you want and it can be made in a way
+that sidesteps some of the legacy cruft that the original software project had
+to deal with.</p>
+<p>What is going to unfold is both exciting and deeply disturbing because it will
+question our very existence not just as programmers, but also as humans.  Just
+in the last three months, while doing other work for Earendil, I built a new
+implementation of both Python and
+<a href="https://github.com/earendil-works/djs" rel="noopener noreferrer">JavaScript</a>.  I designed several
+programming languages.  I replaced the firmware of my router with a custom one.
+I made a handful of 3D games with my kids and a platform independent
+<a href="https://github.com/mitsuhiko/tvpipe" rel="noopener noreferrer">implementation of AirPlay</a> for
+Jackbox-style games, and <a href="https://tvpipe.party/games/" rel="noopener noreferrer">a whole collection of games for
+it</a>.  I got Linux running on an old iPhone and
+wrote my own operating system.  I made an agent deployed to a hacked up CarPlay
+adapter I bought from China.  I am now seriously playing with agentic
+programming languages over Rust, I am routinely using "vibecoded" replacement
+software for other things I used to pay a lot of money for including Photoshop
+and Premiere.</p>
+<p>And yet, if you ask me what I have accomplished this year that has really moved
+the needle, it's the time I put into <a href="https://pi.dev/cli" rel="noopener noreferrer">Pi</a> and <a href="https://pi.dev/roam" rel="noopener noreferrer">Roam</a>.  Not because I'm not proud of
+the other things I created, but because there is not much of an audience for
+them.  We can now all create software that is better than anything else we have
+built before, in record time, but since everyone can do it, it hardly impresses.
+Most of what I made I did not even put on GitHub anymore.</p>
+<p>I'm in countless chats where friends and colleagues send me their latest
+vibecoded things.  Individually they are remarkable, but I rarely care about
+them.  That's where we are.</p>
+<p>When it takes you a weekend to build an impressive 3D game, then there is very
+little impressive about it.  Knowing that someone might have produced the same
+thing in two years of work by hand also loses its weight, because it looks just
+the same as some vibecoded project.  When <a href="https://en.wikipedia.org/wiki/Tiny_Glade" rel="noopener noreferrer">Tiny
+Glade</a> came out I was blown away by
+it.  I have since seen so many clones, many of which look way better, scroll
+past my feed.  It's impossible to judge these things by the human creative
+energy that went into them, because you cannot tell any more.</p>
+<p>Once you accept that conundrum, the questions change.  What happens to human
+collaboration, what happens to quality: those questions don't go away, but the
+people who have gone all in are working out their own answers from their own
+experience.  And because they are no longer debating whether, they are exploring
+genuinely new terrain.  And they are having fun!</p>
+<h2>The Music Has Stopped</h2>
+<p>In a way I like thinking about the scene in Margin Call in which Jeremy Irons
+says "So, now that we know the music has stopped, what can we do about it?"
+There is a lot of power in recognizing the reality of a situation and working
+with it.  Mourning how we used to do things is natural, but it will not change
+where we are going.</p>
+<p>We're living in times of dramatic and quick change and it has major consequences
+everywhere.  This affects us all and instead of trying to resist it, we need to
+find ways to be an agent of change and steer it in the right direction.  There
+is a version of the future where Open Source will die a sorry death, destroyed
+by this newfound abundance of generated code.  A future in which mortal wounds
+were inflicted on communities by avalanches of low quality code.</p>
+<p>But there is also a path to even better creations.  Far more ambitious projects
+than we ever attempted because we were just not able to.  If we push the right
+way we end up using better operating systems.  Open Source drivers for even the
+most obscure hardware.  More secure and more user friendly software.  It's a
+future we can have!  But it's one that will again require human collaboration
+and people being open to the idea of doing things together and not alone.
+Software might no longer be just for the western world with most of it
+untranslated and made accessible to others.  Software might finally also be
+enjoyable for people working in niche professions.</p>
+<p>Now this does not move us past the moral problems, and it does not move us past
+the fundamental challenges of access.  This technology is sadly heavily skewed
+towards rich westerners who can dish out 200 USD a month to get access to this
+token millionaire game.  But those of us who have the means should
+be working hard towards building out a future that truly democratizes
+that through a combination of Open Weight models, pushing down the token prices
+quickly and by ensuring that laws and regulations are put in place to protect
+the commons and not to destroy them.</p>
+<p>The fight of the Open Source and Free Software communities for freely available
+software under liberal licenses was an important one.  And we won it.  Now our
+view has to shift to a dramatically different environment where large language
+models are trained on information in the open, but the doors are being closed
+behind the companies that came first.</p>
+<p>Many of our communities see this change as a threat to their existence, and they
+are not wrong about the risks.  But much of what is happening is also aligned
+with the values we fought for in the first place.</p>
+<p>And precisely because there are moral challenges and because we might see a
+complete reconfiguration of labor I wish many of the people who are currently
+opting out of that conversation were part of it.</p>
+<h2>Machines of Power</h2>
+<p>The people training these models believe they are going to be so powerful that
+you and I cannot be trusted with them.  That they need to be guarded and
+protected and that, in the hands of the wrong people, they are weapons to be
+compared with nukes.  I do not see what they see, but if that is the way they
+think of that technology, then I don't believe for a second that the right
+approach is to have private corporations, <a href="https://lucumr.pocoo.org/2026/6/13/americans-only/" rel="noopener noreferrer">domiciled in two
+countries</a>, be the ones that make those decisions of
+right and wrong.</p>
+<p>That push has to come from society and for society to be able to decide well, it
+requires open minded people who are technical who can help be the mediators in
+that conversation that is not taking place.  So I'm asking my friends who reject
+my position to spend the holidays considering whether this technology deserves
+<a href="https://lucumr.pocoo.org/2026/4/11/the-center-has-a-bias/" rel="noopener noreferrer">genuine engagement</a>.  One that takes the
+venture money, the politics and the moral quandaries seriously, without letting
+them be the end of the conversation, and that looks for a path forward.</p>
+<h2>The Next Generation</h2>
+<p>And if for no other reason than that our next generation is growing up with the
+normality of this technology.  My kids are growing up with a search engine that
+programs for them.  A chat bot that creates them learning material for school.
+Surrounded by incredibly capable machines that are given to them.  That just
+show up in their lives.  We have already badly messed this up with social media
+and just having them walk into this without the adults in the room having found
+a reasonable relationship would be very wrong.</p>
+<p>Too many times have I heard some of my colleagues either jokingly or seriously
+express that they will become farmers or just live in a cottage.  Closing a door
+to the life they once had, because they are not sure how to exist in this
+changing world.  If they don't know how to deal with it, with all the
+experiences that they accumulated, how should our children?</p>
+<p>In a way I am an optimist.  I just know that the next generation will find their
+way, because humans always do.  But whether they find it in a world we helped
+shape is still up to us.  I would much rather our Open Source communities be
+part of shaping that future than wither into irrelevance.  And the folks with
+decades of experience in those communities, the ones that are longing for the
+old ways back, are exactly the voices that are missing the most for what comes
+next.</p></div>
+</section>
+<footer class="source-box"><span>内容来自原作者；中文为乔木风格改写，非逐字翻译。</span><div><a href="https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/" target="_blank" rel="noopener noreferrer">打开原文 ↗</a><a href="https://simonwillison.net/2026/Dec/27/endings-and-beginnings/" target="_blank" rel="noopener noreferrer">相关链接 ↗</a></div></footer>
+</article></body></html>

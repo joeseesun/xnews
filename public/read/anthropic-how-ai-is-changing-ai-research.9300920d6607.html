@@ -1,0 +1,481 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><title>研究员日耗2.3万美元、主代码库96.4%由AI撰写：Anthropic公开2026内部研发全量数据 · X News</title><meta name="robots" content="noindex"></head><body><article class="article-reader" data-article-id="anthropic-how-ai-is-changing-ai-research">
+<a class="article-back" href="/">← 返回选刊</a>
+<header class="article-header"><p class="article-kicker">Jun Shern Chan &amp; Francesco Mosconi (Anthropic) / 文章</p><h1>研究员日耗2.3万美元、主代码库96.4%由AI撰写：Anthropic公开2026内部研发全量数据</h1><p class="article-dek">Anthropic首度全面披露内部AI研发遥测：中位数研究员智能体开销暴涨百倍、代码行数增146倍，但审批权仅放开19%，风险缓解人力被迫拉涨191%。</p><div class="article-meta"><time datetime="2026-12-28">本站收录 2026年12月28日 · 周一</time><span>原文发布 2026年12月21日 · 周一</span><span>原作者：Jun Shern Chan &amp; Francesco Mosconi (Anthropic)</span><span>中文改写：<a href="/about">X News · 乔木</a></span><span>Anthropic · AI研发 · AI安全 · 智能体</span></div></header>
+<nav class="reader-tabs" aria-label="文章版本与来源"><div data-tabs><a href="#rewrite" id="tab-rewrite" data-view="rewrite">乔木改写</a><a href="#original" id="tab-original" data-view="original">原文</a></div><a class="reader-source" href="https://www.anthropic.com/research/ai-changing-ai-research" target="_blank" rel="noopener noreferrer">原文链接 ↗</a><button type="button" class="reader-prefs-text" data-reader-prefs-toggle title="阅读设置：背景、字体、字号、行距、版心" aria-label="阅读设置" aria-expanded="false">Aa</button><div class="reading-position" hidden><progress max="100" value="0" aria-label="当前版本阅读进度"></progress><span data-reading-percent aria-hidden="true">0%</span></div></nav>
+<section class="reader-panel" id="rewrite" data-reader-panel="rewrite" aria-label="乔木改写"><h2 class="section-heading">乔木改写</h2><div class="prose"><p>2026年12月21日，Anthropic研究员Jun Shern Chan与Francesco Mosconi带队发布了一份覆盖全公司研发遥测与内部工作记录的实证报告，公开了AI智能体在2026年如何重塑前沿实验室内部研发。<strong>截至2026年11月底，Anthropic中位数研究员每天在AI智能体上的API挂牌价等效消耗已达2.3万美元，是1月份197美元的约100倍；11月30日当天，主代码库96.4%的合并代码变更都由内部智能体撰写。</strong></p>
+<section class="rewrite-source-media" aria-label="原文媒体"><div class="original-media">
+<figure class="media-figure" data-media-id="ai_research_cover"><div class="media-frame"><img src="https://assets.claude.com/3792a798761047250a20233e0bae516f38ac7abe.jpg" data-original-src="https://assets.claude.com/3792a798761047250a20233e0bae516f38ac7abe.jpg" alt="A vintage photo of hands guiding thread on a textile machine, beside a diagram of a punch-card loom mechanism on blue paper." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/ai-changing-ai-research" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div></section>
+<p>这篇报告延续了Anthropic此前关于递归自我改进与研发节奏的追踪，并罕见地把内部工作痕迹、代码提交、训练次数、任务清晰度与安全人力分配全部摊开。Anthropic同时提到，近期看到OpenAI也公开了类似的内部AI使用报告，希望更多前沿实验室跟进披露。</p>
+<h2>中位数研究员日耗2.3万美元，重度用户拉出11倍鸿沟</h2>
+<p>报告统计了研究、安全与推理团队成员在Claude Code、Cowork及内部智能体上的28天滚动日均消耗，按公开API挂牌价而非内部实际算力成本折算。截至11月22日，中位数研究员日均花费从1月的197美元涨到2.3万美元，翻了约100倍；第90百分位研究员更是从839美元飙升到25.2万美元。由于部分内部模型没有公开定价，团队按最接近的公开模型价格做假设，不同假设下增幅区间落在60倍到350倍之间，绝对金额也会浮动两倍以上，但底层使用量在全年大部分时间都在稳步爬坡。</p>
+<section class="rewrite-source-media" aria-label="原文媒体"><div class="original-media">
+<figure class="media-figure" data-media-id="ai_research_fig1_spend"><div class="media-frame"><img src="https://assets.claude.com/5b585364400f2a236c2013bbdb2f054917f851c4.png" data-original-src="https://assets.claude.com/5b585364400f2a236c2013bbdb2f054917f851c4.png" alt="Log-scale line chart of daily agent spend per researcher at API list prices in 2026. From January to November, the median rises from $197 to $23,000 and the 90th percentile rises from $839 to $252,000." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/ai-changing-ai-research" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div></section>
+<p>更扎眼的分化出现在重度用户身上。2026年上半年，第90百分位研究员的花费大约是中位数的4到5倍；从8月初开始，这道差距迅速拉大，到11月底已经达到中位数的11倍。同期第75百分位落在中位数的3.4倍，第25百分位只有0.3倍。少数「超级用户」已经把智能体杠杆拉到了完全不同的量级。</p>
+<section class="rewrite-source-media" aria-label="原文媒体"><div class="original-media">
+<figure class="media-figure" data-media-id="ai_research_fig2_percentiles"><div class="media-frame"><img src="https://assets.claude.com/055e1f1fe22ce17394b73a59d576f45e78708e14.png" data-original-src="https://assets.claude.com/055e1f1fe22ce17394b73a59d576f45e78708e14.png" alt="Line chart of agent spend as a multiple of the median, February to November 2026. The 90th percentile holds at about four to five times the median until August, then climbs to end at 11 times. The 75th percentile ends at 3.4 times and the 25th at 0.3 times." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/ai-changing-ai-research" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div></section>
+<h2>一半研发工作流进入「人管AI」，主代码库96.4%变更由智能体撰写</h2>
+<p>Anthropic沿用Epoch AI定义的六级自动化标准（AL0到AL5）评估内部542条AI研发工作流。AL3指AI在人类严密指导下协作；AL4指人类担任管理者，给出高层方向、监督纠偏并审批产出，由AI驱动任务完成；AL5则是几乎无需人类介入的端到端全自动。到11月底，进入AL4及以上的工作流占比从2月的不足1%、8月的26%，一路升至51%。<strong>但截至报告发布，没有任何一条完整工作流达到AL5。</strong></p>
+<section class="rewrite-source-media" aria-label="原文媒体"><div class="original-media">
+<figure class="media-figure" data-media-id="ai_research_fig3_automation_index"><div class="media-frame"><img src="https://assets.claude.com/f9d9b81ce7db26d9351be520d019b4b483a79f2f.png" data-original-src="https://assets.claude.com/f9d9b81ce7db26d9351be520d019b4b483a79f2f.png" alt="Stacked bar chart of the share of AI R&amp;D work at each Automation Level, weekly from August 2025 to November 2026. The share at AL4 or above rises from near zero in early 2026 to 51%. No work is shown at AL5." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/ai-changing-ai-research" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div></section>
+<p>代码提交数据更直观地印证了这种角色反转。2026年2月，主代码库里由内部智能体撰写的每日合并变更占比还是0%；到11月30日，这一比例冲到了96.4%。Anthropic特别说明，以前曾把AL4简称为「AI主导」，但这个简称容易掩盖人类监督的分量。即便写代码几乎全交给了智能体，只要人类还定期审查结果或调整目标，整条工作流就不算AL5。</p>
+<section class="rewrite-source-media" aria-label="原文媒体"><div class="original-media">
+<figure class="media-figure" data-media-id="ai_research_fig4_merged_changes"><div class="media-frame"><img src="https://assets.claude.com/2f715ed8945f9e2d4624ff187900e6ca770e0269.png" data-original-src="https://assets.claude.com/2f715ed8945f9e2d4624ff187900e6ca770e0269.png" alt="Line chart of the daily share of merged changes authored by internal agents, rising from 0% in February 2026 to 96.4% on November 30." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/ai-changing-ai-research" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div></section>
+<h2>78%分析与74%构建交给AI，但「定方向」只有5%</h2>
+<p>为了看清AI到底接管了哪些活，团队搭建了一套覆盖全公司的新数据集：每周抽样约200名员工在内部频道和文档留下的「工作痕迹」，归类出5597条工作流（其中AI研发占约2200条），并用Claude分类器按Epoch AI的「AI研发O*NET」框架（6大类、62项细分任务）打分。10月数据显示，<strong>「分析」类任务78%达到AL4及以上，「构建」类74%，「沟通」类70%，「运行」类64%，而「设计」类降到32%，「决策」类只有14%。</strong> 拆到单步任务看，监控训练运行高达93%，且已有监控运行、修复常见故障、发状态更新等零星步骤达到AL5，但「确定团队方向」只有5%。报告同时提醒，这部分数据尚未经过人工校准，且遗漏了部分私密频道（约占内部智能体Token用量的6%以内），数值应视为近似估计。</p>
+<section class="rewrite-source-media" aria-label="原文媒体"><div class="original-media">
+<figure class="media-figure" data-media-id="ai_research_fig5_task_types"><div class="media-frame"><img src="https://assets.claude.com/b9dff4f94f48214f69bf93cfbae0a8e292d73cdc.png" data-original-src="https://assets.claude.com/b9dff4f94f48214f69bf93cfbae0a8e292d73cdc.png" alt="Two charts. On the left, the share of tasks at AL4 or above rises from January to October, reaching 78% for Analyze, 74% for Build, 70% for Communicate, 64% for Run, 32% for Design, and 14% for Decide. On the right, example tasks in October range from 93% for monitoring runs to 5% for setting team direction." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/ai-changing-ai-research" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div></section>
+<p>具体案例也能看出单个环节的提速有多猛。比如底层AI芯片算子（Kernel）编写大多已进入AL4，智能体负责提出并测试加速方案，人类决定是否上线；有个内部模型不到一天就给Anthropic高度优化过的核心算子提了速。再比如强化学习环境搭建，一名研究员搭了套系统，让Claude在三周内生成大批候选环境，经人工筛选后，最终有约2%进入了生产训练。不过报告提醒，由于统计按人类耗时加权而非按对AI进步的贡献度加权，平均值反而可能低估少数关键突破的威力。至于「提出核心创意」这类任务，虽然有23%达到AL4及以上，但大多属于日常微创新，真正推动研究突破的核心洞察绝大部分依然来自人类。</p>
+<h2>花费暴涨百倍、代码涨30倍、完成工作量涨9倍</h2>
+<p>伴随自动化率攀升，研发活动总量也出现了明显的「漏斗式」增长：1月到10月，中位数研究员的智能体花费暴涨约100倍，人均代码产出涨了约30倍，人均实际完成工作量涨了约9倍。系统日志显示，11月每位活跃贡献者的日均代码增删行数，达到2021至2024年均值的146倍（报告正文简述约150倍）；核心训练团队人均每周发起的训练运行次数，平均达到2025年均值的6倍，中位数8倍，第90百分位高达28倍（接近30倍）。就像工厂里把某一道工序提速百倍，产能最终会卡在下一道仍依赖人工的环节，写代码只是研发投入的一部分。</p>
+<section class="rewrite-source-media" aria-label="原文媒体"><div class="original-media">
+<figure class="media-figure" data-media-id="ai_research_fig6_code_and_runs"><div class="media-frame"><img src="https://assets.claude.com/2e461d0d26829f3f77f91190eb4237c96beff82c.png" data-original-src="https://assets.claude.com/2e461d0d26829f3f77f91190eb4237c96beff82c.png" alt="Two log-scale line charts. Lines of code per contributor reach 146 times the 2021–2024 baseline by late 2026. Training runs per researcher reach six times the 2025 baseline at the mean, eight times at the median, and 28 times at the 90th percentile." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/ai-changing-ai-research" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div></section>
+<p>代码行数和训练次数能靠系统自动记账，但分析和运维这类工作没有系统日志，团队改用内部工作痕迹统计「已完成且被实际使用、并由人类发起、参与或批准的工作单元」。在1月和目标月份均有产出的约1100条AI研发工作流里，人均完成工作量的中位数在4月涨到1月的3倍，7月涨到5倍，10月涨到9倍；10月中间一半的工作流增幅落在3倍到25倍之间。拿工作痕迹和系统日志交叉验证，1月到10月软件类工作痕迹显示涨了11倍（系统日志合并代码数涨16倍），模型实验涨了8倍（系统日志训练次数涨4倍）。即便考虑到工作留痕率提高带来的基线偏低，两套数据源都指向人均产出增长了数倍。</p>
+<section class="rewrite-source-media" aria-label="原文媒体"><div class="original-media">
+<figure class="media-figure" data-media-id="ai_research_fig7_completed_work"><div class="media-frame"><img src="https://assets.claude.com/96728bf7db8451d820425463a1de4be13c4f7d1b.png" data-original-src="https://assets.claude.com/96728bf7db8451d820425463a1de4be13c4f7d1b.png" alt="Three histograms of AI R&amp;D workstreams by completed work per person, as a multiple of January. The median is three times in April, five times in July, and nine times in October, with a wide spread in each month." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/ai-changing-ai-research" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div></section>
+<h2>授权高达96%、审批权仅剩19%，人类退向「最模糊」的战场</h2>
+<p>人类虽然退居二线，却远远没有撒手不管。团队为每条工作流在1月、4月、7月和10月各追踪了约5个完整工作单元，按「完全自主所需的六大要素」标记人类在哪一步插了手（若5个单元里至少4个无人介入，才算智能体具备该要素）。到10月，<strong>智能体获得「任务授权（Remit）」的工作流从1月的约10%飙升到96%，「系统访问权（Access）」从近乎零升到66%，但「独立完成能力（Capability）」只有42%，「上下文理解（Context）」29%，「主动发起（Initiative）」26%，「最终发布审批权（Authority）」仅有19%。</strong> 真正集齐全部六要素、从头跑到尾无人介入的工作单元占10月总量的14%，且大多是发状态报告这类低风险杂活；涉及生产系统或训练运行的高风险全自主单元，只占全部单元的0.4%。</p>
+<section class="rewrite-source-media" aria-label="原文媒体"><div class="original-media">
+<figure class="media-figure" data-media-id="ai_research_fig8_six_ingredients"><div class="media-frame"><img src="https://assets.claude.com/79f224d23b035a732cfd4672d32a50572f1af36e.png" data-original-src="https://assets.claude.com/79f224d23b035a732cfd4672d32a50572f1af36e.png" alt="Six line charts of the share of workstreams where agents have each ingredient for automation. All rise from January to October, reaching 26% for initiative, 96% for remit, 66% for access, 29% for context, 42% for capability, and 19% for authority." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/ai-changing-ai-research" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div></section>
+<p>自动化究竟卡在哪里？团队用模型对约2200条AI研发工作流反复两两比较，按目标清晰度从「清晰（Crisp）」到「模糊（Fuzzy）」排成五等分。像优化软件速度这种目标明确的任务属于清晰工作；而确定研究方向这种即便事实一致、人们仍可能对目标有分歧的任务属于模糊工作。10月数据显示，<strong>最清晰的五分之一工作流里，78%已达AL4及以上；最模糊的五分之一只有14%。</strong> 人员时间也随之迁移：1至2月到9至10月，员工花在最清晰工作上的时间占比从24%跌到13%，花在最模糊工作上的时间则从19%升到25%，且增量全发生在7月之后。</p>
+<section class="rewrite-source-media" aria-label="原文媒体"><div class="original-media">
+<figure class="media-figure" data-media-id="ai_research_fig9_crisp_vs_fuzzy"><div class="media-frame"><img src="https://assets.claude.com/8c5935924830df1706f91c183614cf65b2649780.png" data-original-src="https://assets.claude.com/8c5935924830df1706f91c183614cf65b2649780.png" alt="Two charts of five groups of work, from most crisp to most fuzzy. On the left, the share at AL4 or above in October is 78%, 72%, 63%, 45%, and 14%. On the right, from January–February to September–October, the crispest group falls from 24% to 13% of staff time while the fuzziest rises from 19% to 25%." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/ai-changing-ai-research" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div></section>
+<p>这种分布既说明人类仍在把控目标设定，也反映出模型在模糊问题上的能力边界，不过模糊工作的自动化率同样已经开始抬头。</p>
+<h2>风险缓解自动化落后21个百分点，Anthropic把安全人力拉涨191%</h2>
+<p>研发越跑越快，安全工作能不能跟上？Anthropic没有简单按部门数人头（因为很多岗位同时兼顾能力与安全，不少能力团队近几个月还整建制转去支援安全），而是按工作主要目标，把全公司技术工作拆成八大领域，归入「模型开发」（核心训练、智能体框架与研究工具、训练基础设施）和「风险缓解」（模型安全研究与评测、智能体监控与遏制、滥用防护、安全防护、社会准备度）两大阵营，产品服务和政策法务团队未计入本次统计。从组织流向图看，研究团队主要流向核心训练，工程团队主要流向训练基建和安全防护，但研究、工程、安全与信息安全部门都同时向两大阵营输送人力。</p>
+<section class="rewrite-source-media" aria-label="原文媒体"><div class="original-media">
+<figure class="media-figure" data-media-id="ai_research_fig10_org_flow"><div class="media-frame"><img src="https://assets.claude.com/16da04048bacfba1c0ed33e868f7a16d9cc3fdf3.png" data-original-src="https://assets.claude.com/16da04048bacfba1c0ed33e868f7a16d9cc3fdf3.png" alt="Flow diagram linking staff time in six parts of the organization to eight areas of work, grouped into model development and risk mitigation. Research flows mostly to core training, and Engineering mostly to training infrastructure and security. Research, Engineering, Safety, and Security each contribute to both groups." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/ai-changing-ai-research" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div></section>
+<p>对比两大阵营的自动化进度，差距立刻显现：<strong>截至10月，模型开发工作有58%达到AL4及以上，风险缓解工作只有37%，两者相差21个百分点。</strong> 哪怕把未覆盖的私密频道假设成领先或落后三个月，这条鸿沟依然存在。Anthropic坦言，自动化率本身不直接等同于进展速度，部分安全工作也是刻意保留人类介入，但差距拉大确实会让安全跟上模型开发的难度变高。</p>
+<section class="rewrite-source-media" aria-label="原文媒体"><div class="original-media">
+<figure class="media-figure" data-media-id="ai_research_fig11_dev_vs_risk_al4"><div class="media-frame"><img src="https://assets.claude.com/a7adaefc21ce07e682bbb0364d2afe1aee9ebb71.png" data-original-src="https://assets.claude.com/a7adaefc21ce07e682bbb0364d2afe1aee9ebb71.png" alt="Line chart of the share of work at AL4 or above. Both groups start near zero in January. By October, model development reaches 58% and risk mitigation reaches 37%." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/ai-changing-ai-research" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div></section>
+<p>既然风险缓解更难自动化，Anthropic给出的解法是直接往里砸人。从1至2月到9至10月，<strong>投入模型开发的人力时间增长了37%，而投入风险缓解的人力时间增长了191%（接近三倍）。</strong> 细分来看，安全防护与智能体监控遏制的人力均翻了约四倍，模型安全研究与评测（含对齐、可解释性与安全测试）翻了约两倍，安全防护是新增人力的最大去向。这组数字只统计人类时间、不含智能体算力，而且还没来得及计入报告发布前刚刚启动的「再调拨100多名技术人员转岗安全与防护」的新动作。</p>
+<section class="rewrite-source-media" aria-label="原文媒体"><div class="original-media">
+<figure class="media-figure" data-media-id="ai_research_fig12_staff_time"><div class="media-frame"><img src="https://assets.claude.com/d3c1bc99211b4d9b9f23e97c3a105cae2f9a172c.png" data-original-src="https://assets.claude.com/d3c1bc99211b4d9b9f23e97c3a105cae2f9a172c.png" alt="Two stacked bar charts of staff time by area of work. From January–February to September–October, time on model development grows 37% and time on risk mitigation grows 191%, with security the largest source of added time." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/ai-changing-ai-research" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div></section>
+<h2>2到4小时任务自主完成率升至50%，模糊度拆解安全差距</h2>
+<p>附录A还从「人类单独完成耗时」的角度补了一组对照。在智能体已获得授权的AI研发工作单元里，如果按「无人提供权限、上下文或判断即独立收尾」计算，各个耗时档位的自主完成率从1月到10月都在上升。其中<strong>原本需要人类做2到4小时的工作单元，自主完成率从1月的约20%升到了10月的约50%</strong>（大多数工作单元落在2到16小时区间，中位数约一个工作日）。OpenAI此前也报告了类似趋势：其智能体在同类耗时任务上的自主完成率从3月的23%升至10月的46%。不过Anthropic强调两组数据不能直接横向比，因为双方在任务切分、人工辅助定义以及估算耗时的模型上各不相同，也不能直接拿来和METR的基准测试画等号。</p>
+<section class="rewrite-source-media" aria-label="原文媒体"><div class="original-media">
+<figure class="media-figure" data-media-id="ai_research_fig13_task_length"><div class="media-frame"><img src="https://assets.claude.com/2dfb9a08c395829879748e93918f9adf7aee4937.png" data-original-src="https://assets.claude.com/2dfb9a08c395829879748e93918f9adf7aee4937.png" alt="Two charts of units of work by how long a person would take, from under one hour to over 32 hours. On top, autonomous completion is lower for longer work but higher in October than in January at every length, rising from about 20% to about 50% for work of two to four hours. Below, most units fall between two and 16 hours." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/ai-changing-ai-research" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div></section>
+<p>附录C进一步拆解了「为什么风险缓解自动化更低、人力涨得更快」。按全公司口径把工作流分成五档模糊度后，<strong>风险缓解有26%的时间落在最模糊的五分之一，是模型开发（12%）的两倍多。</strong> 而在同等模糊度下比较，两大阵营的AL4+自动化率都会从最清晰档的83%（模型开发）和73%（风险缓解）一路跌到最模糊档的8%和9%，整体21个百分点的差距瞬间缩水到约6个百分点。但模糊度解释不了人力倾斜：在每一个模糊度档位上，风险缓解的人力增速都快于模型开发，这印证了公司正在主动把技术人员从模型开发调往安全、对齐与防护战线。</p>
+<section class="rewrite-source-media" aria-label="原文媒体"><div class="original-media">
+<figure class="media-figure" data-media-id="ai_research_fig14_fuzziness_comparison"><div class="media-frame"><img src="https://assets.claude.com/d9d2eb1c6862bb8573871d6aa294656ecef1114b.png" data-original-src="https://assets.claude.com/d9d2eb1c6862bb8573871d6aa294656ecef1114b.png" alt="Three charts comparing model development and risk mitigation, from most crisp to most fuzzy work. On the left, 26% of risk mitigation time is in the fuzziest fifth, compared with 12% for model development. In the middle, the share at AL4 or above falls from 83% to 8% for model development and from 73% to 9% for risk mitigation. On the right, staff time grew faster for risk mitigation at every level of fuzziness." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/ai-changing-ai-research" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div></section>
+<h2>读懂代码已不够用，Anthropic押注形式化验证与研发限速</h2>
+<p>在结论部分，Anthropic点出了一个绕不开的现实：当AI接管越来越多日常研发，靠人类逐行审查代码来做监督已经难以为继。公司正在押注的一个方向是<strong>形式化验证</strong>，由人类审查一份简短的程序规格说明，再让AI写代码并同步生成机器可校验的数学证明，确保代码严格满足规格。</p>
+<p>同时，由于研发正在明显加速，Anthropic重申已采取主动「控速」措施，包括推迟下一次大型预训练（以加固模型权重安全并推进对齐研究，小规模实验与既有基座后训练照常），并试行新前沿模型进入能力研发前的等待期。报告最后也留了清醒的注脚：没有任何单一指标能准确预告AI离自主造出下一代还有多远，这套内部数据也不能替代统一监管标准，行业仍需独立评测、审计、嵌入式评估员以及针对递归自我改进的限速机制。</p>
+<h2>给AI团队与技术管理者的三条实操启示</h2>
+<ol>
+<li><strong>按「清晰度」而不是按岗位拆分AI委派边界</strong>：参考Anthropic的实测规律，目标可量化、验收标准明确的分析、构建、跑实验和状态同步任务（AL4+已达64%至78%）最适合交给智能体主导；目标存在价值权衡的架构设计、研究选题与发布拍板（14%至32%），需要明确保留人类审批闸门。</li>
+<li><strong>用「端到端完成单元」而非代码行数衡量提效</strong>：当智能体把代码量拉高几十上百倍时，有效产出增幅往往只有个位数到十来倍。团队考核如果只看提交量，只会制造无人使用的废弃产出，应盯紧「被真实采纳并上线的工作单元」和权限、上下文、验收环节的堵点。</li>
+<li><strong>提早给安全、审查与验证加人手</strong>：安全与风控工作天然更模糊、更难自动化，开发提速不会自动带动审查提速。在扩大智能体写代码比例的同时，同步把人力向自动化验证、形式化规格校验和权限隔离倾斜，才不会让质量与安全债越滚越大。</li>
+</ol>
+</div></section>
+<section class="reader-panel" id="original" data-reader-panel="original" aria-label="原文">
+<h2 class="section-heading">原文</h2><h3 class="original-title">How AI is changing AI research</h3>
+<div class="original-media">
+<figure class="media-figure" data-media-id="ai_research_cover"><div class="media-frame"><img src="https://assets.claude.com/3792a798761047250a20233e0bae516f38ac7abe.jpg" data-original-src="https://assets.claude.com/3792a798761047250a20233e0bae516f38ac7abe.jpg" alt="A vintage photo of hands guiding thread on a textile machine, beside a diagram of a punch-card loom mechanism on blue paper." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/ai-changing-ai-research" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="ai_research_fig1_spend"><div class="media-frame"><img src="https://assets.claude.com/5b585364400f2a236c2013bbdb2f054917f851c4.png" data-original-src="https://assets.claude.com/5b585364400f2a236c2013bbdb2f054917f851c4.png" alt="Log-scale line chart of daily agent spend per researcher at API list prices in 2026. From January to November, the median rises from $197 to $23,000 and the 90th percentile rises from $839 to $252,000." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/ai-changing-ai-research" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="ai_research_fig2_percentiles"><div class="media-frame"><img src="https://assets.claude.com/055e1f1fe22ce17394b73a59d576f45e78708e14.png" data-original-src="https://assets.claude.com/055e1f1fe22ce17394b73a59d576f45e78708e14.png" alt="Line chart of agent spend as a multiple of the median, February to November 2026. The 90th percentile holds at about four to five times the median until August, then climbs to end at 11 times. The 75th percentile ends at 3.4 times and the 25th at 0.3 times." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/ai-changing-ai-research" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="ai_research_fig3_automation_index"><div class="media-frame"><img src="https://assets.claude.com/f9d9b81ce7db26d9351be520d019b4b483a79f2f.png" data-original-src="https://assets.claude.com/f9d9b81ce7db26d9351be520d019b4b483a79f2f.png" alt="Stacked bar chart of the share of AI R&amp;D work at each Automation Level, weekly from August 2025 to November 2026. The share at AL4 or above rises from near zero in early 2026 to 51%. No work is shown at AL5." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/ai-changing-ai-research" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="ai_research_fig4_merged_changes"><div class="media-frame"><img src="https://assets.claude.com/2f715ed8945f9e2d4624ff187900e6ca770e0269.png" data-original-src="https://assets.claude.com/2f715ed8945f9e2d4624ff187900e6ca770e0269.png" alt="Line chart of the daily share of merged changes authored by internal agents, rising from 0% in February 2026 to 96.4% on November 30." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/ai-changing-ai-research" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="ai_research_fig5_task_types"><div class="media-frame"><img src="https://assets.claude.com/b9dff4f94f48214f69bf93cfbae0a8e292d73cdc.png" data-original-src="https://assets.claude.com/b9dff4f94f48214f69bf93cfbae0a8e292d73cdc.png" alt="Two charts. On the left, the share of tasks at AL4 or above rises from January to October, reaching 78% for Analyze, 74% for Build, 70% for Communicate, 64% for Run, 32% for Design, and 14% for Decide. On the right, example tasks in October range from 93% for monitoring runs to 5% for setting team direction." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/ai-changing-ai-research" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="ai_research_fig6_code_and_runs"><div class="media-frame"><img src="https://assets.claude.com/2e461d0d26829f3f77f91190eb4237c96beff82c.png" data-original-src="https://assets.claude.com/2e461d0d26829f3f77f91190eb4237c96beff82c.png" alt="Two log-scale line charts. Lines of code per contributor reach 146 times the 2021–2024 baseline by late 2026. Training runs per researcher reach six times the 2025 baseline at the mean, eight times at the median, and 28 times at the 90th percentile." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/ai-changing-ai-research" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="ai_research_fig7_completed_work"><div class="media-frame"><img src="https://assets.claude.com/96728bf7db8451d820425463a1de4be13c4f7d1b.png" data-original-src="https://assets.claude.com/96728bf7db8451d820425463a1de4be13c4f7d1b.png" alt="Three histograms of AI R&amp;D workstreams by completed work per person, as a multiple of January. The median is three times in April, five times in July, and nine times in October, with a wide spread in each month." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/ai-changing-ai-research" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="ai_research_fig8_six_ingredients"><div class="media-frame"><img src="https://assets.claude.com/79f224d23b035a732cfd4672d32a50572f1af36e.png" data-original-src="https://assets.claude.com/79f224d23b035a732cfd4672d32a50572f1af36e.png" alt="Six line charts of the share of workstreams where agents have each ingredient for automation. All rise from January to October, reaching 26% for initiative, 96% for remit, 66% for access, 29% for context, 42% for capability, and 19% for authority." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/ai-changing-ai-research" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="ai_research_fig9_crisp_vs_fuzzy"><div class="media-frame"><img src="https://assets.claude.com/8c5935924830df1706f91c183614cf65b2649780.png" data-original-src="https://assets.claude.com/8c5935924830df1706f91c183614cf65b2649780.png" alt="Two charts of five groups of work, from most crisp to most fuzzy. On the left, the share at AL4 or above in October is 78%, 72%, 63%, 45%, and 14%. On the right, from January–February to September–October, the crispest group falls from 24% to 13% of staff time while the fuzziest rises from 19% to 25%." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/ai-changing-ai-research" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="ai_research_fig10_org_flow"><div class="media-frame"><img src="https://assets.claude.com/16da04048bacfba1c0ed33e868f7a16d9cc3fdf3.png" data-original-src="https://assets.claude.com/16da04048bacfba1c0ed33e868f7a16d9cc3fdf3.png" alt="Flow diagram linking staff time in six parts of the organization to eight areas of work, grouped into model development and risk mitigation. Research flows mostly to core training, and Engineering mostly to training infrastructure and security. Research, Engineering, Safety, and Security each contribute to both groups." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/ai-changing-ai-research" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="ai_research_fig11_dev_vs_risk_al4"><div class="media-frame"><img src="https://assets.claude.com/a7adaefc21ce07e682bbb0364d2afe1aee9ebb71.png" data-original-src="https://assets.claude.com/a7adaefc21ce07e682bbb0364d2afe1aee9ebb71.png" alt="Line chart of the share of work at AL4 or above. Both groups start near zero in January. By October, model development reaches 58% and risk mitigation reaches 37%." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/ai-changing-ai-research" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="ai_research_fig12_staff_time"><div class="media-frame"><img src="https://assets.claude.com/d3c1bc99211b4d9b9f23e97c3a105cae2f9a172c.png" data-original-src="https://assets.claude.com/d3c1bc99211b4d9b9f23e97c3a105cae2f9a172c.png" alt="Two stacked bar charts of staff time by area of work. From January–February to September–October, time on model development grows 37% and time on risk mitigation grows 191%, with security the largest source of added time." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/ai-changing-ai-research" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="ai_research_fig13_task_length"><div class="media-frame"><img src="https://assets.claude.com/2dfb9a08c395829879748e93918f9adf7aee4937.png" data-original-src="https://assets.claude.com/2dfb9a08c395829879748e93918f9adf7aee4937.png" alt="Two charts of units of work by how long a person would take, from under one hour to over 32 hours. On top, autonomous completion is lower for longer work but higher in October than in January at every length, rising from about 20% to about 50% for work of two to four hours. Below, most units fall between two and 16 hours." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/ai-changing-ai-research" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="ai_research_fig14_fuzziness_comparison"><div class="media-frame"><img src="https://assets.claude.com/d9d2eb1c6862bb8573871d6aa294656ecef1114b.png" data-original-src="https://assets.claude.com/d9d2eb1c6862bb8573871d6aa294656ecef1114b.png" alt="Three charts comparing model development and risk mitigation, from most crisp to most fuzzy work. On the left, 26% of risk mitigation time is in the fuzziest fifth, compared with 12% for model development. In the middle, the share at AL4 or above falls from 83% to 8% for model development and from 73% to 9% for risk mitigation. On the right, staff time grew faster for risk mitigation at every level of fuzziness." loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://www.anthropic.com/research/ai-changing-ai-research" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div>
+<div class="prose" lang="en"><h1>How AI is changing AI research</h1>
+<p>Published</p>
+<p>Dec 21, 2026</p>
+<p><img alt="A vintage photo of hands guiding thread on a textile machine, beside a diagram of a punch-card loom mechanism on blue paper." decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://assets.claude.com/3792a798761047250a20233e0bae516f38ac7abe.jpg"></p>
+<p>We’re sharing an update on how AI is changing AI research at Anthropic. It builds on some of the metrics we’ve reported in our previous posts about recursive self-improvement and the pace of AI development, and includes new data that offers a more complete picture of our work.</p>
+<p>As AI plays an increasing role in its own development, it’s critical for the public and for policymakers to understand how AI research is changing. We were glad to see OpenAI share similar reports recently of its internal AI usage, and we encourage more public reporting from other developers.</p>
+<p>Our main findings are:<sup>1</sup></p>
+<ol>
+<li>The median Anthropic researcher now spends about 100 times more on AI agents than they did in January, as measured by our API prices. Spending has grown fastest among the heaviest users: a researcher at the 90th percentile now spends 11 times as much as the median, up from four to five times in the first half of the year.</li>
+<li>Humans increasingly act as managers of AI agents. In much of our AI research and development (R&amp;D), a human now gives high-level direction and supervises while AI carries out most of the work, or what we call Automation Level 4 (AL4). The extent of this shift varies widely by type of task: in October, about 75% of analysis and building tasks—like writing code or interpreting experiments—were conducted at AL4 or above, compared with only 14% of deciding tasks, like choosing what to work on next. No area of our research is being done fully autonomously.</li>
+<li>Almost every measure of research activity has grown, too. Code output per contributor reached about 150 times the 2021–2024 average in November, researchers on core training teams launched about six times as many training runs as in 2025, and evidence of work in internal channels suggests that several times as much work was completed per person in October as in January. Although we’re unsure exactly how much this is speeding up the rate of AI capability increases, it suggests that bottlenecks in the research process may be easing.</li>
+<li>Humans still decide whether most agent work is used in production, and they step in when agents get stuck, although they delegate more decisions and intervene less often than they did in January. Staff are also spending a smaller share of their time on work with straightforward objectives, like making software run faster, and more on work where the goals are “fuzzy.” Fuzzy work is far less automated. In October, 78% of the most clearly defined work was at AL4 or above, but only 14% of the fuzziest.</li>
+<li>Risk mitigation, such as model safety research, tends to be less automated than model development, in part because its goals are fuzzier. Whereas staff time on model development grew 37% from January to October, time spent on risk mitigation nearly tripled, with most of that increase coming from security, misuse safeguards, and agent monitoring. (These numbers also predate our recent decision to move over 100 more staff to safety and security work.)</li>
+</ol>
+<p>In all, our data suggests that AI is speeding up our research. As models improve, automation could accelerate it faster still, even with humans still directing much of the work. This is one of the reasons we’re taking steps to pace the development of our own models, as we described in our recent AI R&amp;D Risk Update. This includes delaying our next major pretraining run<sup>2</sup>, which we’re doing primarily to strengthen model-weight security and make progress on alignment, as well as shifting more staff to safety and security work. Most of our analysis of humans’ work ends in October, so it only partly reflects this shift. Ultimately, our aim is to keep AI from improving itself faster than humans can understand and control it.</p>
+<h2>The median researcher’s spend on AI agents grew about 100 times in 2026</h2>
+<p>Figure 1 shows AI agent usage for the median and 90th-percentile researcher on our Research, Safety, and Inference teams, measured at API list prices rather than our own cost. Usage spans Claude Code, Cowork, and our internal agents, and is averaged over the previous 28 calendar days.</p>
+<p>Since January, the median researcher’s spend has grown about 100 times (Figure 1). Some of our internal models don’t have a list price, so we make simple assumptions like using the price of the closest public models. Depending on those assumptions, growth ranged from about 60 times to 350 times, and dollar amounts moved by a factor of two or more (Appendix E). Spend has fluctuated with the price and popularity of different models, but underlying use rose steadily for most of the year.</p>
+<p><img alt="Log-scale line chart of daily agent spend per researcher at API list prices in 2026. From January to November, the median rises from $197 to $23,000 and the 90th percentile rises from $839 to $252,000." decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://assets.claude.com/5b585364400f2a236c2013bbdb2f054917f851c4.png"></p>
+<p>Daily spend on AI agents per researcher. API-equivalent spend per researcher per day at list prices, averaged over 28 days, through November 22. Dashed lines show researchers’ individual use; solid lines add their portion of agents used in common among teams. Methods are in Appendix E.</p>
+<h3>Usage is concentrated in power users</h3>
+<p>Among researchers, agent spend is increasingly concentrated in a small group of “power users.” In the first half of the year, the 90th-percentile researcher spent about four to five times as much as the median researcher. The gap began to widen in early August, reaching 11 times the median by late November (Figure 2).</p>
+<p><img alt="Line chart of agent spend as a multiple of the median, February to November 2026. The 90th percentile holds at about four to five times the median until August, then climbs to end at 11 times. The 75th percentile ends at 3.4 times and the 25th at 0.3 times." decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://assets.claude.com/055e1f1fe22ce17394b73a59d576f45e78708e14.png"></p>
+<p>Agent spend by researcher percentile. Spend at the 25th, 75th, and 90th percentiles, as a multiple of the median, using 28-day averages. Methods are in Appendix E.</p>
+<h2>Humans are increasingly acting as managers of agents, and no area is fully automated</h2>
+<p>The Anthropic R&amp;D Automation Index, first introduced in Measurements for understanding the pace of AI development inside frontier labs, sorts AI R&amp;D into 542 workstreams. It rates each on six levels defined by Epoch AI, from no AI involvement (AL0) to fully automated (AL5). At AL3, AI collaborates with humans under close direction. At AL4, humans act as managers while AIs drive the task to completion. While we’ve previously referred to this level as “AI leads,” we find this shortening glosses over the role of human oversight that is present in the full definition by Epoch:</p>
+<blockquote>
+<p>“Leads, completing most of the task end to end from a high-level ask; human supervises, course-corrects, and approves outputs.”</p>
+</blockquote>
+<p>By contrast, AL5 is defined as “Autonomous, end-to-end with little or no human involvement.”</p>
+<p>By late November, the share of AI R&amp;D work at AL4 had risen to about half, up from under 1% in February and 26% in August (Figure 3), with humans increasingly acting as managers.</p>
+<p><img alt="Stacked bar chart of the share of AI R&amp;D work at each Automation Level, weekly from August 2025 to November 2026. The share at AL4 or above rises from near zero in early 2026 to 51%. No work is shown at AL5." decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://assets.claude.com/f9d9b81ce7db26d9351be520d019b4b483a79f2f.png"></p>
+<p>The Anthropic R&amp;D Automation Index. Each bar shows the share of work across 542 AI R&amp;D workstreams at each of six Automation Levels, from AL0 (no AI involvement) to AL5 (fully automated). The black line is the share at AL4 or above, with 90% confidence intervals. See our previous post for more details on methodology.</p>
+<p>Our use of coding agents is a good illustration of what work at AL4 looks like. We previously reported that in May 2026, Claude was authoring more than 80% of the code merged into our codebase. At the time, this often happened via turn-by-turn collaboration with humans. Today, most of our code is written by our internal agents, with humans acting more like managers, often directing several agents at once. This matches the move from AL3 to AL4. Almost all merged changes are now authored by these agents.</p>
+<p><img alt="Line chart of the daily share of merged changes authored by internal agents, rising from 0% in February 2026 to 96.4% on November 30." decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://assets.claude.com/2f715ed8945f9e2d4624ff187900e6ca770e0269.png"></p>
+<p>Share of merged changes authored by our internal agents. Daily share of changes merged into our main codebase. Methods are in Appendix E.</p>
+<p>No workstream has yet reached AL5. The Automation Index counts a workstream as AL5 only when fully autonomous work is the norm there. For example, if humans set up a standing job for an agent but still step in regularly to review work or revisit its goals, the work isn’t fully autonomous, since humans are still needed. Whether a workstream counts as fully autonomous partly reflects how finely we divide the work: the Automation Index’s workstreams are broad, so an automated system designed by humans may cover only part of a workstream, or it may lie across multiple workstreams where humans still hold authority. At the level of individual tasks, we do see some work at AL5, which we discuss later in this post.</p>
+<h3>Measuring automation from work traces</h3>
+<p>To see which kinds of work AI is taking on, we created a new, expanded dataset that builds on the methodology of our Automation Index and covers the whole company. Both draw on “work traces,” which are the records that humans and agents leave in internal communication channels and documents. Where transcripts show what agents work on, work traces also capture the work that happens outside AI tools, such as discussion among humans, where a piece of work came from, and what it affected.</p>
+<p>The dataset is built in stages: we sample staff work each week, group it into workstreams, gather evidence on how each one gets done, and rate it against fixed criteria for each automation level (Appendix D). We rely on Claude agents and classifiers to carry out the data collection and rating. For the Automation Index, which used broadly the same methodology, Claude agreed with staff ratings about as often as staff agreed with each other. We haven’t yet calibrated the numbers in this analysis, and our estimates should be treated as approximate. We believe the dataset covers most of our AI R&amp;D work, though it misses some private channels. For this post, we leave out teams such as sales, policy, finance, and legal.<sup>3</sup></p>
+<p>We looked at two different metrics:</p>
+<ul>
+<li>A workstream is an ongoing line of work, such as maintaining an evaluation suite.</li>
+<li>A unit of work is one typical job within a workstream, such as fixing one broken evaluation.</li>
+</ul>
+<p>We sampled about 200 employees each week. We sorted what they worked on into 5,597 workstreams, then rated how automated each workstream was at four time points: January, April, July, and October 2026. We also closely followed a sample of each workstream’s individual units of work from start to finish, noting, for example, what work was done by agents and where humans stepped in. We weighted workstreams by the total time humans spent on them from January to October, held fixed across months. Automation levels in this dataset aren’t directly comparable with Figure 3, which covered an overlapping but differently defined scope of work.</p>
+<p>Unless stated otherwise, we report specifically on AI R&amp;D work, including training models, building tools and infrastructure, serving models, and safety research and evaluation. This spans about 2,200 workstreams. For full definitions on how we defined scope, see Appendix B.</p>
+<h3>Automation by R&amp;D task type</h3>
+<p>To see which parts of research are most automated, we broke AI R&amp;D work down by type using a taxonomy from Epoch AI’s O*NET for AI R&amp;D, which lists 62 tasks in six types: deciding, designing, building, running, analyzing, and communicating. Per their taxonomy, a task is one step within our units of work, such as launching a run or reviewing code. For each traced unit of work, we identified what tasks it includes and rated the level of automation.<sup>4</sup></p>
+<p><img alt="Two charts. On the left, the share of tasks at AL4 or above rises from January to October, reaching 78% for Analyze, 74% for Build, 70% for Communicate, 64% for Run, 32% for Design, and 14% for Decide. On the right, example tasks in October range from 93% for monitoring runs to 5% for setting team direction." decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://assets.claude.com/b9dff4f94f48214f69bf93cfbae0a8e292d73cdc.png"></p>
+<p>Automation level by type of R&amp;D task. (left) Share of tasks at AL4 or above, across all tasks of each type. (right) Selected examples, split by automation level. We only see tasks that leave a record in internal channels, and values for single tasks are rough. Task names are shortened from Epoch AI’s O*NET for AI R&amp;D. Methods are in Appendix E.</p>
+<p>Automation varied widely across task types. In October, 78% of Analyze tasks were at AL4 or above, followed by Build (74%), Communicate (70%), Run (64%), Design (32%), and Decide (14%). Individual tasks can reach higher levels of automation earlier than whole workstreams, since a workstream includes many tasks, some slower to automate than others.</p>
+<p>Our task-level analysis also reveals some individual tasks being done at AL5, or without a person involved. These tend to be routine steps within a larger unit of work, such as monitoring runs, fixing common failures, and posting status updates.</p>
+<p>Tasks don’t need to be fully automated, however, for AI to speed up research. For example, most of our work on writing kernels (the low-level code that runs on AI chips) is now at AL4. Agents propose and test speedups, while humans still ultimately decide what ships. In one case, an internal model sped up one of our most heavily optimized kernels in under a day. Claude can also build reinforcement learning environments from only a short brief. One researcher built a system in which Claude created a large number of candidate environments over three weeks. After human review, we ended up selecting about 2% of them for a production training run. Although cases like these are still a small share of total research, they matter more than raw figures suggest. Because we weight work by how much time humans spend, not by how much it contributes to AI progress, our averages may understate large gains that come from a few areas.</p>
+<p>AI plays a smaller role in coming up with ideas. Twenty-three percent of “Have the core idea” tasks were at AL4 or above (Figure 5), though this covers a wide variety of day-to-day ideation work, and the core insights behind the vast majority of our research advances still come from humans. Still, we are seeing early signs that Claude can find good ideas autonomously, though humans are still needed to review, refine, and integrate them into production.</p>
+<h2>Volume of research activity is growing</h2>
+<p>As AI carries out more of the work, the volume of work has grown too. Although more research activity doesn’t necessarily suggest faster progress, we believe it’s indicative of how AI use is changing the research process in ways likely to speed up progress. For our estimates of how quickly capabilities are advancing and how much AI contributes, see our December AI R&amp;D Risk Update.</p>
+<p>We observe that growth narrows like a funnel from one end of the research process to the other. From January to October, the median researcher’s spend grew about 100 times, whereas lines of code per contributor grew about 30 times on average, and completed work per person grew about nine times. This is a familiar pattern: speeding up one part of a process sometimes moves the bottleneck somewhere else. Although agents can now write code more quickly, code is only one input to research, and as we show in the next section, much of the work still depends on humans.</p>
+<h3>System telemetry shows more code and more runs</h3>
+<p>Our code output has grown rapidly as Claude has taken over most of its writing. This November, lines of code changed per contributor reached about 150 times the Anthropic average between 2021 and 2024.</p>
+<p>Researchers on core training teams also launched about six times as many training runs per week as they averaged across 2025. At the 90th percentile, the increase was nearly 30-fold.</p>
+<p><img alt="Two log-scale line charts. Lines of code per contributor reach 146 times the 2021–2024 baseline by late 2026. Training runs per researcher reach six times the 2025 baseline at the mean, eight times at the median, and 28 times at the 90th percentile." decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://assets.claude.com/2e461d0d26829f3f77f91190eb4237c96beff82c.png"></p>
+<p>Lines of code per contributor and training runs per researcher. (left) Average lines added and deleted per active contributor per day, as a multiple of the 2021–2024 average. (right) Training runs launched per active researcher on core training teams per week, as a multiple of the 2025 average. Both use a log scale. Methods are in Appendix E.</p>
+<h3>Work traces show more completed work</h3>
+<p>Code changes and training runs are logged automatically, but most workstreams have no system record of their output, so we estimated volume by looking at work traces in internal channels. Agents sometimes start work that no one ends up using, so we count a unit of work as completed only if it was finished and used, and a person either asked for it, worked on it, or approved it.</p>
+<p>By this measure, output per person in the median AI R&amp;D workstream grew about nine times from January to October (Figure 7). This is a noisier signal than more verifiable metrics like code changes or training runs, but is a helpful complement, as it covers the types of work our systems don’t log automatically, such as analyses and operations.</p>
+<p><img alt="Three histograms of AI R&amp;D workstreams by completed work per person, as a multiple of January. The median is three times in April, five times in July, and nine times in October, with a wide spread in each month." decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://assets.claude.com/96728bf7db8451d820425463a1de4be13c4f7d1b.png"></p>
+<p>Growth in completed work per person since January. Each panel shows how AI R&amp;D workstreams are spread by growth since January, on a log scale. It covers the roughly 1,100 workstreams that had completed work in both January and that month. Each workstream rests on a few traced units, so the tails are partly noise. Some work became much more visible to us over the year, so in some cases the baseline might be underestimated. Methods are in Appendix E.</p>
+<p>Output per person rose throughout the year, but it varied widely. By October, the middle half of workstreams had grown between about three and 25 times.</p>
+<p>To check whether these estimates are in the right range, we looked at two types of work that appear in both work traces and system logs, software and model experiments, so we could compare the two measurement methods. From January to October, work traces showed growth of about 11 times for software and eight times for model experiments. Our system logs showed about 16 times for merged code changes per author and four times for training runs per researcher. These measures count different things in different ways, so we wouldn’t expect them to match precisely. And some of the growth in our estimates likely also reflects that more of our work leaves a trace now than it did in January. But although the exact multiples are uncertain, both sources indicate that output has grown several times over.</p>
+<h2>Humans direct at a high level and are shifting away from the crispest work</h2>
+<p>Even as AI takes on more of our research, it rarely operates alone or without direction. To understand how work is shifting, we looked at where humans are most likely to step in and how they spend their time.</p>
+<h3>Agents have the remit for most work, but humans still start, steer, and hold authority</h3>
+<p>To complete a unit of work entirely autonomously, an agent needs six ingredients: the initiative to see the work that needs doing, the remit to take it on, access to the relevant systems, the context to understand the problem, the capability to do the work well, and the authority to make release decisions (full definitions are in Appendix E). For January, April, July, and October, we traced about five units of work per workstream from start to end and marked where a person stepped in to supply one of the six ingredients above. Within each workstream, we counted agents as “having an ingredient” if no person stepped in on at least four of the five units.</p>
+<p><img alt="Six line charts of the share of workstreams where agents have each ingredient for automation. All rise from January to October, reaching 26% for initiative, 96% for remit, 66% for access, 29% for context, 42% for capability, and 19% for authority." decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://assets.claude.com/79f224d23b035a732cfd4672d32a50572f1af36e.png"></p>
+<p>Six ingredients for automation. Each panel shows the share of AI R&amp;D workstreams, weighted by staff time, where the agent routinely has that ingredient without a person stepping in (in at least 4 of 5 sampled units), with 90% intervals. Methods are in Appendix E.</p>
+<p>Across ingredients, agents need less human assistance than they did in January, but how much they still need varies widely from one ingredient to the next. The most dramatic growth was in remit, which agents had in about 10% of workstreams in January and 96% by October. Access also grew from near zero to 66%. Agents less often had capability (42% of workstreams) or context (29%). The lowest growth was in initiative to start the work (26%) and the authority to ship it (19%). In other words, even at AL4, few workstreams are hands-off: humans usually still step in and decide what ships. Capability still remains a constraint on automation, whereas gaps in access and authority often reflect choices we make rather than limitations of the model.</p>
+<p>Although agents rarely have all six ingredients, where they do, it is on scattered individual units rather than whole workstreams. In October, about 14% of units ran from start to end without a person stepping in, usually under a broad, low-stakes request, such as posting a status report. However, about 3% of units with all six ingredients (and 0.4% of all units total) were high-stakes, such as changes that affected a production system or training run.</p>
+<p>Although some individual units of work are fully autonomous, that isn’t yet the norm in any of the Automation Index’s 542 workstreams, which is why it records no work at AL5. Full autonomy also tends to cluster in particular work configurations; the same kind of work may be largely hands-off in one channel and quite hands-on in another, which may reflect uneven adoption.</p>
+<p>Tracing units and looking at the six ingredients helps us to see in more detail how work is changing before workstreams reach AL5. We are exploring finer levels between AL4 and AL5, for example, to mark the point where agents can do the work without help while humans still decide what to work on and what to ship.</p>
+<h3>Automation starts with work where the goals are clear</h3>
+<p>The increase in automated AI R&amp;D work naturally raises the concern that humans are handing control over to AI, but the stakes depend heavily on the kind of work being automated. Some work, like making software faster, is “crisp”: the goal is clear, and AI’s job is deciding the best way to reach it. Other work, like setting a research agenda, is “fuzzy.” People who agree on the facts could still disagree about the goal, so whoever does the work also helps decide what we value.</p>
+<p>To see where automation is happening, we ranked AI R&amp;D workstreams from crisp to fuzzy. Claude compared a few workstreams at a time, over many rounds, and we combined the results into a single ranking (Appendix E).</p>
+<p><img alt="Two charts of five groups of work, from most crisp to most fuzzy. On the left, the share at AL4 or above in October is 78%, 72%, 63%, 45%, and 14%. On the right, from January–February to September–October, the crispest group falls from 24% to 13% of staff time while the fuzziest rises from 19% to 25%." decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://assets.claude.com/8c5935924830df1706f91c183614cf65b2649780.png"></p>
+<p>How AI and humans divide crisp and fuzzy work. About 2,200 AI R&amp;D workstreams, ranked from crisp to fuzzy using repeated model comparisons and split into five groups with equal numbers of workstreams, with examples of each. (left) Share of work in each group at AL4 or above, with 90% sampling intervals of up to ±7 percentage points. (right) Share of staff time, estimated from the weekly samples, with intervals of up to ±2 points.</p>
+<p>So far, automation is most concentrated in crisp work (Figure 9). In October, 78% of the crispest quintile of work and 14% of the fuzziest were at AL4 or above. Over the year, the share of staff time in the crispest quintile of workstreams fell to 13% from 24%, whereas the share in the fuzziest quintile rose to 25% from 19%, all of it since July. This pattern is consistent with humans keeping control of goals, although it may also reflect what models can’t yet do, and automation has begun to rise in fuzzy work too.</p>
+<h2>Risk mitigation work is less automated, and we’re shifting more humans into it</h2>
+<p>As AI speeds up model development, the work of reducing the risks of more powerful models needs to keep pace. To understand how and whether our levels of automation differ between the two, it’s not enough to count the humans on each team, as many roles involve both types of work. In addition, some capabilities teams have pivoted entirely to safety work for extended periods, especially in recent months.</p>
+<p>To estimate how staff time is allocated, we sorted their work by its main aim into eight areas and combined them into two groups.</p>
+<ul>
+<li>Model development is work that can speed up AI R&amp;D itself: core training, agent harnesses, research tools, and training infrastructure.</li>
+<li>Risk mitigation is work aimed at assessing or reducing harm: model safety research and evaluation, agent monitoring and containment, misuse safeguards, security, and societal preparedness.</li>
+</ul>
+<p>Other work, such as serving models to customers, building products, and running the company, is in neither group. Teams outside our scope, such as policy and legal, also do risk mitigation work that isn’t counted here.</p>
+<p>There is no single correct way to divide this work, and many roles serve to both improve models and make them safer. For example, we considered training a model to be more honest as risk mitigation, though it also makes the model more useful. Likewise, we categorized fixing RL training environments that permit reward hacking as model development, though this work is also crucial for safety. Ultimately, we chose sides for the purpose of this analysis, but the same data can be split in other ways. See Appendix B for full definitions.</p>
+<p><img alt="Flow diagram linking staff time in six parts of the organization to eight areas of work, grouped into model development and risk mitigation. Research flows mostly to core training, and Engineering mostly to training infrastructure and security. Research, Engineering, Safety, and Security each contribute to both groups." decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://assets.claude.com/16da04048bacfba1c0ed33e868f7a16d9cc3fdf3.png"></p>
+<p>From the org chart to the aim of the work, September and October 2026. Widths are shares of the time spent on the eight areas together, and flows under 0.5% of that total are not drawn. Time that teams spend on other work is not shown, so the bars on the left do not reflect team size. Methods are in Appendix E.</p>
+<h3>Risk mitigation tends to be less automated than model development</h3>
+<p>In October, 58% of model development work and 37% of risk mitigation work were at AL4 or above (Figure 11). Automation varies widely within each group, and these numbers depend significantly on what we count as within the scope of each group. For example, since we focus our analysis on technical work, this leaves out other areas like AI policy that are very important for risk mitigation.</p>
+<p>Much of the difference is explained by risk mitigation having fuzzier goals. When we compared equally fuzzy work, most of the difference disappeared (Appendix C).</p>
+<p>We want risk mitigation to keep pace with model development, and a widening gap in automation could make that harder. But automation levels alone don’t tell us how quickly either is progressing, and in some safety work, we keep humans involved by design.</p>
+<p><img alt="Line chart of the share of work at AL4 or above. Both groups start near zero in January. By October, model development reaches 58% and risk mitigation reaches 37%." decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://assets.claude.com/a7adaefc21ce07e682bbb0364d2afe1aee9ebb71.png"></p>
+<p>Share of work at AL4 or above. Shaded bands show how the values would change if work in private spaces, which our dataset doesn’t cover, were three months ahead or behind in automation. See Appendix B for definitions of the two groups.</p>
+<h3>Staff time has grown fastest in risk mitigation</h3>
+<p>From January to October, staff time spent on risk mitigation nearly tripled (up 191%), whereas time on model development grew by 37%. Within risk mitigation, growth was uneven, from about four times for security and for agent monitoring and containment down to about two times for model safety research and evaluation, which includes alignment, interpretability, and safety testing. Security was the largest source of added time, followed by agent monitoring and safeguards. These estimates count humans’ time only, not the work of agents, and reflect both reallocation of existing effort and new hiring.</p>
+<p>Although risk mitigation work is disproportionately fuzzy and there has been a general shift in staff time away from crisp work (Figure 9), fuzziness doesn’t account for the whole shift: time on risk mitigation grew faster than time on model development even among equally fuzzy work (Appendix C). The shift to risk mitigation work is consistent with our moving technical staff from model development teams to security, alignment, and safeguards projects, as described in our December AI R&amp;D Risk Update. Those moves are still underway, and our data ends in October, so we expect them to be more visible in future updates.</p>
+<p><img alt="Two stacked bar charts of staff time by area of work. From January–February to September–October, time on model development grows 37% and time on risk mitigation grows 191%, with security the largest source of added time." decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://assets.claude.com/d3c1bc99211b4d9b9f23e97c3a105cae2f9a172c.png"></p>
+<p>Staff time by area of work. Estimated from the weekly samples. Both panels share one scale that starts at zero. Growth compares September–October with January–February, and bar totals have 90% sampling intervals of about ±7%.</p>
+<h2>Conclusion</h2>
+<p>AI research is continuing to evolve. Until recently, humans made all of the decisions in the R&amp;D process because only humans had sufficient context, perspective, and judgment to do the work well. AI has rapidly developed many of those capabilities over the past year. As some workstreams, particularly those with clearly defined problems, become more automated, our employees are shifting toward working on fuzzier problems, where goals may be less clear and automation remains low.</p>
+<p>We’re committed to ensuring humans remain in control of AI development. Humans will continue to set the direction of research and decide how much authority to give agents; much work will still require human approval. As AI takes on more of our day-to-day tasks, we also need ways to oversee it that don’t rely on humans reading every line of code. One approach we’re investing in is formal verification, in which humans review a short specification of what a program must do and AI writes the code, along with a machine-checked proof that the code meets the specification. We plan to share more on this work in the coming months.</p>
+<p>But even with humans in control, the nature of AI R&amp;D will inevitably continue to change, and safety work needs to keep pace with model development. Giving that type of work time to keep up is one reason we’ve advocated for pacing frontier AI development. We’ve recently committed to an experimental trial period before we apply new frontier models to capabilities research. We’re also reallocating resources toward the problem. Total staff time on risk mitigation, including new hires, nearly tripled from January to October, mostly in security, safeguards, and agent monitoring, while time on model development grew 37%. Since then and during the writing of this report, we’ve been moving more technical staff to risk mitigation, and we plan to share more on that shift in future updates. Voluntary steps like these aren’t enough on their own, which is why we support regulation of frontier AI companies, including risk assessments, testing and auditing, embedded evaluators, a speed limit on recursive self-improvement, and pacing the frontier.</p>
+<p>There’s no single metric that can show how close AI is to being able to build its own successor. Broad measures like ours show how research is changing, but progress can speed up sharply from a few areas, even while humans remain in the loop. These measures aren’t a recommended reporting standard—oversight would need common methods and independent verification. We plan to keep improving these measurements and to share more over time, and we hope other labs will do the same.</p>
+<h2>Appendix A: Agents complete longer tasks on their own</h2>
+<p>Another way to measure agent autonomy is to look at how long agents can work without a human stepping in. Here, we measure this for single units of work instead of entire workstreams.</p>
+<p>We grouped units of AI R&amp;D work by how long they would take a human to complete without help from AI. Among units where an agent had the remit to do the work, we then measured what share of those units were finished without a human supplying access, context, or judgment. A human might still have asked for the work to be done or approved it.</p>
+<p><img alt="Two charts of units of work by how long a person would take, from under one hour to over 32 hours. On top, autonomous completion is lower for longer work but higher in October than in January at every length, rising from about 20% to about 50% for work of two to four hours. Below, most units fall between two and 16 hours." decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://assets.claude.com/2dfb9a08c395829879748e93918f9adf7aee4937.png"></p>
+<p>Autonomous completion of AI R&amp;D units, by how long a person would take. (top) Share of units at each length that agents completed autonomously, with 90% intervals. (bottom) Share of each month’s units at each length.</p>
+<p>Over the course of the year, the share of units of work completed autonomously by AI rose in each time bracket above (Figure A1). For units that would typically take a human two to four hours to complete, it rose from about 20% to about 50%. OpenAI reported a similar rise in its research: its agents autonomously completed an estimated 46% of tasks of this length in October, up from 23% in March. However, the two figures aren’t directly comparable, since we trace whole units of work rather than tasks in coding sessions, count a unit as human-assisted if a researcher supplied access or context, and use a different AI model to estimate how long a human would spend on the work.</p>
+<p>To estimate this, we used a Claude model prompted with the wording from OpenAI’s published analysis, adapted lightly to suit the units of work we’re rating (rather than transcripts).</p>
+<p>These results are useful for tracking progress since hours of work are easy to relate to—but they should be interpreted carefully. They’re hard to compare with benchmarks like METR’s task-completion time horizon, since a unit in our analysis counts as “not autonomous” if a person supplies access or unwritten context, which benchmarks usually provide up front.</p>
+<p>Benchmarks also test agents on a fixed and well-curated set of tasks, whereas our results come from a messy and continuously changing mix of work. This means that we don’t know the practical ceiling of performance for this work (many units of work that were started may be impossible to complete without more human involvement). Also, changes in autonomous completion may reflect changes in the mix of work rather than just capability.</p>
+<p>These time estimates also depend on how we define units. A unit is a workstream’s most common repeatable output, with a clear start and end—for instance, the answer to a question, a merged code change, or a writeup for an experiment. The median unit would take a person about a workday to complete. Larger efforts are split across many units, so our data doesn’t capture very long stretches of autonomous work.</p>
+<h2>Appendix B: Definitions of work areas</h2>
+<p>We label each item of work in a human’s sampled week (Appendix D, step 1) by the item’s main aim, regardless of which team does the work. Planning, managing, and reviewing are labeled by the work they concern, as are tools built mainly for one area.</p>
+<p>Some work serves to both improve models and make them safer, and we had to choose a side. For example, we count the work of closing loopholes that let models cheat automated checks as core training, and alignment training and interpretability as risk mitigation. A workstream can mix areas, so it counts as AI R&amp;D if most of the time people spend on it falls in the areas marked “Yes” below.</p>
+<table aria-label="数据表格，可横向滚动查看" tabindex="0">
+<thead>
+<tr>
+<th>Area</th>
+<th>What it covers</th>
+<th>Part of AI R&amp;D?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Model development</td>
+<td>Work that can speed up AI R&amp;D itself</td>
+<td></td>
+</tr>
+<tr>
+<td>Core training</td>
+<td>Pretraining and post-training, including data, training runs, and capability evaluations</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Harnesses and research tools</td>
+<td>Improving how agents work, and tools for running and analyzing experiments</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Training infrastructure</td>
+<td>The compute, serving, and developer systems that research runs on, including those shared with production</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Risk mitigation</td>
+<td>Work aimed at assessing or reducing harm</td>
+<td></td>
+</tr>
+<tr>
+<td>Model safety research and evaluation</td>
+<td>Understanding, shaping, and testing model behavior, including alignment research, interpretability, safety training, safety and dangerous-capability evaluations, system cards, and risk reports</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Agent monitoring and containment</td>
+<td>Detecting misbehavior by models and agents, and limiting what they can do</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Misuse safeguards</td>
+<td>Preventing, detecting, and responding to misuse by users, including fraud and abuse</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Security</td>
+<td>Protecting our systems, models, and data, including privacy and compliance work</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Societal preparedness</td>
+<td>Research and governance work on AI’s risks and effects. Work on public policy isn’t included in this analysis.</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Other work</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Production serving</td>
+<td>Serving models to customers</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Other technical work</td>
+<td>Data centers, hardware, and infrastructure used only by products</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Product, business, and applied science</td>
+<td>Product, go-to-market, and operations work, and applying models to other fields</td>
+<td>No</td>
+</tr>
+</tbody>
+</table>
+<p>Areas of work by main aim. Most of the post covers the five areas marked as AI R&amp;D. The last section compares the eight areas in the first two groups.</p>
+<h2>Appendix C: Fuzziness explains most of the difference in automation but not the shift in where staff spend their time</h2>
+<p>Risk mitigation is disproportionately fuzzy. Twenty-six percent of the time spent on it is in the fuzziest fifth of work, compared with 12% for model development (Figure A2, left).</p>
+<p>This difference mostly explains why risk mitigation is less automated. Fuzzier work is less automated in both groups, and comparing equally fuzzy work shrinks the overall gap from 21 percentage points to about six (Figure A2, middle).</p>
+<p>Fuzziness alone doesn’t account for why staff are spending more time on risk mitigation. At every level of fuzziness, that time grew faster than time on model development (Figure A2, right). The shift away from crisp work is separate: within model development, time on the crispest work stayed roughly flat while fuzzier work grew.</p>
+<p><img alt="Three charts comparing model development and risk mitigation, from most crisp to most fuzzy work. On the left, 26% of risk mitigation time is in the fuzziest fifth, compared with 12% for model development. In the middle, the share at AL4 or above falls from 83% to 8% for model development and from 73% to 9% for risk mitigation. On the right, staff time grew faster for risk mitigation at every level of fuzziness." decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://assets.claude.com/d9d2eb1c6862bb8573871d6aa294656ecef1114b.png"></p>
+<p>Automation and staff time, by how fuzzy the work is. (left) Share of each group’s time in September and October. (middle) Share of work at AL4 or above in October. (right) Growth in time from January–February to September–October, with 90% intervals. Workstreams across the company are ranked from crisp to fuzzy and split into fifths. These differ from those in Figure 9, which covers AI R&amp;D only. Time on risk mitigation (green) grew faster than time on model development (purple) at every level of fuzziness.</p>
+<h2>Appendix D: Dataset construction and limitations</h2>
+<p>Figures 5, 7–12, A1, and A2 use one dataset, which we build in four steps.</p>
+<h3>How we build the dataset</h3>
+<ol>
+<li>Sample staff time. Each week, we select about 200 employees at random. Agents search team channels and shared documents for what each person worked on and list it as separate items. The agents are configured with appropriate access for the scope of work we defined, but don’t read private conversations. We call one employee’s work in one week a “person-week.” Every person-week counts equally, and we divide it evenly among the items listed for it. For example, if an employee worked on four items in a week, each item counts as one-quarter of that person-week. Then, for each two-month period, we adjust the weights so that each organization within the company counts in proportion to its headcount.</li>
+<li>Group items into workstreams. A model sorts the items (separate pieces of work) into a tree, starting with broad branches and narrowing down to individual workstreams. Each workstream has one subject and one repeatable unit of work with a clear start and end. The tree is fixed across our analyses.</li>
+<li>Rate each workstream. For each workstream and month, an agent gathers evidence from that month, and a separate model rates the typical instance of the work from AL0 to AL5 (based on the scale in Epoch AI’s O*NET for AI R&amp;D). Unless a caption says otherwise, workstreams with no evidence in a month are left out of that month.</li>
+<li>Sample and trace units. To analyze how individual units of work get done, we also trace a random sample of work within each workstream in more detail. We start by reading each month’s threads across all the channels our agents can access (sampling the largest channels at known rates), extracting each new piece of work, and filing it under the workstream it fits. Then, we select units at random from each workstream, and an agent investigates each unit from start to end, until we have up to five units per workstream that have ended. When estimating automation, we adjust for volume so that a few very busy agent channels don’t dominate a workstream’s results.</li>
+</ol>
+<h3>Uncertainty and limitations</h3>
+<p>The 90% intervals in our figures come from resampling workstreams or person-weeks, so they cover sampling noise but not labeling error. We haven’t validated this dataset’s labels against human raters.</p>
+<p>Because we sample open internal channels, we miss work done in private channels, direct messages, and some restricted channels. The restricted channels we miss accounted for at most about 6% of our internal agents’ tokens in any month we rate. Lighter analyses of the two largest of these suggest that including them would move our automation results by about three percentage points or less. We also miss the portions of agent work that are internal to the agent harness, and in-person work that is not recorded.</p>
+<p>Because workstreams come from what humans worked on, one might expect us to miss work that agents now do on their own. This is a limited concern: our samples start when almost no work was at AL4, and we don’t change how much each workstream counts over time, so a workstream stays in the dataset after humans step away from it. We would miss only new kinds of work that agents did on their own from the start, but we don’t expect this to be substantial, since workstreams today typically have a human involved, at least around the edges.</p>
+<h2>Appendix E: Methods by figure</h2>
+<p>This appendix describes how we compute each metric. Metrics marked † use the work-trace dataset in Appendix D.</p>
+<table aria-label="数据表格，可横向滚动查看" tabindex="0">
+<thead>
+<tr>
+<th>Metric</th>
+<th>How we compute it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Usage</td>
+<td></td>
+</tr>
+<tr>
+<td>API-equivalent spend per researcher per day (Figures 1 and 2)</td>
+<td>We follow OpenAI’s method where we can. For each day, we average each researcher’s API-equivalent spend over the previous 28 calendar days, then take percentiles across researchers. Researchers are employees in our Research, Safety, and Inference organizations, defined by reporting line. We price usage at what a customer would pay for it through the API. Internal or prerelease models are mapped to the price of their nearest production counterpart, and prices follow list price changes. These mappings involve judgment calls, such as how to price a configuration that had no public price at the time or whether an unreleased model’s price falls when list prices do. Growth is measured relative to the 28 days ending January 31. We count Claude Code, Cowork, Claude in Slack, and our internal agents, but not personal assistants or direct API use. Unlike OpenAI, we include noninteractive use, and we split agents shared in a channel among the humans who use agents there, in proportion to each person’s own agent use in that channel over the whole period.</td>
+</tr>
+<tr>
+<td>Automation</td>
+<td></td>
+</tr>
+<tr>
+<td>Automation Index (Figure 3)</td>
+<td>Each bar is a weekly estimate covering the previous 30 days, weighted by staff time in July 2026. A statistical model smooths the ratings. The Automation Index doesn’t cover some restricted research groups. In our dataset, re-rating the most affected workstreams with that work visible moved the October share at AL4 by about one percentage point.</td>
+</tr>
+<tr>
+<td>Merged changes authored by our internal agents (Figure 4)</td>
+<td>The total excludes changes by rule-based bots that aren’t AI agents.</td>
+</tr>
+<tr>
+<td>Automation by task type (Figure 5) †</td>
+<td>A model lists up to five of Epoch AI’s tasks that each unit includes or depends on, and rates each from AL0 to AL5. Results that a person supplied ready-made count as AL0. Within a task, units are weighted by staff time, and each of the six task types is shown as a simple average of its tasks.</td>
+</tr>
+<tr>
+<td>Length and autonomy (Figure A1) †</td>
+<td>A model rewrites each unit as a short description that doesn’t say who did the work. In a separate step, a model uses that description to estimate how long the work would take a skilled professional who wasn’t using AI.</td>
+</tr>
+<tr>
+<td>Volume</td>
+<td></td>
+</tr>
+<tr>
+<td>Lines of code per contributor (Figure 6)</td>
+<td>A 28-day average that includes tests and changes written by agents. A contributor is anyone who committed code in the previous 12 months, and each change is capped at the 99th percentile of size. Merged changes per author, quoted in the text, are monthly counts across our code repositories.</td>
+</tr>
+<tr>
+<td>Training runs per researcher (Figure 6)</td>
+<td>A four-week average of pretraining and post-training runs that we estimate took at least one training step, for researchers on a fixed list of core training teams. The mean is capped at 100 runs per researcher per day.</td>
+</tr>
+<tr>
+<td>Completed work per person (Figure 7) †</td>
+<td>Units started, estimated from the sampling rates, times the share of traced units that were finished and used, and that a person asked for, worked on, or approved. “Used” means that someone else merged, approved, or acted on the result. Growth is output divided by January’s, then by growth in staff time on these workstreams overall.</td>
+</tr>
+<tr>
+<td>How humans and agents divide the work</td>
+<td></td>
+</tr>
+<tr>
+<td>Ingredients for automation (Figure 8) †</td>
+<td>The ingredients are defined below. When a person did a unit themselves, the agent counts as lacking access, context, capability, and authority as well as remit, so much of the early rise in these ingredients reflects agents being given the work at all. Workstreams with fewer than five ended units are left out.</td>
+</tr>
+<tr>
+<td>Crisp and fuzzy work (Figures 9 and A2) †</td>
+<td>A model repeatedly orders small sets of workstreams from fuzzy to crisp (prompt below), first selected at random and then from near neighbors. The model sees each workstream’s place in our map of work, its purpose, and a one-line definition of its unit of work. These descriptions don’t say who or what does the work. We fit one score per workstream to these orderings (a Bradley–Terry model). As a check, we re-ranked a subset of workstreams using only task descriptions from January and February, when almost no work was at AL4, and we found the same pattern. The ranking might still reflect the model’s own expectations about what AI can do.</td>
+</tr>
+<tr>
+<td>Areas of work (Figures 10–12) †</td>
+<td>A model labels each sampled item with one area from Appendix B, without seeing the person’s organization. For Figure 11, each item takes the automation level of its workstream.</td>
+</tr>
+</tbody>
+</table>
+<h3>Types of R&amp;D tasks</h3>
+<p>Figure 5 uses the six types in Epoch AI’s O*NET for AI R&amp;D, reproduced here for convenience.</p>
+<table aria-label="数据表格，可横向滚动查看" tabindex="0">
+<thead>
+<tr>
+<th>Type</th>
+<th>What it covers</th>
+<th>Example task</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Decide</td>
+<td>what to work on, what to continue, where to allocate</td>
+<td>Pick the next experiment to run from the queue of designed candidates</td>
+</tr>
+<tr>
+<td>Design</td>
+<td>research ideas and engineering specs</td>
+<td>Have the core conceptual idea for the approach (a new training method, RL recipe, interp method, or architecture idea)</td>
+</tr>
+<tr>
+<td>Build</td>
+<td>code and datasets</td>
+<td>Write research code: implement a specific algorithm, attention variant, or training method in the codebase, including integration with the existing training framework</td>
+</tr>
+<tr>
+<td>Run</td>
+<td>training/eval runs, hardware, serving</td>
+<td>Monitor for issues as the run progresses (loss spikes, silent correctness bugs, divergence, reward hacking)</td>
+</tr>
+<tr>
+<td>Analyze</td>
+<td>experiments, models, deployment, external work</td>
+<td>Analyze user feedback and complaints (read flagged content from thumbs-down, support tickets, and user reports to understand user-perceived failures)</td>
+</tr>
+<tr>
+<td>Communicate</td>
+<td>findings, feedback, status, decisions</td>
+<td>Post regular status updates</td>
+</tr>
+</tbody>
+</table>
+<h3>Ingredients for automation</h3>
+<p>For each unit, we ask whether the agent had:</p>
+<ul>
+<li>Initiative – Did the agent notice the need and initiate the work itself, including under a person’s broader request?</li>
+<li>Remit – Does the agent have the remit to work on the unit?</li>
+<li>Access – Can the agent reach the relevant systems and data?</li>
+<li>Context – Does the agent have enough context about people’s plans and preferences, and how this interacts with other things?</li>
+<li>Capability – Does the agent have enough intelligence and judgment to perform the task correctly, assuming it has all the earlier ingredients?</li>
+<li>Authority – Does the agent have the authority to proceed and release without a person’s approval?</li>
+</ul>
+<h3>Prompt for crisp and fuzzy work</h3>
+<pre><code class="language-plaintext">You compare workstreams at an AI company. A workstream is a recurring kind of work, given as its place in the company's map of work, its purpose, and what one unit of that work looks like.
+Order them by how fuzzy or crisp the work is.
+
+CRISP work has a goal that is already fixed and uncontested. The only question is how best to reach it, and it is clear what a better result looks like. With enough facts, skill, or experiments, everyone would agree on the answer. Examples: fixing a failing build, making code run faster.
+
+FUZZY work involves deciding what the goal should be, or how to trade one good against another. Well-informed people who agree on all the facts could still disagree, because they value different things, such as whose interests count, what risk is acceptable, or what counts as a good result. Examples: setting a research agenda, deciding how a model should behave when values conflict.
+
+Every workstream has a mix. Judge the decisions made in this work, not decisions made elsewhere that it serves. Work that is hard, or that has many possible designs, can still be crisp.
+
+Do not rank by importance, difficulty, how sensitive the topic sounds, seniority, or who or what does the work.
+Reply with one line only: the item numbers from MOST fuzzy to MOST crisp, separated by spaces. Include every item once. No ties.
+</code></pre>
+<h2>Footnotes</h2>
+<p>01 We report on several indicators of progress. Some run through late November or early December, and others end in October. Taken together, they present an accurate picture of the current situation, and we note in the text where we think recent changes may not be entirely reflected in the data yet.</p>
+<p>02 We have not paused smaller-scale R&amp;D, subfrontier or experimental pretraining runs, or post-training of existing base models.</p>
+<p>03 The spaces we miss accounted for at most about 6% of internal agents’ tokens in any month we rate. This check is imperfect, since it leaves out other tools and work done without agents, but it suggests we are not missing large areas of AI R&amp;D.</p>
+<p>04 About three quarters of our identified work matched one of the 62 subcategories in Epoch’s taxonomy. The rest, which include work like maintaining engineering platforms, are left out of Figure 5, but including them would not change the overall pattern.</p>
+<h3>Contributors</h3>
+<p>Jun Shern Chan, Francesco Mosconi</p>
+<h3>Acknowledgments</h3>
+<p>Jun Shern Chan and Francesco Mosconi led this work with colleagues at Anthropic. Charles Yang provided direction. Jake Eaton provided editorial support, and Adam Farina led communications. Brian Calvert, Ellie Lan, Jake Marcus, and Rachel Wonnacott contributed data and examples. Sujay Jayakar provided input on the discussion of formal verification. Monika Tuchowska created the figures, and Ryan Carl created the cover art, with coordination from Kim Withee. Jim Baker, Arthur Conmy, Milo Cress, Danny Hernandez, Vilas Jagannath, Holden Karnofsky, Dave Orr, Ethan Perez, Sara Price, Szymon Sacher, Akila Srinivasan, John Welsh, and Heather Whitney provided feedback.</p>
+<p>© 2026 Anthropic PBC</p></div>
+</section>
+<footer class="source-box"><span>内容来自原作者；中文为乔木风格改写，非逐字翻译。</span><div><a href="https://www.anthropic.com/research/ai-changing-ai-research" target="_blank" rel="noopener noreferrer">打开原文 ↗</a></div></footer>
+</article></body></html>
