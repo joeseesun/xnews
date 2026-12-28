@@ -1,0 +1,233 @@
+{
+  "id": "zh-circle-2026-12-28",
+  "type": "curated_column",
+  "column": "zh-circle",
+  "date": "2026-12-28",
+  "published_at": "2026-12-28T00:00:00+08:00",
+  "ingested_at": "2026-12-28T20:05:00+08:00",
+  "title": "Claude 桌面端被拆出 Umber Finch，Sip 多端接近开源",
+  "dek": "有开发者逆向 Claude 桌面端，发现用于抓号商的设备检查模块 Umber Finch，Anthropic 承认测试后新版本将其移除；向阳乔木的 Sip 手机版和 iPad 客户端接近开源，歸藏与 Orange AI 转发 Next Token 年终播客，Blood 新语言和 Flova Koda 剪辑也在同一天被反复试用。",
+  "tags": [
+    "中文圈",
+    "专栏"
+  ],
+  "sources": [
+    {
+      "author": "AB Kuai.Dong",
+      "handle": "_FORAB",
+      "url": "https://x.com/_FORAB/status/2137375250337890705",
+      "published_at": "2026-12-28T02:29:04.000Z"
+    },
+    {
+      "author": "宝玉",
+      "handle": "dotey",
+      "url": "https://x.com/dotey/status/2137425104686489671",
+      "published_at": "2026-12-28T05:47:11.000Z"
+    },
+    {
+      "author": "Vincent",
+      "handle": "Vincent_AINotes",
+      "url": "https://x.com/Vincent_AINotes/status/2137449746222756068",
+      "published_at": "2026-12-28T07:25:06.000Z"
+    },
+    {
+      "author": "Dongxi 东锡 NLP",
+      "handle": "dongxi_nlp",
+      "url": "https://x.com/dongxi_nlp/status/2137463093760245987",
+      "published_at": "2026-12-28T08:18:08.000Z"
+    },
+    {
+      "author": "向阳乔木",
+      "handle": "vista8",
+      "url": "https://x.com/vista8/status/2137238796102254694",
+      "published_at": "2026-12-27T17:26:51.000Z"
+    },
+    {
+      "author": "向阳乔木",
+      "handle": "vista8",
+      "url": "https://x.com/vista8/status/2137508900656353371",
+      "published_at": "2026-12-28T11:20:09.000Z"
+    },
+    {
+      "author": "向阳乔木",
+      "handle": "vista8",
+      "url": "https://x.com/vista8/status/2137507497409991022",
+      "published_at": "2026-12-28T11:14:35.000Z"
+    },
+    {
+      "author": "向阳乔木",
+      "handle": "vista8",
+      "url": "https://x.com/vista8/status/2137390203027562704",
+      "published_at": "2026-12-28T03:28:29.000Z"
+    },
+    {
+      "author": "歸藏(guizang.ai)",
+      "handle": "op7418",
+      "url": "https://x.com/op7418/status/2137384620060823777",
+      "published_at": "2026-12-28T03:06:18.000Z"
+    },
+    {
+      "author": "Orange AI",
+      "handle": "oran_ge",
+      "url": "https://x.com/oran_ge/status/2137346892359225438",
+      "published_at": "2026-12-28T00:36:23.000Z"
+    },
+    {
+      "author": "Orange AI",
+      "handle": "oran_ge",
+      "url": "https://x.com/oran_ge/status/2137359896819769833",
+      "published_at": "2026-12-28T01:28:04.000Z"
+    },
+    {
+      "author": "Orange AI",
+      "handle": "oran_ge",
+      "url": "https://x.com/oran_ge/status/2137397508850757648",
+      "published_at": "2026-12-28T03:57:31.000Z"
+    },
+    {
+      "author": "歸藏(guizang.ai)",
+      "handle": "op7418",
+      "url": "https://x.com/op7418/status/2137366336552718404",
+      "published_at": "2026-12-28T01:53:39.000Z"
+    },
+    {
+      "author": "宝玉",
+      "handle": "dotey",
+      "url": "https://x.com/dotey/status/2137347475476185477",
+      "published_at": "2026-12-28T00:38:42.000Z"
+    },
+    {
+      "author": "Max For AI",
+      "handle": "MaxForAI",
+      "url": "https://x.com/MaxForAI/status/2137328276226163178",
+      "published_at": "2026-12-27T23:22:25.000Z"
+    },
+    {
+      "author": "Max For AI",
+      "handle": "MaxForAI",
+      "url": "https://x.com/MaxForAI/status/2137387421583175929",
+      "published_at": "2026-12-28T03:17:26.000Z"
+    },
+    {
+      "author": "yetone",
+      "handle": "yetone",
+      "url": "https://x.com/yetone/status/2137313006245843212",
+      "published_at": "2026-12-27T22:21:44.000Z"
+    },
+    {
+      "author": "低空飞行",
+      "handle": "localhost_4173",
+      "url": "https://x.com/localhost_4173/status/2137347874862313568",
+      "published_at": "2026-12-28T00:40:18.000Z"
+    },
+    {
+      "author": "低空飞行",
+      "handle": "localhost_4173",
+      "url": "https://x.com/localhost_4173/status/2137385195011772734",
+      "published_at": "2026-12-28T03:08:35.000Z"
+    },
+    {
+      "author": "yetone",
+      "handle": "yetone",
+      "url": "https://x.com/yetone/status/2137452742813921534",
+      "published_at": "2026-12-28T07:37:00.000Z"
+    },
+    {
+      "author": "Jason Lee",
+      "handle": "huacnlee",
+      "url": "https://x.com/huacnlee/status/2137380598213927402",
+      "published_at": "2026-12-28T02:50:19.000Z"
+    },
+    {
+      "author": "Jason Lee",
+      "handle": "huacnlee",
+      "url": "https://x.com/huacnlee/status/2137453887598846440",
+      "published_at": "2026-12-28T07:41:33.000Z"
+    },
+    {
+      "author": "Ding",
+      "handle": "dingyi",
+      "url": "https://x.com/dingyi/status/2137472649521775066",
+      "published_at": "2026-12-28T08:56:06.000Z"
+    },
+    {
+      "author": "向阳乔木",
+      "handle": "vista8",
+      "url": "https://x.com/vista8/status/2137420908801425463",
+      "published_at": "2026-12-28T05:30:30.000Z"
+    },
+    {
+      "author": "Leaf Yeah!",
+      "handle": "leaf_sanren",
+      "url": "https://x.com/leaf_sanren/status/2137405687210639527",
+      "published_at": "2026-12-28T04:30:01.000Z"
+    },
+    {
+      "author": "铁锤人",
+      "handle": "lxfater",
+      "url": "https://x.com/lxfater/status/2137484262441930942",
+      "published_at": "2026-12-28T09:42:15.000Z"
+    },
+    {
+      "author": "LeoChenX",
+      "handle": "leo114119",
+      "url": "https://x.com/leo114119/status/2137421895083675852",
+      "published_at": "2026-12-28T05:34:25.000Z"
+    },
+    {
+      "author": "AB Kuai.Dong",
+      "handle": "_FORAB",
+      "url": "https://x.com/_FORAB/status/2137426144404328756",
+      "published_at": "2026-12-28T05:51:18.000Z"
+    },
+    {
+      "author": "karminski-牙医",
+      "handle": "karminski3",
+      "url": "https://x.com/karminski3/status/2137417769411055651",
+      "published_at": "2026-12-28T05:18:02.000Z"
+    },
+    {
+      "author": "AB Kuai.Dong",
+      "handle": "_FORAB",
+      "url": "https://x.com/_FORAB/status/2137412981403340954",
+      "published_at": "2026-12-28T04:59:00.000Z"
+    },
+    {
+      "author": "AB Kuai.Dong",
+      "handle": "_FORAB",
+      "url": "https://x.com/_FORAB/status/2137492462994403592",
+      "published_at": "2026-12-28T10:14:50.000Z"
+    },
+    {
+      "author": "小弟调调",
+      "handle": "jaywcjlove",
+      "url": "https://x.com/jaywcjlove/status/2137330356517064800"
+    },
+    {
+      "author": "小弟调调",
+      "handle": "jaywcjlove",
+      "url": "https://x.com/jaywcjlove/status/2137330465891864652"
+    },
+    {
+      "author": "小弟调调",
+      "handle": "jaywcjlove",
+      "url": "https://x.com/jaywcjlove/status/2137367367579824430"
+    },
+    {
+      "author": "小弟调调",
+      "handle": "jaywcjlove",
+      "url": "https://x.com/jaywcjlove/status/2137370929382686845"
+    },
+    {
+      "author": "小弟调调",
+      "handle": "jaywcjlove",
+      "url": "https://x.com/jaywcjlove/status/2137367977553227995"
+    },
+    {
+      "author": "小弟调调",
+      "handle": "jaywcjlove",
+      "url": "https://x.com/jaywcjlove/status/2137472581909500021"
+    }
+  ],
+  "body_md": "周一的中文圈，最响的一件事是 Claude 桌面端里藏着的检查模块被拆了出来。AB Kuai.Dong 转述，有开发者两个 Claude 账号被封后逆向了桌面客户端，翻出一个平时加密藏着的模块 Umber Finch。按他的说法，一登录 Claude，服务器会下发临时密码，把本地加密代码解开，再把电脑扫一遍。Anthropic 的 Claude Code 团队成员 Addy Osmani 随后回应，这是部分桌面账号上的测试，用来抓批量养号和倒卖访问权限的人，没有读聊天记录，测试已经关掉。Vincent 接着拆了当天上午 11 点发布的 20.3155.2，说 macOS、Windows、Linux 三个平台都已移除这个模块。\n\n向阳乔木这边，Sip 的手机版和 iPad 客户端差不多做完，相关代码已经到了 73 万行。歸藏和 Orange AI 都转了 Next Token 的年终播客。Orange AI 还用周末两天，按卫星地图建模了西藏神山南迦巴瓦，做成可以飞进去看的游戏。\n\nCodex 又重置了一次额度。Blood 这门新编程语言上线没几天，已经有人让模型另写一门更快的语言，也有人用它做出浏览器。Flova Koda 桌面版上线，做剪辑的人开始拿它拆片、做后期。\n\n## Claude 桌面端被拆出 Umber Finch\n\n#### AB Kuai.Dong [@_FORAB](https://x.com/_FORAB)\n\nAB Kuai.Dong 把这件事讲成「千万别惹中国开发者」。他说有人连着两个 Claude 账号莫名被封，一怒之下拆开桌面端逆向，在里面翻出一个平时加密藏着的模块。\n\n他写道，当你一登录 Claude，服务器就会悄悄发临时密码，把本地加密代码解开，背着你把电脑从头到脚扫一遍。事情闹大后，Anthropic 的 Claude Code 团队成员出来解释。AB 的转述是：确实是他们干的，不过只在部分桌面账号上测了一下，用来抓批量养号和倒卖的号商，没偷看聊天记录，现在已经关掉了。\n\n他引用的是 Addy Osmani 的原话：这是在部分 Claude Desktop 账号上做的测试，用来抓账号农场和倒卖 Claude 访问权限的人，这违反他们的政策；测试没有读聊天，并且已经关掉。如果决定把它做成滥用防护的一部分，他们会再说明它怎么工作。AB 还提到，底下英文评论区当场炸锅，有人拿 FBI 偷偷给手机装窃听器、被抓包后再说已经关了来嘲讽。\n\n![AB Kuai.Dong 转述 Claude 桌面端隐藏模块的截图一](https://pbs.twimg.com/media/Hal5nDkbwAAEo4i.jpg)\n\n![AB Kuai.Dong 转述 Claude 桌面端隐藏模块的截图二](https://pbs.twimg.com/media/Hal7AKIaUAAiAkP.jpg)\n\n来源：[转述 Claude 桌面端被拆出隐藏检查模块](https://x.com/_FORAB/status/2137375250337890705)\n\n#### 宝玉 [@dotey](https://x.com/dotey)\n\n宝玉转发了一份更细的拆解，并说这可能就是 Anthropic 封号能那么准的原因之一。被他转发的帖子称，Claude Desktop 内置了名为 Umber Finch 的设备检查模块，在 Windows 版离线测试中执行了 153 次系统查询，生成了包含 136 个字段的报告。\n\n那份清单按类列出地理位置与语言、设备标识、硬件、网络与代理、操作行为、系统安全状态、虚拟机和云服务器特征，以及客户端运行环境。里面包括系统时区、MachineGuid、TPM 公钥、代理设置，以及 Clash、Sing-box 的代理特征。\n\n来源：[转发 Umber Finch 设备检查清单](https://x.com/dotey/status/2137425104686489671)\n\n#### Vincent [@Vincent_AINotes](https://x.com/Vincent_AINotes)\n\nVincent 说，事情一曝光，Anthropic 删得比谁都快。他拆包看了当天上午 11 点发布的最新版 20.3155.2，称 macOS、Windows、Linux 三个平台均已移除 Umber Finch 模块，连相关代码和远程控制开关也一并删了。\n\n![Vincent 拆包看到新版本移除 Umber Finch 的截图](https://pbs.twimg.com/media/Ham-ipaa0AAYmhw.png)\n\n来源：[拆包确认新版本移除 Umber Finch](https://x.com/Vincent_AINotes/status/2137449746222756068)\n\n#### Dongxi 东锡 NLP [@dongxi_nlp](https://x.com/dongxi_nlp)\n\nDongxi 东锡 NLP 说，今天打开 Claude Code 后它完成了自动更新，新版本已经移除了上报用户隐私信息的 Umber Finch 模块。他请大家把旧版本的文件哈希和配置快照保存下来，认为这种行为严重影响用户隐私，必须举报。\n\n来源：[提醒保存旧版 Claude Code 以便核对](https://x.com/dongxi_nlp/status/2137463093760245987)\n\n## Sip 多端接近开源，年终播客和南迦巴瓦\n\n#### 向阳乔木 [@vista8](https://x.com/vista8)\n\n向阳乔木说自己奋战了整整一天，Sip 的手机版（iOS 和安卓）以及 iPad 客户端开发差不多了。他还要再打磨两天，完善 WebDAV 和 iCloud 同步，就可以开源。\n\n配套的还有 Safari 和 Chrome 插件，用来做沉浸式 YouTube、B 站双语翻译，以及任意文章剪藏、单词收藏复习。他觉得这可能是 AI 帮着开发出来的最全面的产品。晚上他又补了一句，没想到 Sip 相关代码已经 73 万行了。\n\n![Sip 手机版和 iPad 客户端截图一](https://pbs.twimg.com/media/Haj-DlobQAAt5_p.jpg)\n\n![Sip 手机版和 iPad 客户端截图二](https://pbs.twimg.com/media/Haj-MI_bcAAdTlL.jpg)\n\n![Sip 相关代码行数截图](https://pbs.twimg.com/media/Han09Pva0AAxl9g.jpg)\n\n来源：[Sip 手机版和 iPad 客户端接近完成](https://x.com/vista8/status/2137238796102254694) / [Sip 相关代码已到 73 万行](https://x.com/vista8/status/2137508900656353371)\n\n#### 向阳乔木 [@vista8](https://x.com/vista8)\n\n向阳乔木还记下一次 Skydive 的用法。它帮他通过 UU 远程，配置了一台放在越南、界面文字他看不懂的 Mac mini。双端装好 Orca 和 Tailscale 之后，再用终端访问 Claude，他说这一步真的很难，但 Skydive 确实是最佳 IT 辅助工具。\n\n来源：[用 Skydive 远程配置越南的 Mac mini](https://x.com/vista8/status/2137507497409991022)\n\n#### 向阳乔木 [@vista8](https://x.com/vista8)\n\nNextToken 年底复盘上线后，向阳乔木说这一期长达 5 个多小时，信息密度很高，建议先收藏再看。嘉宾包括 WaytoAGI 主理人 AJ、第一个有身份证的数字人 Yuri 的创造者汗青、投资人及播客屠龙之术主理人庄明浩、独立开发者 Tw93，以及稀土掘金社区创始人、VibeCafé 发起人。\n\n他说整个视频播客的剪辑全部由 Astra 6.3 持续模式完成，B-roll 内容丰富。朋友来北京聊天、吃海底捞，他觉得很开心，下一期要等到明年。\n\n来源：[推荐 NextToken 年底复盘](https://x.com/vista8/status/2137390203027562704)\n\n#### 歸藏(guizang.ai) [@op7418](https://x.com/op7418)\n\n歸藏说 Next Token 年终播客上线了，这一期足足有 6 个多小时。他们找来 AI 领域各个垂类比较有代表性的人物，聊了这些人与 AI 的 2026。\n\n他建议，如果觉得去年 AI 的一些东西看不懂，明年又不知道该怎么办，可以在元旦放假前这几天听一听。他自己聊完之后，焦虑少了很多。\n\n来源：[推荐 Next Token 年终播客](https://x.com/op7418/status/2137384620060823777)\n\n#### Orange AI [@oran_ge](https://x.com/oran_ge)\n\nOrange AI 说，周末两天做了个年度大项目，通过卫星地图建模西藏神山南迦巴瓦。他讲了当地传说：南迦巴瓦常年阴云密布，是因为它与对面的加拉白垒是亲兄弟，因为嫉妒犯错被罚面壁思过，之后便常年以浓云密雾遮蔽自己。所以来到这里的游客，大多乘兴而来，遗憾而去。\n\n他补充说，自己把它做成了一个飞行游戏，可以飞到雪山任意角落静静欣赏，视频是游戏里的实拍画面。他还回复读者，这是完全的建模，并不存在卫星贴图，渲染了两天，从零开始搭起来。X 上的视频比较糊，他另给了油管上的 4K 60 帧版本。\n\n![Orange AI 南迦巴瓦飞行游戏画面](https://pbs.twimg.com/amplify_video_thumb/2137346602180505600/img/Gpx86Fhr52u5EyKm.jpg)\n\n来源：[周末建模南迦巴瓦并做成飞行游戏](https://x.com/oran_ge/status/2137346892359225438) / [补充油管 4K 版本](https://x.com/oran_ge/status/2137359896819769833)\n\n游戏入口：[orangesai.com/fly](http://orangesai.com/fly)\n\n#### Orange AI [@oran_ge](https://x.com/oran_ge)\n\nOrange AI 也转发了 Next Token 的年终节目，配文是：这是我们 2026 年的总结，也希望是你 2027 年的新开始。\n\n![Orange AI 转发的 Next Token 年终总结配图](https://pbs.twimg.com/media/HamPgn3bUAETXET.jpg)\n\n来源：[转发 Next Token 2026 年终总结](https://x.com/oran_ge/status/2137397508850757648)\n\n## 额度再重置，Blood 和 Flova 接着被拿来试\n\n#### 歸藏(guizang.ai) [@op7418](https://x.com/op7418)\n\n歸藏看到 Codex 团队成员 Tibo 的那句「At 4pm PST today, something was pressed」，回了一句：果然又重置了。\n\n来源：[看到 Codex 再次重置额度](https://x.com/op7418/status/2137366336552718404)\n\n#### 宝玉 [@dotey](https://x.com/dotey)\n\n宝玉同样转到这条公告，说 Codex 已经重置了，不过没说明天是否重置，他期待继续重置。\n\n来源：[确认 Codex 已经重置](https://x.com/dotey/status/2137347475476185477)\n\n#### Max For AI [@MaxForAI](https://x.com/MaxForAI)\n\nMax For AI 的反应更冲。他先说「GPT 你要不别重置了吧」，又说昨天用了一天，怎么这么流口水。后来他贴出对比，说 GPT-6.3 画的还不如文心好。\n\n![Max For AI 吐槽重置后效果的截图](https://pbs.twimg.com/media/HalQvAxbYAA-b1U.jpg)\n\n来源：[吐槽 GPT 重置后的表现](https://x.com/MaxForAI/status/2137328276226163178) / [对比 GPT-6.3 与文心的画图](https://x.com/MaxForAI/status/2137387421583175929)\n\n#### yetone [@yetone](https://x.com/yetone)\n\nyetone 早上写了一句：我已经成为 Blood Lang 的信徒。\n\n来源：[自称成为 Blood Lang 的信徒](https://x.com/yetone/status/2137313006245843212)\n\n#### 低空飞行 [@localhost_4173](https://x.com/localhost_4173)\n\n低空飞行先说，他叫 neon xhigh 实现一个比 Blood 好 100 倍的编程语言，半个小时就交了出来，他想看看这是什么 slop。随后他更新：刚刚半个小时写的语言，性能已经比 Blood 强了。\n\n再往后，他放出 Grace，说最多能比 Blood 快三倍的语言来了。yetone 引用这条，只回了两个字：开始了。\n\n![低空飞行展示新语言性能对比的截图](https://pbs.twimg.com/media/Halij7YbUAAe_BF.jpg)\n\n来源：[半小时写出性能超过 Blood 的语言](https://x.com/localhost_4173/status/2137347874862313568) / [放出最多能比 Blood 快三倍的 Grace](https://x.com/localhost_4173/status/2137385195011772734) / [yetone 回应开始了](https://x.com/yetone/status/2137452742813921534)\n\nGrace：[grace.egoist.dev](https://grace.egoist.dev/)\n\n#### Jason Lee [@huacnlee](https://x.com/huacnlee)\n\nJason Lee 说，Blood 最近的势头，加上层出不穷基于 Blood 重写的各类应用，还有它们那一套设计风格，有种吸血鬼种族即将占领世界的感觉。\n\n后来又有人问 NSH 是否要跟进 Blood。他说目前基于 Rust 的架构很好，没有看到用它的优势，而且自己早就分析过。他强调自己从来不是随大流的风格，只有深耕某一领域、一点一滴打磨细节，才能获得最佳成果。\n\n来源：[形容 Blood 的势头像要占领世界](https://x.com/huacnlee/status/2137380598213927402) / [回应 NSH 是否跟进 Blood](https://x.com/huacnlee/status/2137453887598846440)\n\n#### Ding [@dingyi](https://x.com/dingyi)\n\nDing 说，OpenCode 家的新编程语言 Blood 刚上线 5 天，已经有团队做出浏览器了。他特别喜欢他们网站的这套视觉风格。\n\n来源：[Blood 上线 5 天已有浏览器](https://x.com/dingyi/status/2137472649521775066)\n\n浏览器仓库：[blood-browser](https://github.com/context-dot-dev/blood-browser)\n\n#### 向阳乔木 [@vista8](https://x.com/vista8)\n\n向阳乔木转发了 Flova 的功能演示，说 AI 时代需要新的 AI 剪辑工具，剪映的竞争对手越来越多了，Flova 这个功能演示有点意思。\n\nFlova 官方当天宣布 Flova Koda for Desktop 上线，称它是专业的 AI 剪辑工作台，要把专业级后期做得更省事。\n\n来源：[觉得 Flova 的功能演示有点意思](https://x.com/vista8/status/2137420908801425463)\n\n#### Leaf Yeah! [@leaf_sanren](https://x.com/leaf_sanren)\n\nLeaf Yeah! 实测了 Flova Koda，说剪映后面可能真不存在了，但剪辑师的新就业机会反倒出来了。按他的实测，这类 AI 能把「拆电影教剪辑」的苦力活包下来，也能顺手做人物蒙版、空间旋转、曲线变速和图层拆合。\n\n他举例把《盗梦空间》丢进多轨 AI 剪辑工作台 Flova Koda，里面直接连本机 Codex，拆出可编辑的多轨工程和剪辑手记，又做了一段 9 秒后期实战和原片对照，再跑出一条 54 秒样片。\n\n来源：[实测 Flova Koda 拆片和后期](https://x.com/leaf_sanren/status/2137405687210639527)\n\n#### 铁锤人 [@lxfater](https://x.com/lxfater)\n\n铁锤人一直想自己做一条纪录片风格的竖屏视频，但不擅长 AE，那种 3D 动效做不出来。前几天他试了 Flova Koda，本来没抱太大希望，结果它直接连上他本机的 Blender 写代码渲染，以前得靠 AE 搓半天的 3D 动效跑出来了。\n\n他没有 1 比 1 复刻，而是拿乔布斯被赶出苹果的故事，从头做了一条原创 3D 纪录片。音乐部分用软件里的 ElevenLabs 配旁白和三种 BGM，画面则用参考片逐帧拆灯光、运镜和卡点，确认方案后再调本机 Blender 渲染。哪一帧别扭，他就用帧修改功能框出来，说人话改，再前后对比。他猜测里面内置了满血版 Opus 5.6，成片效果已经很不错。\n\n来源：[用 Flova Koda 做原创 3D 纪录片](https://x.com/lxfater/status/2137484262441930942)\n\n## 刘胜与的年终总结，腾讯论文撤稿\n\n#### LeoChenX [@leo114119](https://x.com/leo114119)\n\nLeoChenX 转述了 DeepSeek 研究员刘胜与的 2026 年终总结。他概括了几句：华为卡来了很多，他们已经把华为卡上的核心算子效率榨到了 95% 到 98% 以上；下半年 AI 开始接管最底层的算子编写，刘胜与明知道教 DeepSeek 写代码是在加速自己失业，还是得教，因为自己革自己的命，总好过让大洋彼岸的人来埋葬。\n\n关于圈里调侃的「大睡」，LeoChenX 转述他的意思是不能睡，现在不干这些脏活，强模型根本出不来。对明年的判断是，AI 会像重卡一样碾压各行各业，到明年底会强到难以想象。至于为什么留在 DeepSeek，刘胜与最后补了一句：希望 AI 进步真能改善普通人生活，总不能指望 Anthropic 吧。\n\n![LeoChenX 转述刘胜与年终总结的截图](https://pbs.twimg.com/media/Haml0mRbEAApdta.png)\n\n来源：[转述刘胜与的 2026 年终总结](https://x.com/leo114119/status/2137421895083675852)\n\n#### AB Kuai.Dong [@_FORAB](https://x.com/_FORAB)\n\nAB Kuai.Dong 也写了同一篇年终总结。他说刘胜与认为手写底层代码的时代结束了：上半年他还能把国产华为芯片性能榨到极限，下半年 AI 就开始渗透进核心开发，所以他说自己或许还宝刀未老，但这个时代的人们已经不用刀了。\n\nAB 还转述，年底圈内流行大睡理论，但对底层基建工程师来说，如果现在不做维护、不教 AI，更强的模型就不会到来。刘胜与看不清以后人类社会会变成什么样，但觉得指望 Anthropic 这种想把技术捂在自己手里的公司去造福普通人并不现实，所以选择先把自家的 DeepSeek 托举到第一梯队。\n\n![AB Kuai.Dong 转述刘胜与年终总结的截图](https://pbs.twimg.com/media/Hamohl5a8AAQIo_.png)\n\n来源：[再述刘胜与年终总结里的大睡与选择](https://x.com/_FORAB/status/2137426144404328756)\n\n#### karminski-牙医 [@karminski3](https://x.com/karminski3)\n\nkarminski-牙医发布了 2026 国产 Flash 模型年终横评，12 款主力 Flash 模型同台，覆盖前端、后端 Agentic Coding、Agent、输出速度等开发场景。他给出的结论是，Kimi-K3.2-Flash 拿下前后端双冠，DeepSeek-v4.1-Flash-1214 拿下 Agent 测试第一，前后端也不差。\n\n他也发现 1214 有个离谱的 bug：用 API 跟它说一句 hi，它就会当场吐乱码。他说自己在一台 1.4TB 内存的机器上定位到了问题，并找到一种和 SGLang、Unsloth 社区不一样的修法，不用禁掉 22 个专家就能修好。用 API 的人也有零成本的规避办法。他说这个视频肝了 3 周，烧了 200 亿 token。\n\n来源：[发布 2026 国产 Flash 模型年终横评](https://x.com/karminski3/status/2137417769411055651)\n\n#### AB Kuai.Dong [@_FORAB](https://x.com/_FORAB)\n\nAB Kuai.Dong 说，腾讯内部的陆军和海军之争似乎迎来了反噬。他此前写过，马化腾把维护传统核心业务、负责赚钱的员工称为陆军，把探索新兴 AI 业务、负责烧钱的员工称为海军，两边的薪资待遇之争还在升级。\n\n今天他转述，被视为维护传统业务、要接受降本增效的陆军这边，有人决定用 AI 把这两年高薪招进来做新兴 AI 业务的海军员工，以前的学术和学位论文全扫一遍。一旦查出造假，就发邮件向学校和学术顶会举报。\n\n![腾讯陆军海军争议相关截图](https://pbs.twimg.com/media/Hamcj19aYAAqhPU.jpg)\n\n来源：[转述腾讯陆军拟核查海军论文](https://x.com/_FORAB/status/2137412981403340954)\n\n#### AB Kuai.Dong [@_FORAB](https://x.com/_FORAB)\n\n傍晚，AB Kuai.Dong 又写到一篇论文撤稿。此前腾讯 AI 混元团队与浙大合作、被 ECCV 录用的 Stream3D-VLM，被指有重大问题，作者宣布正式撤稿。这篇论文主打让 AI 边看视频，边实时理解 3D 空间。\n\n他转述复现者的发现：模型在自家考题上精确命中率高达 98.9%，但把视频时间段稍微挪一下，准确率就跌到 11%。测试集里有段室内视频，标了一个明显错误的答案，写着 7 秒内相机移动了 9459.6 米，模型连这个错数字都原样背到了小数点后一位。\n\n作者一开始说可能是版本弄混了，还关了讨论帖、撤了模型权重链接。AB 说，今天下午作者最新回复承认，发布的 4B 模型训练时确实误把这部分测试集数据混了进去，表示承担全部责任，并决定把论文从 ECCV 撤回。\n\n![Stream3D-VLM 论文撤稿相关截图](https://pbs.twimg.com/media/HanklcSacAAmD01.jpg)\n\n来源：[追踪 Stream3D-VLM 承认测试集混入并撤稿](https://x.com/_FORAB/status/2137492462994403592)\n\n## 小工具\n\n**Barrette**：跨平台的桌面刘海岛工具箱，在屏幕顶部做一个类似 iPhone 灵动岛的悬浮区域，把音乐控制、剪贴板、文件暂存、系统监控和应用启动器放进一个小窗口。免费开源，用 Rust 开发，支持 macOS、Linux 和 Windows。\n\n[https://github.com/Leeevai/barrette](https://github.com/Leeevai/barrette)\n[发现者原帖](https://x.com/jaywcjlove/status/2137330356517064800)\n\n**Zap**：macOS 原生免费开源启动器，可以理解为 Alfred 的免费替代品。用 Swift、SwiftUI 和 AppKit 开发，没有第三方依赖，也没有订阅收费或付费功能墙。\n\n[https://github.com/zwsn/Zap](https://github.com/zwsn/Zap)\n[发现者原帖](https://x.com/jaywcjlove/status/2137330465891864652)\n\n**Origin**：面向 macOS 的本地优先文件搜索与管理工具，接近增强版的 Finder 加 Spotlight。它不只搜文件名，还能理解文件内容、图片画面、视频和语音，并记得文件是从哪里下载的。\n\n[https://github.com/DinoCodes-Potter/Origin](https://github.com/DinoCodes-Potter/Origin)\n[发现者原帖](https://x.com/jaywcjlove/status/2137367367579824430)\n\n**Rustidian**：用 Rust 编写的原生 Markdown 笔记应用，本地存储，启动快、占用内存少，并集成了绘图和 AI 编程助手。它可以直接打开现有的 Obsidian Vault，不用迁移文件。\n\n[https://github.com/MasihMoafi/rustidian](https://github.com/MasihMoafi/rustidian)\n[发现者原帖](https://x.com/jaywcjlove/status/2137370929382686845)\n\n**Kaeso**：开源、可自行部署的 AI API 网关，用来统一管理多个模型服务商。部署一套之后，可以用同一个接口接入 Claude、OpenAI、Gemini 等 52 家服务商。\n\n[https://github.com/logicplanes/kaeso](https://github.com/logicplanes/kaeso)\n[发现者原帖](https://x.com/jaywcjlove/status/2137367977553227995)\n\n**The Agentic Apple**：macOS 原生菜单栏工具，集中查看这台 Mac 上各种 AI 编程助手和 AI 服务的使用额度、剩余次数及费用，不用分别打开各个工具。\n\n[https://github.com/crueber/the-agentic-apple](https://github.com/crueber/the-agentic-apple)\n[发现者原帖](https://x.com/jaywcjlove/status/2137472581909500021)\n"
+}
