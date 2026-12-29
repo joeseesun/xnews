@@ -1,0 +1,72 @@
+{
+  "id": "emollick-gartner-hype-cycle",
+  "date": "2026-12-28",
+  "published_at": "2026-12-28T15:16:01+00:00",
+  "ingested_at": "2026-12-29T08:20:00+08:00",
+  "source": {
+    "type": "x_post",
+    "url": "https://x.com/emollick/status/2137568257704165653",
+    "author": "Ethan Mollick (Wharton)",
+    "handle": "emollick",
+    "title_en": "Gartner put out this very weird Hype Cycle for AI.",
+    "related_url": "https://x.com/emollick/status/2137603615279698248"
+  },
+  "title": "32张Gartner曲线、1061个坐标点：莫利克让Astra回测炒作周期，没找到一条走完五个阶段的技术",
+  "dek": "沃顿教授伊桑·莫利克看到2026年人工智能炒作周期后，让Astra对照Hacker News讨论和英国信息技术招聘广告。阶段位置几乎帮不上预测，加上阶段后，招聘判断的正确率还从81.6%降到78.5%。",
+  "tags": [
+    "Ethan Mollick",
+    "Gartner",
+    "Hype Cycle",
+    "GPT Astra",
+    "AI"
+  ],
+  "original": {
+    "lang": "en",
+    "title": "Gartner put out this very weird Hype Cycle for AI.",
+    "text_md": "Gartner put out this very weird Hype Cycle for AI.\n\nSo I asked Astra to see if the Hype Cycle is real. It dug up 32 Gartner charts (1,061 dots!) & compared them to Hacker News coverage & UK job ads. Little pattern.\n\nAnd in 32 Hype Cycles, it couldn’t find a single complete cycle\n\n![Gartner Hype Cycle for Artificial Intelligence, 2026](https://pbs.twimg.com/media/Haoq-sgWIAAMPWw.jpg)\n\n![Does Gartner’s Hype Cycle hold up? 1,061 placements in 32 charts for Emerging Technologies (2005–26) and AI (2017–26)](https://pbs.twimg.com/media/Haoq-soXgAABqp0.jpg)\n\nEthan Mollick, later in the same thread, 2026-12-28 17:36:31 UTC: https://x.com/emollick/status/2137603615279698248\n\nOh and there is also this post, which does not seem to be defensible based on any data I have seen.\n\n![Gartner post: By 2029, 30% of employees laid off due to replacement by AI will need to be rehired, often at a significantly higher cost](https://pbs.twimg.com/media/HapLKBYXMAAOWNO.jpg)",
+    "media": [
+      {
+        "id": "mollick_hype_gartner_2026",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/Haoq-sgWIAAMPWw.jpg",
+        "alt": "Gartner Hype Cycle for Artificial Intelligence, 2026",
+        "caption": "莫利克原帖所附的 Gartner《Hype Cycle for Artificial Intelligence, 2026》。"
+      },
+      {
+        "id": "mollick_hype_backtest",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/Haoq-soXgAABqp0.jpg",
+        "alt": "Does Gartner’s Hype Cycle hold up? 1,061 placements in 32 charts",
+        "caption": "原帖第二张图，标题为 Does Gartner’s Hype Cycle hold up?，汇总 32 张图、1061 个坐标点的三项回测。"
+      },
+      {
+        "id": "mollick_hype_gartner_rehire",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HapLKBYXMAAOWNO.jpg",
+        "alt": "Gartner post claiming 30% of employees laid off due to AI replacement will need to be rehired by 2029",
+        "caption": "莫利克同线程后续帖所附的 Gartner 帖子截图。"
+      }
+    ]
+  },
+  "body_md": "Gartner 2026 年人工智能炒作周期图里，生成式 AI 落在泡沫破裂后的低谷附近，AI 智能体却还停在期望膨胀的高峰附近。沃顿商学院教授伊桑·莫利克觉得这张图很怪，于是让 Astra 回头检查：炒作周期到底能不能对上后来的变化。\n\nAstra 找出 32 张 Gartner 图，一共 1061 个技术坐标点。图上的说明写明，这些点来自 2005 到 2026 年的新兴技术系列，以及 2017 到 2026 年的人工智能系列。它把这些位置和 Hacker News 的讨论、英国信息技术招聘广告做了比较。莫利克的概括是，规律很少。他还说，在 32 张炒作周期图里，Astra 没找到一条完整走完的周期。\n\n## 招聘预测里，阶段没有超过当前广告占比\n\n原帖第二张图把检验拆成三个问题。第一个问题是，周期阶段能不能帮助预测招聘需求。比较方式是：两项技术里，哪一项在三年后会出现在更多英国信息技术长期职位广告中。\n\n只看炒作周期阶段，判断正确率是 55.0%，只比随机猜测的 50% 高一点。只看当前招聘广告占比，正确率是 81.6%。把广告占比和阶段放在一起，正确率是 78.5%。\n\n图上写着，在 51 项技术的 544 次比较里，加上阶段没有带来清楚的优势。准确率变化是负 3.1 个百分点，95% 区间从负 8.1 到正 1.1。这个区间跨过零，所以不能把这 3.1 个百分点读成已经确定的损害。能确定的是，阶段没有显示出额外的预测力，而当前招聘占比单独使用时正确率更高。\n\n## 高峰之后，讨论热度并不比触发期之后更容易下降\n\n第二个问题是，高峰是否预示热度下降。看的是一项技术在 Hacker News 标题中的占比，在随后两年是否下降。处在创新触发期之后，下降的比例是 55.3%，38 次里有 21 次。处在高峰之后，下降的比例是 52.1%，48 次里有 25 次。\n\n图上的说明是，早期触发之后和高峰之后，关注度下降的频率差不多。高峰减去触发是负 3.2 个百分点，95% 区间从负 22.9 到正 16.5。区间很宽，并且跨过零。\n\n## 29 个反复出现的技术名称里，没有一个走完五个阶段\n\n第三个问题是，技术是否按顺序走完五个阶段。在最早出现于触发期的 261 个技术名称里，有 29 个在该系列中至少出现五次。\n\n这 29 个里，处在创新触发期的是 29 个，按顺序到达期望膨胀高峰的是 21 个，到达泡沫破裂低谷的是 9 个，到达复苏爬升期的只有 1 个，也就是知识图谱，到达生产力平稳期的是 0 个。\n\n图上的结论是，这些图里没有出现完整顺序。它同时注明，Gartner 可以给技术改名，也可以把它从图上拿掉。两个系列合计，125 次年度阶段变化里有 113 次只向前走一步。\n\n图下还写了方法限制。模型用更早的年份训练。比较的是每项技术第一次进入某个阶段的那一年，和它随后两年在标题中的平均占比。提及包括批评。区间通过对技术重抽样得到。来源是 Gartner 炒作周期、Hacker News 和 IT Jobs Watch，并注明按 CC BY-NC-SA 4.0 改编。\n\n## 莫利克另外点出一则他不认可的裁员回聘说法\n\n莫利克随后在同一线程补了一条。他贴出 Gartner 的一则帖子，并说按他见过的数据，这则说法站不住。帖子写的是：到 2029 年，因被 AI 替代而裁掉的员工中，有 30% 需要被重新雇回来，而且往往成本明显更高。\n\n那则帖子还说，裁员可能带来短期财务收益，但会削弱人才梯队和制度性知识。帖子把真正的机会写成人力增强，对照的是人力缩减。莫利克没有在这条补充里给出用来反驳的具体数字，只说他见过的数据不支持这种说法。\n\n如果要把炒作周期的阶段写进自己的判断，可以先拿它和当前招聘占比比一次。在这组回测里，只看当前招聘广告占比的正确率是 81.6%，只看阶段是 55.0%，两者合在一起是 78.5%。阶段本身没有多提供预测信息。",
+  "rewrite_media": [
+    {
+      "media_id": "mollick_hype_gartner_2026",
+      "placement": "after_paragraph",
+      "after_md": "Gartner 2026 年人工智能炒作周期图里，生成式 AI 落在泡沫破裂后的低谷附近，AI 智能体却还停在期望膨胀的高峰附近。沃顿商学院教授伊桑·莫利克觉得这张图很怪，于是让 Astra 回头检查：炒作周期到底能不能对上后来的变化。",
+      "evidence": "source_position_verified"
+    },
+    {
+      "media_id": "mollick_hype_backtest",
+      "placement": "after_paragraph",
+      "after_md": "原帖第二张图把检验拆成三个问题。第一个问题是，周期阶段能不能帮助预测招聘需求。比较方式是：两项技术里，哪一项在三年后会出现在更多英国信息技术长期职位广告中。",
+      "evidence": "source_position_verified"
+    },
+    {
+      "media_id": "mollick_hype_gartner_rehire",
+      "placement": "after_paragraph",
+      "after_md": "莫利克随后在同一线程补了一条。他贴出 Gartner 的一则帖子，并说按他见过的数据，这则说法站不住。帖子写的是：到 2029 年，因被 AI 替代而裁掉的员工中，有 30% 需要被重新雇回来，而且往往成本明显更高。",
+      "evidence": "source_position_verified"
+    }
+  ]
+}

@@ -1,5 +1,35 @@
 [
   {
+    "id": "emollick-gartner-hype-cycle",
+    "date": "2026-12-28",
+    "title": "32张Gartner曲线、1061个坐标点：莫利克让Astra回测炒作周期，没找到一条走完五个阶段的技术",
+    "dek": "沃顿教授伊桑·莫利克看到2026年人工智能炒作周期后，让Astra对照Hacker News讨论和英国信息技术招聘广告。阶段位置几乎帮不上预测，加上阶段后，招聘判断的正确率还从81.6%降到78.5%。",
+    "url": "/a/emollick-gartner-hype-cycle",
+    "source_url": "https://x.com/emollick/status/2137568257704165653",
+    "tags": [
+      "Ethan Mollick",
+      "Gartner",
+      "Hype Cycle",
+      "GPT Astra",
+      "AI"
+    ]
+  },
+  {
+    "id": "emollick-waterloo-sightlines",
+    "date": "2026-12-27",
+    "title": "拿破仑在滑铁卢能不能提前看见普鲁士人？重建视线后，村庄被山脊挡住，更远处的高路反而可能看见",
+    "dek": "伊桑·莫利克让 Astra 按比利时高程重建拿破仑的视野。8.2 公里外的高路上，视线最紧处仍高出地面约 90 厘米；7.3 公里外的圣朗贝尔教堂旁，同一条视线要穿过超过四米厚的土。",
+    "url": "/a/emollick-waterloo-sightlines",
+    "source_url": "https://waterloo-sightlines.netlify.app/",
+    "tags": [
+      "Ethan Mollick",
+      "Waterloo",
+      "GPT Astra",
+      "历史",
+      "3D"
+    ]
+  },
+  {
     "id": "armin-ronacher-endings-and-beginnings",
     "date": "2026-12-27",
     "title": "三个月手搓Python、JS、路由器固件和自制系统后，Flask作者摊牌：我年初彻底看错了，代码已不再是给人看的",
