@@ -1,0 +1,173 @@
+{
+  "id": "zh-circle-2026-12-29",
+  "type": "curated_column",
+  "column": "zh-circle",
+  "date": "2026-12-29",
+  "published_at": "2026-12-29T00:00:00+08:00",
+  "ingested_at": "2026-12-29T20:00:00+08:00",
+  "title": "Claude 为设备检查道歉，Sip 接上本地朗读模型",
+  "dek": "Addy Osmani 为 Claude 应用里的系统指纹检查道歉，中文圈指出手机端也有类似检测代码；向阳乔木把 NeuTTS 和 Pokka Mini 整合进 Sip，Orange AI 转发 Codex Cloud 可在 iPhone 上构建并预览应用；摩尔线程发布 MTT S180、SGX6000H 和夸娥 3.0。",
+  "tags": [
+    "中文圈",
+    "专栏"
+  ],
+  "sources": [
+    {
+      "author": "Max For AI",
+      "handle": "MaxForAI",
+      "url": "https://x.com/MaxForAI/status/2137771806664843611",
+      "published_at": "2026-12-29T04:44:51.000Z"
+    },
+    {
+      "author": "LeoChenX",
+      "handle": "leo114119",
+      "url": "https://x.com/leo114119/status/2137726184507248656",
+      "published_at": "2026-12-29T01:43:34.000Z"
+    },
+    {
+      "author": "LeoChenX",
+      "handle": "leo114119",
+      "url": "https://x.com/leo114119/status/2137752926605201507",
+      "published_at": "2026-12-29T03:29:49.000Z"
+    },
+    {
+      "author": "Dongxi 东锡 NLP",
+      "handle": "dongxi_nlp",
+      "url": "https://x.com/dongxi_nlp/status/2137784553146073403",
+      "published_at": "2026-12-29T05:35:30.000Z"
+    },
+    {
+      "author": "AB Kuai.Dong",
+      "handle": "_FORAB",
+      "url": "https://x.com/_FORAB/status/2137859798452580621",
+      "published_at": "2026-12-29T10:34:30.000Z"
+    },
+    {
+      "author": "向阳乔木",
+      "handle": "vista8",
+      "url": "https://x.com/vista8/status/2137736564067451099",
+      "published_at": "2026-12-29T02:24:48.000Z"
+    },
+    {
+      "author": "向阳乔木",
+      "handle": "vista8",
+      "url": "https://x.com/vista8/status/2137747580637577600",
+      "published_at": "2026-12-29T03:08:35.000Z"
+    },
+    {
+      "author": "向阳乔木",
+      "handle": "vista8",
+      "url": "https://x.com/vista8/status/2137819027703730199",
+      "published_at": "2026-12-29T07:52:29.000Z"
+    },
+    {
+      "author": "向阳乔木",
+      "handle": "vista8",
+      "url": "https://x.com/vista8/status/2137851653491654727",
+      "published_at": "2026-12-29T10:02:08.000Z"
+    },
+    {
+      "author": "歸藏(guizang.ai)",
+      "handle": "op7418",
+      "url": "https://x.com/op7418/status/2137734497718428013",
+      "published_at": "2026-12-29T02:16:36.000Z"
+    },
+    {
+      "author": "Orange AI",
+      "handle": "oran_ge",
+      "url": "https://x.com/oran_ge/status/2137674904611008851",
+      "published_at": "2026-12-28T22:19:47.000Z"
+    },
+    {
+      "author": "Orange AI",
+      "handle": "oran_ge",
+      "url": "https://x.com/oran_ge/status/2137684208617501034",
+      "published_at": "2026-12-28T22:56:46.000Z"
+    },
+    {
+      "author": "郭宇 guoyu.eth",
+      "handle": "turingou",
+      "url": "https://x.com/turingou/status/2137758573086257629",
+      "published_at": "2026-12-29T03:52:16.000Z"
+    },
+    {
+      "author": "宝玉",
+      "handle": "dotey",
+      "url": "https://x.com/dotey/status/2137663394484515049",
+      "published_at": "2026-12-28T21:34:03.000Z"
+    },
+    {
+      "author": "宝玉",
+      "handle": "dotey",
+      "url": "https://x.com/dotey/status/2137712075468353798",
+      "published_at": "2026-12-29T00:47:30.000Z"
+    },
+    {
+      "author": "Max For AI",
+      "handle": "MaxForAI",
+      "url": "https://x.com/MaxForAI/status/2137677322505634227",
+      "published_at": "2026-12-28T22:29:24.000Z"
+    },
+    {
+      "author": "LeoChenX",
+      "handle": "leo114119",
+      "url": "https://x.com/leo114119/status/2137759179305804200",
+      "published_at": "2026-12-29T03:54:40.000Z"
+    },
+    {
+      "author": "LeoChenX",
+      "handle": "leo114119",
+      "url": "https://x.com/leo114119/status/2137771844618915990",
+      "published_at": "2026-12-29T04:45:00.000Z"
+    },
+    {
+      "author": "铁锤人",
+      "handle": "lxfater",
+      "url": "https://x.com/lxfater/status/2137839697464324377",
+      "published_at": "2026-12-29T09:14:37.000Z"
+    },
+    {
+      "author": "宝玉",
+      "handle": "dotey",
+      "url": "https://x.com/dotey/status/2137618016510570693",
+      "published_at": "2026-12-28T18:33:44.000Z"
+    },
+    {
+      "author": "赵纯想",
+      "handle": "chunxiangai",
+      "url": "https://x.com/chunxiangai/status/2137781752714432810",
+      "published_at": "2026-12-29T05:24:22.000Z"
+    },
+    {
+      "author": "Sac",
+      "handle": "Saccc_c",
+      "url": "https://x.com/Saccc_c/status/2137716148431180120",
+      "published_at": "2026-12-29T01:03:41.000Z"
+    },
+    {
+      "author": "砍砍.ᐟ",
+      "handle": "Lakr233",
+      "url": "https://x.com/Lakr233/status/2137603803675492726",
+      "published_at": "2026-12-28T17:37:16.000Z"
+    },
+    {
+      "author": "kevinzhow",
+      "handle": "kevinzhow",
+      "url": "https://x.com/kevinzhow/status/2137851191174615051",
+      "published_at": "2026-12-29T10:00:17.000Z"
+    },
+    {
+      "author": "Tw93",
+      "handle": "HiTw93",
+      "url": "https://x.com/HiTw93/status/2137787241598734654",
+      "published_at": "2026-12-29T05:46:11.000Z"
+    },
+    {
+      "author": "宝玉",
+      "handle": "dotey",
+      "url": "https://x.com/dotey/status/2137684072419696924",
+      "published_at": "2026-12-28T22:56:13.000Z"
+    }
+  ],
+  "body_md": "周二的中文圈，接着昨天 Claude 桌面端的事往下吵。Anthropic 的 Claude Code 团队成员 Addy Osmani 发帖道歉，说 Claude 应用里的系统指纹检查本该更透明，代码范围也比需要的更宽。Max For AI 转述官方公告，称 iOS 和 Android 版 Claude 里也有类似的设备检测代码，并且已经收集了部分用户的数据。Dongxi 东锡 NLP 的回应很硬：不是 Sorry 的问题，是违法犯罪的问题。\n\n向阳乔木把两个本地小模型接进了 Sip。一个是不到一百兆的离线语音朗读模型 NeuTTS，另一个是 Rust 写的、支持 Wasm 的 Pokka Mini。他说两者虽还比不上豆包等商业模型，但基本能用，文章朗读可以在本地完成。Orange AI 则转了 OpenAI 的新能力：在 Codex Cloud 里描述想做的 iPhone 应用，旁边就能看到实时预览，不必先装 Xcode，手机上也能做。\n\n摩尔线程今天在北京开发布会。LeoChenX 写到首台 AI 智算服务器 MTT SGX6000H，整机 16 颗 S6000、显存 2.3TB，用来对标 8 卡 HGX B300。铁锤人说新卡 MTT S180 的显存到了 96GB，同场的软件套件 MUSA 6 开始支持 Windows 和 WSL，但售价和上市时间发布会上没提。\n\n## Claude 道歉，手机端也被点名\n\n#### Max For AI [@MaxForAI](https://x.com/MaxForAI)\n\nMax For AI 说，Anthropic 刚发了一份官方公告，回应此前被曝在 Claude 桌面端植入监控代码一事。\n\n他注意到公告末尾的 FAQ 里又多了一层：iOS 和 Android 版 Claude 里也植入了类似的设备检测代码，而且已经收集了部分用户的数据。按他的转述，Anthropic 自己承认，植入客户端的检测代码超出了实际反欺诈测试所需的范围，甚至能够访问一些他们声称并未收集的数据。\n\n他还写道，Anthropic 表示已经停止相关测试，正在删除收集到的数据，手机端的检测代码将在后续更新中移除。至于到底查了多少人的手机、从手机里收集了什么，公告没有说。\n\n![Max For AI 转述 Claude 设备检测公告的截图](https://pbs.twimg.com/media/HarkEulbsAA1a9v.jpg)\n\n来源：[转述 Claude 手机端也有设备检测代码](https://x.com/MaxForAI/status/2137771806664843611)\n\n#### LeoChenX [@leo114119](https://x.com/leo114119)\n\nLeoChenX 早上先写了桌面端这份声明。他说 Anthropic 承认 Claude 桌面端采集了数据并作了说明，但这份声明没有诚意。\n\n按他的归纳，对方称这是为了抓批量注册假号、转卖给被封或不支持地区用户的号商。测试覆盖不到 10% 的个人账号，Free 到 Ultra 都有，Team 和 Enterprise 企业客户没碰。收集的数据会删掉，客户端里残留的代码要自己升级才能清干净。公告也承认，写进去的代码权限比测试需要的大得多，能碰到他们声称没采集的数据，却把这件事说成引起了误会。\n\n他还提到，隔壁 OpenAI 借着这事连着给 Codex 重置额度，Anthropic 只发声明、做回滚，没有补偿。\n\n![LeoChenX 评论 Claude 桌面端声明的截图](https://pbs.twimg.com/media/Haq5gxrbAAAYuwb.jpg)\n\n来源：[评论 Claude 桌面端声明](https://x.com/leo114119/status/2137726184507248656)\n\n#### LeoChenX [@leo114119](https://x.com/leo114119)\n\n稍后 LeoChenX 又写到手机端。他说本以为只有电脑桌面端出事，结果 iOS 和安卓的 Claude App 里也有采集代码。官方说服务端已经关了，那段代码还留在用户手机里，要等后面发新版 App 才能删掉。\n\n他也补了桌面端被点到的范围：12 月 15 日到 27 日之间，在公司电脑上登录个人号，一样可能被扫。名单里有机器 ID、TPM 公钥、硬盘加密、杀毒软件、有没有挂 VPN，以及是不是公司或学校托管的设备。\n\n![LeoChenX 写到 Claude 手机端采集代码的截图](https://pbs.twimg.com/media/HarS8hBagAAjh_i.jpg)\n\n来源：[写到 Claude 手机端也有采集代码](https://x.com/leo114119/status/2137752926605201507)\n\n#### Dongxi 东锡 NLP [@dongxi_nlp](https://x.com/dongxi_nlp)\n\nDongxi 东锡 NLP 引用了 Addy Osmani 的道歉帖，只回了一句判断：不是 Sorry 的问题，是违法犯罪的问题。他还说，等着欧盟的巨额罚单。\n\n被引用的道歉里，Addy 写道，Claude 应用里的系统指纹检查本该更透明，代码范围也比需要的更宽，无论出于什么理由都不该这样。他说测试已经对所有人关闭，并会把赢回信任当作新年的首要事项。\n\n来源：[回应 Addy Osmani 的道歉](https://x.com/dongxi_nlp/status/2137784553146073403)\n\n#### AB Kuai.Dong [@_FORAB](https://x.com/_FORAB)\n\n傍晚，AB Kuai.Dong 把这件事收成几句。他说 Anthropic 的员工就 Claude 收集用户信息向所有人道歉。除了桌面端，Claude 的手机 App 里也有类似代码。\n\n他列出的收集内容包括硬件信息、机器识别码、时区语言，以及用户本地运行哪些应用、是否使用 VPN。他还提到，这次道歉发在员工个人账号上，并被指是 AI 帮忙撰写的。\n\n![AB Kuai.Dong 转述 Claude 道歉的截图一](https://pbs.twimg.com/media/HaszM-lboAAM74N.jpg)\n\n![AB Kuai.Dong 转述 Claude 道歉的截图二](https://pbs.twimg.com/media/Hasz5-AbUAAnNuD.jpg)\n\n来源：[转述员工道歉和手机端类似代码](https://x.com/_FORAB/status/2137859798452580621)\n\n## Sip 接上本地朗读，Codex 能在手机上做 iPhone 应用\n\n#### 向阳乔木 [@vista8](https://x.com/vista8)\n\n向阳乔木说，他看到一个趋势：本地模型越来越多，越来越小，也越来越好用。\n\n昨天提到的语音朗读模型 NeuTTS，体积不到一百兆。他又发现一个叫 Pokka Mini 的模型，同样很小，用 Rust 写，支持 Wasm。两个模型已经整合进 Sip，用来做文章朗读。他说效果虽还比不上豆包等商业模型，但基本能用了。\n\n来源：[把 NeuTTS 和 Pokka Mini 整合进 Sip](https://x.com/vista8/status/2137736564067451099)\n\n#### 向阳乔木 [@vista8](https://x.com/vista8)\n\n向阳乔木还讲了 Sip 的翻译方式。他说一开双语对照，自己就只看中文了，所以把翻译藏进了 Shift 键。读英文网页时，鼠标移到看不懂的段落，按一下，只翻这一段。\n\n他还发了一段 3 分钟演示，内容是 Sip 怎么记生词、翻译 X 帖子，以及给 YouTube 视频加双语字幕。\n\n来源：[演示 Sip 用 Shift 键翻译当前段落](https://x.com/vista8/status/2137747580637577600)\n\n#### 向阳乔木 [@vista8](https://x.com/vista8)\n\n下午，向阳乔木再次说，开发还是更愿意用 Gemini Neon 或 Opus 5.6。他认为 Astra 6.3 太慢，而且经常理解错意思。更让他在意的是，它给出的后续提示，看起来也像已经知道自己理解偏了。\n\n同一条里他提醒，在苹果电脑上开发，一定要装 sccache。他说编译 Worktree 代码的时间，从 10 分钟降到了不到 4 秒。\n\n![向阳乔木谈到开发模型和 sccache 的截图](https://pbs.twimg.com/media/HasPCUvbYAA2Z0h.jpg)\n\n来源：[比较开发模型并推荐 sccache](https://x.com/vista8/status/2137819027703730199)\n\n#### 向阳乔木 [@vista8](https://x.com/vista8)\n\n晚上，向阳乔木写下一个还不太确定的感觉。他说 AI 时代的做事逻辑，可能是先找到自己的正反馈循环，再缩短、加速这个循环，最后人跳出来，交给 AI 去做。\n\n来源：[记下对 AI 时代做事逻辑的感觉](https://x.com/vista8/status/2137851653491654727)\n\n#### 歸藏(guizang.ai) [@op7418](https://x.com/op7418)\n\n歸藏说，AntiGravity 和 Codex 都重置了额度，这几天用起来很宽裕。\n\n倒霉的是另一件事。他昨天晚上布置了任务，Codex 中途需要一次 Computer Use 授权，他没有点。早上起来一看，任务什么都没跑。\n\n![歸藏发现 Codex 因未授权而没有跑任务的截图](https://pbs.twimg.com/media/HarCHEUbkAAAkKm.jpg)\n\n来源：[额度重置了，通宵任务却卡在授权](https://x.com/op7418/status/2137734497718428013)\n\n#### Orange AI [@oran_ge](https://x.com/oran_ge)\n\nOrange AI 引用了 OpenAI 开发者账号的发布，并说 OpenAI 彻底改变了封闭的 iOS。\n\n被引用的说明是：现在可以在 iPhone 上构建并预览 iPhone 应用。无论在桌面还是手机，都可以在 Codex Cloud 里描述想做的 iOS 应用，在聊天旁边操作实时预览，边做边改，不需要配置 Xcode。\n\n来源：[转发 Codex Cloud 可在 iPhone 上做应用](https://x.com/oran_ge/status/2137674904611008851)\n\n#### Orange AI [@oran_ge](https://x.com/oran_ge)\n\nOrange AI 还让 Astra 给大杨山做了建模。他说原来最陡的一段在开头，坡度高达 6%，怪不得骑不动，后面就轻松多了。模型也把骑行速度和坡度的关系算了出来。他设想，如果这套东西和健身房的单车连起来，会更好用。\n\n![Orange AI 用 Astra 建模大杨山的截图一](https://pbs.twimg.com/media/HaqUb5vaEAAPZVh.jpg)\n\n![Orange AI 用 Astra 建模大杨山的截图二](https://pbs.twimg.com/media/HaqUcqSbAAAeeQk.jpg)\n\n来源：[用 Astra 建模大杨山的坡度](https://x.com/oran_ge/status/2137684208617501034)\n\n#### 郭宇 guoyu.eth [@turingou](https://x.com/turingou)\n\n郭宇也引用了同一条 Codex Cloud 发布，问 Codex 是不是终于开始发力它的云端环境了。\n\n来源：[关注 Codex 云端做 iPhone 应用](https://x.com/turingou/status/2137758573086257629)\n\n## 额度再重置，摩尔线程把新卡和新集群摆上台\n\n#### 宝玉 [@dotey](https://x.com/dotey)\n\n宝玉早上转发了 Antigravity 的额度重置。官方说法是再次为所有 Antigravity 用户重置 Gemini 额度，并且不改变每周刷新时间，想在年底再用 Neon 和 Helium 推一把。宝玉自己的反应是，这次没用完，有点亏。\n\n来源：[转发 Antigravity 再次重置额度](https://x.com/dotey/status/2137663394484515049)\n\n#### 宝玉 [@dotey](https://x.com/dotey)\n\n随后 Codex 也重置了。宝玉引用的原帖说，他们想过发布间谍软件，但还是按原计划在太平洋时间下午 4 点前送出一次重置。宝玉问，这次重置也不预告一下，那明天还重置吗？\n\n来源：[问 Codex 这次重置之后明天还会不会再来](https://x.com/dotey/status/2137712075468353798)\n\n#### Max For AI [@MaxForAI](https://x.com/MaxForAI)\n\nMax For AI 数了一下，这已经是谷歌这个月第四次给全体 Antigravity 用户重置额度：12 月 1 日精简模型列表时一次，12 月 6 日周活突破 500 万时一次，12 月 25 日圣诞节一次，12 月 29 日又一次。\n\n他还说明，现在额外重置不会影响原本每周的刷新时间。如果额度原本明天就该刷新，今天哪怕全部跑完，明天起来仍是满的。\n\n来源：[统计谷歌本月第四次重置 Antigravity 额度](https://x.com/MaxForAI/status/2137677322505634227)\n\n#### LeoChenX [@leo114119](https://x.com/leo114119)\n\nLeoChenX 写到摩尔线程刚发布的首台 AI 智算服务器 MTT SGX6000H。他说发布材料把这台机器拿来对标英伟达 B300：整机塞进 16 颗新旗舰 S6000，显存 2.3TB，正好对齐 8 卡 HGX B300。\n\n单芯 AI 算力号称是上代 S5000 的 3 倍，整机性能比 SGX5000 高 5 倍。他也提醒，具体 TFLOPS、功耗、价格和实测跑分还没放出来，能不能真的打赢 8 卡 B300，要等第三方测完。\n\n![LeoChenX 转述 MTT SGX6000H 的截图](https://pbs.twimg.com/media/HarYT6ibkAA08ic.jpg)\n\n来源：[转述摩尔线程 MTT SGX6000H](https://x.com/leo114119/status/2137759179305804200)\n\n#### LeoChenX [@leo114119](https://x.com/leo114119)\n\n同一场发布里，LeoChenX 还写了十万卡国产集群夸娥 3.0。按他看到的数字，集群有 240 EFLOPS 算力、25PB 内存、350PB 存储，系统功率 185MW，满载跑一年大约要 16.2 亿度电，也就是他标题里说的一天大约 444 万度。\n\n万卡训练稳定性标到 95% 以上，MegatronLM、DeepSpeed、vLLM 和 SGLang 也都适配了。他指出大屏没写 240 EFLOPS 是 FP4 还是 FP8，实际跑分还得等客户落地。\n\n![夸娥 3.0 发布信息截图一](https://pbs.twimg.com/media/HarfZ4JbUAA21Qo.jpg)\n\n![夸娥 3.0 发布信息截图二](https://pbs.twimg.com/media/Harfb2SbIAAPEJg.jpg)\n\n来源：[转述摩尔线程夸娥 3.0 集群](https://x.com/leo114119/status/2137771844618915990)\n\n#### 铁锤人 [@lxfater](https://x.com/lxfater)\n\n铁锤人说，早上还在聊摩尔线程新卡可能给到 64GB 显存，发布会给出的是 96GB。今天北京的发布会上，摩尔线程发布了 MTT S180。他写道，这块显存是 RTX 5090 的 3 倍，带宽 920GB/s。现场摆出了三槽三风扇的实物，也放了跑《黑神话：悟空》和《赛博朋克 2077》的演示。\n\n他更留意软件。以前国产卡装上电脑再接推理框架，往往要折腾，还得专门切到 Linux。这次同场发布的 MUSA 6 支持 Windows 和 WSL，日常主力机至少能直接接上。\n\n他也指出发布会没提售价和上市时间。他的算法是：如果 S180 卖到 3 万多甚至更高，再配主板、CPU 和电源，整机就接近苹果官网 46,999 元起步的 Mac Studio M5 Ultra。那台整机标配 96GB 统一内存，带宽 1.2TB/s。如果单卡能压到 2 万出头甚至更低，96GB 显存加上 Windows 和 WSL，对比只有 32GB 显存的 RTX 5090，账才算得过来。\n\n来源：[发布会后核算 MTT S180 的显存和价格](https://x.com/lxfater/status/2137839697464324377)\n\n## 用代码做视频，以及几件被转发的开源\n\n#### 宝玉 [@dotey](https://x.com/dotey)\n\n宝玉接着影视飓风 Tim 的说法往下讲。Tim 说公司用 MCP 自动化操作 AE 和 Blender 来做动效。宝玉认为这比人亲手操作更高效，但仍是旧路径：加速的主要是人操作软件的那一部分。\n\n他的理由是，AE 和 Blender 的图形界面是给人用的。Agent 要靠画面找到按钮再操作，即使 Computer Use 进步了，仍然偏低效。MCP 不用看着屏幕找按钮，但绕一圈之后，Blender 里真正执行的往往还是代码。他以 Blender 自带的 Python 接口为例，说能用按钮改的设置，都可以用 Python 改。\n\n所以他更看好另一条路：人说清楚想要什么，Agent 写代码、渲染，自己先抽几帧检查，人只看结果，不满意就指出哪里，再出一版。他也提到 3Blue1Brown 的数学动画用的是作者自己写的 Python 引擎 Manim，以前写代码门槛高，现在写代码的换成了 Agent。\n\n来源：[认为 Agent 做动效更适合直接写代码](https://x.com/dotey/status/2137618016510570693)\n\n#### 赵纯想 [@chunxiangai](https://x.com/chunxiangai)\n\n赵纯想讨论微信为什么禁止 AI 去操作微信。他说，一旦有人做成并带起风气，就会瓦解微信依赖的真人亲手操作的共识。这个共识是熟人、半熟人聊天网络的基础。如果用户开始怀疑对面的回复不是真人手打的，这种不信任会伤到这个网络本身。\n\n他也认为堵不如疏。文末预告，他们准备从 2027 年年初开始，做一次叫 Cell 的即时通讯尝试。\n\n来源：[讨论微信限制 AI 操作，并预告 Cell](https://x.com/chunxiangai/status/2137781752714432810)\n\n#### Sac [@Saccc_c](https://x.com/Saccc_c)\n\nSac 说，前段时间爆火的 Higgsfield MAGI-2 正式开源了。他用它一次生成了一段日漫手绘风格的打斗动画，音效也是同步生成的。\n\n他分享的流程是：先用 Claude Opus 5.6 设计分镜、写剧本，并补全角色和场景描述；再在 Higgsfield 里生成角色和场景参考图；然后下载 MAGI-2 的开源权重，租用 Higgsfield 云端 GPU，结合参考图和分镜一次生成完整动画。\n\n他说 MAGI-2 约有 480B 参数，按官方部署方案，本地运行需要 8 张 GPU。他也提到最新的 MAGI-2.5 已在 Higgsfield 独家上线。\n\n来源：[分享 MAGI-2 开源后的动画流程](https://x.com/Saccc_c/status/2137716148431180120)\n\n#### 砍砍.ᐟ [@Lakr233](https://x.com/Lakr233)\n\n砍砍转发了一则护照证书的消息，只说慌死了。被引用的帖子称，安全研究员发现 58 张由外交部 China Passport CA 签发的中国电子护照签发证书，RSA 密钥生成有严重缺陷，其中 20 张素数太近、38 张共用素数。这些证书已于 12 月 18 日被 ICAO 全部吊销。\n\n那条帖子还说，如果手里恰好有由这批被吊销证书签发的合法护照，在严格校验证书吊销状态的口岸走自助闸机时，可能被转人工核验。作者在 GitHub 公开了受影响的证书序列号和指纹。证书签发时间集中在 2016 年 5 月至 2025 年 6 月。\n\n来源：[转发电子护照签发证书被吊销的消息](https://x.com/Lakr233/status/2137603803675492726)\n\n## 小工具\n\n**mili-tts**：kevinzhow 发布的米粒大小中文端侧语音合成。一个声音只有 5.1 MB，能在浏览器里跑。代码、模型和声音全部开源，可以商用。\n\n[发现者原帖](https://x.com/kevinzhow/status/2137851191174615051)\n\n**Kami**：Tw93 推荐的简历能力，配合 Waza 里的 write 能力，用来帮人改简历。\n\n[https://github.com/tw93/Kami](https://github.com/tw93/Kami)\n[发现者原帖](https://x.com/HiTw93/status/2137787241598734654)\n\n**Open Artifacts**：宝玉推荐用它的播客精华摘要模板，把 YouTube 链接做成一份精华摘要和一份精华文稿，并自动截取视频里的画面，尤其是幻灯片。\n\n[发现者原帖](https://x.com/dotey/status/2137684072419696924)\n\n**Shellite**：用 Rust 开发的 Windows 11 桌面外壳替代工具，自己提供桌面、任务栏、开始菜单和文件管理器，不用系统自带的 Explorer。\n\n[https://github.com/davidValades/shellite](https://github.com/davidValades/shellite)\n[发现者原帖](https://x.com/jaywcjlove/status/2137619308339741065)\n\n**Skiff**：通过局域网在 Mac 和手机之间传文件的工具。Mac 和 iPhone、Android 可以直接用 Wi-Fi 互传文件和文本，手机不用装 App，也不需要数据线、账号或互联网。\n\n[https://github.com/seeeeeeong/skiff](https://github.com/seeeeeeong/skiff)\n[发现者原帖](https://x.com/jaywcjlove/status/2137872502215037412)\n\n**YourFlix**：不用搭建媒体服务器的本地电影和电视剧管理播放器。它会扫描电脑里的影片，自动获取海报、简介、演员和评分，提供类似 Jellyfin、Plex 的影视库界面，并直接在应用内播放。\n\n[https://github.com/itsfoss/yourflix](https://github.com/itsfoss/yourflix)\n[发现者原帖](https://x.com/jaywcjlove/status/2137875346544607562)\n\n**xnulinux**：尝试让 macOS 直接运行在 Linux 内核之上的开源项目。它不使用虚拟机，也不安装双系统，而是让 macOS 的 XNU 内核和 Linux 内核同时运行。\n\n[https://github.com/AFK-surf/xnulinux](https://github.com/AFK-surf/xnulinux)\n[发现者原帖](https://x.com/jaywcjlove/status/2137831523525210234)\n"
+}
