@@ -5,8 +5,361 @@
     <link>https://xnews.qiaomu.ai/zh</link>
     <description>中文推特圈日刊，按主题整理。这不是对单一英文原文的乔木改写；海外发现请订阅 https://xnews.qiaomu.ai/feed.xml。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 00:16:47 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:54:11 +0000</lastBuildDate>
     <atom:link href="https://xnews.qiaomu.ai/feed-zh.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>启发式学习一天内被多人复现，谷歌承认 Gemini 4 代码被拷走</title>
+      <link>https://xnews.qiaomu.ai/zh/zh-circle-2026-12-30</link>
+      <guid isPermaLink="true">https://xnews.qiaomu.ai/zh/zh-circle-2026-12-30</guid>
+      <pubDate>Tue, 29 Dec 2026 16:00:00 +0000</pubDate>
+      <author>X News · 乔木</author>
+      <description><![CDATA[<p><em>宝玉解释翁家翌提出的启发式学习，翁家翌清点已有人用很小的代码做成 JEPA 演示；谷歌披露 Gemini 4 Hydrogen 和 Carbon 的代码副本被拷走，权重是否泄露仍没有说法；匿名 Lean 证明库声称触及朗兰兹纲领，向阳乔木说 Sip 所有端都已开发好。</em></p>
+<p>今天中文圈讨论最多的，是翁家翌提出的启发式学习。宝玉把它讲成一件具体的事：让代码不停进化，去解决许多以前要靠神经网络的问题。</p>
+<p>同一天，翁家翌自己清点，已经有人用不到或接近 5KB 的代码，做成了“solved jepa”的几个演示。另一边，谷歌披露有人在圣诞节期间拷走了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 的代码副本，大家接着追问权重有没有一起丢。</p>
+<p>还有一条数学线。匿名账号往 GitHub 上传了 1816 万行 Lean 代码，声称证明了朗兰兹纲领里的多项核心猜想。向阳乔木说 Sip 的所有端都开发好了，歸藏用 6.3 Astra 做了视频背景更换和 MR 特效，Orange AI 则说，AI 让软件爆发，软件的下载量却在下降。</p>
+<h2>启发式学习，一天里被接着做下去</h2>
+<h4>宝玉 <a href="https://x.com/dotey" rel="noopener noreferrer">@dotey</a></h4>
+<p>宝玉推荐关注翁家翌，说在 X 上这样活跃、愿意跟大家互动的人不多。</p>
+<p>他把启发式学习（Heuristic Learning，简称 HL）解释成让代码不停进化。比如让程序玩打砖块，一开始算法可能很简陋，只会追着小球跑。玩的过程中，它发现可以预判落点，再反复修补边缘情况，最后能在这个游戏上取得不错的成绩。</p>
+<p>他说，这样的程序一旦做成，成本比神经网络低很多，只需要 CPU，不需要 GPU。下围棋、识别图片这些经典任务，也可以用不断优化程序的方式去试。他还提到机器手转笔：翁家翌让 GPT 6.3 Astra 在仿真环境里反复试动作、看轨迹、自己设计打分标准，最后得到的只有 365 字节 Python 代码。</p>
+<p>宝玉认为，代码比神经网络反馈更快，有没有效果马上知道，已经调好的模块也不容易被改坏，而且更透明。他也列了局限：必须依赖大模型；需要可以量化的标准，写作风格这类没有统一标准的任务就很难；视觉任务目前还比不上专门的视觉神经网络。</p>
+<p>落到日常用法，他说很多 Agent 任务没必要每次都让模型跑一遍，固定成代码会又快又便宜。很多人用 computer use 做端到端测试，速度慢、成本高，大部分场景换成 Playwright 这类测试代码，会更快捷、更稳定。</p>
+<p>他引用的是翁家翌此前的说法：“solved jepa”的四个演示加一个扰动演示，也可以用 heuristic learning 加 Astra 6.3 max 做掉，大约 5KB 代码就能同时解决 5 个任务，成功率都在 99% 以上，不需要演示数据。</p>
+<p>来源：<a href="https://x.com/dotey/status/2138054552997798119" rel="noopener noreferrer">解释启发式学习，并推荐关注翁家翌</a></p>
+<h4>Jiayi Weng <a href="https://x.com/Trinkle23897" rel="noopener noreferrer">@Trinkle23897</a></h4>
+<p>下午，翁家翌说一天过去了，有 6 位人工智能先驱用 heuristic learning，以不到或接近 5KB 的代码，成功或近似解决了“solved jepa”的五个演示。</p>
+<p>他写道，其中 4 位完全解决了这组演示。代码不到或接近 5KB，常规成功率和扰动成功率都在 99%。扰动指每个任务额外改变物体的初始位置，用来看策略对新开局的泛化。</p>
+<p>这 4 位是 @brianmuen，2265B，纯 RGB 输入，不用输入任务名就能自己看图判断要干什么；@zhao_vector，4335B；@lonietzzz，4948B，同样是纯 RGB、不用任务名；@jiufeng0924，6287B。</p>
+<p>另外 2 位近乎解决。@GaoYipeng，4918B，其他任务都是 100%，包括扰动；他本地测试只有放耳机任务常规 96.67%、扰动 96%，他的 Codex 认为问题可能出在 MuJoCo 物理仿真，策略不太稳定。@JiarenCai，5099B，其他任务是 99% 或 100%，转魔方的扰动成功率是 0%，因为把魔方坐标写死了，但有在线演示可以玩。</p>
+<p>来源：<a href="https://x.com/Trinkle23897/status/2138156935421755597" rel="noopener noreferrer">清点 6 位用启发式学习做完 JEPA 演示的人</a></p>
+<h4>Jiayi Weng <a href="https://x.com/Trinkle23897" rel="noopener noreferrer">@Trinkle23897</a></h4>
+<p>稍后他又更正，说自己的 Codex 漏统计了 3 位：@cheng_zhenglin、@ZenghaoTang、@Evan_THU。他们也用 heuristic learning 解决了“solved JEPA”的 5 个演示。</p>
+<p>其中 @cheng_zhenglin 的解法只有 999B，用的是点云聚类，正常情况 100%，扰动 99.8%。@Evan_THU 是 3517B，正常和扰动都是 100%。@ZenghaoTang 是 4868B，正常和扰动都是 100%。</p>
+<p>他说这些结果由他的 Codex 根据公开代码和视频、自建仿真环境复测。至此他祝贺的是 9 位，并说自己是个草台班子。</p>
+<p>来源：<a href="https://x.com/Trinkle23897/status/2138187184964256041" rel="noopener noreferrer">补上漏统计的 3 位，合计 9 位</a></p>
+<h4>Max For AI <a href="https://x.com/MaxForAI" rel="noopener noreferrer">@MaxForAI</a></h4>
+<p>Max For AI 把这件事接到了真实机器上。他说，前两天翁家翌提出，既然 AI 已经能写出一段很好的运动控制代码，为什么还要专门训练一个神经网络去拟合这段代码。为了验证，翁家翌只用 365 字节 Python，就让宇树的灵巧手在仿真里学会了转笔，成功率 89.2%。当时还有一个疑问：出了仿真，到真实物理世界还能不能奏效。</p>
+<p>他转述，一位网友拿了一台廉价机械臂来验证。按对方的描述，在单侧间隙仅有 1 毫米的情况下，机械臂连续完成了 30 次无人值守的往返，全部成功。没有力传感器，没有强化学习，运动控制回路里也没有神经网络。只有 Claude 写的 Python 代码，先在 MuJoCo 里测试，再到真机上调试。Max For AI 说，翁家翌本人也转发确认了这个结果。</p>
+<p>他还转述了翁家翌博客里的例子。机器人远远看到一段高低不一的楼梯，这时还不知道怎么爬。走向楼梯的十秒钟里，它可以现场写一段运动控制代码，并在模拟器里跑几遍。刚看到楼梯时还不会爬，走到跟前就已经会了。下次再遇到类似的楼梯，直接调用之前写好的代码。翁家翌把这个过程形容为，条件反射可能就是智能的缓存。</p>
+<p><img alt="Max For AI 转述廉价机械臂跑通启发式学习的截图" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HavO0kxbwAAdFPT.jpg"></p>
+<p>来源：<a href="https://x.com/MaxForAI/status/2138030020224487852" rel="noopener noreferrer">廉价机械臂上跑通启发式学习</a></p>
+<h4>Orange AI <a href="https://x.com/oran_ge" rel="noopener noreferrer">@oran_ge</a></h4>
+<p>晚上，Orange AI 引用了翁家翌那条关于“solved jepa”的帖子，只写了两句判断：感觉最近越来越多人开始发现 AI 的新玩法了。jepa 不本质，本质是 heuristic learning。</p>
+<p>来源：<a href="https://x.com/oran_ge/status/2138217994044289105" rel="noopener noreferrer">说 JEPA 不本质，本质是启发式学习</a></p>
+<h2>谷歌承认 Gemini 4 的代码副本被拷走</h2>
+<h4>宝玉 <a href="https://x.com/dotey" rel="noopener noreferrer">@dotey</a></h4>
+<p>宝玉写道，谷歌 12 月 29 日披露，有人在 12 月 24 日和 25 日利用员工凭证漏洞，闯进它的云端测试环境，拷走了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 的代码副本。</p>
+<p>他说，大家最关心的是模型权重有没有泄露。谷歌博客，以及母公司 Alphabet 交给美国证监会的 8-K 文件，通篇只写“代码副本”，没提“权重”两个字，既没说丢了，也没说没丢。</p>
+<p>至于怎么丢的，谷歌只说攻击者利用了一个“涉及员工凭证的漏洞”，进入一个独立的云端测试环境，把代码拷了出去。</p>
+<p>来源：<a href="https://x.com/dotey/status/2137993430240219217" rel="noopener noreferrer">梳理谷歌披露的代码副本被拷走，以及权重是否泄露</a></p>
+<h4>AB Kuai.Dong <a href="https://x.com/_FORAB" rel="noopener noreferrer">@_FORAB</a></h4>
+<p>AB Kuai.Dong 把这件事称为年度震撼事件。他说谷歌证实，黑客在圣诞节期间复制走了他们最近发布的 Gemini 4 Hydrogen 和 Gemini 4 Carbon 两个 AI 模型的代码。</p>
+<p>黑客利用一个跟员工登录凭证有关的漏洞，闯进独立的云端测试环境。他认为，这是硅谷大厂首次公开承认 AI 核心技术被盗。</p>
+<p><img alt="AB Kuai.Dong 转述谷歌证实模型代码被复制的截图一" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/Hav13fgaEAAIL-T.jpg"></p>
+<p><img alt="AB Kuai.Dong 转述谷歌证实模型代码被复制的截图二" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/Hav2Ie9bkAA2lNE.png"></p>
+<p>来源：<a href="https://x.com/_FORAB/status/2138073193151930873" rel="noopener noreferrer">称谷歌证实圣诞期间模型代码被复制</a></p>
+<h4>Max For AI <a href="https://x.com/MaxForAI" rel="noopener noreferrer">@MaxForAI</a></h4>
+<p>凌晨，Max For AI 看到有人说 Gemini 4 的权重被发到了网上，先提醒大家别信。他查了这个博主的历史发言，认为对方是老串子。</p>
+<p>他说，今年 2 月 25 日也是这个人，声称字节的 Seedance 2.0 模型权重泄露在俄罗斯论坛，连运行需要 96GB 显存的细节都写了。后来被 X 社区注释打假，所谓模型权重解压出来，全是重复的《Never Gonna Give You Up》MV。</p>
+<p>这次的截图他觉得做得挺专业。模型名称是 gemini-5p1-rev27-carbon，文件大小 5.02TB，文件数量 8199 个，创建时间 2026 年 12 月 29 日，目录符合谷歌开源的 Orbax 模型检查点存储格式。但目前没有独立证据证明这些文件是真的。</p>
+<p>他的判断是，Gemini 权重确实存在被盗的可能，但这张截图大概率又是这个人在整活。</p>
+<p><img alt="Max For AI 质疑所谓 Gemini 权重种子截图" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HauZC0FbwAAY47x.jpg"></p>
+<p>来源：<a href="https://x.com/MaxForAI/status/2137970731271270897" rel="noopener noreferrer">提醒所谓 Gemini 4 权重流出先别信</a></p>
+<h4>LeoChenX <a href="https://x.com/leo114119" rel="noopener noreferrer">@leo114119</a></h4>
+<p>上午，LeoChenX 也看到了这个种子。他问，疑似 Gemini Carbon 的 5.02TB 权重种子是不是流出了。</p>
+<p>他说 BT 站上刚冒出一个叫 gemini-5p1-rev27-carbon 的包，8199 个文件，里面还是谷歌自家 JAX / Orbax 的 checkpoint 目录格式，创建时间正好卡在 29 号。他接着问，Gemini Carbon 会不会真的要开源了。</p>
+<p><img alt="LeoChenX 看到的疑似 Gemini Carbon 种子截图" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/Hav6-TlbMAAsp_b.png"></p>
+<p>来源：<a href="https://x.com/leo114119/status/2138078440066847203" rel="noopener noreferrer">询问疑似 Gemini Carbon 权重种子是否流出</a></p>
+<h4>Max For AI <a href="https://x.com/MaxForAI" rel="noopener noreferrer">@MaxForAI</a></h4>
+<p>傍晚，Max For AI 说今天在各个群都看到类似言论。他甚至能想象，过两天国内这几家模型厂憋了很久的新一代模型陆续发出来之后，哪家要是性能提升特别大，就会有人说：你不就是拿之前泄露的 Gemini 权重抄的么？</p>
+<p>他说看到这种话，还是觉得挺悲哀的。</p>
+<p><img alt="Max For AI 谈到群里把新模型进步归因于泄露权重的截图" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HaxlwR2bEAAnRGL.jpg"></p>
+<p>来源：<a href="https://x.com/MaxForAI/status/2138195812366926310" rel="noopener noreferrer">担心国内新模型会被说成抄了泄露权重</a></p>
+<h2>匿名 Lean 证明，声称碰到了朗兰兹纲领</h2>
+<h4>Max For AI <a href="https://x.com/MaxForAI" rel="noopener noreferrer">@MaxForAI</a></h4>
+<p>Max For AI 凌晨转述，我们可能正在见证一项非常大的数学成果被证实。他说明这取决于最终能否被证实。</p>
+<p>他说，这就是被誉为“数学大一统理论”的朗兰兹纲领。他所熟知的黎曼猜想只涉及一个函数，而这次公布的成果声称能一次性证明无穷多个同类函数所对应的黎曼猜想。在这些函数里，黎曼 ζ 函数恰好又是最简单的一个。他还提到，Andrew Wiles 当年证明费马大定理，依靠的是证明了这套理论中的一个特殊情形。</p>
+<p>按他的转述，就在昨天，一位匿名人士在 GitHub 上传了一个包含近 13 万个 Lean 文件、共计 1816 万行代码的数学证明库，声称证明了朗兰兹纲领中的多项核心猜想，以及大黎曼猜想、拉马努金猜想、塞尔伯格猜想等一系列难题。</p>
+<p>他说 MIT 数学家 Andrew Sutherland 正在独立验证。8 项技术检查已经通过了 5 项，1 项仍在运行，另外 2 项因为证明文件过于庞大，超出了检查器的容量限制，尚未得出结论。目前没有任何一项检查否决这些证明。数学家们还需要进一步确认，代码中的数学定义与原始猜想是否一致。</p>
+<p>他也写到身份猜测：X 上有人认为匿名作者很可能又是此前与 Claude 一起研究黎曼猜想的 Levent Alpöge，目前还没有得到证实。</p>
+<p>他特别提到仓库里的两个日期，12/25/66 和 12/25/26。1966 年的圣诞假期，当时 30 岁、还在普林斯顿任教的 Robert Langlands，第一次萌生了这个想法，并写成一封 17 页的手写信，寄给 André Weil。从一个圣诞节到另一个圣诞节，整整 60 年。</p>
+<p>来源：<a href="https://x.com/MaxForAI/status/2137974211683787219" rel="noopener noreferrer">转述匿名 Lean 证明库与朗兰兹纲领</a></p>
+<h4>LeoChenX <a href="https://x.com/leo114119" rel="noopener noreferrer">@leo114119</a></h4>
+<p>LeoChenX 上午也写了这件事。他说，匿名账号往 GitHub 放了 1816 万行 Lean 代码，声称把朗兰兹纲领和大黎曼猜想全证完了。没有论文，也没有讲思路，直接交了 12.9 万个 Lean 形式化代码文件，导出足足 99.7GB。</p>
+<p>他说 MIT 数学家 Andrew Sutherland 专门拉了一台 1.5TB 内存的断网机器现场验算，目前 8 项检查过了 5 项，一项都没被打回。</p>
+<p>他也强调，这还要看最后能否核实题目没有偷换概念。如果真的证成，分量会很大。他还说，1816 万行代码根本不像纯人力能写出来的体量。要是背后真是哪家 AI 干的，说明 AI 已经进入人类顶尖数学家几十年都没打通的地方。这是他的推测，不是已经核实的作者身份。</p>
+<p><img alt="LeoChenX 转述匿名 Lean 证明库的截图" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HawC9UrboAAEBxh.jpg"></p>
+<p>来源：<a href="https://x.com/leo114119/status/2138100263416144149" rel="noopener noreferrer">转述 1816 万行 Lean 代码与独立验算进度</a></p>
+<h2>Sip 全端做完，歸藏做出背景更换，Claude 又被翻出一套检测</h2>
+<h4>向阳乔木 <a href="https://x.com/vista8" rel="noopener noreferrer">@vista8</a></h4>
+<p>向阳乔木说，这三天抽了 6 包烟，每天睡不到 6 个小时，终于把 All in One 阅读软件 Sip 的所有端都开发好了，虽然都很粗糙。</p>
+<p>他列出来的端包括 iPhone、iPad、Mac、Windows、Linux、Android，再加上 6 寸墨水屏专版，以及 Chrome、Safari 扩展。他说框架用的是 huacnlee 开发的 NSH，多端开发效率非常高。</p>
+<p><img alt="向阳乔木展示 Sip 多端开发的视频画面" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/amplify_video_thumb/2138105960866680832/img/80SUlv7MX4j7xm49.jpg"></p>
+<p>来源：<a href="https://x.com/vista8/status/2138106016579682753" rel="noopener noreferrer">Sip 所有端都开发好了</a></p>
+<h4>向阳乔木 <a href="https://x.com/vista8" rel="noopener noreferrer">@vista8</a></h4>
+<p>随后他又补充朗读模型。他说 Sip 内置了好多语音朗读 TTS，从 18M、95M、142M 到 375M 等。</p>
+<p>他认为还真不是模型越大越好，个人喜欢前三个小模型。自然度还行，跟商用比还有显著差距，但胜在免费。</p>
+<p><img alt="向阳乔木展示 Sip 内置朗读模型的截图" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HawcB0OaYAABLjH.jpg"></p>
+<p>来源：<a href="https://x.com/vista8/status/2138114747178557663" rel="noopener noreferrer">说明 Sip 内置的几档朗读模型</a></p>
+<h4>歸藏(guizang.ai) <a href="https://x.com/op7418" rel="noopener noreferrer">@op7418</a></h4>
+<p>歸藏发了一段 6.3 Astra 做的视频背景更换和 MR 特效。他说这是零绿幕、零动作捕捉设备、零激光雷达，纯单目手机视频制作。本来就是随便试试，没想到效果这么好。</p>
+<p><img alt="歸藏展示 6.3 Astra 视频背景更换和 MR 特效的画面" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/amplify_video_thumb/2138120417563078656/img/A2fu_QfHY2EFwq26.jpg"></p>
+<p>来源：<a href="https://x.com/op7418/status/2138120583703646329" rel="noopener noreferrer">展示 6.3 Astra 做的背景更换和 MR 特效</a></p>
+<h4>歸藏(guizang.ai) <a href="https://x.com/op7418" rel="noopener noreferrer">@op7418</a></h4>
+<p>歸藏随后在回复里列出这套效果的技术栈和流程：Python、C++17、Blender 5.2、Cycles、Metal、OpenCV、NumPy、SciPy、FFmpeg。还包括 MediaPipe 人脸追踪、RVM 视频抠像、DAViD 单目深度估计与表面法线重建、ONNX Runtime 模型推理。</p>
+<p>后面还有光流运动补偿、三维空间反投影、自研 C++ 点云渲染器、程序化植被生长、HDR 环境光照重建、人物重打光、眼镜反射、景深与运动模糊。</p>
+<p>来源：<a href="https://x.com/op7418/status/2138120707167141918" rel="noopener noreferrer">列出这套背景更换的技术栈和流程</a></p>
+<h4>Orange AI <a href="https://x.com/oran_ge" rel="noopener noreferrer">@oran_ge</a></h4>
+<p>晚上，Orange AI 引用了一组年度图表，写下另一件不同的事。</p>
+<p>他说，AI 让软件爆发，但软件的下载量却在逆势下降。分蛋糕的人多了三倍，但蛋糕在变小。</p>
+<p>被他引用的帖子说，人们不想要你的 AI slop 应用，并提到 The Information 的 Year in Charts。</p>
+<p>来源：<a href="https://x.com/oran_ge/status/2138221157598044186" rel="noopener noreferrer">说软件变多了，下载量却在下降</a></p>
+<h4>Max For AI <a href="https://x.com/MaxForAI" rel="noopener noreferrer">@MaxForAI</a></h4>
+<p>Max For AI 下午又回到 Claude 的设备检查。他说，Anthropic 刚道完歉，网友又从 Claude 里扒出来一套监控程序。</p>
+<p>按他的转述，起因是昨天 Anthropic 发公告，说之前被曝光的监控程序 Umber Finch，只在不到 10% 的桌面端个人账号上运行过，目前已经全面停用，正在删除收集到的数据。</p>
+<p>Reddit 上有人想查自己是不是这不到 10% 里的一个。结果翻了四个版本的运行日志，之前道歉的 Umber Finch 一次都没运行过，倒是发现了另一套设备指纹识别程序，代号 Glistening Summit。</p>
+<p>他说这套程序写在 Claude 网页版的代码里，桌面客户端同样会加载。它有自己独立的定时检测机制，却和 Umber Finch 共用同一个数据上报接口。光是其中一个模块，就能读取 23 项设备属性，包括操作系统、浏览器、CPU 线程数、内存大小、语言、时区等，另外还有显卡信息和 Canvas 指纹检测。</p>
+<p>由于部分采集代码经过了加密，目前还无法确定究竟采集了哪些信息，以及是否成功上传。从这位网友的本地缓存来看，这套程序至少在 12 月 24 日就已经存在，12 月 29 日的配置则显示，它可能和 Umber Finch 一起被停用了。</p>
+<p><img alt="Max For AI 转述 Claude 里另一套检测程序的截图" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HaxM9oIbMAAZ-q6.jpg"></p>
+<p>来源：<a href="https://x.com/MaxForAI/status/2138168560274878950" rel="noopener noreferrer">转述 Claude 里又被翻出的 Glistening Summit</a></p>
+<h4>Vincent <a href="https://x.com/Vincent_AINotes" rel="noopener noreferrer">@Vincent_AINotes</a></h4>
+<p>Vincent 对比了 Claude 安卓端的新旧版本。他说 Anthropic 确实兑现了承诺，删除了安卓端的多项设备指纹检测代码。</p>
+<p>但他发现，就在最新版 1.261228.19 里，又新增了一套“设置快照”机制，可以记录定位、健康数据、应用使用情况、日历等权限状态及变化，还能关联到账号和设备 ID。</p>
+<p><img alt="Vincent 对比 Claude 安卓端新旧版本的截图一" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HaxGhBkaQAA-h0G.png"></p>
+<p><img alt="Vincent 对比 Claude 安卓端新旧版本的截图二" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HaxGhBlbwAAJ7pZ.png"></p>
+<p>来源：<a href="https://x.com/Vincent_AINotes/status/2138162877303283785" rel="noopener noreferrer">对比后发现安卓端新增设置快照</a></p>
+<h4>yetone <a href="https://x.com/yetone" rel="noopener noreferrer">@yetone</a></h4>
+<p>yetone 宣布新的系统级编程语言 Ichor（神血）做完了。</p>
+<p>他说，从编译器、运行时、自举器、测试框架、Wasm32 后端和虚拟机、压测框架，到零 JS 官网生成器，整个仓库 100% 用 .ichor 自举。GitHub 仓库里没有 Go、C、Rust、Python、Shell 或 JS，Stage-1 和 Stage-2 的字节级不动点验证通过。</p>
+<p>他还列出语言与验证结果，称 14 项防作弊健全性审计全部通过。基准测试是在 Apple M4 Pro 上做的。按他公布的数字，纯标量代码生成这一轨，几何平均是 Clang 17 -O3 C 的 0.95 倍、Go 1.25 的 1.20 倍，峰值内存与 C 持平，大约是 Go 的一半。</p>
+<p><img alt="yetone 展示 Ichor 的视频画面" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/amplify_video_thumb/2138000954905747457/img/ySgqz5BI5c94VER6.jpg"></p>
+<p>来源：<a href="https://x.com/yetone/status/2138001161890476321" rel="noopener noreferrer">宣布系统级编程语言 Ichor 做完了</a></p>
+<h2>小工具</h2>
+<p><strong>TinyASR</strong>：Telegram 开源的端侧语音转文字模型。Max For AI 说单个语言包大约 34MB，支持 75 种语言，可以在手机上离线运行。</p>
+<p><a href="https://huggingface.co/TelegramMessenger/TinyASR" rel="noopener noreferrer">https://huggingface.co/TelegramMessenger/TinyASR</a>
+<a href="https://x.com/MaxForAI/status/2138063686925525314" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Paseo</strong>：宝玉推荐的 Agent 编排项目。他说架构轻量，适合二次开发，或用它的内核做自己的 Agent 编排应用。</p>
+<p><a href="https://github.com/getpaseo/paseo" rel="noopener noreferrer">https://github.com/getpaseo/paseo</a>
+<a href="https://x.com/dotey/status/2137948729605075168" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>书籍翻译 Skill</strong>：宝玉推荐的开源项目，作者是 @0xdeusyu。支持 EPUB、MOBI、PDF、DOCX 或 Markdown，能让 AI 并行翻译整本书，并输出逐段对照的双语页面。</p>
+<p><a href="https://github.com/deusyu/translate-book" rel="noopener noreferrer">https://github.com/deusyu/translate-book</a>
+<a href="https://x.com/dotey/status/2138193486511780192" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Ichor</strong>：yetone 做完的系统级编程语言，仓库用 .ichor 自举。</p>
+<p><a href="https://github.com/yetone/ichor" rel="noopener noreferrer">https://github.com/yetone/ichor</a>
+<a href="https://x.com/yetone/status/2138001161890476321" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>zr-airdrop</strong>：砍砍转发并表示相机品牌也该支持 AirDrop 的项目，仓库名是 zr-airdrop。</p>
+<p><a href="https://github.com/kaconAh/zr-airdrop" rel="noopener noreferrer">https://github.com/kaconAh/zr-airdrop</a>
+<a href="https://x.com/Lakr233/status/2138181132776828968" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>BetterMac</strong>：小弟调调介绍的 Apple Silicon Mac 桌面增强工具，试图重新设计 Dock、顶部菜单栏和快捷控制中心，不需要关闭 SIP。</p>
+<p><a href="https://github.com/gibsmon/bettermac" rel="noopener noreferrer">https://github.com/gibsmon/bettermac</a>
+<a href="https://x.com/jaywcjlove/status/2138141407546401152" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Retrace</strong>：小弟调调介绍的 macOS 本地工具，用来追踪 Claude Code 和 Codex 对代码做过什么修改，以及修改之后测试是否仍然通过。</p>
+<p><a href="https://github.com/ZonaHu/codex-retrace" rel="noopener noreferrer">https://github.com/ZonaHu/codex-retrace</a>
+<a href="https://x.com/jaywcjlove/status/2138098163265507382" rel="noopener noreferrer">发现者原帖</a></p>
+<h2>本期相关原帖</h2>
+<ul>
+<li><a href="https://x.com/dotey/status/2138054552997798119">宝玉 @dotey</a></li>
+<li><a href="https://x.com/Trinkle23897/status/2138156935421755597">Jiayi Weng @Trinkle23897</a></li>
+<li><a href="https://x.com/Trinkle23897/status/2138187184964256041">Jiayi Weng @Trinkle23897</a></li>
+<li><a href="https://x.com/MaxForAI/status/2138030020224487852">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/oran_ge/status/2138217994044289105">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/dotey/status/2137993430240219217">宝玉 @dotey</a></li>
+<li><a href="https://x.com/_FORAB/status/2138073193151930873">AB Kuai.Dong @_FORAB</a></li>
+<li><a href="https://x.com/MaxForAI/status/2137970731271270897">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/leo114119/status/2138078440066847203">LeoChenX @leo114119</a></li>
+<li><a href="https://x.com/MaxForAI/status/2138195812366926310">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/MaxForAI/status/2137974211683787219">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/leo114119/status/2138100263416144149">LeoChenX @leo114119</a></li>
+<li><a href="https://x.com/vista8/status/2138106016579682753">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2138114747178557663">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/op7418/status/2138120583703646329">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/op7418/status/2138120707167141918">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/oran_ge/status/2138221157598044186">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/MaxForAI/status/2138168560274878950">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/Vincent_AINotes/status/2138162877303283785">Vincent @Vincent_AINotes</a></li>
+<li><a href="https://x.com/yetone/status/2138001161890476321">yetone @yetone</a></li>
+<li><a href="https://x.com/MaxForAI/status/2138063686925525314">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/dotey/status/2137948729605075168">宝玉 @dotey</a></li>
+<li><a href="https://x.com/dotey/status/2138193486511780192">宝玉 @dotey</a></li>
+<li><a href="https://x.com/Lakr233/status/2138181132776828968">砍砍.ᐟ @Lakr233</a></li>
+<li><a href="https://x.com/jaywcjlove/status/2138141407546401152">小弟调调 @jaywcjlove</a></li>
+<li><a href="https://x.com/jaywcjlove/status/2138098163265507382">小弟调调 @jaywcjlove</a></li>
+</ul>
+<p>这是中文圈日刊，不是对单一英文原文的改写。</p>]]></description>
+      <content:encoded><![CDATA[<p><em>宝玉解释翁家翌提出的启发式学习，翁家翌清点已有人用很小的代码做成 JEPA 演示；谷歌披露 Gemini 4 Hydrogen 和 Carbon 的代码副本被拷走，权重是否泄露仍没有说法；匿名 Lean 证明库声称触及朗兰兹纲领，向阳乔木说 Sip 所有端都已开发好。</em></p>
+<p>今天中文圈讨论最多的，是翁家翌提出的启发式学习。宝玉把它讲成一件具体的事：让代码不停进化，去解决许多以前要靠神经网络的问题。</p>
+<p>同一天，翁家翌自己清点，已经有人用不到或接近 5KB 的代码，做成了“solved jepa”的几个演示。另一边，谷歌披露有人在圣诞节期间拷走了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 的代码副本，大家接着追问权重有没有一起丢。</p>
+<p>还有一条数学线。匿名账号往 GitHub 上传了 1816 万行 Lean 代码，声称证明了朗兰兹纲领里的多项核心猜想。向阳乔木说 Sip 的所有端都开发好了，歸藏用 6.3 Astra 做了视频背景更换和 MR 特效，Orange AI 则说，AI 让软件爆发，软件的下载量却在下降。</p>
+<h2>启发式学习，一天里被接着做下去</h2>
+<h4>宝玉 <a href="https://x.com/dotey" rel="noopener noreferrer">@dotey</a></h4>
+<p>宝玉推荐关注翁家翌，说在 X 上这样活跃、愿意跟大家互动的人不多。</p>
+<p>他把启发式学习（Heuristic Learning，简称 HL）解释成让代码不停进化。比如让程序玩打砖块，一开始算法可能很简陋，只会追着小球跑。玩的过程中，它发现可以预判落点，再反复修补边缘情况，最后能在这个游戏上取得不错的成绩。</p>
+<p>他说，这样的程序一旦做成，成本比神经网络低很多，只需要 CPU，不需要 GPU。下围棋、识别图片这些经典任务，也可以用不断优化程序的方式去试。他还提到机器手转笔：翁家翌让 GPT 6.3 Astra 在仿真环境里反复试动作、看轨迹、自己设计打分标准，最后得到的只有 365 字节 Python 代码。</p>
+<p>宝玉认为，代码比神经网络反馈更快，有没有效果马上知道，已经调好的模块也不容易被改坏，而且更透明。他也列了局限：必须依赖大模型；需要可以量化的标准，写作风格这类没有统一标准的任务就很难；视觉任务目前还比不上专门的视觉神经网络。</p>
+<p>落到日常用法，他说很多 Agent 任务没必要每次都让模型跑一遍，固定成代码会又快又便宜。很多人用 computer use 做端到端测试，速度慢、成本高，大部分场景换成 Playwright 这类测试代码，会更快捷、更稳定。</p>
+<p>他引用的是翁家翌此前的说法：“solved jepa”的四个演示加一个扰动演示，也可以用 heuristic learning 加 Astra 6.3 max 做掉，大约 5KB 代码就能同时解决 5 个任务，成功率都在 99% 以上，不需要演示数据。</p>
+<p>来源：<a href="https://x.com/dotey/status/2138054552997798119" rel="noopener noreferrer">解释启发式学习，并推荐关注翁家翌</a></p>
+<h4>Jiayi Weng <a href="https://x.com/Trinkle23897" rel="noopener noreferrer">@Trinkle23897</a></h4>
+<p>下午，翁家翌说一天过去了，有 6 位人工智能先驱用 heuristic learning，以不到或接近 5KB 的代码，成功或近似解决了“solved jepa”的五个演示。</p>
+<p>他写道，其中 4 位完全解决了这组演示。代码不到或接近 5KB，常规成功率和扰动成功率都在 99%。扰动指每个任务额外改变物体的初始位置，用来看策略对新开局的泛化。</p>
+<p>这 4 位是 @brianmuen，2265B，纯 RGB 输入，不用输入任务名就能自己看图判断要干什么；@zhao_vector，4335B；@lonietzzz，4948B，同样是纯 RGB、不用任务名；@jiufeng0924，6287B。</p>
+<p>另外 2 位近乎解决。@GaoYipeng，4918B，其他任务都是 100%，包括扰动；他本地测试只有放耳机任务常规 96.67%、扰动 96%，他的 Codex 认为问题可能出在 MuJoCo 物理仿真，策略不太稳定。@JiarenCai，5099B，其他任务是 99% 或 100%，转魔方的扰动成功率是 0%，因为把魔方坐标写死了，但有在线演示可以玩。</p>
+<p>来源：<a href="https://x.com/Trinkle23897/status/2138156935421755597" rel="noopener noreferrer">清点 6 位用启发式学习做完 JEPA 演示的人</a></p>
+<h4>Jiayi Weng <a href="https://x.com/Trinkle23897" rel="noopener noreferrer">@Trinkle23897</a></h4>
+<p>稍后他又更正，说自己的 Codex 漏统计了 3 位：@cheng_zhenglin、@ZenghaoTang、@Evan_THU。他们也用 heuristic learning 解决了“solved JEPA”的 5 个演示。</p>
+<p>其中 @cheng_zhenglin 的解法只有 999B，用的是点云聚类，正常情况 100%，扰动 99.8%。@Evan_THU 是 3517B，正常和扰动都是 100%。@ZenghaoTang 是 4868B，正常和扰动都是 100%。</p>
+<p>他说这些结果由他的 Codex 根据公开代码和视频、自建仿真环境复测。至此他祝贺的是 9 位，并说自己是个草台班子。</p>
+<p>来源：<a href="https://x.com/Trinkle23897/status/2138187184964256041" rel="noopener noreferrer">补上漏统计的 3 位，合计 9 位</a></p>
+<h4>Max For AI <a href="https://x.com/MaxForAI" rel="noopener noreferrer">@MaxForAI</a></h4>
+<p>Max For AI 把这件事接到了真实机器上。他说，前两天翁家翌提出，既然 AI 已经能写出一段很好的运动控制代码，为什么还要专门训练一个神经网络去拟合这段代码。为了验证，翁家翌只用 365 字节 Python，就让宇树的灵巧手在仿真里学会了转笔，成功率 89.2%。当时还有一个疑问：出了仿真，到真实物理世界还能不能奏效。</p>
+<p>他转述，一位网友拿了一台廉价机械臂来验证。按对方的描述，在单侧间隙仅有 1 毫米的情况下，机械臂连续完成了 30 次无人值守的往返，全部成功。没有力传感器，没有强化学习，运动控制回路里也没有神经网络。只有 Claude 写的 Python 代码，先在 MuJoCo 里测试，再到真机上调试。Max For AI 说，翁家翌本人也转发确认了这个结果。</p>
+<p>他还转述了翁家翌博客里的例子。机器人远远看到一段高低不一的楼梯，这时还不知道怎么爬。走向楼梯的十秒钟里，它可以现场写一段运动控制代码，并在模拟器里跑几遍。刚看到楼梯时还不会爬，走到跟前就已经会了。下次再遇到类似的楼梯，直接调用之前写好的代码。翁家翌把这个过程形容为，条件反射可能就是智能的缓存。</p>
+<p><img alt="Max For AI 转述廉价机械臂跑通启发式学习的截图" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HavO0kxbwAAdFPT.jpg"></p>
+<p>来源：<a href="https://x.com/MaxForAI/status/2138030020224487852" rel="noopener noreferrer">廉价机械臂上跑通启发式学习</a></p>
+<h4>Orange AI <a href="https://x.com/oran_ge" rel="noopener noreferrer">@oran_ge</a></h4>
+<p>晚上，Orange AI 引用了翁家翌那条关于“solved jepa”的帖子，只写了两句判断：感觉最近越来越多人开始发现 AI 的新玩法了。jepa 不本质，本质是 heuristic learning。</p>
+<p>来源：<a href="https://x.com/oran_ge/status/2138217994044289105" rel="noopener noreferrer">说 JEPA 不本质，本质是启发式学习</a></p>
+<h2>谷歌承认 Gemini 4 的代码副本被拷走</h2>
+<h4>宝玉 <a href="https://x.com/dotey" rel="noopener noreferrer">@dotey</a></h4>
+<p>宝玉写道，谷歌 12 月 29 日披露，有人在 12 月 24 日和 25 日利用员工凭证漏洞，闯进它的云端测试环境，拷走了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 的代码副本。</p>
+<p>他说，大家最关心的是模型权重有没有泄露。谷歌博客，以及母公司 Alphabet 交给美国证监会的 8-K 文件，通篇只写“代码副本”，没提“权重”两个字，既没说丢了，也没说没丢。</p>
+<p>至于怎么丢的，谷歌只说攻击者利用了一个“涉及员工凭证的漏洞”，进入一个独立的云端测试环境，把代码拷了出去。</p>
+<p>来源：<a href="https://x.com/dotey/status/2137993430240219217" rel="noopener noreferrer">梳理谷歌披露的代码副本被拷走，以及权重是否泄露</a></p>
+<h4>AB Kuai.Dong <a href="https://x.com/_FORAB" rel="noopener noreferrer">@_FORAB</a></h4>
+<p>AB Kuai.Dong 把这件事称为年度震撼事件。他说谷歌证实，黑客在圣诞节期间复制走了他们最近发布的 Gemini 4 Hydrogen 和 Gemini 4 Carbon 两个 AI 模型的代码。</p>
+<p>黑客利用一个跟员工登录凭证有关的漏洞，闯进独立的云端测试环境。他认为，这是硅谷大厂首次公开承认 AI 核心技术被盗。</p>
+<p><img alt="AB Kuai.Dong 转述谷歌证实模型代码被复制的截图一" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/Hav13fgaEAAIL-T.jpg"></p>
+<p><img alt="AB Kuai.Dong 转述谷歌证实模型代码被复制的截图二" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/Hav2Ie9bkAA2lNE.png"></p>
+<p>来源：<a href="https://x.com/_FORAB/status/2138073193151930873" rel="noopener noreferrer">称谷歌证实圣诞期间模型代码被复制</a></p>
+<h4>Max For AI <a href="https://x.com/MaxForAI" rel="noopener noreferrer">@MaxForAI</a></h4>
+<p>凌晨，Max For AI 看到有人说 Gemini 4 的权重被发到了网上，先提醒大家别信。他查了这个博主的历史发言，认为对方是老串子。</p>
+<p>他说，今年 2 月 25 日也是这个人，声称字节的 Seedance 2.0 模型权重泄露在俄罗斯论坛，连运行需要 96GB 显存的细节都写了。后来被 X 社区注释打假，所谓模型权重解压出来，全是重复的《Never Gonna Give You Up》MV。</p>
+<p>这次的截图他觉得做得挺专业。模型名称是 gemini-5p1-rev27-carbon，文件大小 5.02TB，文件数量 8199 个，创建时间 2026 年 12 月 29 日，目录符合谷歌开源的 Orbax 模型检查点存储格式。但目前没有独立证据证明这些文件是真的。</p>
+<p>他的判断是，Gemini 权重确实存在被盗的可能，但这张截图大概率又是这个人在整活。</p>
+<p><img alt="Max For AI 质疑所谓 Gemini 权重种子截图" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HauZC0FbwAAY47x.jpg"></p>
+<p>来源：<a href="https://x.com/MaxForAI/status/2137970731271270897" rel="noopener noreferrer">提醒所谓 Gemini 4 权重流出先别信</a></p>
+<h4>LeoChenX <a href="https://x.com/leo114119" rel="noopener noreferrer">@leo114119</a></h4>
+<p>上午，LeoChenX 也看到了这个种子。他问，疑似 Gemini Carbon 的 5.02TB 权重种子是不是流出了。</p>
+<p>他说 BT 站上刚冒出一个叫 gemini-5p1-rev27-carbon 的包，8199 个文件，里面还是谷歌自家 JAX / Orbax 的 checkpoint 目录格式，创建时间正好卡在 29 号。他接着问，Gemini Carbon 会不会真的要开源了。</p>
+<p><img alt="LeoChenX 看到的疑似 Gemini Carbon 种子截图" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/Hav6-TlbMAAsp_b.png"></p>
+<p>来源：<a href="https://x.com/leo114119/status/2138078440066847203" rel="noopener noreferrer">询问疑似 Gemini Carbon 权重种子是否流出</a></p>
+<h4>Max For AI <a href="https://x.com/MaxForAI" rel="noopener noreferrer">@MaxForAI</a></h4>
+<p>傍晚，Max For AI 说今天在各个群都看到类似言论。他甚至能想象，过两天国内这几家模型厂憋了很久的新一代模型陆续发出来之后，哪家要是性能提升特别大，就会有人说：你不就是拿之前泄露的 Gemini 权重抄的么？</p>
+<p>他说看到这种话，还是觉得挺悲哀的。</p>
+<p><img alt="Max For AI 谈到群里把新模型进步归因于泄露权重的截图" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HaxlwR2bEAAnRGL.jpg"></p>
+<p>来源：<a href="https://x.com/MaxForAI/status/2138195812366926310" rel="noopener noreferrer">担心国内新模型会被说成抄了泄露权重</a></p>
+<h2>匿名 Lean 证明，声称碰到了朗兰兹纲领</h2>
+<h4>Max For AI <a href="https://x.com/MaxForAI" rel="noopener noreferrer">@MaxForAI</a></h4>
+<p>Max For AI 凌晨转述，我们可能正在见证一项非常大的数学成果被证实。他说明这取决于最终能否被证实。</p>
+<p>他说，这就是被誉为“数学大一统理论”的朗兰兹纲领。他所熟知的黎曼猜想只涉及一个函数，而这次公布的成果声称能一次性证明无穷多个同类函数所对应的黎曼猜想。在这些函数里，黎曼 ζ 函数恰好又是最简单的一个。他还提到，Andrew Wiles 当年证明费马大定理，依靠的是证明了这套理论中的一个特殊情形。</p>
+<p>按他的转述，就在昨天，一位匿名人士在 GitHub 上传了一个包含近 13 万个 Lean 文件、共计 1816 万行代码的数学证明库，声称证明了朗兰兹纲领中的多项核心猜想，以及大黎曼猜想、拉马努金猜想、塞尔伯格猜想等一系列难题。</p>
+<p>他说 MIT 数学家 Andrew Sutherland 正在独立验证。8 项技术检查已经通过了 5 项，1 项仍在运行，另外 2 项因为证明文件过于庞大，超出了检查器的容量限制，尚未得出结论。目前没有任何一项检查否决这些证明。数学家们还需要进一步确认，代码中的数学定义与原始猜想是否一致。</p>
+<p>他也写到身份猜测：X 上有人认为匿名作者很可能又是此前与 Claude 一起研究黎曼猜想的 Levent Alpöge，目前还没有得到证实。</p>
+<p>他特别提到仓库里的两个日期，12/25/66 和 12/25/26。1966 年的圣诞假期，当时 30 岁、还在普林斯顿任教的 Robert Langlands，第一次萌生了这个想法，并写成一封 17 页的手写信，寄给 André Weil。从一个圣诞节到另一个圣诞节，整整 60 年。</p>
+<p>来源：<a href="https://x.com/MaxForAI/status/2137974211683787219" rel="noopener noreferrer">转述匿名 Lean 证明库与朗兰兹纲领</a></p>
+<h4>LeoChenX <a href="https://x.com/leo114119" rel="noopener noreferrer">@leo114119</a></h4>
+<p>LeoChenX 上午也写了这件事。他说，匿名账号往 GitHub 放了 1816 万行 Lean 代码，声称把朗兰兹纲领和大黎曼猜想全证完了。没有论文，也没有讲思路，直接交了 12.9 万个 Lean 形式化代码文件，导出足足 99.7GB。</p>
+<p>他说 MIT 数学家 Andrew Sutherland 专门拉了一台 1.5TB 内存的断网机器现场验算，目前 8 项检查过了 5 项，一项都没被打回。</p>
+<p>他也强调，这还要看最后能否核实题目没有偷换概念。如果真的证成，分量会很大。他还说，1816 万行代码根本不像纯人力能写出来的体量。要是背后真是哪家 AI 干的，说明 AI 已经进入人类顶尖数学家几十年都没打通的地方。这是他的推测，不是已经核实的作者身份。</p>
+<p><img alt="LeoChenX 转述匿名 Lean 证明库的截图" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HawC9UrboAAEBxh.jpg"></p>
+<p>来源：<a href="https://x.com/leo114119/status/2138100263416144149" rel="noopener noreferrer">转述 1816 万行 Lean 代码与独立验算进度</a></p>
+<h2>Sip 全端做完，歸藏做出背景更换，Claude 又被翻出一套检测</h2>
+<h4>向阳乔木 <a href="https://x.com/vista8" rel="noopener noreferrer">@vista8</a></h4>
+<p>向阳乔木说，这三天抽了 6 包烟，每天睡不到 6 个小时，终于把 All in One 阅读软件 Sip 的所有端都开发好了，虽然都很粗糙。</p>
+<p>他列出来的端包括 iPhone、iPad、Mac、Windows、Linux、Android，再加上 6 寸墨水屏专版，以及 Chrome、Safari 扩展。他说框架用的是 huacnlee 开发的 NSH，多端开发效率非常高。</p>
+<p><img alt="向阳乔木展示 Sip 多端开发的视频画面" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/amplify_video_thumb/2138105960866680832/img/80SUlv7MX4j7xm49.jpg"></p>
+<p>来源：<a href="https://x.com/vista8/status/2138106016579682753" rel="noopener noreferrer">Sip 所有端都开发好了</a></p>
+<h4>向阳乔木 <a href="https://x.com/vista8" rel="noopener noreferrer">@vista8</a></h4>
+<p>随后他又补充朗读模型。他说 Sip 内置了好多语音朗读 TTS，从 18M、95M、142M 到 375M 等。</p>
+<p>他认为还真不是模型越大越好，个人喜欢前三个小模型。自然度还行，跟商用比还有显著差距，但胜在免费。</p>
+<p><img alt="向阳乔木展示 Sip 内置朗读模型的截图" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HawcB0OaYAABLjH.jpg"></p>
+<p>来源：<a href="https://x.com/vista8/status/2138114747178557663" rel="noopener noreferrer">说明 Sip 内置的几档朗读模型</a></p>
+<h4>歸藏(guizang.ai) <a href="https://x.com/op7418" rel="noopener noreferrer">@op7418</a></h4>
+<p>歸藏发了一段 6.3 Astra 做的视频背景更换和 MR 特效。他说这是零绿幕、零动作捕捉设备、零激光雷达，纯单目手机视频制作。本来就是随便试试，没想到效果这么好。</p>
+<p><img alt="歸藏展示 6.3 Astra 视频背景更换和 MR 特效的画面" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/amplify_video_thumb/2138120417563078656/img/A2fu_QfHY2EFwq26.jpg"></p>
+<p>来源：<a href="https://x.com/op7418/status/2138120583703646329" rel="noopener noreferrer">展示 6.3 Astra 做的背景更换和 MR 特效</a></p>
+<h4>歸藏(guizang.ai) <a href="https://x.com/op7418" rel="noopener noreferrer">@op7418</a></h4>
+<p>歸藏随后在回复里列出这套效果的技术栈和流程：Python、C++17、Blender 5.2、Cycles、Metal、OpenCV、NumPy、SciPy、FFmpeg。还包括 MediaPipe 人脸追踪、RVM 视频抠像、DAViD 单目深度估计与表面法线重建、ONNX Runtime 模型推理。</p>
+<p>后面还有光流运动补偿、三维空间反投影、自研 C++ 点云渲染器、程序化植被生长、HDR 环境光照重建、人物重打光、眼镜反射、景深与运动模糊。</p>
+<p>来源：<a href="https://x.com/op7418/status/2138120707167141918" rel="noopener noreferrer">列出这套背景更换的技术栈和流程</a></p>
+<h4>Orange AI <a href="https://x.com/oran_ge" rel="noopener noreferrer">@oran_ge</a></h4>
+<p>晚上，Orange AI 引用了一组年度图表，写下另一件不同的事。</p>
+<p>他说，AI 让软件爆发，但软件的下载量却在逆势下降。分蛋糕的人多了三倍，但蛋糕在变小。</p>
+<p>被他引用的帖子说，人们不想要你的 AI slop 应用，并提到 The Information 的 Year in Charts。</p>
+<p>来源：<a href="https://x.com/oran_ge/status/2138221157598044186" rel="noopener noreferrer">说软件变多了，下载量却在下降</a></p>
+<h4>Max For AI <a href="https://x.com/MaxForAI" rel="noopener noreferrer">@MaxForAI</a></h4>
+<p>Max For AI 下午又回到 Claude 的设备检查。他说，Anthropic 刚道完歉，网友又从 Claude 里扒出来一套监控程序。</p>
+<p>按他的转述，起因是昨天 Anthropic 发公告，说之前被曝光的监控程序 Umber Finch，只在不到 10% 的桌面端个人账号上运行过，目前已经全面停用，正在删除收集到的数据。</p>
+<p>Reddit 上有人想查自己是不是这不到 10% 里的一个。结果翻了四个版本的运行日志，之前道歉的 Umber Finch 一次都没运行过，倒是发现了另一套设备指纹识别程序，代号 Glistening Summit。</p>
+<p>他说这套程序写在 Claude 网页版的代码里，桌面客户端同样会加载。它有自己独立的定时检测机制，却和 Umber Finch 共用同一个数据上报接口。光是其中一个模块，就能读取 23 项设备属性，包括操作系统、浏览器、CPU 线程数、内存大小、语言、时区等，另外还有显卡信息和 Canvas 指纹检测。</p>
+<p>由于部分采集代码经过了加密，目前还无法确定究竟采集了哪些信息，以及是否成功上传。从这位网友的本地缓存来看，这套程序至少在 12 月 24 日就已经存在，12 月 29 日的配置则显示，它可能和 Umber Finch 一起被停用了。</p>
+<p><img alt="Max For AI 转述 Claude 里另一套检测程序的截图" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HaxM9oIbMAAZ-q6.jpg"></p>
+<p>来源：<a href="https://x.com/MaxForAI/status/2138168560274878950" rel="noopener noreferrer">转述 Claude 里又被翻出的 Glistening Summit</a></p>
+<h4>Vincent <a href="https://x.com/Vincent_AINotes" rel="noopener noreferrer">@Vincent_AINotes</a></h4>
+<p>Vincent 对比了 Claude 安卓端的新旧版本。他说 Anthropic 确实兑现了承诺，删除了安卓端的多项设备指纹检测代码。</p>
+<p>但他发现，就在最新版 1.261228.19 里，又新增了一套“设置快照”机制，可以记录定位、健康数据、应用使用情况、日历等权限状态及变化，还能关联到账号和设备 ID。</p>
+<p><img alt="Vincent 对比 Claude 安卓端新旧版本的截图一" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HaxGhBkaQAA-h0G.png"></p>
+<p><img alt="Vincent 对比 Claude 安卓端新旧版本的截图二" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HaxGhBlbwAAJ7pZ.png"></p>
+<p>来源：<a href="https://x.com/Vincent_AINotes/status/2138162877303283785" rel="noopener noreferrer">对比后发现安卓端新增设置快照</a></p>
+<h4>yetone <a href="https://x.com/yetone" rel="noopener noreferrer">@yetone</a></h4>
+<p>yetone 宣布新的系统级编程语言 Ichor（神血）做完了。</p>
+<p>他说，从编译器、运行时、自举器、测试框架、Wasm32 后端和虚拟机、压测框架，到零 JS 官网生成器，整个仓库 100% 用 .ichor 自举。GitHub 仓库里没有 Go、C、Rust、Python、Shell 或 JS，Stage-1 和 Stage-2 的字节级不动点验证通过。</p>
+<p>他还列出语言与验证结果，称 14 项防作弊健全性审计全部通过。基准测试是在 Apple M4 Pro 上做的。按他公布的数字，纯标量代码生成这一轨，几何平均是 Clang 17 -O3 C 的 0.95 倍、Go 1.25 的 1.20 倍，峰值内存与 C 持平，大约是 Go 的一半。</p>
+<p><img alt="yetone 展示 Ichor 的视频画面" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/amplify_video_thumb/2138000954905747457/img/ySgqz5BI5c94VER6.jpg"></p>
+<p>来源：<a href="https://x.com/yetone/status/2138001161890476321" rel="noopener noreferrer">宣布系统级编程语言 Ichor 做完了</a></p>
+<h2>小工具</h2>
+<p><strong>TinyASR</strong>：Telegram 开源的端侧语音转文字模型。Max For AI 说单个语言包大约 34MB，支持 75 种语言，可以在手机上离线运行。</p>
+<p><a href="https://huggingface.co/TelegramMessenger/TinyASR" rel="noopener noreferrer">https://huggingface.co/TelegramMessenger/TinyASR</a>
+<a href="https://x.com/MaxForAI/status/2138063686925525314" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Paseo</strong>：宝玉推荐的 Agent 编排项目。他说架构轻量，适合二次开发，或用它的内核做自己的 Agent 编排应用。</p>
+<p><a href="https://github.com/getpaseo/paseo" rel="noopener noreferrer">https://github.com/getpaseo/paseo</a>
+<a href="https://x.com/dotey/status/2137948729605075168" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>书籍翻译 Skill</strong>：宝玉推荐的开源项目，作者是 @0xdeusyu。支持 EPUB、MOBI、PDF、DOCX 或 Markdown，能让 AI 并行翻译整本书，并输出逐段对照的双语页面。</p>
+<p><a href="https://github.com/deusyu/translate-book" rel="noopener noreferrer">https://github.com/deusyu/translate-book</a>
+<a href="https://x.com/dotey/status/2138193486511780192" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Ichor</strong>：yetone 做完的系统级编程语言，仓库用 .ichor 自举。</p>
+<p><a href="https://github.com/yetone/ichor" rel="noopener noreferrer">https://github.com/yetone/ichor</a>
+<a href="https://x.com/yetone/status/2138001161890476321" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>zr-airdrop</strong>：砍砍转发并表示相机品牌也该支持 AirDrop 的项目，仓库名是 zr-airdrop。</p>
+<p><a href="https://github.com/kaconAh/zr-airdrop" rel="noopener noreferrer">https://github.com/kaconAh/zr-airdrop</a>
+<a href="https://x.com/Lakr233/status/2138181132776828968" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>BetterMac</strong>：小弟调调介绍的 Apple Silicon Mac 桌面增强工具，试图重新设计 Dock、顶部菜单栏和快捷控制中心，不需要关闭 SIP。</p>
+<p><a href="https://github.com/gibsmon/bettermac" rel="noopener noreferrer">https://github.com/gibsmon/bettermac</a>
+<a href="https://x.com/jaywcjlove/status/2138141407546401152" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Retrace</strong>：小弟调调介绍的 macOS 本地工具，用来追踪 Claude Code 和 Codex 对代码做过什么修改，以及修改之后测试是否仍然通过。</p>
+<p><a href="https://github.com/ZonaHu/codex-retrace" rel="noopener noreferrer">https://github.com/ZonaHu/codex-retrace</a>
+<a href="https://x.com/jaywcjlove/status/2138098163265507382" rel="noopener noreferrer">发现者原帖</a></p>
+<h2>本期相关原帖</h2>
+<ul>
+<li><a href="https://x.com/dotey/status/2138054552997798119">宝玉 @dotey</a></li>
+<li><a href="https://x.com/Trinkle23897/status/2138156935421755597">Jiayi Weng @Trinkle23897</a></li>
+<li><a href="https://x.com/Trinkle23897/status/2138187184964256041">Jiayi Weng @Trinkle23897</a></li>
+<li><a href="https://x.com/MaxForAI/status/2138030020224487852">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/oran_ge/status/2138217994044289105">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/dotey/status/2137993430240219217">宝玉 @dotey</a></li>
+<li><a href="https://x.com/_FORAB/status/2138073193151930873">AB Kuai.Dong @_FORAB</a></li>
+<li><a href="https://x.com/MaxForAI/status/2137970731271270897">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/leo114119/status/2138078440066847203">LeoChenX @leo114119</a></li>
+<li><a href="https://x.com/MaxForAI/status/2138195812366926310">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/MaxForAI/status/2137974211683787219">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/leo114119/status/2138100263416144149">LeoChenX @leo114119</a></li>
+<li><a href="https://x.com/vista8/status/2138106016579682753">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2138114747178557663">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/op7418/status/2138120583703646329">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/op7418/status/2138120707167141918">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/oran_ge/status/2138221157598044186">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/MaxForAI/status/2138168560274878950">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/Vincent_AINotes/status/2138162877303283785">Vincent @Vincent_AINotes</a></li>
+<li><a href="https://x.com/yetone/status/2138001161890476321">yetone @yetone</a></li>
+<li><a href="https://x.com/MaxForAI/status/2138063686925525314">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/dotey/status/2137948729605075168">宝玉 @dotey</a></li>
+<li><a href="https://x.com/dotey/status/2138193486511780192">宝玉 @dotey</a></li>
+<li><a href="https://x.com/Lakr233/status/2138181132776828968">砍砍.ᐟ @Lakr233</a></li>
+<li><a href="https://x.com/jaywcjlove/status/2138141407546401152">小弟调调 @jaywcjlove</a></li>
+<li><a href="https://x.com/jaywcjlove/status/2138098163265507382">小弟调调 @jaywcjlove</a></li>
+</ul>
+<p>这是中文圈日刊，不是对单一英文原文的改写。</p>]]></content:encoded>
+    </item>
     <item>
       <title>Claude 为设备检查道歉，Sip 接上本地朗读模型</title>
       <link>https://xnews.qiaomu.ai/zh/zh-circle-2026-12-29</link>
