@@ -5,8 +5,618 @@
     <link>https://xnews.qiaomu.ai/</link>
     <description>海外创始人长文 · AI 视频 · 乔木中文改写</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 11:56:26 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 00:16:46 +0000</lastBuildDate>
     <atom:link href="https://xnews.qiaomu.ai/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>上次只证明了秩相等，这次OpenAI补上BSD首项系数；88项检查通过，其中9项用了作者补丁</title>
+      <link>https://xnews.qiaomu.ai/a/openai-strong-bsd-leading-coefficient</link>
+      <guid isPermaLink="true">https://xnews.qiaomu.ai/a/openai-strong-bsd-leading-coefficient</guid>
+      <pubDate>Sun, 27 Dec 2026 07:10:47 +0000</pubDate>
+      <author>Dan Roberts (OpenAI)</author>
+      <description><![CDATA[<p><em>OpenAI科学家Dan Roberts更新数学仓库，Greg Brockman称之为完整BSD猜想的证明。范围说明补上首项系数公式，MIT的Andrew Sutherland报告88项检查全部通过，但9项挑战是在作者两份补丁之后通过的，机器检查也不回答陈述是否等于论文主张。</em></p>
+<h2>乔木改写</h2>
+<p>12月19日，OpenAI放出的BSD结果证明的是秩相等：椭圆曲线有理点群的秩，等于对应L函数在s=1处的零点阶数。当时的报道写明，更强的首项系数公式仍是进一步的猜想。</p>
+<p>12月27日07:10 UTC，OpenAI科学家Dan Roberts发帖说，数学仓库做了一次迟到的节日更新，并链到仓库历史里12月25日那一节。一个多小时后，OpenAI总裁Greg Brockman引用这条帖子，称之为完整的Birch和Swinnerton-Dyer猜想的证明，并提到相关理论发展。Dan Roberts的简介写明他是OpenAI科学家。下面的数学陈述来自仓库说明和两篇手稿的摘要，独立检查来自MIT数学家Andrew Sutherland的页面。</p>
+<h2>这次补上的是首项系数</h2>
+<p>仓库历史把这批结果记在12月25日，归为第387族。说明写道：对每个数域上的阿贝尔簇，其L函数在1处的首项系数，正好等于Birch和Swinnerton-Dyer公式预测的值。零点阶数等于Mordell-Weil秩。</p>
+<p>同一天新增了八篇手稿：</p>
+<ul>
+<li>Artin holomorphy and positive interpolation</li>
+<li>Synthetic arithmetic cohomology I. Construction and Riemann-Roch</li>
+<li>Synthetic arithmetic cohomology II. Comparison to Galois cohomology</li>
+<li>Synthetic arithmetic cohomology III. Periods, heights and regulators</li>
+<li>The strong Birch and Swinnerton-Dyer conjecture for elliptic curves over ℚ</li>
+<li>Synthetic arithmetic cohomology IV. L-functions of abelian varieties</li>
+<li>The Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields</li>
+<li>Artin twists and the equivariant Birch and Swinnerton-Dyer conjecture</li>
+</ul>
+<p>同一天还有一处修正。有限性论文对第18.3命题证明里的生成元计数做了一句话更正，位置在第479页。定理陈述没有改。</p>
+<p>关于有理数域上椭圆曲线的那篇手稿有192页，署名OpenAI。摘要说，他们对每一条定义在Q上的椭圆曲线E，证明了BSD首项系数公式。若E的秩为r，就取秩分别为0和1的二次扭转T0、T1。借助更高整数处的精确取样，他们把L(E, s)L(T0, s)的r-1次方除以L(T1, s)的r次方，在中心处的值，认同为综合算术上同调里的一个相对体积。摘要还证明：按Q上的同源类和整数m≥2来编号的那些值L(E, m)，在纯周期域上代数无关。</p>
+<p>这篇手稿的定理1.1写道：对每一条Mordell-Weil秩为r的椭圆曲线E/Q，Tate-Shafarevich群Ш(E/Q)有限，L(E, s)在s=1处的阶等于r，并且</p>
+<p>L的r阶导数在1处的值除以r的阶乘，等于Ω_E、Reg_E、#Ш(E/Q)与各个c_p(E)的乘积，再除以(#E(Q)tors)的平方。</p>
+<p>关于数域上阿贝尔簇的手稿有99页。摘要说，他们对每个数域上的阿贝尔簇证明了BSD猜想。综合算术上同调里的体积比较，给出中心阶，以及首项系数的绝对值。对除以范数平方根之后的Frobenius迹，他们证明：在范数与X相当的好处所上，光滑和有上界O(X的1/2+ε次方)。由此得到ℜs&gt;1上的全纯Euler对数，Artin扭转也适用。对未扭转的L函数，这个对数在(1, ∞)上是实的，从而得到首项系数为正。</p>
+<h2>形式化范围里，有两处自己划了界</h2>
+<p>第387族的范围说明，对应上面这八篇手稿。</p>
+<p>对每个数域K上的阿贝尔簇A，Hasse-Weil L函数在Re(s)&gt;1时不为零，并能全纯延拓到1的一个邻域。它在1处的消失阶等于A(K)的秩，首项泰勒系数是BSD公式给出的正值。分子是周期、regulator、有限Tate-Shafarevich群的阶，以及Tamagawa数的乘积。分母是A及其对偶的有理挠点阶的乘积。</p>
+<p>对Q上的椭圆曲线，Lean证明了任意整体极小Weierstrass方程下的公式。它也证明了Formal Conjectures的表述，这一表述把有理点有限生成当作假设。完成化之后的椭圆L函数，每个零点的实部都是1。一个正规化的权2尖点特征形式，它的所有Galois共轭具有相同的解析秩。</p>
+<p>设F/K是有限Galois扩张，群为G。对G的任意有限维复表示τ，Artin扭转后的L函数在1处的消失阶，等于Hom_G(τ, A(F)⊗Z C)的维数。若τ不可约，这个维数就是它在复化Mordell-Weil群中的重数。<strong>这条Comparator陈述给出的是阶，不是扭转后的首项系数。</strong></p>
+<p>Lean还证明了数域上阿贝尔簇的正规化Frobenius类满足Sato-Tate等分布。对相容的半单ℓ进表示，阿贝尔部分保持相容，连通单值群在不同素数之间同构。</p>
+<p>每个有限阿贝尔p群，都会作为某个Q上阿贝尔簇的Tate-Shafarevich群的完整p准素部分出现。对Q上的椭圆曲线，Lean证明了这样一个长度公式：针对由周期刻画的zeta类，在不含2的高度1素点处成立。<strong>要把这些类认同为Kato原来的类，需要用到Lean之外的比较结果。</strong></p>
+<p>范围说明列出十一项Comparator挑战，包括数域上阿贝尔簇的强BSD公式、Hasse-Weil L函数在Re(s)&gt;1上不消失、极小方程下的强BSD、Formal Conjectures表述下的强BSD、Q上椭圆曲线的黎曼假设、共轭特征形式的解析秩相等、Artin扭转在s=1处的消失阶、Sato-Tate等分布、连通单值群对ℓ的独立性、指定的p准素Tate-Shafarevich群，以及由周期刻画的zeta类的分圆长度公式。</p>
+<h2>88项检查全部通过，其中9项用了作者补丁</h2>
+<p>Andrew Sutherland的页面最后更新于2026年12月29日06:46 UTC。他写道，88项检查全部通过：其中2项挑战是在公开发布的提交上通过的，另外9项是在该提交加上作者提供的两份补丁之后通过的。</p>
+<p>他检查的是openai/math的提交0364b3e06d1c。范围文件387里的结果，被写成十一项comparator挑战。使用的是Lean v4.34.1，Mathlib为其标签v4.34.1，公理是propext、Classical.choice和Quot.sound。每项挑战导出其定理所依赖的全部声明，包括Mathlib和Lean库，格式是Lean的ndjson。有了这些导出，不必构建证明所用的18,097个模块，也可以检查证明。检查在彼此隔离的机器上完成。88项全部通过，每项挑战8项检查。对其中9项挑战，这是在加上作者寄来的两份补丁之后成立的。在公开发布的提交上，Lean自己的内核因为内存不足，没能完成对这些导出的检查。</p>
+<p>他的结论是：十一项挑战的每一项检查都通过，88项退出码都是0，其中9项是在加上作者两份补丁的提交上通过的。对每一项，comparator、两项--compare检查和另外四个内核，都接受了解的导出，并与在隔离检查机上独立构建的挑战相对照，所用公理只有上述三个。</p>
+<table aria-label="数据表格，可横向滚动查看" tabindex="0">
+<thead>
+<tr>
+<th>挑战</th>
+<th>陈述</th>
+<th>结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>NumberFieldBSD.lean</td>
+<td>每个数域上阿贝尔簇的BSD猜想：秩等于Hasse-Weil L函数在1处的消失阶，Tate-Shafarevich群有限，首项系数由BSD公式给出</td>
+<td>8项检查于12月29日02:31 UTC全部通过；作者补丁后的提交</td>
+</tr>
+<tr>
+<td>AbelianVarietyLFunctionNonvanishing.lean</td>
+<td>数域上阿贝尔簇的Hasse-Weil L函数存在，且在Re(s)&gt;1时不为零</td>
+<td>8项检查于12月29日01:49 UTC全部通过；作者补丁后的提交</td>
+</tr>
+<tr>
+<td>StrongBSD.lean</td>
+<td>Q上椭圆曲线的BSD公式，适用于任意整体极小Weierstrass方程</td>
+<td>8项检查于12月29日02:34 UTC全部通过；作者补丁后的提交</td>
+</tr>
+<tr>
+<td>FCStrongBSD.lean</td>
+<td>Q上椭圆曲线的BSD公式，采用Formal Conjectures的表述</td>
+<td>8项检查于12月29日02:39 UTC全部通过；作者补丁后的提交</td>
+</tr>
+<tr>
+<td>EllipticCurveRiemannHypothesis.lean</td>
+<td>Q上椭圆曲线的黎曼假设：完成化L函数的每个零点实部为1</td>
+<td>8项检查于12月27日17:08 UTC全部通过；公开发布的提交</td>
+</tr>
+<tr>
+<td>ConjugateEigenformRanks.lean</td>
+<td>正规化权2尖点特征形式的所有Galois共轭具有相同解析秩</td>
+<td>8项检查于12月29日01:47 UTC全部通过；作者补丁后的提交</td>
+</tr>
+<tr>
+<td>EquivariantBSDRank.lean</td>
+<td>经Artin表示τ扭转的L函数在s=1处的消失阶，等于Hom_G(τ, A(F)⊗C)的维数</td>
+<td>8项检查于12月29日01:44 UTC全部通过；作者补丁后的提交</td>
+</tr>
+<tr>
+<td>SatoTate.lean</td>
+<td>数域上阿贝尔簇的Sato-Tate等分布</td>
+<td>8项检查于12月29日00:17 UTC全部通过；作者补丁后的提交</td>
+</tr>
+<tr>
+<td>MonodromyIndependence.lean</td>
+<td>连通单值群对ℓ的独立性，以及阿贝尔部分的相容性</td>
+<td>8项检查于12月27日16:24 UTC全部通过；公开发布的提交</td>
+</tr>
+<tr>
+<td>PrescribedSha.lean</td>
+<td>每个有限阿贝尔p群，都是某个Q上阿贝尔簇的Tate-Shafarevich群的p准素部分</td>
+<td>8项检查于12月29日03:04 UTC全部通过；作者补丁后的提交</td>
+</tr>
+<tr>
+<td>KatoMainConjecture.lean</td>
+<td>由周期刻画的zeta类的分圆长度公式，适用于不含2的高度1素点</td>
+<td>8项检查于12月29日02:58 UTC全部通过；作者补丁后的提交</td>
+</tr>
+</tbody>
+</table>
+<p><strong>被检查的陈述，是OpenAI挑战文件里的陈述。这些陈述是否说出了范围文件和论文所声称的内容，是另一个问题，这些检查并不回答。</strong></p>
+<p>十一项挑战合在一起，闭包有重叠，共18,097个模块、3,577,472行，其中代码行2,738,913行。代码行指既非空行也非注释的行。</p>
+<p>Lean v4.36.0自带的con-leche和con-ron拒绝处理这些导出。十一项导出上，两者都在几秒内以退出码2停止，并给出declined信息。原因是证明用到了这些版本不处理的一类归纳类型，所以它们没有给出结论。这不是一次否决。检查机上为--compare准备的Lean v4.37.0-rc2所带版本不会这样拒绝，表中用的是这些版本，跑在同一台机器、同一份已核对的导出上。</p>
+<h2>公开发布的提交，卡在内核内存上</h2>
+<p>十一项挑战里有9项，页面上的检查是在加上作者两份补丁的提交上完成的，不是在公开发布的提交上。在公开发布的提交上，Lean自己的内核在最高1.5 TB内存的机器上，也没能完成对这些导出的检查。其他检查则都通过了。</p>
+<p>检查Sato-Tate导出的前缀时，他们找到内核内存开始跳升的第一个声明：OAI.NumberTheory.BirchSwinnertonDyer.BSD.Modular.TameImpl.Wq_closed。12月28日，他们把这一点报告给作者。作者当天用电子邮件发来两份补丁。</p>
+<p>0001-support-opacity.patch作用在BSD/P2/Realization：两个定义改为经过irreducible_def，两条原先用rfl证明的引理改为使用生成的方程。0002-local-field-conversions.patch则让Wq_closed，以及BSD/Modular/QuadTwo.lean里四处norm_algebraMap'的使用，先在一般局部域上证明。</p>
+<p>两份补丁改了解的六个文件，增加31行，删除12行，没有改任何挑战文件。被检查的陈述保持不变。新检查机上做出的挑战导出，sha256与第一次运行相同。</p>
+<p>他们在三台新的构建机上构建了加上这两份补丁的提交，并在384 GB的新检查机上检查这9项导出。这些检查机是在构建机删除之后创建的，位于另一个区域。每一项的8项检查都通过。Comparator用时在1小时11分钟到3小时17分钟之间，峰值内存10到14 GB。paranoid内核用时在1小时20分钟到4小时7分钟之间。MonodromyIndependence和EllipticCurveRiemannHypothesis在公开发布的提交上通过了全部检查，没有重新构建。页面写成时，仓库仍停在公开发布的提交上。补丁后的源码，是该提交加上他们自己应用的这两份补丁文件。</p>
+<p>第一次运行发生在12月27日和28日，对象是公开发布的提交。最初的检查机有384 GB。对上述9项挑战，Lean内核复查导出所需的内存超过这个数。comparator运行内核在85分钟后涨到大约355 GB，机器上的保护机制在内存耗尽前把它停掉。日志以错误和退出码1结束。这是该项检查在那台机器上没能完成，不是否决。这些机器上的其他检查已经通过。</p>
+<p>768 GB不够ConjugateEigenformRanks、EquivariantBSDRank、PrescribedSha和KatoMainConjecture。在768 GB机器上，comparator运行Lean内核在两个半小时后涨到大约700 GB，同样被保护机制停掉。这也是没能完成，不是否决。</p>
+<p>1536 GB不够NumberFieldBSD、AbelianVarietyLFunctionNonvanishing、StrongBSD、FCStrongBSD和Sato-Tate。在1536 GB机器上，这是他们当时能用的最大内存，Lean v4.36.0的内核在五个半小时后涨到大约1,460 GB，被保护机制停掉。因此在公开发布的提交上，Lean自己的内核没有在这些机器上完成对这些导出的检查，依赖它的comparator也没有给出结论，paranoid内核同样没有完成。这不是否决：没有任何检查器拒绝这些导出。三个独立内核nanoda、con-leche和con-ron，用几GB内存、在一到二十分钟内接受了这些导出的每一条声明。两项对照挑战的--compare检查也是如此。</p>
+<h2>看这类证明时，把三件事分开</h2>
+<p>读这次更新，可以把三件事分开核对。第一，论文和范围说明声称证明了什么，包括强BSD的首项系数，以及范围说明自己标出的两处限制：Artin扭转的Comparator陈述只给出阶，Kato原来的类还要靠Lean之外的比较。第二，Lean挑战文件写下的陈述是什么。Sutherland写明，机器检查不回答挑战陈述是否等于论文主张。第三，检查跑在哪一个提交上。88项全部通过，但其中9项挑战是在作者两份补丁之后通过的；页面写成时，仓库仍是公开发布的提交。补丁没有改挑战文件，公开提交上的失败则是内核内存不够，不是检查器否决了证明。</p>
+
+<h2>原文</h2>
+<p><em>We made a (belated) merry update to our math repo.</em></p>
+<p>Dan Roberts (@danintheory), 2026-12-27 07:10 UTC
+https://x.com/danintheory/status/2137083755848438014</p>
+<p>We made a (belated) merry update to our math repo.</p>
+<p>https://github.com/openai/math/blob/main/history.md#december-25-2026</p>
+<p>Greg Brockman (@gdb), 2026-12-27 08:52 UTC, quoting Dan Roberts
+https://x.com/gdb/status/2137109245749575957</p>
+<p>proof of the full Birch and Swinnerton-Dyer conjecture, including some related theory development: https://twitter.com/danintheory/status/2137083755848438014</p>
+<h2>openai/math history, December 25, 2026</h2>
+<p>Source: https://github.com/openai/math/blob/main/history.md</p>
+<p><strong>New Results Added</strong></p>
+<p><em>The Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields</em> (<a href="https://github.com/openai/math/blob/main/CONTENTS.md#family-387" rel="noopener noreferrer">family 387</a>). For every abelian variety over a number field, we prove that the leading coefficient of its L-function at 1 is exactly the value predicted by Birch and Swinnerton-Dyer. The order of vanishing equals the Mordell–Weil rank.</p>
+<ul>
+<li><a href="https://github.com/openai/math/blob/main/preprints/Artin-holomorphy-and-positive-interpolation-December-25-2026/paper.pdf" rel="noopener noreferrer">Artin holomorphy and positive interpolation</a></li>
+<li><a href="https://github.com/openai/math/blob/main/preprints/Synthetic-arithmetic-cohomology-I-Construction-and-Riemann-Roch-December-25-2026/paper.pdf" rel="noopener noreferrer">Synthetic arithmetic cohomology I. Construction and Riemann–Roch</a></li>
+<li><a href="https://github.com/openai/math/blob/main/preprints/Synthetic-arithmetic-cohomology-II-Comparison-to-Galois-cohomology-December-25-2026/paper.pdf" rel="noopener noreferrer">Synthetic arithmetic cohomology II. Comparison to Galois cohomology</a></li>
+<li><a href="https://github.com/openai/math/blob/main/preprints/Synthetic-arithmetic-cohomology-III-Periods-heights-and-regulators-December-25-2026/paper.pdf" rel="noopener noreferrer">Synthetic arithmetic cohomology III. Periods, heights and regulators</a></li>
+<li><a href="https://github.com/openai/math/blob/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026/paper.pdf" rel="noopener noreferrer">The strong Birch and Swinnerton-Dyer conjecture for elliptic curves over ℚ</a></li>
+<li><a href="https://github.com/openai/math/blob/main/preprints/Synthetic-arithmetic-cohomology-IV-L-functions-of-abelian-varieties-December-25-2026/paper.pdf" rel="noopener noreferrer">Synthetic arithmetic cohomology IV. L-functions of abelian varieties</a></li>
+<li><a href="https://github.com/openai/math/blob/main/preprints/The-Birch-and-Swinnerton-Dyer-conjecture-for-abelian-varieties-over-number-fields-December-25-2026/paper.pdf" rel="noopener noreferrer">The Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields</a></li>
+<li><a href="https://github.com/openai/math/blob/main/preprints/Artin-twists-and-the-equivariant-Birch-and-Swinnerton-Dyer-conjecture-December-25-2026/paper.pdf" rel="noopener noreferrer">Artin twists and the equivariant Birch and Swinnerton-Dyer conjecture</a></li>
+</ul>
+<p><strong>Fixes</strong></p>
+<p>The finiteness paper has a <a href="https://github.com/openai/math/blob/main/preprints/Finiteness-of-Tate-Shafarevich-groups-of-abelian-varieties-over-number-fields-December-19-2026/README.md#correction-december-25-2026" rel="noopener noreferrer">one-sentence correction</a> to the generator count in the proof of Proposition 18.3 (p. 479). The theorem statement is unchanged.</p>
+<h2>Scope of the Lean formalization, family 387</h2>
+<p>Source: https://github.com/openai/math/blob/main/lean/docs/387.md</p>
+<h1>The Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields</h1>
+<p>The following describes the scope of the Lean formalization related to the accompanying papers listed above.</p>
+<h2>Scope</h2>
+<p>For every abelian variety $A$ over a number field $K$, the Hasse–Weil $L$-function is nonzero for $\mathrm{Re}(s)&gt;1$ and extends holomorphically to a neighborhood of $1$. Its order of vanishing at $1$ is the rank of $A(K)$, and its leading Taylor coefficient is the positive value given by the Birch and Swinnerton-Dyer formula. The numerator is the product of the period, the regulator, the order of the finite Tate–Shafarevich group and the Tamagawa numbers. The denominator is the product of the rational torsion orders of $A$ and its dual.</p>
+<p>For elliptic curves over $\mathbb Q$, Lean proves the formula for any global minimal Weierstrass equation. It also proves the Formal Conjectures formulation, which takes finite generation of the rational points as a hypothesis. Every zero of the completed elliptic $L$-function has real part $1$. All Galois conjugates of a normalized weight-two cuspidal eigenform have the same analytic rank.</p>
+<p>Let $F/K$ be a finite Galois extension with group $G$. For any finite-dimensional complex representation $\tau$ of $G$, the order of the Artin-twisted $L$-function at $1$ equals the dimension of $\mathrm{Hom}<em>G(\tau,A(F)\otimes</em>{\mathbb Z}\mathbb C)$. For irreducible $\tau$ this is its multiplicity in the complexified Mordell–Weil group. This Comparator statement gives the order, not the twisted leading coefficient.</p>
+<p>Lean proves Sato–Tate equidistribution for the normalized Frobenius classes of abelian varieties over number fields. For compatible semisimple $\ell$-adic representations, the abelian parts remain compatible and the connected monodromy groups are isomorphic across primes.</p>
+<p>Every finite abelian $p$-group occurs as the full $p$-primary part of the Tate–Shafarevich group of some abelian variety over $\mathbb Q$. For elliptic curves over $\mathbb Q$, Lean proves the length formula at height-one primes not containing $2$ for zeta classes characterized by their periods. Identifying these with Kato’s original classes uses comparison results outside Lean.</p>
+<table aria-label="数据表格，可横向滚动查看" tabindex="0">
+<thead>
+<tr>
+<th>Result</th>
+<th>Comparator statement</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Strong Birch and Swinnerton-Dyer formula for abelian varieties over number fields</td>
+<td>NumberFieldBSD.lean</td>
+</tr>
+<tr>
+<td>Nonvanishing of the Hasse–Weil $L$-function for $\mathrm{Re}(s)&gt;1$</td>
+<td>AbelianVarietyLFunctionNonvanishing.lean</td>
+</tr>
+<tr>
+<td>Strong Birch and Swinnerton-Dyer formula for elliptic curves over ℚ, using a minimal equation</td>
+<td>StrongBSD.lean</td>
+</tr>
+<tr>
+<td>Strong Birch and Swinnerton-Dyer formula for elliptic curves over ℚ, Formal Conjectures formulation</td>
+<td>FCStrongBSD.lean</td>
+</tr>
+<tr>
+<td>Riemann hypothesis for elliptic curves over ℚ</td>
+<td>EllipticCurveRiemannHypothesis.lean</td>
+</tr>
+<tr>
+<td>Equality of analytic ranks for conjugate weight-two cuspidal eigenforms</td>
+<td>ConjugateEigenformRanks.lean</td>
+</tr>
+<tr>
+<td>Order of vanishing of Artin twists at $s=1$</td>
+<td>EquivariantBSDRank.lean</td>
+</tr>
+<tr>
+<td>Sato–Tate equidistribution for abelian varieties over number fields</td>
+<td>SatoTate.lean</td>
+</tr>
+<tr>
+<td>Independence of $\ell$ for connected monodromy groups and compatibility of abelian parts</td>
+<td>MonodromyIndependence.lean</td>
+</tr>
+<tr>
+<td>Realization of prescribed $p$-primary Tate–Shafarevich groups</td>
+<td>PrescribedSha.lean</td>
+</tr>
+<tr>
+<td>Cyclotomic length formula for zeta classes characterized by their periods, at height-one primes not containing $2$</td>
+<td>KatoMainConjecture.lean</td>
+</tr>
+</tbody>
+</table>
+<h2>Abstract: The strong Birch and Swinnerton-Dyer conjecture for elliptic curves over Q</h2>
+<p>Source: https://github.com/openai/math/blob/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026/paper.pdf</p>
+<p>OpenAI. The manuscript is 192 pages. This is the abstract and Theorem 1.1, not the full paper.</p>
+<p>Abstract. We prove the Birch and Swinnerton-Dyer leading coefficient formula for every elliptic curve E over Q. If E has rank r, take quadratic twists T0, T1 of ranks zero and one. Using exact samples at higher integers, we identify the central value of L(E, s)L(T0, s)^{r-1}/L(T1, s)^r with a relative volume in synthetic arithmetic cohomology. We also prove that the values L(E, m), indexed by Q-isogeny classes and integers m ≥ 2, are algebraically independent over the field of pure periods.</p>
+<p>Theorem 1.1 (Leading coefficient over Q). For every elliptic curve E/Q of Mordell–Weil rank r, the Tate–Shafarevich group Ш(E/Q) is finite, ord_{s=1} L(E, s) = r and</p>
+<p>L^{(r)}(E, 1) / r! = Ω_E Reg_E #Ш(E/Q) ∏_p c_p(E) / (#E(Q)_tors)^2</p>
+<h2>Abstract: The Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields</h2>
+<p>Source: https://github.com/openai/math/blob/main/preprints/The-Birch-and-Swinnerton-Dyer-conjecture-for-abelian-varieties-over-number-fields-December-25-2026/paper.pdf</p>
+<p>OpenAI. The manuscript is 99 pages. This is the abstract and the statement of Theorem 1.1, not the full paper.</p>
+<p>Abstract. We prove the Birch and Swinnerton-Dyer conjecture for every abelian variety over a number field. A volume comparison in synthetic arithmetic cohomology gives the central order and the absolute value of the leading coefficient. For Frobenius traces divided by the square root of the norm, we prove a bound O(X^{1/2+ε}) for smooth sums over good places of norm comparable to X. This gives a holomorphic Euler logarithm on ℜs &gt; 1, also for Artin twists. For the untwisted L-function the logarithm is real on (1, ∞), giving positivity of the leading coefficient.</p>
+<p>Theorem 1.1 (Leading coefficient over a number field). Let A be an abelian variety over a number field K and let r = rank A(K). The Tate–Shafarevich group Ш(A/K) is finite. On the union of ℜs &gt; 1 with a disk about 1, the function L(A/K, s)/(s − 1)^r has a single-valued holomorphic continuation without zeros. In particular the order at 1 is r. We have</p>
+<p>L^{(r)}(A/K, 1) / r! = Ω_K(A) R_K(A) #Ш(A/K) ∏_{v∤∞} c_v(A) / (#A(K)_tors #A∨(K)_tors)</p>
+<h2>Andrew V. Sutherland, independent check</h2>
+<p>Source: https://math.mit.edu/~drew/full-bsd/</p>
+<p>Verification files for Lean proofs of the Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields and related results</p>
+<p>Andrew V. Sutherland</p>
+<p>Page last updated 2026-12-29 06:46 UTC. All 88 checks passed: for 2 challenges on the published commit, for 9 on that commit with two patches from the authors applied.</p>
+<p>OpenAI’s repository openai/math at commit 0364b3e06d1c contains Lean proofs of the results of its scope document 387, stated as eleven comparator challenges (Lean v4.34.1, Mathlib at its tag v4.34.1, axioms propext, Classical.choice, Quot.sound). Below are exports of the proofs: for each challenge, every declaration its theorem depends on, Mathlib and Lean’s library included, in Lean’s ndjson export format. With them anyone can check the proofs without building the 18,097 modules of the proofs. We checked them on separate isolated machines: all 88 checks passed, 8 for each challenge. For 9 of the challenges this holds for the commit with two patches that the authors sent us applied; on the commit as published, Lean’s own kernel could not complete its check of their exports for lack of memory (see below).</p>
+<p>Result: every check passed for all eleven challenges (88 of 88 checks exit 0), for nine of them on the commit with the authors’ two patches applied: for each, comparator, both --compare checks and four more kernels accept the solution export against the challenge built independently on an isolated check machine, with only the axioms propext, Classical.choice and Quot.sound.</p>
+<table aria-label="数据表格，可横向滚动查看" tabindex="0">
+<thead>
+<tr>
+<th>Challenge</th>
+<th>Statement</th>
+<th>Verdict (December 2026)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>NumberFieldBSD.lean</td>
+<td>The Birch and Swinnerton-Dyer conjecture for every abelian variety over a number field: the rank is the order of vanishing of the Hasse–Weil L-function at 1, the Tate–Shafarevich group is finite, and the leading coefficient is given by the BSD formula</td>
+<td>all 8 checks pass 29 Dec 02:31 UTC; commit with the authors’ patches</td>
+</tr>
+<tr>
+<td>AbelianVarietyLFunctionNonvanishing.lean</td>
+<td>The Hasse–Weil L-function of an abelian variety over a number field exists and is nonzero for Re(s) &gt; 1</td>
+<td>all 8 checks pass 29 Dec 01:49 UTC; commit with the authors’ patches</td>
+</tr>
+<tr>
+<td>StrongBSD.lean</td>
+<td>The BSD formula for elliptic curves over ℚ, for any global minimal Weierstrass equation</td>
+<td>all 8 checks pass 29 Dec 02:34 UTC; commit with the authors’ patches</td>
+</tr>
+<tr>
+<td>FCStrongBSD.lean</td>
+<td>The BSD formula for elliptic curves over ℚ, in the formulation of Formal Conjectures</td>
+<td>all 8 checks pass 29 Dec 02:39 UTC; commit with the authors’ patches</td>
+</tr>
+<tr>
+<td>EllipticCurveRiemannHypothesis.lean</td>
+<td>The Riemann hypothesis for elliptic curves over ℚ: every zero of the completed L-function has real part 1</td>
+<td>all 8 checks pass 27 Dec 17:08 UTC; published commit</td>
+</tr>
+<tr>
+<td>ConjugateEigenformRanks.lean</td>
+<td>All Galois conjugates of a normalized weight-two cuspidal eigenform have the same analytic rank</td>
+<td>all 8 checks pass 29 Dec 01:47 UTC; commit with the authors’ patches</td>
+</tr>
+<tr>
+<td>EquivariantBSDRank.lean</td>
+<td>The order of vanishing at s = 1 of the L-function twisted by an Artin representation τ is the dimension of Hom_G(τ, A(F) ⊗ ℂ)</td>
+<td>all 8 checks pass 29 Dec 01:44 UTC; commit with the authors’ patches</td>
+</tr>
+<tr>
+<td>SatoTate.lean</td>
+<td>Sato–Tate equidistribution for abelian varieties over number fields</td>
+<td>all 8 checks pass 29 Dec 00:17 UTC; commit with the authors’ patches</td>
+</tr>
+<tr>
+<td>MonodromyIndependence.lean</td>
+<td>Independence of ℓ for connected monodromy groups, and compatibility of abelian parts</td>
+<td>all 8 checks pass 27 Dec 16:24 UTC; published commit</td>
+</tr>
+<tr>
+<td>PrescribedSha.lean</td>
+<td>Every finite abelian p-group is the p-primary part of the Tate–Shafarevich group of an abelian variety over ℚ</td>
+<td>all 8 checks pass 29 Dec 03:04 UTC; commit with the authors’ patches</td>
+</tr>
+<tr>
+<td>KatoMainConjecture.lean</td>
+<td>The cyclotomic length formula for zeta classes characterized by their periods, at height-one primes not containing 2</td>
+<td>all 8 checks pass 29 Dec 02:58 UTC; commit with the authors’ patches</td>
+</tr>
+</tbody>
+</table>
+<p>The statements checked are those of OpenAI’s challenge files. Whether they say what the scope document and the papers claim is a separate question, which these checks do not answer.</p>
+<p>The size of the proofs: the modules of the repository that the solution modules import, directly or not, on top of Mathlib (and Lean’s library). Code lines are those that are neither blank nor comment. All eleven challenges together (the closures overlap): 18,097 modules, 3,577,472 lines, 2,738,913 code lines.</p>
+<p>con-leche and con-ron of Lean v4.36.0 decline these exports. The check machines first ran the two as bundled with Lean v4.36.0, as in our earlier runs. On all eleven exports both stopped within seconds with exit code 2 and the message declined: in-process model of OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Bundles.Election.Req: reflexive member: the proofs use an inductive type of a kind those versions do not handle, so they give no verdict; this is not a rejection. The versions bundled with Lean v4.37.0-rc2, which were already on each check machine for the --compare checks, do not decline: they are the ones in the table, run on the same machines on the same verified export.</p>
+<h3>The published commit and the authors’ patches</h3>
+<p>For 9 of the eleven challenges, the checks of this page were completed on the commit with two patches from the authors applied, not on the commit as published. On the published commit, Lean’s own kernel could not complete a check of their exports on machines with up to 1.5 TB of memory (the first run, described below), while every other check passed. Checking prefixes of the Sato–Tate export, we found a first declaration at which the kernel’s memory jumps, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Modular.TameImpl.Wq_closed, and reported it to the authors on 28 December. They sent two patches by email the same day: 0001-support-opacity.patch (in BSD/P2/Realization, two definitions go through irreducible_def and two lemmas that were proved by rfl use the generated equations) and 0002-local-field-conversions.patch (Wq_closed and four uses of norm_algebraMap' in BSD/Modular/QuadTwo.lean are proved over a general local field first). They change six files of the solution, 31 lines added and 12 removed, and none of the challenge files: the statements checked are the same, and the challenge exports made on the new check machines have the same sha256 as those of the first run.</p>
+<p>We built the commit with the two patches applied on three new build machines and checked each of the nine exports on a new check machine with 384 GB, created after the build machines had been deleted, in another zone. All eight checks pass on each. Comparator took between 1 h 11 min and 3 h 17 min with a peak of 10 to 14 GB, and the paranoid kernel between 1 h 20 min and 4 h 07 min. The tables on this page show the runs on the patched exports for these nine challenges; MonodromyIndependence and EllipticCurveRiemannHypothesis passed all checks on the published commit and were not built again. When this page was written the repository was still at the published commit: the patched source is that commit plus the two patch files above, applied by us.</p>
+<h3>The first run, on the published commit (27 and 28 December)</h3>
+<p>9 of the challenges needed check machines with more memory. The first check machines had 384 GB. For NumberFieldBSD, AbelianVarietyLFunctionNonvanishing, StrongBSD, FCStrongBSD, ConjugateEigenformRanks, EquivariantBSDRank, SatoTate, PrescribedSha, KatoMainConjecture, Lean’s kernel needs more than that to recheck the export: comparator’s run of the kernel grew to about 355 GB after 85 minutes, and a guard on each machine then stopped it before the machine ran out of memory (comparator’s log then ends with an error and exit code 1; this is a check that could not be completed on that machine, not a rejection). The other checks on those machines had passed.</p>
+<p>768 GB was not enough for ConjugateEigenformRanks, EquivariantBSDRank, PrescribedSha, KatoMainConjecture. On the 768 GB machine, comparator’s run of Lean’s kernel grew to about 700 GB after two and a half hours and was stopped by the guard before the machine ran out of memory; again this is a check that could not be completed there, not a rejection, and the other checks had passed.</p>
+<p>1536 GB was not enough for NumberFieldBSD, AbelianVarietyLFunctionNonvanishing, StrongBSD, FCStrongBSD, SatoTate. On machines with 1536 GB, the largest we can use at present, comparator’s run of Lean’s kernel (v4.36.0) grew to about 1,460 GB after five and a half hours and was stopped by the guard. So on the published commit Lean’s own kernel did not complete a check of these exports on any of these machines, and comparator, which relies on it, gave no verdict; the paranoid kernel did not complete either. This was not a rejection: nothing in the exports was rejected by any checker, and the three independent kernels nanoda, con-leche and con-ron accept every declaration of these exports in one to twenty minutes with a few GB of memory, as do the two --compare checks against the challenge.</p>
+<p><strong>原文链接：</strong><a href="https://x.com/danintheory/status/2137083755848438014">https://x.com/danintheory/status/2137083755848438014</a></p>
+<p><strong>相关链接：</strong><a href="https://github.com/openai/math/blob/main/history.md#december-25-2026">https://github.com/openai/math/blob/main/history.md#december-25-2026</a></p>]]></description>
+      <content:encoded><![CDATA[<p><em>OpenAI科学家Dan Roberts更新数学仓库，Greg Brockman称之为完整BSD猜想的证明。范围说明补上首项系数公式，MIT的Andrew Sutherland报告88项检查全部通过，但9项挑战是在作者两份补丁之后通过的，机器检查也不回答陈述是否等于论文主张。</em></p>
+<h2>乔木改写</h2>
+<p>12月19日，OpenAI放出的BSD结果证明的是秩相等：椭圆曲线有理点群的秩，等于对应L函数在s=1处的零点阶数。当时的报道写明，更强的首项系数公式仍是进一步的猜想。</p>
+<p>12月27日07:10 UTC，OpenAI科学家Dan Roberts发帖说，数学仓库做了一次迟到的节日更新，并链到仓库历史里12月25日那一节。一个多小时后，OpenAI总裁Greg Brockman引用这条帖子，称之为完整的Birch和Swinnerton-Dyer猜想的证明，并提到相关理论发展。Dan Roberts的简介写明他是OpenAI科学家。下面的数学陈述来自仓库说明和两篇手稿的摘要，独立检查来自MIT数学家Andrew Sutherland的页面。</p>
+<h2>这次补上的是首项系数</h2>
+<p>仓库历史把这批结果记在12月25日，归为第387族。说明写道：对每个数域上的阿贝尔簇，其L函数在1处的首项系数，正好等于Birch和Swinnerton-Dyer公式预测的值。零点阶数等于Mordell-Weil秩。</p>
+<p>同一天新增了八篇手稿：</p>
+<ul>
+<li>Artin holomorphy and positive interpolation</li>
+<li>Synthetic arithmetic cohomology I. Construction and Riemann-Roch</li>
+<li>Synthetic arithmetic cohomology II. Comparison to Galois cohomology</li>
+<li>Synthetic arithmetic cohomology III. Periods, heights and regulators</li>
+<li>The strong Birch and Swinnerton-Dyer conjecture for elliptic curves over ℚ</li>
+<li>Synthetic arithmetic cohomology IV. L-functions of abelian varieties</li>
+<li>The Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields</li>
+<li>Artin twists and the equivariant Birch and Swinnerton-Dyer conjecture</li>
+</ul>
+<p>同一天还有一处修正。有限性论文对第18.3命题证明里的生成元计数做了一句话更正，位置在第479页。定理陈述没有改。</p>
+<p>关于有理数域上椭圆曲线的那篇手稿有192页，署名OpenAI。摘要说，他们对每一条定义在Q上的椭圆曲线E，证明了BSD首项系数公式。若E的秩为r，就取秩分别为0和1的二次扭转T0、T1。借助更高整数处的精确取样，他们把L(E, s)L(T0, s)的r-1次方除以L(T1, s)的r次方，在中心处的值，认同为综合算术上同调里的一个相对体积。摘要还证明：按Q上的同源类和整数m≥2来编号的那些值L(E, m)，在纯周期域上代数无关。</p>
+<p>这篇手稿的定理1.1写道：对每一条Mordell-Weil秩为r的椭圆曲线E/Q，Tate-Shafarevich群Ш(E/Q)有限，L(E, s)在s=1处的阶等于r，并且</p>
+<p>L的r阶导数在1处的值除以r的阶乘，等于Ω_E、Reg_E、#Ш(E/Q)与各个c_p(E)的乘积，再除以(#E(Q)tors)的平方。</p>
+<p>关于数域上阿贝尔簇的手稿有99页。摘要说，他们对每个数域上的阿贝尔簇证明了BSD猜想。综合算术上同调里的体积比较，给出中心阶，以及首项系数的绝对值。对除以范数平方根之后的Frobenius迹，他们证明：在范数与X相当的好处所上，光滑和有上界O(X的1/2+ε次方)。由此得到ℜs&gt;1上的全纯Euler对数，Artin扭转也适用。对未扭转的L函数，这个对数在(1, ∞)上是实的，从而得到首项系数为正。</p>
+<h2>形式化范围里，有两处自己划了界</h2>
+<p>第387族的范围说明，对应上面这八篇手稿。</p>
+<p>对每个数域K上的阿贝尔簇A，Hasse-Weil L函数在Re(s)&gt;1时不为零，并能全纯延拓到1的一个邻域。它在1处的消失阶等于A(K)的秩，首项泰勒系数是BSD公式给出的正值。分子是周期、regulator、有限Tate-Shafarevich群的阶，以及Tamagawa数的乘积。分母是A及其对偶的有理挠点阶的乘积。</p>
+<p>对Q上的椭圆曲线，Lean证明了任意整体极小Weierstrass方程下的公式。它也证明了Formal Conjectures的表述，这一表述把有理点有限生成当作假设。完成化之后的椭圆L函数，每个零点的实部都是1。一个正规化的权2尖点特征形式，它的所有Galois共轭具有相同的解析秩。</p>
+<p>设F/K是有限Galois扩张，群为G。对G的任意有限维复表示τ，Artin扭转后的L函数在1处的消失阶，等于Hom_G(τ, A(F)⊗Z C)的维数。若τ不可约，这个维数就是它在复化Mordell-Weil群中的重数。<strong>这条Comparator陈述给出的是阶，不是扭转后的首项系数。</strong></p>
+<p>Lean还证明了数域上阿贝尔簇的正规化Frobenius类满足Sato-Tate等分布。对相容的半单ℓ进表示，阿贝尔部分保持相容，连通单值群在不同素数之间同构。</p>
+<p>每个有限阿贝尔p群，都会作为某个Q上阿贝尔簇的Tate-Shafarevich群的完整p准素部分出现。对Q上的椭圆曲线，Lean证明了这样一个长度公式：针对由周期刻画的zeta类，在不含2的高度1素点处成立。<strong>要把这些类认同为Kato原来的类，需要用到Lean之外的比较结果。</strong></p>
+<p>范围说明列出十一项Comparator挑战，包括数域上阿贝尔簇的强BSD公式、Hasse-Weil L函数在Re(s)&gt;1上不消失、极小方程下的强BSD、Formal Conjectures表述下的强BSD、Q上椭圆曲线的黎曼假设、共轭特征形式的解析秩相等、Artin扭转在s=1处的消失阶、Sato-Tate等分布、连通单值群对ℓ的独立性、指定的p准素Tate-Shafarevich群，以及由周期刻画的zeta类的分圆长度公式。</p>
+<h2>88项检查全部通过，其中9项用了作者补丁</h2>
+<p>Andrew Sutherland的页面最后更新于2026年12月29日06:46 UTC。他写道，88项检查全部通过：其中2项挑战是在公开发布的提交上通过的，另外9项是在该提交加上作者提供的两份补丁之后通过的。</p>
+<p>他检查的是openai/math的提交0364b3e06d1c。范围文件387里的结果，被写成十一项comparator挑战。使用的是Lean v4.34.1，Mathlib为其标签v4.34.1，公理是propext、Classical.choice和Quot.sound。每项挑战导出其定理所依赖的全部声明，包括Mathlib和Lean库，格式是Lean的ndjson。有了这些导出，不必构建证明所用的18,097个模块，也可以检查证明。检查在彼此隔离的机器上完成。88项全部通过，每项挑战8项检查。对其中9项挑战，这是在加上作者寄来的两份补丁之后成立的。在公开发布的提交上，Lean自己的内核因为内存不足，没能完成对这些导出的检查。</p>
+<p>他的结论是：十一项挑战的每一项检查都通过，88项退出码都是0，其中9项是在加上作者两份补丁的提交上通过的。对每一项，comparator、两项--compare检查和另外四个内核，都接受了解的导出，并与在隔离检查机上独立构建的挑战相对照，所用公理只有上述三个。</p>
+<table aria-label="数据表格，可横向滚动查看" tabindex="0">
+<thead>
+<tr>
+<th>挑战</th>
+<th>陈述</th>
+<th>结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>NumberFieldBSD.lean</td>
+<td>每个数域上阿贝尔簇的BSD猜想：秩等于Hasse-Weil L函数在1处的消失阶，Tate-Shafarevich群有限，首项系数由BSD公式给出</td>
+<td>8项检查于12月29日02:31 UTC全部通过；作者补丁后的提交</td>
+</tr>
+<tr>
+<td>AbelianVarietyLFunctionNonvanishing.lean</td>
+<td>数域上阿贝尔簇的Hasse-Weil L函数存在，且在Re(s)&gt;1时不为零</td>
+<td>8项检查于12月29日01:49 UTC全部通过；作者补丁后的提交</td>
+</tr>
+<tr>
+<td>StrongBSD.lean</td>
+<td>Q上椭圆曲线的BSD公式，适用于任意整体极小Weierstrass方程</td>
+<td>8项检查于12月29日02:34 UTC全部通过；作者补丁后的提交</td>
+</tr>
+<tr>
+<td>FCStrongBSD.lean</td>
+<td>Q上椭圆曲线的BSD公式，采用Formal Conjectures的表述</td>
+<td>8项检查于12月29日02:39 UTC全部通过；作者补丁后的提交</td>
+</tr>
+<tr>
+<td>EllipticCurveRiemannHypothesis.lean</td>
+<td>Q上椭圆曲线的黎曼假设：完成化L函数的每个零点实部为1</td>
+<td>8项检查于12月27日17:08 UTC全部通过；公开发布的提交</td>
+</tr>
+<tr>
+<td>ConjugateEigenformRanks.lean</td>
+<td>正规化权2尖点特征形式的所有Galois共轭具有相同解析秩</td>
+<td>8项检查于12月29日01:47 UTC全部通过；作者补丁后的提交</td>
+</tr>
+<tr>
+<td>EquivariantBSDRank.lean</td>
+<td>经Artin表示τ扭转的L函数在s=1处的消失阶，等于Hom_G(τ, A(F)⊗C)的维数</td>
+<td>8项检查于12月29日01:44 UTC全部通过；作者补丁后的提交</td>
+</tr>
+<tr>
+<td>SatoTate.lean</td>
+<td>数域上阿贝尔簇的Sato-Tate等分布</td>
+<td>8项检查于12月29日00:17 UTC全部通过；作者补丁后的提交</td>
+</tr>
+<tr>
+<td>MonodromyIndependence.lean</td>
+<td>连通单值群对ℓ的独立性，以及阿贝尔部分的相容性</td>
+<td>8项检查于12月27日16:24 UTC全部通过；公开发布的提交</td>
+</tr>
+<tr>
+<td>PrescribedSha.lean</td>
+<td>每个有限阿贝尔p群，都是某个Q上阿贝尔簇的Tate-Shafarevich群的p准素部分</td>
+<td>8项检查于12月29日03:04 UTC全部通过；作者补丁后的提交</td>
+</tr>
+<tr>
+<td>KatoMainConjecture.lean</td>
+<td>由周期刻画的zeta类的分圆长度公式，适用于不含2的高度1素点</td>
+<td>8项检查于12月29日02:58 UTC全部通过；作者补丁后的提交</td>
+</tr>
+</tbody>
+</table>
+<p><strong>被检查的陈述，是OpenAI挑战文件里的陈述。这些陈述是否说出了范围文件和论文所声称的内容，是另一个问题，这些检查并不回答。</strong></p>
+<p>十一项挑战合在一起，闭包有重叠，共18,097个模块、3,577,472行，其中代码行2,738,913行。代码行指既非空行也非注释的行。</p>
+<p>Lean v4.36.0自带的con-leche和con-ron拒绝处理这些导出。十一项导出上，两者都在几秒内以退出码2停止，并给出declined信息。原因是证明用到了这些版本不处理的一类归纳类型，所以它们没有给出结论。这不是一次否决。检查机上为--compare准备的Lean v4.37.0-rc2所带版本不会这样拒绝，表中用的是这些版本，跑在同一台机器、同一份已核对的导出上。</p>
+<h2>公开发布的提交，卡在内核内存上</h2>
+<p>十一项挑战里有9项，页面上的检查是在加上作者两份补丁的提交上完成的，不是在公开发布的提交上。在公开发布的提交上，Lean自己的内核在最高1.5 TB内存的机器上，也没能完成对这些导出的检查。其他检查则都通过了。</p>
+<p>检查Sato-Tate导出的前缀时，他们找到内核内存开始跳升的第一个声明：OAI.NumberTheory.BirchSwinnertonDyer.BSD.Modular.TameImpl.Wq_closed。12月28日，他们把这一点报告给作者。作者当天用电子邮件发来两份补丁。</p>
+<p>0001-support-opacity.patch作用在BSD/P2/Realization：两个定义改为经过irreducible_def，两条原先用rfl证明的引理改为使用生成的方程。0002-local-field-conversions.patch则让Wq_closed，以及BSD/Modular/QuadTwo.lean里四处norm_algebraMap'的使用，先在一般局部域上证明。</p>
+<p>两份补丁改了解的六个文件，增加31行，删除12行，没有改任何挑战文件。被检查的陈述保持不变。新检查机上做出的挑战导出，sha256与第一次运行相同。</p>
+<p>他们在三台新的构建机上构建了加上这两份补丁的提交，并在384 GB的新检查机上检查这9项导出。这些检查机是在构建机删除之后创建的，位于另一个区域。每一项的8项检查都通过。Comparator用时在1小时11分钟到3小时17分钟之间，峰值内存10到14 GB。paranoid内核用时在1小时20分钟到4小时7分钟之间。MonodromyIndependence和EllipticCurveRiemannHypothesis在公开发布的提交上通过了全部检查，没有重新构建。页面写成时，仓库仍停在公开发布的提交上。补丁后的源码，是该提交加上他们自己应用的这两份补丁文件。</p>
+<p>第一次运行发生在12月27日和28日，对象是公开发布的提交。最初的检查机有384 GB。对上述9项挑战，Lean内核复查导出所需的内存超过这个数。comparator运行内核在85分钟后涨到大约355 GB，机器上的保护机制在内存耗尽前把它停掉。日志以错误和退出码1结束。这是该项检查在那台机器上没能完成，不是否决。这些机器上的其他检查已经通过。</p>
+<p>768 GB不够ConjugateEigenformRanks、EquivariantBSDRank、PrescribedSha和KatoMainConjecture。在768 GB机器上，comparator运行Lean内核在两个半小时后涨到大约700 GB，同样被保护机制停掉。这也是没能完成，不是否决。</p>
+<p>1536 GB不够NumberFieldBSD、AbelianVarietyLFunctionNonvanishing、StrongBSD、FCStrongBSD和Sato-Tate。在1536 GB机器上，这是他们当时能用的最大内存，Lean v4.36.0的内核在五个半小时后涨到大约1,460 GB，被保护机制停掉。因此在公开发布的提交上，Lean自己的内核没有在这些机器上完成对这些导出的检查，依赖它的comparator也没有给出结论，paranoid内核同样没有完成。这不是否决：没有任何检查器拒绝这些导出。三个独立内核nanoda、con-leche和con-ron，用几GB内存、在一到二十分钟内接受了这些导出的每一条声明。两项对照挑战的--compare检查也是如此。</p>
+<h2>看这类证明时，把三件事分开</h2>
+<p>读这次更新，可以把三件事分开核对。第一，论文和范围说明声称证明了什么，包括强BSD的首项系数，以及范围说明自己标出的两处限制：Artin扭转的Comparator陈述只给出阶，Kato原来的类还要靠Lean之外的比较。第二，Lean挑战文件写下的陈述是什么。Sutherland写明，机器检查不回答挑战陈述是否等于论文主张。第三，检查跑在哪一个提交上。88项全部通过，但其中9项挑战是在作者两份补丁之后通过的；页面写成时，仓库仍是公开发布的提交。补丁没有改挑战文件，公开提交上的失败则是内核内存不够，不是检查器否决了证明。</p>
+
+<h2>原文</h2>
+<p><em>We made a (belated) merry update to our math repo.</em></p>
+<p>Dan Roberts (@danintheory), 2026-12-27 07:10 UTC
+https://x.com/danintheory/status/2137083755848438014</p>
+<p>We made a (belated) merry update to our math repo.</p>
+<p>https://github.com/openai/math/blob/main/history.md#december-25-2026</p>
+<p>Greg Brockman (@gdb), 2026-12-27 08:52 UTC, quoting Dan Roberts
+https://x.com/gdb/status/2137109245749575957</p>
+<p>proof of the full Birch and Swinnerton-Dyer conjecture, including some related theory development: https://twitter.com/danintheory/status/2137083755848438014</p>
+<h2>openai/math history, December 25, 2026</h2>
+<p>Source: https://github.com/openai/math/blob/main/history.md</p>
+<p><strong>New Results Added</strong></p>
+<p><em>The Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields</em> (<a href="https://github.com/openai/math/blob/main/CONTENTS.md#family-387" rel="noopener noreferrer">family 387</a>). For every abelian variety over a number field, we prove that the leading coefficient of its L-function at 1 is exactly the value predicted by Birch and Swinnerton-Dyer. The order of vanishing equals the Mordell–Weil rank.</p>
+<ul>
+<li><a href="https://github.com/openai/math/blob/main/preprints/Artin-holomorphy-and-positive-interpolation-December-25-2026/paper.pdf" rel="noopener noreferrer">Artin holomorphy and positive interpolation</a></li>
+<li><a href="https://github.com/openai/math/blob/main/preprints/Synthetic-arithmetic-cohomology-I-Construction-and-Riemann-Roch-December-25-2026/paper.pdf" rel="noopener noreferrer">Synthetic arithmetic cohomology I. Construction and Riemann–Roch</a></li>
+<li><a href="https://github.com/openai/math/blob/main/preprints/Synthetic-arithmetic-cohomology-II-Comparison-to-Galois-cohomology-December-25-2026/paper.pdf" rel="noopener noreferrer">Synthetic arithmetic cohomology II. Comparison to Galois cohomology</a></li>
+<li><a href="https://github.com/openai/math/blob/main/preprints/Synthetic-arithmetic-cohomology-III-Periods-heights-and-regulators-December-25-2026/paper.pdf" rel="noopener noreferrer">Synthetic arithmetic cohomology III. Periods, heights and regulators</a></li>
+<li><a href="https://github.com/openai/math/blob/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026/paper.pdf" rel="noopener noreferrer">The strong Birch and Swinnerton-Dyer conjecture for elliptic curves over ℚ</a></li>
+<li><a href="https://github.com/openai/math/blob/main/preprints/Synthetic-arithmetic-cohomology-IV-L-functions-of-abelian-varieties-December-25-2026/paper.pdf" rel="noopener noreferrer">Synthetic arithmetic cohomology IV. L-functions of abelian varieties</a></li>
+<li><a href="https://github.com/openai/math/blob/main/preprints/The-Birch-and-Swinnerton-Dyer-conjecture-for-abelian-varieties-over-number-fields-December-25-2026/paper.pdf" rel="noopener noreferrer">The Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields</a></li>
+<li><a href="https://github.com/openai/math/blob/main/preprints/Artin-twists-and-the-equivariant-Birch-and-Swinnerton-Dyer-conjecture-December-25-2026/paper.pdf" rel="noopener noreferrer">Artin twists and the equivariant Birch and Swinnerton-Dyer conjecture</a></li>
+</ul>
+<p><strong>Fixes</strong></p>
+<p>The finiteness paper has a <a href="https://github.com/openai/math/blob/main/preprints/Finiteness-of-Tate-Shafarevich-groups-of-abelian-varieties-over-number-fields-December-19-2026/README.md#correction-december-25-2026" rel="noopener noreferrer">one-sentence correction</a> to the generator count in the proof of Proposition 18.3 (p. 479). The theorem statement is unchanged.</p>
+<h2>Scope of the Lean formalization, family 387</h2>
+<p>Source: https://github.com/openai/math/blob/main/lean/docs/387.md</p>
+<h1>The Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields</h1>
+<p>The following describes the scope of the Lean formalization related to the accompanying papers listed above.</p>
+<h2>Scope</h2>
+<p>For every abelian variety $A$ over a number field $K$, the Hasse–Weil $L$-function is nonzero for $\mathrm{Re}(s)&gt;1$ and extends holomorphically to a neighborhood of $1$. Its order of vanishing at $1$ is the rank of $A(K)$, and its leading Taylor coefficient is the positive value given by the Birch and Swinnerton-Dyer formula. The numerator is the product of the period, the regulator, the order of the finite Tate–Shafarevich group and the Tamagawa numbers. The denominator is the product of the rational torsion orders of $A$ and its dual.</p>
+<p>For elliptic curves over $\mathbb Q$, Lean proves the formula for any global minimal Weierstrass equation. It also proves the Formal Conjectures formulation, which takes finite generation of the rational points as a hypothesis. Every zero of the completed elliptic $L$-function has real part $1$. All Galois conjugates of a normalized weight-two cuspidal eigenform have the same analytic rank.</p>
+<p>Let $F/K$ be a finite Galois extension with group $G$. For any finite-dimensional complex representation $\tau$ of $G$, the order of the Artin-twisted $L$-function at $1$ equals the dimension of $\mathrm{Hom}<em>G(\tau,A(F)\otimes</em>{\mathbb Z}\mathbb C)$. For irreducible $\tau$ this is its multiplicity in the complexified Mordell–Weil group. This Comparator statement gives the order, not the twisted leading coefficient.</p>
+<p>Lean proves Sato–Tate equidistribution for the normalized Frobenius classes of abelian varieties over number fields. For compatible semisimple $\ell$-adic representations, the abelian parts remain compatible and the connected monodromy groups are isomorphic across primes.</p>
+<p>Every finite abelian $p$-group occurs as the full $p$-primary part of the Tate–Shafarevich group of some abelian variety over $\mathbb Q$. For elliptic curves over $\mathbb Q$, Lean proves the length formula at height-one primes not containing $2$ for zeta classes characterized by their periods. Identifying these with Kato’s original classes uses comparison results outside Lean.</p>
+<table aria-label="数据表格，可横向滚动查看" tabindex="0">
+<thead>
+<tr>
+<th>Result</th>
+<th>Comparator statement</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Strong Birch and Swinnerton-Dyer formula for abelian varieties over number fields</td>
+<td>NumberFieldBSD.lean</td>
+</tr>
+<tr>
+<td>Nonvanishing of the Hasse–Weil $L$-function for $\mathrm{Re}(s)&gt;1$</td>
+<td>AbelianVarietyLFunctionNonvanishing.lean</td>
+</tr>
+<tr>
+<td>Strong Birch and Swinnerton-Dyer formula for elliptic curves over ℚ, using a minimal equation</td>
+<td>StrongBSD.lean</td>
+</tr>
+<tr>
+<td>Strong Birch and Swinnerton-Dyer formula for elliptic curves over ℚ, Formal Conjectures formulation</td>
+<td>FCStrongBSD.lean</td>
+</tr>
+<tr>
+<td>Riemann hypothesis for elliptic curves over ℚ</td>
+<td>EllipticCurveRiemannHypothesis.lean</td>
+</tr>
+<tr>
+<td>Equality of analytic ranks for conjugate weight-two cuspidal eigenforms</td>
+<td>ConjugateEigenformRanks.lean</td>
+</tr>
+<tr>
+<td>Order of vanishing of Artin twists at $s=1$</td>
+<td>EquivariantBSDRank.lean</td>
+</tr>
+<tr>
+<td>Sato–Tate equidistribution for abelian varieties over number fields</td>
+<td>SatoTate.lean</td>
+</tr>
+<tr>
+<td>Independence of $\ell$ for connected monodromy groups and compatibility of abelian parts</td>
+<td>MonodromyIndependence.lean</td>
+</tr>
+<tr>
+<td>Realization of prescribed $p$-primary Tate–Shafarevich groups</td>
+<td>PrescribedSha.lean</td>
+</tr>
+<tr>
+<td>Cyclotomic length formula for zeta classes characterized by their periods, at height-one primes not containing $2$</td>
+<td>KatoMainConjecture.lean</td>
+</tr>
+</tbody>
+</table>
+<h2>Abstract: The strong Birch and Swinnerton-Dyer conjecture for elliptic curves over Q</h2>
+<p>Source: https://github.com/openai/math/blob/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026/paper.pdf</p>
+<p>OpenAI. The manuscript is 192 pages. This is the abstract and Theorem 1.1, not the full paper.</p>
+<p>Abstract. We prove the Birch and Swinnerton-Dyer leading coefficient formula for every elliptic curve E over Q. If E has rank r, take quadratic twists T0, T1 of ranks zero and one. Using exact samples at higher integers, we identify the central value of L(E, s)L(T0, s)^{r-1}/L(T1, s)^r with a relative volume in synthetic arithmetic cohomology. We also prove that the values L(E, m), indexed by Q-isogeny classes and integers m ≥ 2, are algebraically independent over the field of pure periods.</p>
+<p>Theorem 1.1 (Leading coefficient over Q). For every elliptic curve E/Q of Mordell–Weil rank r, the Tate–Shafarevich group Ш(E/Q) is finite, ord_{s=1} L(E, s) = r and</p>
+<p>L^{(r)}(E, 1) / r! = Ω_E Reg_E #Ш(E/Q) ∏_p c_p(E) / (#E(Q)_tors)^2</p>
+<h2>Abstract: The Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields</h2>
+<p>Source: https://github.com/openai/math/blob/main/preprints/The-Birch-and-Swinnerton-Dyer-conjecture-for-abelian-varieties-over-number-fields-December-25-2026/paper.pdf</p>
+<p>OpenAI. The manuscript is 99 pages. This is the abstract and the statement of Theorem 1.1, not the full paper.</p>
+<p>Abstract. We prove the Birch and Swinnerton-Dyer conjecture for every abelian variety over a number field. A volume comparison in synthetic arithmetic cohomology gives the central order and the absolute value of the leading coefficient. For Frobenius traces divided by the square root of the norm, we prove a bound O(X^{1/2+ε}) for smooth sums over good places of norm comparable to X. This gives a holomorphic Euler logarithm on ℜs &gt; 1, also for Artin twists. For the untwisted L-function the logarithm is real on (1, ∞), giving positivity of the leading coefficient.</p>
+<p>Theorem 1.1 (Leading coefficient over a number field). Let A be an abelian variety over a number field K and let r = rank A(K). The Tate–Shafarevich group Ш(A/K) is finite. On the union of ℜs &gt; 1 with a disk about 1, the function L(A/K, s)/(s − 1)^r has a single-valued holomorphic continuation without zeros. In particular the order at 1 is r. We have</p>
+<p>L^{(r)}(A/K, 1) / r! = Ω_K(A) R_K(A) #Ш(A/K) ∏_{v∤∞} c_v(A) / (#A(K)_tors #A∨(K)_tors)</p>
+<h2>Andrew V. Sutherland, independent check</h2>
+<p>Source: https://math.mit.edu/~drew/full-bsd/</p>
+<p>Verification files for Lean proofs of the Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields and related results</p>
+<p>Andrew V. Sutherland</p>
+<p>Page last updated 2026-12-29 06:46 UTC. All 88 checks passed: for 2 challenges on the published commit, for 9 on that commit with two patches from the authors applied.</p>
+<p>OpenAI’s repository openai/math at commit 0364b3e06d1c contains Lean proofs of the results of its scope document 387, stated as eleven comparator challenges (Lean v4.34.1, Mathlib at its tag v4.34.1, axioms propext, Classical.choice, Quot.sound). Below are exports of the proofs: for each challenge, every declaration its theorem depends on, Mathlib and Lean’s library included, in Lean’s ndjson export format. With them anyone can check the proofs without building the 18,097 modules of the proofs. We checked them on separate isolated machines: all 88 checks passed, 8 for each challenge. For 9 of the challenges this holds for the commit with two patches that the authors sent us applied; on the commit as published, Lean’s own kernel could not complete its check of their exports for lack of memory (see below).</p>
+<p>Result: every check passed for all eleven challenges (88 of 88 checks exit 0), for nine of them on the commit with the authors’ two patches applied: for each, comparator, both --compare checks and four more kernels accept the solution export against the challenge built independently on an isolated check machine, with only the axioms propext, Classical.choice and Quot.sound.</p>
+<table aria-label="数据表格，可横向滚动查看" tabindex="0">
+<thead>
+<tr>
+<th>Challenge</th>
+<th>Statement</th>
+<th>Verdict (December 2026)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>NumberFieldBSD.lean</td>
+<td>The Birch and Swinnerton-Dyer conjecture for every abelian variety over a number field: the rank is the order of vanishing of the Hasse–Weil L-function at 1, the Tate–Shafarevich group is finite, and the leading coefficient is given by the BSD formula</td>
+<td>all 8 checks pass 29 Dec 02:31 UTC; commit with the authors’ patches</td>
+</tr>
+<tr>
+<td>AbelianVarietyLFunctionNonvanishing.lean</td>
+<td>The Hasse–Weil L-function of an abelian variety over a number field exists and is nonzero for Re(s) &gt; 1</td>
+<td>all 8 checks pass 29 Dec 01:49 UTC; commit with the authors’ patches</td>
+</tr>
+<tr>
+<td>StrongBSD.lean</td>
+<td>The BSD formula for elliptic curves over ℚ, for any global minimal Weierstrass equation</td>
+<td>all 8 checks pass 29 Dec 02:34 UTC; commit with the authors’ patches</td>
+</tr>
+<tr>
+<td>FCStrongBSD.lean</td>
+<td>The BSD formula for elliptic curves over ℚ, in the formulation of Formal Conjectures</td>
+<td>all 8 checks pass 29 Dec 02:39 UTC; commit with the authors’ patches</td>
+</tr>
+<tr>
+<td>EllipticCurveRiemannHypothesis.lean</td>
+<td>The Riemann hypothesis for elliptic curves over ℚ: every zero of the completed L-function has real part 1</td>
+<td>all 8 checks pass 27 Dec 17:08 UTC; published commit</td>
+</tr>
+<tr>
+<td>ConjugateEigenformRanks.lean</td>
+<td>All Galois conjugates of a normalized weight-two cuspidal eigenform have the same analytic rank</td>
+<td>all 8 checks pass 29 Dec 01:47 UTC; commit with the authors’ patches</td>
+</tr>
+<tr>
+<td>EquivariantBSDRank.lean</td>
+<td>The order of vanishing at s = 1 of the L-function twisted by an Artin representation τ is the dimension of Hom_G(τ, A(F) ⊗ ℂ)</td>
+<td>all 8 checks pass 29 Dec 01:44 UTC; commit with the authors’ patches</td>
+</tr>
+<tr>
+<td>SatoTate.lean</td>
+<td>Sato–Tate equidistribution for abelian varieties over number fields</td>
+<td>all 8 checks pass 29 Dec 00:17 UTC; commit with the authors’ patches</td>
+</tr>
+<tr>
+<td>MonodromyIndependence.lean</td>
+<td>Independence of ℓ for connected monodromy groups, and compatibility of abelian parts</td>
+<td>all 8 checks pass 27 Dec 16:24 UTC; published commit</td>
+</tr>
+<tr>
+<td>PrescribedSha.lean</td>
+<td>Every finite abelian p-group is the p-primary part of the Tate–Shafarevich group of an abelian variety over ℚ</td>
+<td>all 8 checks pass 29 Dec 03:04 UTC; commit with the authors’ patches</td>
+</tr>
+<tr>
+<td>KatoMainConjecture.lean</td>
+<td>The cyclotomic length formula for zeta classes characterized by their periods, at height-one primes not containing 2</td>
+<td>all 8 checks pass 29 Dec 02:58 UTC; commit with the authors’ patches</td>
+</tr>
+</tbody>
+</table>
+<p>The statements checked are those of OpenAI’s challenge files. Whether they say what the scope document and the papers claim is a separate question, which these checks do not answer.</p>
+<p>The size of the proofs: the modules of the repository that the solution modules import, directly or not, on top of Mathlib (and Lean’s library). Code lines are those that are neither blank nor comment. All eleven challenges together (the closures overlap): 18,097 modules, 3,577,472 lines, 2,738,913 code lines.</p>
+<p>con-leche and con-ron of Lean v4.36.0 decline these exports. The check machines first ran the two as bundled with Lean v4.36.0, as in our earlier runs. On all eleven exports both stopped within seconds with exit code 2 and the message declined: in-process model of OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Bundles.Election.Req: reflexive member: the proofs use an inductive type of a kind those versions do not handle, so they give no verdict; this is not a rejection. The versions bundled with Lean v4.37.0-rc2, which were already on each check machine for the --compare checks, do not decline: they are the ones in the table, run on the same machines on the same verified export.</p>
+<h3>The published commit and the authors’ patches</h3>
+<p>For 9 of the eleven challenges, the checks of this page were completed on the commit with two patches from the authors applied, not on the commit as published. On the published commit, Lean’s own kernel could not complete a check of their exports on machines with up to 1.5 TB of memory (the first run, described below), while every other check passed. Checking prefixes of the Sato–Tate export, we found a first declaration at which the kernel’s memory jumps, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Modular.TameImpl.Wq_closed, and reported it to the authors on 28 December. They sent two patches by email the same day: 0001-support-opacity.patch (in BSD/P2/Realization, two definitions go through irreducible_def and two lemmas that were proved by rfl use the generated equations) and 0002-local-field-conversions.patch (Wq_closed and four uses of norm_algebraMap' in BSD/Modular/QuadTwo.lean are proved over a general local field first). They change six files of the solution, 31 lines added and 12 removed, and none of the challenge files: the statements checked are the same, and the challenge exports made on the new check machines have the same sha256 as those of the first run.</p>
+<p>We built the commit with the two patches applied on three new build machines and checked each of the nine exports on a new check machine with 384 GB, created after the build machines had been deleted, in another zone. All eight checks pass on each. Comparator took between 1 h 11 min and 3 h 17 min with a peak of 10 to 14 GB, and the paranoid kernel between 1 h 20 min and 4 h 07 min. The tables on this page show the runs on the patched exports for these nine challenges; MonodromyIndependence and EllipticCurveRiemannHypothesis passed all checks on the published commit and were not built again. When this page was written the repository was still at the published commit: the patched source is that commit plus the two patch files above, applied by us.</p>
+<h3>The first run, on the published commit (27 and 28 December)</h3>
+<p>9 of the challenges needed check machines with more memory. The first check machines had 384 GB. For NumberFieldBSD, AbelianVarietyLFunctionNonvanishing, StrongBSD, FCStrongBSD, ConjugateEigenformRanks, EquivariantBSDRank, SatoTate, PrescribedSha, KatoMainConjecture, Lean’s kernel needs more than that to recheck the export: comparator’s run of the kernel grew to about 355 GB after 85 minutes, and a guard on each machine then stopped it before the machine ran out of memory (comparator’s log then ends with an error and exit code 1; this is a check that could not be completed on that machine, not a rejection). The other checks on those machines had passed.</p>
+<p>768 GB was not enough for ConjugateEigenformRanks, EquivariantBSDRank, PrescribedSha, KatoMainConjecture. On the 768 GB machine, comparator’s run of Lean’s kernel grew to about 700 GB after two and a half hours and was stopped by the guard before the machine ran out of memory; again this is a check that could not be completed there, not a rejection, and the other checks had passed.</p>
+<p>1536 GB was not enough for NumberFieldBSD, AbelianVarietyLFunctionNonvanishing, StrongBSD, FCStrongBSD, SatoTate. On machines with 1536 GB, the largest we can use at present, comparator’s run of Lean’s kernel (v4.36.0) grew to about 1,460 GB after five and a half hours and was stopped by the guard. So on the published commit Lean’s own kernel did not complete a check of these exports on any of these machines, and comparator, which relies on it, gave no verdict; the paranoid kernel did not complete either. This was not a rejection: nothing in the exports was rejected by any checker, and the three independent kernels nanoda, con-leche and con-ron accept every declaration of these exports in one to twenty minutes with a few GB of memory, as do the two --compare checks against the challenge.</p>
+<p><strong>原文链接：</strong><a href="https://x.com/danintheory/status/2137083755848438014">https://x.com/danintheory/status/2137083755848438014</a></p>
+<p><strong>相关链接：</strong><a href="https://github.com/openai/math/blob/main/history.md#december-25-2026">https://github.com/openai/math/blob/main/history.md#december-25-2026</a></p>]]></content:encoded>
+      <qiaomu:versions><![CDATA[{"version": 1, "original": {"title": "We made a (belated) merry update to our math repo.", "url": "https://x.com/danintheory/status/2137083755848438014", "lang": "en", "html": "<h2>We made a (belated) merry update to our math repo.</h2>\n\n<p>Dan Roberts (@danintheory), 2026-12-27 07:10 UTC\nhttps://x.com/danintheory/status/2137083755848438014</p>\n<p>We made a (belated) merry update to our math repo.</p>\n<p>https://github.com/openai/math/blob/main/history.md#december-25-2026</p>\n<p>Greg Brockman (@gdb), 2026-12-27 08:52 UTC, quoting Dan Roberts\nhttps://x.com/gdb/status/2137109245749575957</p>\n<p>proof of the full Birch and Swinnerton-Dyer conjecture, including some related theory development: https://twitter.com/danintheory/status/2137083755848438014</p>\n<h2>openai/math history, December 25, 2026</h2>\n<p>Source: https://github.com/openai/math/blob/main/history.md</p>\n<p><strong>New Results Added</strong></p>\n<p><em>The Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields</em> (<a href=\"https://github.com/openai/math/blob/main/CONTENTS.md#family-387\" rel=\"noopener noreferrer\">family 387</a>). For every abelian variety over a number field, we prove that the leading coefficient of its L-function at 1 is exactly the value predicted by Birch and Swinnerton-Dyer. The order of vanishing equals the Mordell–Weil rank.</p>\n<ul>\n<li><a href=\"https://github.com/openai/math/blob/main/preprints/Artin-holomorphy-and-positive-interpolation-December-25-2026/paper.pdf\" rel=\"noopener noreferrer\">Artin holomorphy and positive interpolation</a></li>\n<li><a href=\"https://github.com/openai/math/blob/main/preprints/Synthetic-arithmetic-cohomology-I-Construction-and-Riemann-Roch-December-25-2026/paper.pdf\" rel=\"noopener noreferrer\">Synthetic arithmetic cohomology I. Construction and Riemann–Roch</a></li>\n<li><a href=\"https://github.com/openai/math/blob/main/preprints/Synthetic-arithmetic-cohomology-II-Comparison-to-Galois-cohomology-December-25-2026/paper.pdf\" rel=\"noopener noreferrer\">Synthetic arithmetic cohomology II. Comparison to Galois cohomology</a></li>\n<li><a href=\"https://github.com/openai/math/blob/main/preprints/Synthetic-arithmetic-cohomology-III-Periods-heights-and-regulators-December-25-2026/paper.pdf\" rel=\"noopener noreferrer\">Synthetic arithmetic cohomology III. Periods, heights and regulators</a></li>\n<li><a href=\"https://github.com/openai/math/blob/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026/paper.pdf\" rel=\"noopener noreferrer\">The strong Birch and Swinnerton-Dyer conjecture for elliptic curves over ℚ</a></li>\n<li><a href=\"https://github.com/openai/math/blob/main/preprints/Synthetic-arithmetic-cohomology-IV-L-functions-of-abelian-varieties-December-25-2026/paper.pdf\" rel=\"noopener noreferrer\">Synthetic arithmetic cohomology IV. L-functions of abelian varieties</a></li>\n<li><a href=\"https://github.com/openai/math/blob/main/preprints/The-Birch-and-Swinnerton-Dyer-conjecture-for-abelian-varieties-over-number-fields-December-25-2026/paper.pdf\" rel=\"noopener noreferrer\">The Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields</a></li>\n<li><a href=\"https://github.com/openai/math/blob/main/preprints/Artin-twists-and-the-equivariant-Birch-and-Swinnerton-Dyer-conjecture-December-25-2026/paper.pdf\" rel=\"noopener noreferrer\">Artin twists and the equivariant Birch and Swinnerton-Dyer conjecture</a></li>\n</ul>\n<p><strong>Fixes</strong></p>\n<p>The finiteness paper has a <a href=\"https://github.com/openai/math/blob/main/preprints/Finiteness-of-Tate-Shafarevich-groups-of-abelian-varieties-over-number-fields-December-19-2026/README.md#correction-december-25-2026\" rel=\"noopener noreferrer\">one-sentence correction</a> to the generator count in the proof of Proposition 18.3 (p. 479). The theorem statement is unchanged.</p>\n<h2>Scope of the Lean formalization, family 387</h2>\n<p>Source: https://github.com/openai/math/blob/main/lean/docs/387.md</p>\n<h1>The Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields</h1>\n<p>The following describes the scope of the Lean formalization related to the accompanying papers listed above.</p>\n<h2>Scope</h2>\n<p>For every abelian variety $A$ over a number field $K$, the Hasse–Weil $L$-function is nonzero for $\\mathrm{Re}(s)&gt;1$ and extends holomorphically to a neighborhood of $1$. Its order of vanishing at $1$ is the rank of $A(K)$, and its leading Taylor coefficient is the positive value given by the Birch and Swinnerton-Dyer formula. The numerator is the product of the period, the regulator, the order of the finite Tate–Shafarevich group and the Tamagawa numbers. The denominator is the product of the rational torsion orders of $A$ and its dual.</p>\n<p>For elliptic curves over $\\mathbb Q$, Lean proves the formula for any global minimal Weierstrass equation. It also proves the Formal Conjectures formulation, which takes finite generation of the rational points as a hypothesis. Every zero of the completed elliptic $L$-function has real part $1$. All Galois conjugates of a normalized weight-two cuspidal eigenform have the same analytic rank.</p>\n<p>Let $F/K$ be a finite Galois extension with group $G$. For any finite-dimensional complex representation $\\tau$ of $G$, the order of the Artin-twisted $L$-function at $1$ equals the dimension of $\\mathrm{Hom}<em>G(\\tau,A(F)\\otimes</em>{\\mathbb Z}\\mathbb C)$. For irreducible $\\tau$ this is its multiplicity in the complexified Mordell–Weil group. This Comparator statement gives the order, not the twisted leading coefficient.</p>\n<p>Lean proves Sato–Tate equidistribution for the normalized Frobenius classes of abelian varieties over number fields. For compatible semisimple $\\ell$-adic representations, the abelian parts remain compatible and the connected monodromy groups are isomorphic across primes.</p>\n<p>Every finite abelian $p$-group occurs as the full $p$-primary part of the Tate–Shafarevich group of some abelian variety over $\\mathbb Q$. For elliptic curves over $\\mathbb Q$, Lean proves the length formula at height-one primes not containing $2$ for zeta classes characterized by their periods. Identifying these with Kato’s original classes uses comparison results outside Lean.</p>\n<table aria-label=\"数据表格，可横向滚动查看\" tabindex=\"0\">\n<thead>\n<tr>\n<th>Result</th>\n<th>Comparator statement</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Strong Birch and Swinnerton-Dyer formula for abelian varieties over number fields</td>\n<td>NumberFieldBSD.lean</td>\n</tr>\n<tr>\n<td>Nonvanishing of the Hasse–Weil $L$-function for $\\mathrm{Re}(s)&gt;1$</td>\n<td>AbelianVarietyLFunctionNonvanishing.lean</td>\n</tr>\n<tr>\n<td>Strong Birch and Swinnerton-Dyer formula for elliptic curves over ℚ, using a minimal equation</td>\n<td>StrongBSD.lean</td>\n</tr>\n<tr>\n<td>Strong Birch and Swinnerton-Dyer formula for elliptic curves over ℚ, Formal Conjectures formulation</td>\n<td>FCStrongBSD.lean</td>\n</tr>\n<tr>\n<td>Riemann hypothesis for elliptic curves over ℚ</td>\n<td>EllipticCurveRiemannHypothesis.lean</td>\n</tr>\n<tr>\n<td>Equality of analytic ranks for conjugate weight-two cuspidal eigenforms</td>\n<td>ConjugateEigenformRanks.lean</td>\n</tr>\n<tr>\n<td>Order of vanishing of Artin twists at $s=1$</td>\n<td>EquivariantBSDRank.lean</td>\n</tr>\n<tr>\n<td>Sato–Tate equidistribution for abelian varieties over number fields</td>\n<td>SatoTate.lean</td>\n</tr>\n<tr>\n<td>Independence of $\\ell$ for connected monodromy groups and compatibility of abelian parts</td>\n<td>MonodromyIndependence.lean</td>\n</tr>\n<tr>\n<td>Realization of prescribed $p$-primary Tate–Shafarevich groups</td>\n<td>PrescribedSha.lean</td>\n</tr>\n<tr>\n<td>Cyclotomic length formula for zeta classes characterized by their periods, at height-one primes not containing $2$</td>\n<td>KatoMainConjecture.lean</td>\n</tr>\n</tbody>\n</table>\n<h2>Abstract: The strong Birch and Swinnerton-Dyer conjecture for elliptic curves over Q</h2>\n<p>Source: https://github.com/openai/math/blob/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026/paper.pdf</p>\n<p>OpenAI. The manuscript is 192 pages. This is the abstract and Theorem 1.1, not the full paper.</p>\n<p>Abstract. We prove the Birch and Swinnerton-Dyer leading coefficient formula for every elliptic curve E over Q. If E has rank r, take quadratic twists T0, T1 of ranks zero and one. Using exact samples at higher integers, we identify the central value of L(E, s)L(T0, s)^{r-1}/L(T1, s)^r with a relative volume in synthetic arithmetic cohomology. We also prove that the values L(E, m), indexed by Q-isogeny classes and integers m ≥ 2, are algebraically independent over the field of pure periods.</p>\n<p>Theorem 1.1 (Leading coefficient over Q). For every elliptic curve E/Q of Mordell–Weil rank r, the Tate–Shafarevich group Ш(E/Q) is finite, ord_{s=1} L(E, s) = r and</p>\n<p>L^{(r)}(E, 1) / r! = Ω_E Reg_E #Ш(E/Q) ∏_p c_p(E) / (#E(Q)_tors)^2</p>\n<h2>Abstract: The Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields</h2>\n<p>Source: https://github.com/openai/math/blob/main/preprints/The-Birch-and-Swinnerton-Dyer-conjecture-for-abelian-varieties-over-number-fields-December-25-2026/paper.pdf</p>\n<p>OpenAI. The manuscript is 99 pages. This is the abstract and the statement of Theorem 1.1, not the full paper.</p>\n<p>Abstract. We prove the Birch and Swinnerton-Dyer conjecture for every abelian variety over a number field. A volume comparison in synthetic arithmetic cohomology gives the central order and the absolute value of the leading coefficient. For Frobenius traces divided by the square root of the norm, we prove a bound O(X^{1/2+ε}) for smooth sums over good places of norm comparable to X. This gives a holomorphic Euler logarithm on ℜs &gt; 1, also for Artin twists. For the untwisted L-function the logarithm is real on (1, ∞), giving positivity of the leading coefficient.</p>\n<p>Theorem 1.1 (Leading coefficient over a number field). Let A be an abelian variety over a number field K and let r = rank A(K). The Tate–Shafarevich group Ш(A/K) is finite. On the union of ℜs &gt; 1 with a disk about 1, the function L(A/K, s)/(s − 1)^r has a single-valued holomorphic continuation without zeros. In particular the order at 1 is r. We have</p>\n<p>L^{(r)}(A/K, 1) / r! = Ω_K(A) R_K(A) #Ш(A/K) ∏_{v∤∞} c_v(A) / (#A(K)_tors #A∨(K)_tors)</p>\n<h2>Andrew V. Sutherland, independent check</h2>\n<p>Source: https://math.mit.edu/~drew/full-bsd/</p>\n<p>Verification files for Lean proofs of the Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields and related results</p>\n<p>Andrew V. Sutherland</p>\n<p>Page last updated 2026-12-29 06:46 UTC. All 88 checks passed: for 2 challenges on the published commit, for 9 on that commit with two patches from the authors applied.</p>\n<p>OpenAI’s repository openai/math at commit 0364b3e06d1c contains Lean proofs of the results of its scope document 387, stated as eleven comparator challenges (Lean v4.34.1, Mathlib at its tag v4.34.1, axioms propext, Classical.choice, Quot.sound). Below are exports of the proofs: for each challenge, every declaration its theorem depends on, Mathlib and Lean’s library included, in Lean’s ndjson export format. With them anyone can check the proofs without building the 18,097 modules of the proofs. We checked them on separate isolated machines: all 88 checks passed, 8 for each challenge. For 9 of the challenges this holds for the commit with two patches that the authors sent us applied; on the commit as published, Lean’s own kernel could not complete its check of their exports for lack of memory (see below).</p>\n<p>Result: every check passed for all eleven challenges (88 of 88 checks exit 0), for nine of them on the commit with the authors’ two patches applied: for each, comparator, both --compare checks and four more kernels accept the solution export against the challenge built independently on an isolated check machine, with only the axioms propext, Classical.choice and Quot.sound.</p>\n<table aria-label=\"数据表格，可横向滚动查看\" tabindex=\"0\">\n<thead>\n<tr>\n<th>Challenge</th>\n<th>Statement</th>\n<th>Verdict (December 2026)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>NumberFieldBSD.lean</td>\n<td>The Birch and Swinnerton-Dyer conjecture for every abelian variety over a number field: the rank is the order of vanishing of the Hasse–Weil L-function at 1, the Tate–Shafarevich group is finite, and the leading coefficient is given by the BSD formula</td>\n<td>all 8 checks pass 29 Dec 02:31 UTC; commit with the authors’ patches</td>\n</tr>\n<tr>\n<td>AbelianVarietyLFunctionNonvanishing.lean</td>\n<td>The Hasse–Weil L-function of an abelian variety over a number field exists and is nonzero for Re(s) &gt; 1</td>\n<td>all 8 checks pass 29 Dec 01:49 UTC; commit with the authors’ patches</td>\n</tr>\n<tr>\n<td>StrongBSD.lean</td>\n<td>The BSD formula for elliptic curves over ℚ, for any global minimal Weierstrass equation</td>\n<td>all 8 checks pass 29 Dec 02:34 UTC; commit with the authors’ patches</td>\n</tr>\n<tr>\n<td>FCStrongBSD.lean</td>\n<td>The BSD formula for elliptic curves over ℚ, in the formulation of Formal Conjectures</td>\n<td>all 8 checks pass 29 Dec 02:39 UTC; commit with the authors’ patches</td>\n</tr>\n<tr>\n<td>EllipticCurveRiemannHypothesis.lean</td>\n<td>The Riemann hypothesis for elliptic curves over ℚ: every zero of the completed L-function has real part 1</td>\n<td>all 8 checks pass 27 Dec 17:08 UTC; published commit</td>\n</tr>\n<tr>\n<td>ConjugateEigenformRanks.lean</td>\n<td>All Galois conjugates of a normalized weight-two cuspidal eigenform have the same analytic rank</td>\n<td>all 8 checks pass 29 Dec 01:47 UTC; commit with the authors’ patches</td>\n</tr>\n<tr>\n<td>EquivariantBSDRank.lean</td>\n<td>The order of vanishing at s = 1 of the L-function twisted by an Artin representation τ is the dimension of Hom_G(τ, A(F) ⊗ ℂ)</td>\n<td>all 8 checks pass 29 Dec 01:44 UTC; commit with the authors’ patches</td>\n</tr>\n<tr>\n<td>SatoTate.lean</td>\n<td>Sato–Tate equidistribution for abelian varieties over number fields</td>\n<td>all 8 checks pass 29 Dec 00:17 UTC; commit with the authors’ patches</td>\n</tr>\n<tr>\n<td>MonodromyIndependence.lean</td>\n<td>Independence of ℓ for connected monodromy groups, and compatibility of abelian parts</td>\n<td>all 8 checks pass 27 Dec 16:24 UTC; published commit</td>\n</tr>\n<tr>\n<td>PrescribedSha.lean</td>\n<td>Every finite abelian p-group is the p-primary part of the Tate–Shafarevich group of an abelian variety over ℚ</td>\n<td>all 8 checks pass 29 Dec 03:04 UTC; commit with the authors’ patches</td>\n</tr>\n<tr>\n<td>KatoMainConjecture.lean</td>\n<td>The cyclotomic length formula for zeta classes characterized by their periods, at height-one primes not containing 2</td>\n<td>all 8 checks pass 29 Dec 02:58 UTC; commit with the authors’ patches</td>\n</tr>\n</tbody>\n</table>\n<p>The statements checked are those of OpenAI’s challenge files. Whether they say what the scope document and the papers claim is a separate question, which these checks do not answer.</p>\n<p>The size of the proofs: the modules of the repository that the solution modules import, directly or not, on top of Mathlib (and Lean’s library). Code lines are those that are neither blank nor comment. All eleven challenges together (the closures overlap): 18,097 modules, 3,577,472 lines, 2,738,913 code lines.</p>\n<p>con-leche and con-ron of Lean v4.36.0 decline these exports. The check machines first ran the two as bundled with Lean v4.36.0, as in our earlier runs. On all eleven exports both stopped within seconds with exit code 2 and the message declined: in-process model of OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Bundles.Election.Req: reflexive member: the proofs use an inductive type of a kind those versions do not handle, so they give no verdict; this is not a rejection. The versions bundled with Lean v4.37.0-rc2, which were already on each check machine for the --compare checks, do not decline: they are the ones in the table, run on the same machines on the same verified export.</p>\n<h3>The published commit and the authors’ patches</h3>\n<p>For 9 of the eleven challenges, the checks of this page were completed on the commit with two patches from the authors applied, not on the commit as published. On the published commit, Lean’s own kernel could not complete a check of their exports on machines with up to 1.5 TB of memory (the first run, described below), while every other check passed. Checking prefixes of the Sato–Tate export, we found a first declaration at which the kernel’s memory jumps, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Modular.TameImpl.Wq_closed, and reported it to the authors on 28 December. They sent two patches by email the same day: 0001-support-opacity.patch (in BSD/P2/Realization, two definitions go through irreducible_def and two lemmas that were proved by rfl use the generated equations) and 0002-local-field-conversions.patch (Wq_closed and four uses of norm_algebraMap' in BSD/Modular/QuadTwo.lean are proved over a general local field first). They change six files of the solution, 31 lines added and 12 removed, and none of the challenge files: the statements checked are the same, and the challenge exports made on the new check machines have the same sha256 as those of the first run.</p>\n<p>We built the commit with the two patches applied on three new build machines and checked each of the nine exports on a new check machine with 384 GB, created after the build machines had been deleted, in another zone. All eight checks pass on each. Comparator took between 1 h 11 min and 3 h 17 min with a peak of 10 to 14 GB, and the paranoid kernel between 1 h 20 min and 4 h 07 min. The tables on this page show the runs on the patched exports for these nine challenges; MonodromyIndependence and EllipticCurveRiemannHypothesis passed all checks on the published commit and were not built again. When this page was written the repository was still at the published commit: the patched source is that commit plus the two patch files above, applied by us.</p>\n<h3>The first run, on the published commit (27 and 28 December)</h3>\n<p>9 of the challenges needed check machines with more memory. The first check machines had 384 GB. For NumberFieldBSD, AbelianVarietyLFunctionNonvanishing, StrongBSD, FCStrongBSD, ConjugateEigenformRanks, EquivariantBSDRank, SatoTate, PrescribedSha, KatoMainConjecture, Lean’s kernel needs more than that to recheck the export: comparator’s run of the kernel grew to about 355 GB after 85 minutes, and a guard on each machine then stopped it before the machine ran out of memory (comparator’s log then ends with an error and exit code 1; this is a check that could not be completed on that machine, not a rejection). The other checks on those machines had passed.</p>\n<p>768 GB was not enough for ConjugateEigenformRanks, EquivariantBSDRank, PrescribedSha, KatoMainConjecture. On the 768 GB machine, comparator’s run of Lean’s kernel grew to about 700 GB after two and a half hours and was stopped by the guard before the machine ran out of memory; again this is a check that could not be completed there, not a rejection, and the other checks had passed.</p>\n<p>1536 GB was not enough for NumberFieldBSD, AbelianVarietyLFunctionNonvanishing, StrongBSD, FCStrongBSD, SatoTate. On machines with 1536 GB, the largest we can use at present, comparator’s run of Lean’s kernel (v4.36.0) grew to about 1,460 GB after five and a half hours and was stopped by the guard. So on the published commit Lean’s own kernel did not complete a check of these exports on any of these machines, and comparator, which relies on it, gave no verdict; the paranoid kernel did not complete either. This was not a rejection: nothing in the exports was rejected by any checker, and the three independent kernels nanoda, con-leche and con-ron accept every declaration of these exports in one to twenty minutes with a few GB of memory, as do the two --compare checks against the challenge.</p>\n<p>原文链接：<a href=\"https://x.com/danintheory/status/2137083755848438014\">https://x.com/danintheory/status/2137083755848438014</a></p>\n<p>相关链接：<a href=\"https://github.com/openai/math/blob/main/history.md#december-25-2026\">https://github.com/openai/math/blob/main/history.md#december-25-2026</a></p>"}, "rewrite": {"title": "上次只证明了秩相等，这次OpenAI补上BSD首项系数；88项检查通过，其中9项用了作者补丁", "markdown": "12月19日，OpenAI放出的BSD结果证明的是秩相等：椭圆曲线有理点群的秩，等于对应L函数在s=1处的零点阶数。当时的报道写明，更强的首项系数公式仍是进一步的猜想。\n\n12月27日07:10 UTC，OpenAI科学家Dan Roberts发帖说，数学仓库做了一次迟到的节日更新，并链到仓库历史里12月25日那一节。一个多小时后，OpenAI总裁Greg Brockman引用这条帖子，称之为完整的Birch和Swinnerton-Dyer猜想的证明，并提到相关理论发展。Dan Roberts的简介写明他是OpenAI科学家。下面的数学陈述来自仓库说明和两篇手稿的摘要，独立检查来自MIT数学家Andrew Sutherland的页面。\n\n## 这次补上的是首项系数\n\n仓库历史把这批结果记在12月25日，归为第387族。说明写道：对每个数域上的阿贝尔簇，其L函数在1处的首项系数，正好等于Birch和Swinnerton-Dyer公式预测的值。零点阶数等于Mordell-Weil秩。\n\n同一天新增了八篇手稿：\n\n- Artin holomorphy and positive interpolation\n- Synthetic arithmetic cohomology I. Construction and Riemann-Roch\n- Synthetic arithmetic cohomology II. Comparison to Galois cohomology\n- Synthetic arithmetic cohomology III. Periods, heights and regulators\n- The strong Birch and Swinnerton-Dyer conjecture for elliptic curves over ℚ\n- Synthetic arithmetic cohomology IV. L-functions of abelian varieties\n- The Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields\n- Artin twists and the equivariant Birch and Swinnerton-Dyer conjecture\n\n同一天还有一处修正。有限性论文对第18.3命题证明里的生成元计数做了一句话更正，位置在第479页。定理陈述没有改。\n\n关于有理数域上椭圆曲线的那篇手稿有192页，署名OpenAI。摘要说，他们对每一条定义在Q上的椭圆曲线E，证明了BSD首项系数公式。若E的秩为r，就取秩分别为0和1的二次扭转T0、T1。借助更高整数处的精确取样，他们把L(E, s)L(T0, s)的r-1次方除以L(T1, s)的r次方，在中心处的值，认同为综合算术上同调里的一个相对体积。摘要还证明：按Q上的同源类和整数m≥2来编号的那些值L(E, m)，在纯周期域上代数无关。\n\n这篇手稿的定理1.1写道：对每一条Mordell-Weil秩为r的椭圆曲线E/Q，Tate-Shafarevich群Ш(E/Q)有限，L(E, s)在s=1处的阶等于r，并且\n\nL的r阶导数在1处的值除以r的阶乘，等于Ω_E、Reg_E、#Ш(E/Q)与各个c_p(E)的乘积，再除以(#E(Q)tors)的平方。\n\n关于数域上阿贝尔簇的手稿有99页。摘要说，他们对每个数域上的阿贝尔簇证明了BSD猜想。综合算术上同调里的体积比较，给出中心阶，以及首项系数的绝对值。对除以范数平方根之后的Frobenius迹，他们证明：在范数与X相当的好处所上，光滑和有上界O(X的1/2+ε次方)。由此得到ℜs>1上的全纯Euler对数，Artin扭转也适用。对未扭转的L函数，这个对数在(1, ∞)上是实的，从而得到首项系数为正。\n\n## 形式化范围里，有两处自己划了界\n\n第387族的范围说明，对应上面这八篇手稿。\n\n对每个数域K上的阿贝尔簇A，Hasse-Weil L函数在Re(s)>1时不为零，并能全纯延拓到1的一个邻域。它在1处的消失阶等于A(K)的秩，首项泰勒系数是BSD公式给出的正值。分子是周期、regulator、有限Tate-Shafarevich群的阶，以及Tamagawa数的乘积。分母是A及其对偶的有理挠点阶的乘积。\n\n对Q上的椭圆曲线，Lean证明了任意整体极小Weierstrass方程下的公式。它也证明了Formal Conjectures的表述，这一表述把有理点有限生成当作假设。完成化之后的椭圆L函数，每个零点的实部都是1。一个正规化的权2尖点特征形式，它的所有Galois共轭具有相同的解析秩。\n\n设F/K是有限Galois扩张，群为G。对G的任意有限维复表示τ，Artin扭转后的L函数在1处的消失阶，等于Hom_G(τ, A(F)⊗Z C)的维数。若τ不可约，这个维数就是它在复化Mordell-Weil群中的重数。**这条Comparator陈述给出的是阶，不是扭转后的首项系数。**\n\nLean还证明了数域上阿贝尔簇的正规化Frobenius类满足Sato-Tate等分布。对相容的半单ℓ进表示，阿贝尔部分保持相容，连通单值群在不同素数之间同构。\n\n每个有限阿贝尔p群，都会作为某个Q上阿贝尔簇的Tate-Shafarevich群的完整p准素部分出现。对Q上的椭圆曲线，Lean证明了这样一个长度公式：针对由周期刻画的zeta类，在不含2的高度1素点处成立。**要把这些类认同为Kato原来的类，需要用到Lean之外的比较结果。**\n\n范围说明列出十一项Comparator挑战，包括数域上阿贝尔簇的强BSD公式、Hasse-Weil L函数在Re(s)>1上不消失、极小方程下的强BSD、Formal Conjectures表述下的强BSD、Q上椭圆曲线的黎曼假设、共轭特征形式的解析秩相等、Artin扭转在s=1处的消失阶、Sato-Tate等分布、连通单值群对ℓ的独立性、指定的p准素Tate-Shafarevich群，以及由周期刻画的zeta类的分圆长度公式。\n\n## 88项检查全部通过，其中9项用了作者补丁\n\nAndrew Sutherland的页面最后更新于2026年12月29日06:46 UTC。他写道，88项检查全部通过：其中2项挑战是在公开发布的提交上通过的，另外9项是在该提交加上作者提供的两份补丁之后通过的。\n\n他检查的是openai/math的提交0364b3e06d1c。范围文件387里的结果，被写成十一项comparator挑战。使用的是Lean v4.34.1，Mathlib为其标签v4.34.1，公理是propext、Classical.choice和Quot.sound。每项挑战导出其定理所依赖的全部声明，包括Mathlib和Lean库，格式是Lean的ndjson。有了这些导出，不必构建证明所用的18,097个模块，也可以检查证明。检查在彼此隔离的机器上完成。88项全部通过，每项挑战8项检查。对其中9项挑战，这是在加上作者寄来的两份补丁之后成立的。在公开发布的提交上，Lean自己的内核因为内存不足，没能完成对这些导出的检查。\n\n他的结论是：十一项挑战的每一项检查都通过，88项退出码都是0，其中9项是在加上作者两份补丁的提交上通过的。对每一项，comparator、两项--compare检查和另外四个内核，都接受了解的导出，并与在隔离检查机上独立构建的挑战相对照，所用公理只有上述三个。\n\n| 挑战 | 陈述 | 结果 |\n| --- | --- | --- |\n| NumberFieldBSD.lean | 每个数域上阿贝尔簇的BSD猜想：秩等于Hasse-Weil L函数在1处的消失阶，Tate-Shafarevich群有限，首项系数由BSD公式给出 | 8项检查于12月29日02:31 UTC全部通过；作者补丁后的提交 |\n| AbelianVarietyLFunctionNonvanishing.lean | 数域上阿贝尔簇的Hasse-Weil L函数存在，且在Re(s)>1时不为零 | 8项检查于12月29日01:49 UTC全部通过；作者补丁后的提交 |\n| StrongBSD.lean | Q上椭圆曲线的BSD公式，适用于任意整体极小Weierstrass方程 | 8项检查于12月29日02:34 UTC全部通过；作者补丁后的提交 |\n| FCStrongBSD.lean | Q上椭圆曲线的BSD公式，采用Formal Conjectures的表述 | 8项检查于12月29日02:39 UTC全部通过；作者补丁后的提交 |\n| EllipticCurveRiemannHypothesis.lean | Q上椭圆曲线的黎曼假设：完成化L函数的每个零点实部为1 | 8项检查于12月27日17:08 UTC全部通过；公开发布的提交 |\n| ConjugateEigenformRanks.lean | 正规化权2尖点特征形式的所有Galois共轭具有相同解析秩 | 8项检查于12月29日01:47 UTC全部通过；作者补丁后的提交 |\n| EquivariantBSDRank.lean | 经Artin表示τ扭转的L函数在s=1处的消失阶，等于Hom_G(τ, A(F)⊗C)的维数 | 8项检查于12月29日01:44 UTC全部通过；作者补丁后的提交 |\n| SatoTate.lean | 数域上阿贝尔簇的Sato-Tate等分布 | 8项检查于12月29日00:17 UTC全部通过；作者补丁后的提交 |\n| MonodromyIndependence.lean | 连通单值群对ℓ的独立性，以及阿贝尔部分的相容性 | 8项检查于12月27日16:24 UTC全部通过；公开发布的提交 |\n| PrescribedSha.lean | 每个有限阿贝尔p群，都是某个Q上阿贝尔簇的Tate-Shafarevich群的p准素部分 | 8项检查于12月29日03:04 UTC全部通过；作者补丁后的提交 |\n| KatoMainConjecture.lean | 由周期刻画的zeta类的分圆长度公式，适用于不含2的高度1素点 | 8项检查于12月29日02:58 UTC全部通过；作者补丁后的提交 |\n\n**被检查的陈述，是OpenAI挑战文件里的陈述。这些陈述是否说出了范围文件和论文所声称的内容，是另一个问题，这些检查并不回答。**\n\n十一项挑战合在一起，闭包有重叠，共18,097个模块、3,577,472行，其中代码行2,738,913行。代码行指既非空行也非注释的行。\n\nLean v4.36.0自带的con-leche和con-ron拒绝处理这些导出。十一项导出上，两者都在几秒内以退出码2停止，并给出declined信息。原因是证明用到了这些版本不处理的一类归纳类型，所以它们没有给出结论。这不是一次否决。检查机上为--compare准备的Lean v4.37.0-rc2所带版本不会这样拒绝，表中用的是这些版本，跑在同一台机器、同一份已核对的导出上。\n\n## 公开发布的提交，卡在内核内存上\n\n十一项挑战里有9项，页面上的检查是在加上作者两份补丁的提交上完成的，不是在公开发布的提交上。在公开发布的提交上，Lean自己的内核在最高1.5 TB内存的机器上，也没能完成对这些导出的检查。其他检查则都通过了。\n\n检查Sato-Tate导出的前缀时，他们找到内核内存开始跳升的第一个声明：OAI.NumberTheory.BirchSwinnertonDyer.BSD.Modular.TameImpl.Wq_closed。12月28日，他们把这一点报告给作者。作者当天用电子邮件发来两份补丁。\n\n0001-support-opacity.patch作用在BSD/P2/Realization：两个定义改为经过irreducible_def，两条原先用rfl证明的引理改为使用生成的方程。0002-local-field-conversions.patch则让Wq_closed，以及BSD/Modular/QuadTwo.lean里四处norm_algebraMap'的使用，先在一般局部域上证明。\n\n两份补丁改了解的六个文件，增加31行，删除12行，没有改任何挑战文件。被检查的陈述保持不变。新检查机上做出的挑战导出，sha256与第一次运行相同。\n\n他们在三台新的构建机上构建了加上这两份补丁的提交，并在384 GB的新检查机上检查这9项导出。这些检查机是在构建机删除之后创建的，位于另一个区域。每一项的8项检查都通过。Comparator用时在1小时11分钟到3小时17分钟之间，峰值内存10到14 GB。paranoid内核用时在1小时20分钟到4小时7分钟之间。MonodromyIndependence和EllipticCurveRiemannHypothesis在公开发布的提交上通过了全部检查，没有重新构建。页面写成时，仓库仍停在公开发布的提交上。补丁后的源码，是该提交加上他们自己应用的这两份补丁文件。\n\n第一次运行发生在12月27日和28日，对象是公开发布的提交。最初的检查机有384 GB。对上述9项挑战，Lean内核复查导出所需的内存超过这个数。comparator运行内核在85分钟后涨到大约355 GB，机器上的保护机制在内存耗尽前把它停掉。日志以错误和退出码1结束。这是该项检查在那台机器上没能完成，不是否决。这些机器上的其他检查已经通过。\n\n768 GB不够ConjugateEigenformRanks、EquivariantBSDRank、PrescribedSha和KatoMainConjecture。在768 GB机器上，comparator运行Lean内核在两个半小时后涨到大约700 GB，同样被保护机制停掉。这也是没能完成，不是否决。\n\n1536 GB不够NumberFieldBSD、AbelianVarietyLFunctionNonvanishing、StrongBSD、FCStrongBSD和Sato-Tate。在1536 GB机器上，这是他们当时能用的最大内存，Lean v4.36.0的内核在五个半小时后涨到大约1,460 GB，被保护机制停掉。因此在公开发布的提交上，Lean自己的内核没有在这些机器上完成对这些导出的检查，依赖它的comparator也没有给出结论，paranoid内核同样没有完成。这不是否决：没有任何检查器拒绝这些导出。三个独立内核nanoda、con-leche和con-ron，用几GB内存、在一到二十分钟内接受了这些导出的每一条声明。两项对照挑战的--compare检查也是如此。\n\n## 看这类证明时，把三件事分开\n\n读这次更新，可以把三件事分开核对。第一，论文和范围说明声称证明了什么，包括强BSD的首项系数，以及范围说明自己标出的两处限制：Artin扭转的Comparator陈述只给出阶，Kato原来的类还要靠Lean之外的比较。第二，Lean挑战文件写下的陈述是什么。Sutherland写明，机器检查不回答挑战陈述是否等于论文主张。第三，检查跑在哪一个提交上。88项全部通过，但其中9项挑战是在作者两份补丁之后通过的；页面写成时，仓库仍是公开发布的提交。补丁没有改挑战文件，公开提交上的失败则是内核内存不够，不是检查器否决了证明。\n", "html": "<p>12月19日，OpenAI放出的BSD结果证明的是秩相等：椭圆曲线有理点群的秩，等于对应L函数在s=1处的零点阶数。当时的报道写明，更强的首项系数公式仍是进一步的猜想。</p>\n<p>12月27日07:10 UTC，OpenAI科学家Dan Roberts发帖说，数学仓库做了一次迟到的节日更新，并链到仓库历史里12月25日那一节。一个多小时后，OpenAI总裁Greg Brockman引用这条帖子，称之为完整的Birch和Swinnerton-Dyer猜想的证明，并提到相关理论发展。Dan Roberts的简介写明他是OpenAI科学家。下面的数学陈述来自仓库说明和两篇手稿的摘要，独立检查来自MIT数学家Andrew Sutherland的页面。</p>\n<h2>这次补上的是首项系数</h2>\n<p>仓库历史把这批结果记在12月25日，归为第387族。说明写道：对每个数域上的阿贝尔簇，其L函数在1处的首项系数，正好等于Birch和Swinnerton-Dyer公式预测的值。零点阶数等于Mordell-Weil秩。</p>\n<p>同一天新增了八篇手稿：</p>\n<ul>\n<li>Artin holomorphy and positive interpolation</li>\n<li>Synthetic arithmetic cohomology I. Construction and Riemann-Roch</li>\n<li>Synthetic arithmetic cohomology II. Comparison to Galois cohomology</li>\n<li>Synthetic arithmetic cohomology III. Periods, heights and regulators</li>\n<li>The strong Birch and Swinnerton-Dyer conjecture for elliptic curves over ℚ</li>\n<li>Synthetic arithmetic cohomology IV. L-functions of abelian varieties</li>\n<li>The Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields</li>\n<li>Artin twists and the equivariant Birch and Swinnerton-Dyer conjecture</li>\n</ul>\n<p>同一天还有一处修正。有限性论文对第18.3命题证明里的生成元计数做了一句话更正，位置在第479页。定理陈述没有改。</p>\n<p>关于有理数域上椭圆曲线的那篇手稿有192页，署名OpenAI。摘要说，他们对每一条定义在Q上的椭圆曲线E，证明了BSD首项系数公式。若E的秩为r，就取秩分别为0和1的二次扭转T0、T1。借助更高整数处的精确取样，他们把L(E, s)L(T0, s)的r-1次方除以L(T1, s)的r次方，在中心处的值，认同为综合算术上同调里的一个相对体积。摘要还证明：按Q上的同源类和整数m≥2来编号的那些值L(E, m)，在纯周期域上代数无关。</p>\n<p>这篇手稿的定理1.1写道：对每一条Mordell-Weil秩为r的椭圆曲线E/Q，Tate-Shafarevich群Ш(E/Q)有限，L(E, s)在s=1处的阶等于r，并且</p>\n<p>L的r阶导数在1处的值除以r的阶乘，等于Ω_E、Reg_E、#Ш(E/Q)与各个c_p(E)的乘积，再除以(#E(Q)tors)的平方。</p>\n<p>关于数域上阿贝尔簇的手稿有99页。摘要说，他们对每个数域上的阿贝尔簇证明了BSD猜想。综合算术上同调里的体积比较，给出中心阶，以及首项系数的绝对值。对除以范数平方根之后的Frobenius迹，他们证明：在范数与X相当的好处所上，光滑和有上界O(X的1/2+ε次方)。由此得到ℜs&gt;1上的全纯Euler对数，Artin扭转也适用。对未扭转的L函数，这个对数在(1, ∞)上是实的，从而得到首项系数为正。</p>\n<h2>形式化范围里，有两处自己划了界</h2>\n<p>第387族的范围说明，对应上面这八篇手稿。</p>\n<p>对每个数域K上的阿贝尔簇A，Hasse-Weil L函数在Re(s)&gt;1时不为零，并能全纯延拓到1的一个邻域。它在1处的消失阶等于A(K)的秩，首项泰勒系数是BSD公式给出的正值。分子是周期、regulator、有限Tate-Shafarevich群的阶，以及Tamagawa数的乘积。分母是A及其对偶的有理挠点阶的乘积。</p>\n<p>对Q上的椭圆曲线，Lean证明了任意整体极小Weierstrass方程下的公式。它也证明了Formal Conjectures的表述，这一表述把有理点有限生成当作假设。完成化之后的椭圆L函数，每个零点的实部都是1。一个正规化的权2尖点特征形式，它的所有Galois共轭具有相同的解析秩。</p>\n<p>设F/K是有限Galois扩张，群为G。对G的任意有限维复表示τ，Artin扭转后的L函数在1处的消失阶，等于Hom_G(τ, A(F)⊗Z C)的维数。若τ不可约，这个维数就是它在复化Mordell-Weil群中的重数。<strong>这条Comparator陈述给出的是阶，不是扭转后的首项系数。</strong></p>\n<p>Lean还证明了数域上阿贝尔簇的正规化Frobenius类满足Sato-Tate等分布。对相容的半单ℓ进表示，阿贝尔部分保持相容，连通单值群在不同素数之间同构。</p>\n<p>每个有限阿贝尔p群，都会作为某个Q上阿贝尔簇的Tate-Shafarevich群的完整p准素部分出现。对Q上的椭圆曲线，Lean证明了这样一个长度公式：针对由周期刻画的zeta类，在不含2的高度1素点处成立。<strong>要把这些类认同为Kato原来的类，需要用到Lean之外的比较结果。</strong></p>\n<p>范围说明列出十一项Comparator挑战，包括数域上阿贝尔簇的强BSD公式、Hasse-Weil L函数在Re(s)&gt;1上不消失、极小方程下的强BSD、Formal Conjectures表述下的强BSD、Q上椭圆曲线的黎曼假设、共轭特征形式的解析秩相等、Artin扭转在s=1处的消失阶、Sato-Tate等分布、连通单值群对ℓ的独立性、指定的p准素Tate-Shafarevich群，以及由周期刻画的zeta类的分圆长度公式。</p>\n<h2>88项检查全部通过，其中9项用了作者补丁</h2>\n<p>Andrew Sutherland的页面最后更新于2026年12月29日06:46 UTC。他写道，88项检查全部通过：其中2项挑战是在公开发布的提交上通过的，另外9项是在该提交加上作者提供的两份补丁之后通过的。</p>\n<p>他检查的是openai/math的提交0364b3e06d1c。范围文件387里的结果，被写成十一项comparator挑战。使用的是Lean v4.34.1，Mathlib为其标签v4.34.1，公理是propext、Classical.choice和Quot.sound。每项挑战导出其定理所依赖的全部声明，包括Mathlib和Lean库，格式是Lean的ndjson。有了这些导出，不必构建证明所用的18,097个模块，也可以检查证明。检查在彼此隔离的机器上完成。88项全部通过，每项挑战8项检查。对其中9项挑战，这是在加上作者寄来的两份补丁之后成立的。在公开发布的提交上，Lean自己的内核因为内存不足，没能完成对这些导出的检查。</p>\n<p>他的结论是：十一项挑战的每一项检查都通过，88项退出码都是0，其中9项是在加上作者两份补丁的提交上通过的。对每一项，comparator、两项--compare检查和另外四个内核，都接受了解的导出，并与在隔离检查机上独立构建的挑战相对照，所用公理只有上述三个。</p>\n<table aria-label=\"数据表格，可横向滚动查看\" tabindex=\"0\">\n<thead>\n<tr>\n<th>挑战</th>\n<th>陈述</th>\n<th>结果</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>NumberFieldBSD.lean</td>\n<td>每个数域上阿贝尔簇的BSD猜想：秩等于Hasse-Weil L函数在1处的消失阶，Tate-Shafarevich群有限，首项系数由BSD公式给出</td>\n<td>8项检查于12月29日02:31 UTC全部通过；作者补丁后的提交</td>\n</tr>\n<tr>\n<td>AbelianVarietyLFunctionNonvanishing.lean</td>\n<td>数域上阿贝尔簇的Hasse-Weil L函数存在，且在Re(s)&gt;1时不为零</td>\n<td>8项检查于12月29日01:49 UTC全部通过；作者补丁后的提交</td>\n</tr>\n<tr>\n<td>StrongBSD.lean</td>\n<td>Q上椭圆曲线的BSD公式，适用于任意整体极小Weierstrass方程</td>\n<td>8项检查于12月29日02:34 UTC全部通过；作者补丁后的提交</td>\n</tr>\n<tr>\n<td>FCStrongBSD.lean</td>\n<td>Q上椭圆曲线的BSD公式，采用Formal Conjectures的表述</td>\n<td>8项检查于12月29日02:39 UTC全部通过；作者补丁后的提交</td>\n</tr>\n<tr>\n<td>EllipticCurveRiemannHypothesis.lean</td>\n<td>Q上椭圆曲线的黎曼假设：完成化L函数的每个零点实部为1</td>\n<td>8项检查于12月27日17:08 UTC全部通过；公开发布的提交</td>\n</tr>\n<tr>\n<td>ConjugateEigenformRanks.lean</td>\n<td>正规化权2尖点特征形式的所有Galois共轭具有相同解析秩</td>\n<td>8项检查于12月29日01:47 UTC全部通过；作者补丁后的提交</td>\n</tr>\n<tr>\n<td>EquivariantBSDRank.lean</td>\n<td>经Artin表示τ扭转的L函数在s=1处的消失阶，等于Hom_G(τ, A(F)⊗C)的维数</td>\n<td>8项检查于12月29日01:44 UTC全部通过；作者补丁后的提交</td>\n</tr>\n<tr>\n<td>SatoTate.lean</td>\n<td>数域上阿贝尔簇的Sato-Tate等分布</td>\n<td>8项检查于12月29日00:17 UTC全部通过；作者补丁后的提交</td>\n</tr>\n<tr>\n<td>MonodromyIndependence.lean</td>\n<td>连通单值群对ℓ的独立性，以及阿贝尔部分的相容性</td>\n<td>8项检查于12月27日16:24 UTC全部通过；公开发布的提交</td>\n</tr>\n<tr>\n<td>PrescribedSha.lean</td>\n<td>每个有限阿贝尔p群，都是某个Q上阿贝尔簇的Tate-Shafarevich群的p准素部分</td>\n<td>8项检查于12月29日03:04 UTC全部通过；作者补丁后的提交</td>\n</tr>\n<tr>\n<td>KatoMainConjecture.lean</td>\n<td>由周期刻画的zeta类的分圆长度公式，适用于不含2的高度1素点</td>\n<td>8项检查于12月29日02:58 UTC全部通过；作者补丁后的提交</td>\n</tr>\n</tbody>\n</table>\n<p><strong>被检查的陈述，是OpenAI挑战文件里的陈述。这些陈述是否说出了范围文件和论文所声称的内容，是另一个问题，这些检查并不回答。</strong></p>\n<p>十一项挑战合在一起，闭包有重叠，共18,097个模块、3,577,472行，其中代码行2,738,913行。代码行指既非空行也非注释的行。</p>\n<p>Lean v4.36.0自带的con-leche和con-ron拒绝处理这些导出。十一项导出上，两者都在几秒内以退出码2停止，并给出declined信息。原因是证明用到了这些版本不处理的一类归纳类型，所以它们没有给出结论。这不是一次否决。检查机上为--compare准备的Lean v4.37.0-rc2所带版本不会这样拒绝，表中用的是这些版本，跑在同一台机器、同一份已核对的导出上。</p>\n<h2>公开发布的提交，卡在内核内存上</h2>\n<p>十一项挑战里有9项，页面上的检查是在加上作者两份补丁的提交上完成的，不是在公开发布的提交上。在公开发布的提交上，Lean自己的内核在最高1.5 TB内存的机器上，也没能完成对这些导出的检查。其他检查则都通过了。</p>\n<p>检查Sato-Tate导出的前缀时，他们找到内核内存开始跳升的第一个声明：OAI.NumberTheory.BirchSwinnertonDyer.BSD.Modular.TameImpl.Wq_closed。12月28日，他们把这一点报告给作者。作者当天用电子邮件发来两份补丁。</p>\n<p>0001-support-opacity.patch作用在BSD/P2/Realization：两个定义改为经过irreducible_def，两条原先用rfl证明的引理改为使用生成的方程。0002-local-field-conversions.patch则让Wq_closed，以及BSD/Modular/QuadTwo.lean里四处norm_algebraMap'的使用，先在一般局部域上证明。</p>\n<p>两份补丁改了解的六个文件，增加31行，删除12行，没有改任何挑战文件。被检查的陈述保持不变。新检查机上做出的挑战导出，sha256与第一次运行相同。</p>\n<p>他们在三台新的构建机上构建了加上这两份补丁的提交，并在384 GB的新检查机上检查这9项导出。这些检查机是在构建机删除之后创建的，位于另一个区域。每一项的8项检查都通过。Comparator用时在1小时11分钟到3小时17分钟之间，峰值内存10到14 GB。paranoid内核用时在1小时20分钟到4小时7分钟之间。MonodromyIndependence和EllipticCurveRiemannHypothesis在公开发布的提交上通过了全部检查，没有重新构建。页面写成时，仓库仍停在公开发布的提交上。补丁后的源码，是该提交加上他们自己应用的这两份补丁文件。</p>\n<p>第一次运行发生在12月27日和28日，对象是公开发布的提交。最初的检查机有384 GB。对上述9项挑战，Lean内核复查导出所需的内存超过这个数。comparator运行内核在85分钟后涨到大约355 GB，机器上的保护机制在内存耗尽前把它停掉。日志以错误和退出码1结束。这是该项检查在那台机器上没能完成，不是否决。这些机器上的其他检查已经通过。</p>\n<p>768 GB不够ConjugateEigenformRanks、EquivariantBSDRank、PrescribedSha和KatoMainConjecture。在768 GB机器上，comparator运行Lean内核在两个半小时后涨到大约700 GB，同样被保护机制停掉。这也是没能完成，不是否决。</p>\n<p>1536 GB不够NumberFieldBSD、AbelianVarietyLFunctionNonvanishing、StrongBSD、FCStrongBSD和Sato-Tate。在1536 GB机器上，这是他们当时能用的最大内存，Lean v4.36.0的内核在五个半小时后涨到大约1,460 GB，被保护机制停掉。因此在公开发布的提交上，Lean自己的内核没有在这些机器上完成对这些导出的检查，依赖它的comparator也没有给出结论，paranoid内核同样没有完成。这不是否决：没有任何检查器拒绝这些导出。三个独立内核nanoda、con-leche和con-ron，用几GB内存、在一到二十分钟内接受了这些导出的每一条声明。两项对照挑战的--compare检查也是如此。</p>\n<h2>看这类证明时，把三件事分开</h2>\n<p>读这次更新，可以把三件事分开核对。第一，论文和范围说明声称证明了什么，包括强BSD的首项系数，以及范围说明自己标出的两处限制：Artin扭转的Comparator陈述只给出阶，Kato原来的类还要靠Lean之外的比较。第二，Lean挑战文件写下的陈述是什么。Sutherland写明，机器检查不回答挑战陈述是否等于论文主张。第三，检查跑在哪一个提交上。88项全部通过，但其中9项挑战是在作者两份补丁之后通过的；页面写成时，仓库仍是公开发布的提交。补丁没有改挑战文件，公开提交上的失败则是内核内存不够，不是检查器否决了证明。</p>\n"}}]]></qiaomu:versions>
+    </item>
     <item>
       <title>32张Gartner曲线、1061个坐标点：莫利克让Astra回测炒作周期，没找到一条走完五个阶段的技术</title>
       <link>https://xnews.qiaomu.ai/a/emollick-gartner-hype-cycle</link>

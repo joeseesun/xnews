@@ -1,5 +1,20 @@
 [
   {
+    "id": "openai-strong-bsd-leading-coefficient",
+    "date": "2026-12-27",
+    "title": "上次只证明了秩相等，这次OpenAI补上BSD首项系数；88项检查通过，其中9项用了作者补丁",
+    "dek": "OpenAI科学家Dan Roberts更新数学仓库，Greg Brockman称之为完整BSD猜想的证明。范围说明补上首项系数公式，MIT的Andrew Sutherland报告88项检查全部通过，但9项挑战是在作者两份补丁之后通过的，机器检查也不回答陈述是否等于论文主张。",
+    "url": "/a/openai-strong-bsd-leading-coefficient",
+    "source_url": "https://x.com/danintheory/status/2137083755848438014",
+    "tags": [
+      "OpenAI",
+      "BSD猜想",
+      "Lean",
+      "形式化数学",
+      "Andrew Sutherland"
+    ]
+  },
+  {
     "id": "emollick-gartner-hype-cycle",
     "date": "2026-12-28",
     "title": "32张Gartner曲线、1061个坐标点：莫利克让Astra回测炒作周期，没找到一条走完五个阶段的技术",
