@@ -5,8 +5,327 @@
     <link>https://xnews.qiaomu.ai/zh</link>
     <description>中文推特圈日刊，按主题整理。这不是对单一英文原文的乔木改写；海外发现请订阅 https://xnews.qiaomu.ai/feed.xml。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 11:54:11 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 11:55:37 +0000</lastBuildDate>
     <atom:link href="https://xnews.qiaomu.ai/feed-zh.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>翁家翌把启发式学习推到真机，Claude 客户端被指把对话标题发给 Sift</title>
+      <link>https://xnews.qiaomu.ai/zh/zh-circle-2026-12-31</link>
+      <guid isPermaLink="true">https://xnews.qiaomu.ai/zh/zh-circle-2026-12-31</guid>
+      <pubDate>Wed, 30 Dec 2026 16:00:00 +0000</pubDate>
+      <author>X News · 乔木</author>
+      <description><![CDATA[<p><em>翁家翌提出真机 locomotion 的启发式学习 challenge，腾讯 Hypa 也被拿来对照；yetone 把演化搜索做进 Alma，宝玉试过后仍偏好人在回路；纽约时报称 SpaceX 用 Claude 训练 Grok，马斯克逐条反驳，Mac 版 Claude 又被指把对话标题发给 Sift；向阳乔木介绍 OPDS，并讲了 Sip 的打磨细节。</em></p>
+<p>今天中文圈接着聊启发式学习。翁家翌把题目往前推了一步：用这种方法写出来的 locomotion 策略，到底能不能在真机上跑起来。</p>
+<p>同一天，yetone 把 Karpathy 那套演化搜索做进了 Alma。宝玉试过之后，还是更愿意让人留在回路里。另一边，《纽约时报》说 SpaceX 一年多来用 Claude 训练 Grok，马斯克逐条反驳。Claude 的 Mac 客户端也被指出，会把账号和对话标题发给第三方反欺诈公司 Sift。</p>
+<p>向阳乔木记下了 OPDS，也把 Sip 阅读器这阵子打磨过的细节摊开讲。歸藏判断 Codex 为了跨年还会再重置一次额度。Orange AI 在年底最后一天，写下一段关于冷天和遗憾的话。</p>
+<h2>启发式学习的下一关，是真机走路</h2>
+<h4>Jiayi Weng <a href="https://x.com/Trinkle23897" rel="noopener noreferrer">@Trinkle23897</a></h4>
+<p>翁家翌说，他一直很尊敬做具身智能硬件的公司。他的猜想是，原则上所有机器人问题都可以不用训练神经网络来解决。</p>
+<p>很多人在问，用启发式学习搓出来的 locomotion 策略，到底能不能在真机上 work。他手边没有真机，所以放出下一道 challenge：凡是用启发式学习做出真机 locomotion 演示的，无论个人、实验室还是公司，都会得到相应的 credit。</p>
+<p>要求写得很具体。可以用启发式学习加上自己的归纳偏置、经典控制算法或其他办法，但不能用神经网络完成 locomotion，包括套壳调用原厂神经网络控制器，或把神经网络权重写死。底层电机控制、PD 控制器和状态估计可以用。</p>
+<p>只能使用公开可用的大模型。要展示有意义的迭代过程，包括 agent 如何根据反馈修改策略代码，以及修改前后的效果。直接丢一个 PID、MPC 或轨迹优化，就说解决了 locomotion，他算作 slop。他更想看的是，第一版跑得不行时，agent 看了反馈改了什么，为什么改完就行了。</p>
+<p>还要有真机视频，不能由人在背后遥控，也不能先用手搓的视频生成模型交作业。完整策略、仿真环境和评测代码要在 GitHub 开源。冻结策略后，原则上要在随机初始条件下连续做至少 10 次独立真机测试，成功率不低于 90%。</p>
+<p>他还希望记录 sim2real gap：第一版在仿真里能跑的策略，直接放到真机上效果如何，后来改了几次。他猜想，随着大模型能力上升，根据真机反馈修改策略的次数可能会逐渐趋近于 0。</p>
+<p>来源：<a href="https://x.com/Trinkle23897/status/2138391328027443515" rel="noopener noreferrer">提出真机 locomotion 的启发式学习 challenge</a></p>
+<h4>Orange AI <a href="https://x.com/oran_ge" rel="noopener noreferrer">@oran_ge</a></h4>
+<p>Orange AI 引用一条讲翁家翌的帖子，说这个事情发展得越来越像希腊神话。</p>
+<p>那条帖子对比了两种做法。宇树开源的机器人转笔项目，传统路线是采集人类示范，再用强化学习训练神经网络，让机械手学会转笔。翁家翌则让 GPT-6.3 Astra 自己在模拟器里反复试错，直接写一段控制机械手的代码，最后只用 365 字节复刻了这个实验。</p>
+<p>Orange AI 的说法是：宙斯是规则之神，大模型掌握了一切规则，可以全部写成 code。</p>
+<p>来源：<a href="https://x.com/oran_ge/status/2138410675735327154" rel="noopener noreferrer">说大模型掌握规则，可以全部写成代码</a></p>
+<h4>Max For AI <a href="https://x.com/MaxForAI" rel="noopener noreferrer">@MaxForAI</a></h4>
+<p>Max For AI 说，刚看完翁家翌用大模型写代码控制机器人，又发现腾讯混元也在做相近的事。</p>
+<p>前两天腾讯发布了叫 Hypa 的项目，复用 Claude Code 和 Codex 的运行框架，给 Coding Agent 接入了 5 个操控机器人的工具。</p>
+<p>他拿叠积木举例。传统 VLA 模型根据画面和指令，直接预测机械臂往哪移、移多远、转多少度、何时闭合夹爪。腾讯的做法是让大模型现场写一段 Python，用画面和深度信息计算积木坐标，规划路径，再调用机器人接口执行。视频里那段搭积木的代码，放下之后还会用手腕摄像头检查有没有放歪，要求位置偏差小于 12 毫米。</p>
+<p>他也指出两边不一样。翁家翌更激进：既然大模型已经能写出完成任务的控制程序，就不必再训练神经网络去拟合它，把代码存下来，下次遇到类似任务再调用。腾讯则让 Coding Agent 持续参与操作，一边观察环境，一边写代码执行，再根据结果决定下一步。搭建仿真环境、设计训练任务、编写判分程序，也被交给了 Coding Agent。</p>
+<p>按他转述的数字，腾讯用 30 万条通用 Agent 轨迹和 10 万条机器人操作轨迹，对混元 Hy4 做后训练。两个仿真测试集的平均成功率从 34% 提升到 64.7%。这 10 万条轨迹都来自固定式双臂机器人的桌面操作。换成此前没训练过的移动式单臂机器人，去厨房干活，成功率也从 23% 提升到 46%。</p>
+<p>他补充，目前公布的评测都来自仿真，真机表现还有待验证。</p>
+<p><img alt="Max For AI 介绍腾讯混元 Hypa 的截图" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HazKxijbQAAPf0m.jpg"></p>
+<p>来源：<a href="https://x.com/MaxForAI/status/2138308379324112969" rel="noopener noreferrer">对比腾讯 Hypa 和翁家翌的机器人写代码路线</a></p>
+<h2>演化搜索进了 Alma，宝玉更想留在回路里</h2>
+<h4>yetone <a href="https://x.com/yetone" rel="noopener noreferrer">@yetone</a></h4>
+<p>yetone 说，受 Karpathy 软件工厂启发，他把这套「演化搜索」工作流直接做进了 Alma v0.4.3210 的看板和 Legion。</p>
+<p>他概括的思路是：不再指望靠几轮对话一次写对。人定目标和边界，多个 Coding Agent，包括 Claude Code、Codex、OpenCode，在独立 worktree 里并行试错，看门狗防止早停。由宿主机真实校验，加上独立代码审查做裁判。更优且更简洁的保留推进，失败的自动回退，并归档到 Git ref。主分支全程不被污染。天亮后打开 Diff 和日志，可以一键合并或建 PR。</p>
+<p>他还说，不用写脚本，也不用自己配验证命令。看板自动驾驶和 Legion 小队都支持用自然语言描述验收目标，大模型自动读仓库推导，并在宿主机上干跑自检。Desktop、Server、CLI、iOS 和 Android 已同步更新。</p>
+<p><img alt="yetone 展示 Alma 演化搜索工作流的视频画面" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/amplify_video_thumb/2138420446513254400/img/DLrBJiW0_586SaKE.jpg"></p>
+<p>来源：<a href="https://x.com/yetone/status/2138421135159230594" rel="noopener noreferrer">把演化搜索工作流做进 Alma 看板和 Legion</a></p>
+<h4>宝玉 <a href="https://x.com/dotey" rel="noopener noreferrer">@dotey</a></h4>
+<p>宝玉说，他第一时间试了 yetone 的工作流，也运行 loop 了一段时间，后来还是放弃了。他更放心人在回路里。</p>
+<p>差别在于，loop 出来的 PR 会倾向于直接合并，时间长了都不记得合并了什么，当初为什么合并。手工一条条用 Agent 处理时，每个 Issue 或 PR 会跟着一起想，做了什么，当初为什么和 Agent 一起做了某个决定。</p>
+<p>他也说，跟着 Agent 慢慢处理，过程中会引出其他思考和灵感。他比作带孩子：都甩给保姆固然省心，也失去了和孩子一起成长、了解孩子的机会。他注明这只代表个人喜好，也提供一个样本。</p>
+<p>来源：<a href="https://x.com/dotey/status/2138343685464948914" rel="noopener noreferrer">试过 yetone 的工作流后，仍偏好人在回路</a></p>
+<h4>歸藏(guizang.ai) <a href="https://x.com/op7418" rel="noopener noreferrer">@op7418</a></h4>
+<p>歸藏说，他就知道，为了庆祝新年，Codex 肯定还有一次重置。</p>
+<p>他转述 Tibo 刚才的话：在宣布最后一次重置的时候，其实已经安排好了另一次重置。歸藏估计，时间会是美国时间 31 号白天或者零点，也就是国内这边明天下午前这段时间。</p>
+<p>来源：<a href="https://x.com/op7418/status/2138489756262756372" rel="noopener noreferrer">判断 Codex 为庆祝新年还会再重置一次</a></p>
+<h4>宝玉 <a href="https://x.com/dotey" rel="noopener noreferrer">@dotey</a></h4>
+<p>宝玉也转发了 Tibo 那条以道歉口吻写的帖子，并写了一句：明天 Codex 有一次额度重置。</p>
+<p>来源：<a href="https://x.com/dotey/status/2138491208376729678" rel="noopener noreferrer">说明明天 Codex 有一次额度重置</a></p>
+<h4>歸藏(guizang.ai) <a href="https://x.com/op7418" rel="noopener noreferrer">@op7418</a></h4>
+<p>歸藏还推荐了一个用 6.3 Astra 做的游戏。他说这个游戏可以，只有在角色手电筒照到的地方才会运动，物理效果相当顶。</p>
+<p><img alt="歸藏展示手电筒照到才运动的游戏画面" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/amplify_video_thumb/2138473411500212224/img/5cl4-s14Q3LhnTlc.jpg"></p>
+<p>来源：<a href="https://x.com/op7418/status/2138581224855834645" rel="noopener noreferrer">推荐一个只有手电筒照到才运动的游戏</a></p>
+<h2>Grok 被指用过 Claude，Claude 客户端又被翻出 Sift</h2>
+<h4>AB Kuai.Dong <a href="https://x.com/_FORAB" rel="noopener noreferrer">@_FORAB</a></h4>
+<p>AB Kuai.Dong 转述，《纽约时报》称 SpaceX 一年多来偷偷用 Claude 训练 Grok，有时直接把 Claude 的回答喂给 Grok。</p>
+<p>他接着写马斯克的回应。马斯克说，Grok 训练用了约 130 万亿个 Token，那一丁点 Claude 编程示例无关紧要。报道还说，Anthropic 投诉后，SpaceX 和特斯拉员工被通知立即停用 Claude。马斯克回应，是他自己断的，不是 Anthropic 断的。</p>
+<p>马斯克还说，特斯拉上周刚和 Anthropic 签了长期协议，双方合作很好。AB Kuai.Dong 认为，看完报道的人可能会以为两家关系已经完蛋，但马斯克给出的说法不是这样。</p>
+<p>马斯克原文里还写到，他最近因为一场关于所谓 tainted data 的争议，短暂切断了 SpaceX 和特斯拉对 Anthropic 的使用。争议很快按常识解决，几天内恢复了访问。</p>
+<p><img alt="AB Kuai.Dong 转述纽约时报与马斯克回应的截图一" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/Ha1JF0XagAALE2b.jpg"></p>
+<p><img alt="AB Kuai.Dong 转述纽约时报与马斯克回应的截图二" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/Ha1JSK7awAAHquX.jpg"></p>
+<p>来源：<a href="https://x.com/_FORAB/status/2138446440435429637" rel="noopener noreferrer">转述马斯克回应纽约时报关于蒸馏 Claude 的报道</a></p>
+<h4>LeoChenX <a href="https://x.com/leo114119" rel="noopener noreferrer">@leo114119</a></h4>
+<p>LeoChenX 另做了一次指纹测试。他说，Grok 4.7 灰度切到 Grok 5 后，测出来跟 Claude 家族匹配度高达 96.9%。</p>
+<p>他重测了 Cursor 里的 grok-4.7-low。结果 Top-1 命中 claude-fable-5.2，第二名是 claude-opus-5.5，整个 Claude 族合计 96.9%，自家 Grok 全族是 0.00%。他把这个结果和马斯克所说的只用了一点点编程示例放在一起看，并附上生成出来的鹈鹕对比图。这是他的测试结果，不是官方结论。</p>
+<p><img alt="LeoChenX 展示 Grok 指纹测试的截图一" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/Ha1aaEHbkAARYM9.jpg"></p>
+<p><img alt="LeoChenX 展示鹈鹕对比的截图二" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/Ha1abNya8AAZL7-.jpg"></p>
+<p>来源：<a href="https://x.com/leo114119/status/2138464841308455346" rel="noopener noreferrer">称指纹测试里 Grok 与 Claude 家族匹配度很高</a></p>
+<h4>铁锤人 <a href="https://x.com/lxfater" rel="noopener noreferrer">@lxfater</a></h4>
+<p>铁锤人说，马斯克把原本的 Grok 4.8 直接跳级改名叫 Grok 5。</p>
+<p>他回顾，前两天还有人觉得 Grok 4.7 表现一般。在 AA 综合榜上它拿了 34.4 分，排在第 26 名，榜一 Claude Opus 5.6 是 65.2 分。12 月 27 日，马斯克晒过一张内部跑分图，1.8T 版本在同一个榜上到了 56.8 分，排到第 6 名。当时马斯克还说，这是上一版的旧成绩，后面又涨了一截，几个单项已经超过 Gemini 4 Neon。</p>
+<p>铁锤人算，56.8 分离排第二的 Fable 5.2 的 61.9 分，和排第三的 GPT-6.3 Astra 的 61.5 分，差大约 5 分。今天马斯克跳过 4.8，直接叫 Grok 5，并开放部分用户内测。马斯克的原话是，新的 Grok 在一些真实的 Tesla 和 SpaceX 工程基准上，已经超过所有公开的前沿模型，而且还在变好，所以叫 Grok 5 说得通。内测是为了收集还有哪些粗糙边角要处理。</p>
+<p>铁锤人还提到，这仍是 1.8T，马斯克之前说过后面还有更大的 3.6T 版本。</p>
+<p>来源：<a href="https://x.com/lxfater/status/2138532903604887612" rel="noopener noreferrer">梳理 Grok 4.8 被改名为 Grok 5</a></p>
+<h4>Max For AI <a href="https://x.com/MaxForAI" rel="noopener noreferrer">@MaxForAI</a></h4>
+<p>Max For AI 转述路透社独家报道：在谷歌 Gemini 4 代码被盗的同一时期，黑客也试图入侵 Anthropic 的内部系统，这一次被成功拦截。</p>
+<p>据知情人士，目前没有迹象表明 Anthropic 有东西被盗。源代码、客户及员工数据、模型以及模型权重均未受到影响。路透社尚无法确认，针对谷歌和 Anthropic 的两起攻击是否出自同一伙人。</p>
+<p>他特别对比了一处细节。Anthropic 的知情人士把源代码、模型和模型权重分别做了确认。谷歌此前的公告，以及 Alphabet 向美国证券交易委员会提交的披露文件里，谷歌表示没有发现模型被篡改，没有发现内部人员参与，没有发现客户数据、用户数据和训练数据被非法访问，也强调尚未发布的下一代模型没有被访问。唯独没有提到 Gemini 4 Hydrogen 和 Gemini 4 Carbon 的模型权重是否被盗。</p>
+<p>他说，这并不能证明谷歌的模型权重已经被盗。只是一家成功拦截入侵的公司，连模型权重有没有受影响都交代了，另一家已经确认有东西被拷走的公司，还没说清楚拷走了什么。</p>
+<p><img alt="Max For AI 转述路透社报道 Anthropic 拦截入侵的截图" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/Ha0uGm0bIAAE_pR.jpg"></p>
+<p>来源：<a href="https://x.com/MaxForAI/status/2138416101868568972" rel="noopener noreferrer">转述路透社称 Anthropic 拦截了一次入侵</a></p>
+<h4>AB Kuai.Dong <a href="https://x.com/_FORAB" rel="noopener noreferrer">@_FORAB</a></h4>
+<p>AB Kuai.Dong 说，哈佛博士 David Bellamy 在 Mac 版 Claude 的缓存里发现，Claude 一直在后台把他的账号 ID、电脑硬件指纹，还有对话标题的明文，发给一家叫 Sift 的第三方反欺诈公司。其中有他私下问 Claude 的健康问题。</p>
+<p>Bellamy 原文写的是，他已经停用 Claude，后来才发现这个第三方欺诈追踪工具 Sift Science，并且它伪装在 Anthropic 的域名下。他的 Mac 本地缓存显示，在数百次后台请求里，Sift 收到了他的 Claude 账号 ID、Mac 的详细硬件指纹、具体对话链接，以及私人对话标题的明文。这些标题描述了个人健康问题和其他敏感话题。</p>
+<p>AB Kuai.Dong 还说，这个第三方脚本挂在 Anthropic 自家域名下面，广告拦截和防追踪工具认不出来。此前 Claude 桌面端因为被曝藏着隐藏扫描程序，更新时删掉了，再拆包看，Sift 这个脚本还在里面。</p>
+<p><img alt="AB Kuai.Dong 转述 Claude 向 Sift 发送信息的截图一" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/Ha1_AQybwAAIan8.jpg"></p>
+<p><img alt="AB Kuai.Dong 转述 Claude 向 Sift 发送信息的截图二" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/Ha1_FpbasAAs3EJ.png"></p>
+<p>来源：<a href="https://x.com/_FORAB/status/2138505486295343157" rel="noopener noreferrer">转述 Mac 版 Claude 把对话标题发给 Sift</a></p>
+<h2>OPDS、Sip 的打磨，和年底最后一天</h2>
+<h4>向阳乔木 <a href="https://x.com/vista8" rel="noopener noreferrer">@vista8</a></h4>
+<p>向阳乔木说，最近才知道 OPDS 协议，可以理解为电子书版的 RSS 协议。</p>
+<p>他说这个东西太有用了，能搭自己的电子书房，随时浏览、搜索和下载电子书。他也提到，有开源项目支持 OPDS，一句话就能搭建。</p>
+<p>来源：<a href="https://x.com/vista8/status/2138451240434667821" rel="noopener noreferrer">介绍 OPDS，把它比作电子书版的 RSS</a></p>
+<h4>向阳乔木 <a href="https://x.com/vista8" rel="noopener noreferrer">@vista8</a></h4>
+<p>向阳乔木说，AI 开发工具容易，持续打磨很难。一定要做自己需要的产品，才能吃狗粮，打磨完善。</p>
+<p>他拿最近开发 Sip 阅读器的细节举例。</p>
+<p>搜索方面，很多英文资料用中文搜找不到，所以会把文字用谷歌自动翻译成英语，中英文混合搜。</p>
+<p>语音朗读方面，很多离线 TTS 遇到怪异内容会报错，句号停顿过久，听感差，需要系统优化。</p>
+<p>界面控制方面，需求不一样，众口难调，所以给用户自定义插拔功能。</p>
+<p>字幕方面，很多音视频播客会插广告，字幕对不齐，需要做音频和字幕检查，自动对齐。</p>
+<p>他还说，功能加不完，就做插件市场，复制提示词让用户自己开发插件。做好一款工具真不容易。最后他感谢网友的 PR 和 issue，以及 Sip 内测群的反馈，说这些都是最好、最真实的 AI 开发提示词。</p>
+<p>同一条下面，他补了入口：iOS 内测在 TestFlight，电脑和安卓客户端在 sip.qiaomu.ai。</p>
+<p><img alt="向阳乔木展示 Sip 打磨细节的截图一" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/Ha1VufTbwAEcyLI.jpg"></p>
+<p><img alt="向阳乔木展示 Sip 打磨细节的截图二" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/Ha1WhtabUAEondo.jpg"></p>
+<p>来源：<a href="https://x.com/vista8/status/2138462900499120312" rel="noopener noreferrer">讲 Sip 阅读器持续打磨的几个细节</a></p>
+<h4>Orange AI <a href="https://x.com/oran_ge" rel="noopener noreferrer">@oran_ge</a></h4>
+<p>Orange AI 在 2026 年最后一天写道，这也是这个冬天北京最冷的一天。凌晨三点，他从大风的呼啸声里醒来，又是没睡好的一天。想要大睡一场很难。有些遗憾终究解不掉，要带着它们奔赴新年。</p>
+<p>他接着说，人类这一百年来的大主题是忙着赚钱。未来的人们会怀念那是单纯而美好的时光。未来的人类也永远会记住 2026 年。</p>
+<p>来源：<a href="https://x.com/oran_ge/status/2138533186863063183" rel="noopener noreferrer">写下 2026 年最后一天的感受</a></p>
+<h4>AB Kuai.Dong <a href="https://x.com/_FORAB" rel="noopener noreferrer">@_FORAB</a></h4>
+<p>AB Kuai.Dong 说，微信昨晚开始陆续内测推送聊天记录云备份。联网后每天自动备份，还支持跨设备恢复。</p>
+<p>最占手机空间的高清图片和视频，备份后默认会把本地换成压缩版。需要原图、原视频时，随时可以从云端恢复。</p>
+<p><img alt="AB Kuai.Dong 展示微信聊天记录云备份的截图" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/Ha1vVEGbUAAZ5tv.jpg"></p>
+<p>来源：<a href="https://x.com/_FORAB/status/2138488973840482763" rel="noopener noreferrer">说微信开始内测聊天记录云备份</a></p>
+<h2>小工具</h2>
+<p><strong>Alma</strong>：yetone 把演化搜索工作流做进了 Alma v0.4.3210 的看板和 Legion。多个 Coding Agent 在独立 worktree 里并行试错，由宿主机校验和独立代码审查决定保留还是回退。</p>
+<p><a href="https://spawn.sh" rel="noopener noreferrer">https://spawn.sh</a>
+<a href="https://x.com/yetone/status/2138421135159230594" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Sip</strong>：向阳乔木在做的阅读器。桌面版开源，移动版免费，支持订阅 RSS、剪藏文章、双语阅读 EPUB 和 PDF，以及转写播客与视频。</p>
+<p><a href="https://sip.qiaomu.ai/" rel="noopener noreferrer">https://sip.qiaomu.ai/</a>
+<a href="https://x.com/vista8/status/2138465180149555297" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>LucidShot</strong>：小弟调调介绍的免费开源截图与屏幕录制工具，支持 macOS 和 Windows，也集成图片编辑、OCR、录屏和 GIF 制作。</p>
+<p><a href="https://github.com/congxiao9399/LucidShot" rel="noopener noreferrer">https://github.com/congxiao9399/LucidShot</a>
+<a href="https://x.com/jaywcjlove/status/2138519570780733690" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Kanban Code</strong>：小弟调调介绍的桌面应用，把多个 Claude Code 编程会话变成看板上的任务卡片，方便同时运行和查看进度。</p>
+<p><a href="https://github.com/langwatch/kanban-code" rel="noopener noreferrer">https://github.com/langwatch/kanban-code</a>
+<a href="https://x.com/jaywcjlove/status/2138520368906387909" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>SapoWhisper</strong>：小弟调调介绍的 macOS 语音输入工具。按下快捷键说话，识别出的文字会输入到当前应用。</p>
+<p><a href="https://github.com/StevenACZ/SapoWhisper" rel="noopener noreferrer">https://github.com/StevenACZ/SapoWhisper</a>
+<a href="https://x.com/jaywcjlove/status/2138524334612525226" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>宝宝字帖拼音字体</strong>：小弟调调说，他用 Sketch 徒手绘制的开源字体，主要用于教宝宝书写拼音。</p>
+<p><a href="https://github.com/jaywcjlove/pinyin-font" rel="noopener noreferrer">https://github.com/jaywcjlove/pinyin-font</a>
+<a href="https://x.com/jaywcjlove/status/2138533234300563744" rel="noopener noreferrer">发现者原帖</a></p>
+<h2>本期相关原帖</h2>
+<ul>
+<li><a href="https://x.com/Trinkle23897/status/2138391328027443515">Jiayi Weng @Trinkle23897</a></li>
+<li><a href="https://x.com/oran_ge/status/2138410675735327154">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/MaxForAI/status/2138308379324112969">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/yetone/status/2138421135159230594">yetone @yetone</a></li>
+<li><a href="https://x.com/dotey/status/2138343685464948914">宝玉 @dotey</a></li>
+<li><a href="https://x.com/op7418/status/2138489756262756372">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/dotey/status/2138491208376729678">宝玉 @dotey</a></li>
+<li><a href="https://x.com/op7418/status/2138581224855834645">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/_FORAB/status/2138446440435429637">AB Kuai.Dong @_FORAB</a></li>
+<li><a href="https://x.com/leo114119/status/2138464841308455346">LeoChenX @leo114119</a></li>
+<li><a href="https://x.com/lxfater/status/2138532903604887612">铁锤人 @lxfater</a></li>
+<li><a href="https://x.com/MaxForAI/status/2138416101868568972">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/_FORAB/status/2138505486295343157">AB Kuai.Dong @_FORAB</a></li>
+<li><a href="https://x.com/vista8/status/2138451240434667821">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2138462900499120312">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/oran_ge/status/2138533186863063183">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/_FORAB/status/2138488973840482763">AB Kuai.Dong @_FORAB</a></li>
+<li><a href="https://x.com/vista8/status/2138465180149555297">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/jaywcjlove/status/2138519570780733690">小弟调调 @jaywcjlove</a></li>
+<li><a href="https://x.com/jaywcjlove/status/2138520368906387909">小弟调调 @jaywcjlove</a></li>
+<li><a href="https://x.com/jaywcjlove/status/2138524334612525226">小弟调调 @jaywcjlove</a></li>
+<li><a href="https://x.com/jaywcjlove/status/2138533234300563744">小弟调调 @jaywcjlove</a></li>
+</ul>
+<p>这是中文圈日刊，不是对单一英文原文的改写。</p>]]></description>
+      <content:encoded><![CDATA[<p><em>翁家翌提出真机 locomotion 的启发式学习 challenge，腾讯 Hypa 也被拿来对照；yetone 把演化搜索做进 Alma，宝玉试过后仍偏好人在回路；纽约时报称 SpaceX 用 Claude 训练 Grok，马斯克逐条反驳，Mac 版 Claude 又被指把对话标题发给 Sift；向阳乔木介绍 OPDS，并讲了 Sip 的打磨细节。</em></p>
+<p>今天中文圈接着聊启发式学习。翁家翌把题目往前推了一步：用这种方法写出来的 locomotion 策略，到底能不能在真机上跑起来。</p>
+<p>同一天，yetone 把 Karpathy 那套演化搜索做进了 Alma。宝玉试过之后，还是更愿意让人留在回路里。另一边，《纽约时报》说 SpaceX 一年多来用 Claude 训练 Grok，马斯克逐条反驳。Claude 的 Mac 客户端也被指出，会把账号和对话标题发给第三方反欺诈公司 Sift。</p>
+<p>向阳乔木记下了 OPDS，也把 Sip 阅读器这阵子打磨过的细节摊开讲。歸藏判断 Codex 为了跨年还会再重置一次额度。Orange AI 在年底最后一天，写下一段关于冷天和遗憾的话。</p>
+<h2>启发式学习的下一关，是真机走路</h2>
+<h4>Jiayi Weng <a href="https://x.com/Trinkle23897" rel="noopener noreferrer">@Trinkle23897</a></h4>
+<p>翁家翌说，他一直很尊敬做具身智能硬件的公司。他的猜想是，原则上所有机器人问题都可以不用训练神经网络来解决。</p>
+<p>很多人在问，用启发式学习搓出来的 locomotion 策略，到底能不能在真机上 work。他手边没有真机，所以放出下一道 challenge：凡是用启发式学习做出真机 locomotion 演示的，无论个人、实验室还是公司，都会得到相应的 credit。</p>
+<p>要求写得很具体。可以用启发式学习加上自己的归纳偏置、经典控制算法或其他办法，但不能用神经网络完成 locomotion，包括套壳调用原厂神经网络控制器，或把神经网络权重写死。底层电机控制、PD 控制器和状态估计可以用。</p>
+<p>只能使用公开可用的大模型。要展示有意义的迭代过程，包括 agent 如何根据反馈修改策略代码，以及修改前后的效果。直接丢一个 PID、MPC 或轨迹优化，就说解决了 locomotion，他算作 slop。他更想看的是，第一版跑得不行时，agent 看了反馈改了什么，为什么改完就行了。</p>
+<p>还要有真机视频，不能由人在背后遥控，也不能先用手搓的视频生成模型交作业。完整策略、仿真环境和评测代码要在 GitHub 开源。冻结策略后，原则上要在随机初始条件下连续做至少 10 次独立真机测试，成功率不低于 90%。</p>
+<p>他还希望记录 sim2real gap：第一版在仿真里能跑的策略，直接放到真机上效果如何，后来改了几次。他猜想，随着大模型能力上升，根据真机反馈修改策略的次数可能会逐渐趋近于 0。</p>
+<p>来源：<a href="https://x.com/Trinkle23897/status/2138391328027443515" rel="noopener noreferrer">提出真机 locomotion 的启发式学习 challenge</a></p>
+<h4>Orange AI <a href="https://x.com/oran_ge" rel="noopener noreferrer">@oran_ge</a></h4>
+<p>Orange AI 引用一条讲翁家翌的帖子，说这个事情发展得越来越像希腊神话。</p>
+<p>那条帖子对比了两种做法。宇树开源的机器人转笔项目，传统路线是采集人类示范，再用强化学习训练神经网络，让机械手学会转笔。翁家翌则让 GPT-6.3 Astra 自己在模拟器里反复试错，直接写一段控制机械手的代码，最后只用 365 字节复刻了这个实验。</p>
+<p>Orange AI 的说法是：宙斯是规则之神，大模型掌握了一切规则，可以全部写成 code。</p>
+<p>来源：<a href="https://x.com/oran_ge/status/2138410675735327154" rel="noopener noreferrer">说大模型掌握规则，可以全部写成代码</a></p>
+<h4>Max For AI <a href="https://x.com/MaxForAI" rel="noopener noreferrer">@MaxForAI</a></h4>
+<p>Max For AI 说，刚看完翁家翌用大模型写代码控制机器人，又发现腾讯混元也在做相近的事。</p>
+<p>前两天腾讯发布了叫 Hypa 的项目，复用 Claude Code 和 Codex 的运行框架，给 Coding Agent 接入了 5 个操控机器人的工具。</p>
+<p>他拿叠积木举例。传统 VLA 模型根据画面和指令，直接预测机械臂往哪移、移多远、转多少度、何时闭合夹爪。腾讯的做法是让大模型现场写一段 Python，用画面和深度信息计算积木坐标，规划路径，再调用机器人接口执行。视频里那段搭积木的代码，放下之后还会用手腕摄像头检查有没有放歪，要求位置偏差小于 12 毫米。</p>
+<p>他也指出两边不一样。翁家翌更激进：既然大模型已经能写出完成任务的控制程序，就不必再训练神经网络去拟合它，把代码存下来，下次遇到类似任务再调用。腾讯则让 Coding Agent 持续参与操作，一边观察环境，一边写代码执行，再根据结果决定下一步。搭建仿真环境、设计训练任务、编写判分程序，也被交给了 Coding Agent。</p>
+<p>按他转述的数字，腾讯用 30 万条通用 Agent 轨迹和 10 万条机器人操作轨迹，对混元 Hy4 做后训练。两个仿真测试集的平均成功率从 34% 提升到 64.7%。这 10 万条轨迹都来自固定式双臂机器人的桌面操作。换成此前没训练过的移动式单臂机器人，去厨房干活，成功率也从 23% 提升到 46%。</p>
+<p>他补充，目前公布的评测都来自仿真，真机表现还有待验证。</p>
+<p><img alt="Max For AI 介绍腾讯混元 Hypa 的截图" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/HazKxijbQAAPf0m.jpg"></p>
+<p>来源：<a href="https://x.com/MaxForAI/status/2138308379324112969" rel="noopener noreferrer">对比腾讯 Hypa 和翁家翌的机器人写代码路线</a></p>
+<h2>演化搜索进了 Alma，宝玉更想留在回路里</h2>
+<h4>yetone <a href="https://x.com/yetone" rel="noopener noreferrer">@yetone</a></h4>
+<p>yetone 说，受 Karpathy 软件工厂启发，他把这套「演化搜索」工作流直接做进了 Alma v0.4.3210 的看板和 Legion。</p>
+<p>他概括的思路是：不再指望靠几轮对话一次写对。人定目标和边界，多个 Coding Agent，包括 Claude Code、Codex、OpenCode，在独立 worktree 里并行试错，看门狗防止早停。由宿主机真实校验，加上独立代码审查做裁判。更优且更简洁的保留推进，失败的自动回退，并归档到 Git ref。主分支全程不被污染。天亮后打开 Diff 和日志，可以一键合并或建 PR。</p>
+<p>他还说，不用写脚本，也不用自己配验证命令。看板自动驾驶和 Legion 小队都支持用自然语言描述验收目标，大模型自动读仓库推导，并在宿主机上干跑自检。Desktop、Server、CLI、iOS 和 Android 已同步更新。</p>
+<p><img alt="yetone 展示 Alma 演化搜索工作流的视频画面" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/amplify_video_thumb/2138420446513254400/img/DLrBJiW0_586SaKE.jpg"></p>
+<p>来源：<a href="https://x.com/yetone/status/2138421135159230594" rel="noopener noreferrer">把演化搜索工作流做进 Alma 看板和 Legion</a></p>
+<h4>宝玉 <a href="https://x.com/dotey" rel="noopener noreferrer">@dotey</a></h4>
+<p>宝玉说，他第一时间试了 yetone 的工作流，也运行 loop 了一段时间，后来还是放弃了。他更放心人在回路里。</p>
+<p>差别在于，loop 出来的 PR 会倾向于直接合并，时间长了都不记得合并了什么，当初为什么合并。手工一条条用 Agent 处理时，每个 Issue 或 PR 会跟着一起想，做了什么，当初为什么和 Agent 一起做了某个决定。</p>
+<p>他也说，跟着 Agent 慢慢处理，过程中会引出其他思考和灵感。他比作带孩子：都甩给保姆固然省心，也失去了和孩子一起成长、了解孩子的机会。他注明这只代表个人喜好，也提供一个样本。</p>
+<p>来源：<a href="https://x.com/dotey/status/2138343685464948914" rel="noopener noreferrer">试过 yetone 的工作流后，仍偏好人在回路</a></p>
+<h4>歸藏(guizang.ai) <a href="https://x.com/op7418" rel="noopener noreferrer">@op7418</a></h4>
+<p>歸藏说，他就知道，为了庆祝新年，Codex 肯定还有一次重置。</p>
+<p>他转述 Tibo 刚才的话：在宣布最后一次重置的时候，其实已经安排好了另一次重置。歸藏估计，时间会是美国时间 31 号白天或者零点，也就是国内这边明天下午前这段时间。</p>
+<p>来源：<a href="https://x.com/op7418/status/2138489756262756372" rel="noopener noreferrer">判断 Codex 为庆祝新年还会再重置一次</a></p>
+<h4>宝玉 <a href="https://x.com/dotey" rel="noopener noreferrer">@dotey</a></h4>
+<p>宝玉也转发了 Tibo 那条以道歉口吻写的帖子，并写了一句：明天 Codex 有一次额度重置。</p>
+<p>来源：<a href="https://x.com/dotey/status/2138491208376729678" rel="noopener noreferrer">说明明天 Codex 有一次额度重置</a></p>
+<h4>歸藏(guizang.ai) <a href="https://x.com/op7418" rel="noopener noreferrer">@op7418</a></h4>
+<p>歸藏还推荐了一个用 6.3 Astra 做的游戏。他说这个游戏可以，只有在角色手电筒照到的地方才会运动，物理效果相当顶。</p>
+<p><img alt="歸藏展示手电筒照到才运动的游戏画面" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/amplify_video_thumb/2138473411500212224/img/5cl4-s14Q3LhnTlc.jpg"></p>
+<p>来源：<a href="https://x.com/op7418/status/2138581224855834645" rel="noopener noreferrer">推荐一个只有手电筒照到才运动的游戏</a></p>
+<h2>Grok 被指用过 Claude，Claude 客户端又被翻出 Sift</h2>
+<h4>AB Kuai.Dong <a href="https://x.com/_FORAB" rel="noopener noreferrer">@_FORAB</a></h4>
+<p>AB Kuai.Dong 转述，《纽约时报》称 SpaceX 一年多来偷偷用 Claude 训练 Grok，有时直接把 Claude 的回答喂给 Grok。</p>
+<p>他接着写马斯克的回应。马斯克说，Grok 训练用了约 130 万亿个 Token，那一丁点 Claude 编程示例无关紧要。报道还说，Anthropic 投诉后，SpaceX 和特斯拉员工被通知立即停用 Claude。马斯克回应，是他自己断的，不是 Anthropic 断的。</p>
+<p>马斯克还说，特斯拉上周刚和 Anthropic 签了长期协议，双方合作很好。AB Kuai.Dong 认为，看完报道的人可能会以为两家关系已经完蛋，但马斯克给出的说法不是这样。</p>
+<p>马斯克原文里还写到，他最近因为一场关于所谓 tainted data 的争议，短暂切断了 SpaceX 和特斯拉对 Anthropic 的使用。争议很快按常识解决，几天内恢复了访问。</p>
+<p><img alt="AB Kuai.Dong 转述纽约时报与马斯克回应的截图一" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/Ha1JF0XagAALE2b.jpg"></p>
+<p><img alt="AB Kuai.Dong 转述纽约时报与马斯克回应的截图二" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/Ha1JSK7awAAHquX.jpg"></p>
+<p>来源：<a href="https://x.com/_FORAB/status/2138446440435429637" rel="noopener noreferrer">转述马斯克回应纽约时报关于蒸馏 Claude 的报道</a></p>
+<h4>LeoChenX <a href="https://x.com/leo114119" rel="noopener noreferrer">@leo114119</a></h4>
+<p>LeoChenX 另做了一次指纹测试。他说，Grok 4.7 灰度切到 Grok 5 后，测出来跟 Claude 家族匹配度高达 96.9%。</p>
+<p>他重测了 Cursor 里的 grok-4.7-low。结果 Top-1 命中 claude-fable-5.2，第二名是 claude-opus-5.5，整个 Claude 族合计 96.9%，自家 Grok 全族是 0.00%。他把这个结果和马斯克所说的只用了一点点编程示例放在一起看，并附上生成出来的鹈鹕对比图。这是他的测试结果，不是官方结论。</p>
+<p><img alt="LeoChenX 展示 Grok 指纹测试的截图一" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/Ha1aaEHbkAARYM9.jpg"></p>
+<p><img alt="LeoChenX 展示鹈鹕对比的截图二" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/Ha1abNya8AAZL7-.jpg"></p>
+<p>来源：<a href="https://x.com/leo114119/status/2138464841308455346" rel="noopener noreferrer">称指纹测试里 Grok 与 Claude 家族匹配度很高</a></p>
+<h4>铁锤人 <a href="https://x.com/lxfater" rel="noopener noreferrer">@lxfater</a></h4>
+<p>铁锤人说，马斯克把原本的 Grok 4.8 直接跳级改名叫 Grok 5。</p>
+<p>他回顾，前两天还有人觉得 Grok 4.7 表现一般。在 AA 综合榜上它拿了 34.4 分，排在第 26 名，榜一 Claude Opus 5.6 是 65.2 分。12 月 27 日，马斯克晒过一张内部跑分图，1.8T 版本在同一个榜上到了 56.8 分，排到第 6 名。当时马斯克还说，这是上一版的旧成绩，后面又涨了一截，几个单项已经超过 Gemini 4 Neon。</p>
+<p>铁锤人算，56.8 分离排第二的 Fable 5.2 的 61.9 分，和排第三的 GPT-6.3 Astra 的 61.5 分，差大约 5 分。今天马斯克跳过 4.8，直接叫 Grok 5，并开放部分用户内测。马斯克的原话是，新的 Grok 在一些真实的 Tesla 和 SpaceX 工程基准上，已经超过所有公开的前沿模型，而且还在变好，所以叫 Grok 5 说得通。内测是为了收集还有哪些粗糙边角要处理。</p>
+<p>铁锤人还提到，这仍是 1.8T，马斯克之前说过后面还有更大的 3.6T 版本。</p>
+<p>来源：<a href="https://x.com/lxfater/status/2138532903604887612" rel="noopener noreferrer">梳理 Grok 4.8 被改名为 Grok 5</a></p>
+<h4>Max For AI <a href="https://x.com/MaxForAI" rel="noopener noreferrer">@MaxForAI</a></h4>
+<p>Max For AI 转述路透社独家报道：在谷歌 Gemini 4 代码被盗的同一时期，黑客也试图入侵 Anthropic 的内部系统，这一次被成功拦截。</p>
+<p>据知情人士，目前没有迹象表明 Anthropic 有东西被盗。源代码、客户及员工数据、模型以及模型权重均未受到影响。路透社尚无法确认，针对谷歌和 Anthropic 的两起攻击是否出自同一伙人。</p>
+<p>他特别对比了一处细节。Anthropic 的知情人士把源代码、模型和模型权重分别做了确认。谷歌此前的公告，以及 Alphabet 向美国证券交易委员会提交的披露文件里，谷歌表示没有发现模型被篡改，没有发现内部人员参与，没有发现客户数据、用户数据和训练数据被非法访问，也强调尚未发布的下一代模型没有被访问。唯独没有提到 Gemini 4 Hydrogen 和 Gemini 4 Carbon 的模型权重是否被盗。</p>
+<p>他说，这并不能证明谷歌的模型权重已经被盗。只是一家成功拦截入侵的公司，连模型权重有没有受影响都交代了，另一家已经确认有东西被拷走的公司，还没说清楚拷走了什么。</p>
+<p><img alt="Max For AI 转述路透社报道 Anthropic 拦截入侵的截图" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/Ha0uGm0bIAAE_pR.jpg"></p>
+<p>来源：<a href="https://x.com/MaxForAI/status/2138416101868568972" rel="noopener noreferrer">转述路透社称 Anthropic 拦截了一次入侵</a></p>
+<h4>AB Kuai.Dong <a href="https://x.com/_FORAB" rel="noopener noreferrer">@_FORAB</a></h4>
+<p>AB Kuai.Dong 说，哈佛博士 David Bellamy 在 Mac 版 Claude 的缓存里发现，Claude 一直在后台把他的账号 ID、电脑硬件指纹，还有对话标题的明文，发给一家叫 Sift 的第三方反欺诈公司。其中有他私下问 Claude 的健康问题。</p>
+<p>Bellamy 原文写的是，他已经停用 Claude，后来才发现这个第三方欺诈追踪工具 Sift Science，并且它伪装在 Anthropic 的域名下。他的 Mac 本地缓存显示，在数百次后台请求里，Sift 收到了他的 Claude 账号 ID、Mac 的详细硬件指纹、具体对话链接，以及私人对话标题的明文。这些标题描述了个人健康问题和其他敏感话题。</p>
+<p>AB Kuai.Dong 还说，这个第三方脚本挂在 Anthropic 自家域名下面，广告拦截和防追踪工具认不出来。此前 Claude 桌面端因为被曝藏着隐藏扫描程序，更新时删掉了，再拆包看，Sift 这个脚本还在里面。</p>
+<p><img alt="AB Kuai.Dong 转述 Claude 向 Sift 发送信息的截图一" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/Ha1_AQybwAAIan8.jpg"></p>
+<p><img alt="AB Kuai.Dong 转述 Claude 向 Sift 发送信息的截图二" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/Ha1_FpbasAAs3EJ.png"></p>
+<p>来源：<a href="https://x.com/_FORAB/status/2138505486295343157" rel="noopener noreferrer">转述 Mac 版 Claude 把对话标题发给 Sift</a></p>
+<h2>OPDS、Sip 的打磨，和年底最后一天</h2>
+<h4>向阳乔木 <a href="https://x.com/vista8" rel="noopener noreferrer">@vista8</a></h4>
+<p>向阳乔木说，最近才知道 OPDS 协议，可以理解为电子书版的 RSS 协议。</p>
+<p>他说这个东西太有用了，能搭自己的电子书房，随时浏览、搜索和下载电子书。他也提到，有开源项目支持 OPDS，一句话就能搭建。</p>
+<p>来源：<a href="https://x.com/vista8/status/2138451240434667821" rel="noopener noreferrer">介绍 OPDS，把它比作电子书版的 RSS</a></p>
+<h4>向阳乔木 <a href="https://x.com/vista8" rel="noopener noreferrer">@vista8</a></h4>
+<p>向阳乔木说，AI 开发工具容易，持续打磨很难。一定要做自己需要的产品，才能吃狗粮，打磨完善。</p>
+<p>他拿最近开发 Sip 阅读器的细节举例。</p>
+<p>搜索方面，很多英文资料用中文搜找不到，所以会把文字用谷歌自动翻译成英语，中英文混合搜。</p>
+<p>语音朗读方面，很多离线 TTS 遇到怪异内容会报错，句号停顿过久，听感差，需要系统优化。</p>
+<p>界面控制方面，需求不一样，众口难调，所以给用户自定义插拔功能。</p>
+<p>字幕方面，很多音视频播客会插广告，字幕对不齐，需要做音频和字幕检查，自动对齐。</p>
+<p>他还说，功能加不完，就做插件市场，复制提示词让用户自己开发插件。做好一款工具真不容易。最后他感谢网友的 PR 和 issue，以及 Sip 内测群的反馈，说这些都是最好、最真实的 AI 开发提示词。</p>
+<p>同一条下面，他补了入口：iOS 内测在 TestFlight，电脑和安卓客户端在 sip.qiaomu.ai。</p>
+<p><img alt="向阳乔木展示 Sip 打磨细节的截图一" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/Ha1VufTbwAEcyLI.jpg"></p>
+<p><img alt="向阳乔木展示 Sip 打磨细节的截图二" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/Ha1WhtabUAEondo.jpg"></p>
+<p>来源：<a href="https://x.com/vista8/status/2138462900499120312" rel="noopener noreferrer">讲 Sip 阅读器持续打磨的几个细节</a></p>
+<h4>Orange AI <a href="https://x.com/oran_ge" rel="noopener noreferrer">@oran_ge</a></h4>
+<p>Orange AI 在 2026 年最后一天写道，这也是这个冬天北京最冷的一天。凌晨三点，他从大风的呼啸声里醒来，又是没睡好的一天。想要大睡一场很难。有些遗憾终究解不掉，要带着它们奔赴新年。</p>
+<p>他接着说，人类这一百年来的大主题是忙着赚钱。未来的人们会怀念那是单纯而美好的时光。未来的人类也永远会记住 2026 年。</p>
+<p>来源：<a href="https://x.com/oran_ge/status/2138533186863063183" rel="noopener noreferrer">写下 2026 年最后一天的感受</a></p>
+<h4>AB Kuai.Dong <a href="https://x.com/_FORAB" rel="noopener noreferrer">@_FORAB</a></h4>
+<p>AB Kuai.Dong 说，微信昨晚开始陆续内测推送聊天记录云备份。联网后每天自动备份，还支持跨设备恢复。</p>
+<p>最占手机空间的高清图片和视频，备份后默认会把本地换成压缩版。需要原图、原视频时，随时可以从云端恢复。</p>
+<p><img alt="AB Kuai.Dong 展示微信聊天记录云备份的截图" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://pbs.twimg.com/media/Ha1vVEGbUAAZ5tv.jpg"></p>
+<p>来源：<a href="https://x.com/_FORAB/status/2138488973840482763" rel="noopener noreferrer">说微信开始内测聊天记录云备份</a></p>
+<h2>小工具</h2>
+<p><strong>Alma</strong>：yetone 把演化搜索工作流做进了 Alma v0.4.3210 的看板和 Legion。多个 Coding Agent 在独立 worktree 里并行试错，由宿主机校验和独立代码审查决定保留还是回退。</p>
+<p><a href="https://spawn.sh" rel="noopener noreferrer">https://spawn.sh</a>
+<a href="https://x.com/yetone/status/2138421135159230594" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Sip</strong>：向阳乔木在做的阅读器。桌面版开源，移动版免费，支持订阅 RSS、剪藏文章、双语阅读 EPUB 和 PDF，以及转写播客与视频。</p>
+<p><a href="https://sip.qiaomu.ai/" rel="noopener noreferrer">https://sip.qiaomu.ai/</a>
+<a href="https://x.com/vista8/status/2138465180149555297" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>LucidShot</strong>：小弟调调介绍的免费开源截图与屏幕录制工具，支持 macOS 和 Windows，也集成图片编辑、OCR、录屏和 GIF 制作。</p>
+<p><a href="https://github.com/congxiao9399/LucidShot" rel="noopener noreferrer">https://github.com/congxiao9399/LucidShot</a>
+<a href="https://x.com/jaywcjlove/status/2138519570780733690" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>Kanban Code</strong>：小弟调调介绍的桌面应用，把多个 Claude Code 编程会话变成看板上的任务卡片，方便同时运行和查看进度。</p>
+<p><a href="https://github.com/langwatch/kanban-code" rel="noopener noreferrer">https://github.com/langwatch/kanban-code</a>
+<a href="https://x.com/jaywcjlove/status/2138520368906387909" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>SapoWhisper</strong>：小弟调调介绍的 macOS 语音输入工具。按下快捷键说话，识别出的文字会输入到当前应用。</p>
+<p><a href="https://github.com/StevenACZ/SapoWhisper" rel="noopener noreferrer">https://github.com/StevenACZ/SapoWhisper</a>
+<a href="https://x.com/jaywcjlove/status/2138524334612525226" rel="noopener noreferrer">发现者原帖</a></p>
+<p><strong>宝宝字帖拼音字体</strong>：小弟调调说，他用 Sketch 徒手绘制的开源字体，主要用于教宝宝书写拼音。</p>
+<p><a href="https://github.com/jaywcjlove/pinyin-font" rel="noopener noreferrer">https://github.com/jaywcjlove/pinyin-font</a>
+<a href="https://x.com/jaywcjlove/status/2138533234300563744" rel="noopener noreferrer">发现者原帖</a></p>
+<h2>本期相关原帖</h2>
+<ul>
+<li><a href="https://x.com/Trinkle23897/status/2138391328027443515">Jiayi Weng @Trinkle23897</a></li>
+<li><a href="https://x.com/oran_ge/status/2138410675735327154">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/MaxForAI/status/2138308379324112969">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/yetone/status/2138421135159230594">yetone @yetone</a></li>
+<li><a href="https://x.com/dotey/status/2138343685464948914">宝玉 @dotey</a></li>
+<li><a href="https://x.com/op7418/status/2138489756262756372">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/dotey/status/2138491208376729678">宝玉 @dotey</a></li>
+<li><a href="https://x.com/op7418/status/2138581224855834645">歸藏(guizang.ai) @op7418</a></li>
+<li><a href="https://x.com/_FORAB/status/2138446440435429637">AB Kuai.Dong @_FORAB</a></li>
+<li><a href="https://x.com/leo114119/status/2138464841308455346">LeoChenX @leo114119</a></li>
+<li><a href="https://x.com/lxfater/status/2138532903604887612">铁锤人 @lxfater</a></li>
+<li><a href="https://x.com/MaxForAI/status/2138416101868568972">Max For AI @MaxForAI</a></li>
+<li><a href="https://x.com/_FORAB/status/2138505486295343157">AB Kuai.Dong @_FORAB</a></li>
+<li><a href="https://x.com/vista8/status/2138451240434667821">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/vista8/status/2138462900499120312">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/oran_ge/status/2138533186863063183">Orange AI @oran_ge</a></li>
+<li><a href="https://x.com/_FORAB/status/2138488973840482763">AB Kuai.Dong @_FORAB</a></li>
+<li><a href="https://x.com/vista8/status/2138465180149555297">向阳乔木 @vista8</a></li>
+<li><a href="https://x.com/jaywcjlove/status/2138519570780733690">小弟调调 @jaywcjlove</a></li>
+<li><a href="https://x.com/jaywcjlove/status/2138520368906387909">小弟调调 @jaywcjlove</a></li>
+<li><a href="https://x.com/jaywcjlove/status/2138524334612525226">小弟调调 @jaywcjlove</a></li>
+<li><a href="https://x.com/jaywcjlove/status/2138533234300563744">小弟调调 @jaywcjlove</a></li>
+</ul>
+<p>这是中文圈日刊，不是对单一英文原文的改写。</p>]]></content:encoded>
+    </item>
     <item>
       <title>启发式学习一天内被多人复现，谷歌承认 Gemini 4 代码被拷走</title>
       <link>https://xnews.qiaomu.ai/zh/zh-circle-2026-12-30</link>
