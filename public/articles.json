@@ -1,5 +1,19 @@
 [
   {
+    "id": "emollick-deep-time-human-map",
+    "date": "2026-12-31",
+    "title": "大约1290亿人曾经出生，今天活着的约占十六分之一：莫利克半夜想到这张地图，Claude在他醒来前做完了",
+    "dek": "莫利克说，半夜有了想法，他现在会让AI在自己醒来前做出来。这段约两分钟、没有音轨的地图，从大约200万年前走到2026年，片尾把累计出生人数写成1290亿，并写明今天活着的人大约占曾经出生者的十六分之一。",
+    "url": "/a/emollick-deep-time-human-map",
+    "source_url": "https://x.com/emollick/status/2138565028135735790",
+    "tags": [
+      "Ethan Mollick",
+      "Claude",
+      "数据可视化",
+      "人口史"
+    ]
+  },
+  {
     "id": "openai-strong-bsd-leading-coefficient",
     "date": "2026-12-27",
     "title": "上次只证明了秩相等，这次OpenAI补上BSD首项系数；88项检查通过，其中9项用了作者补丁",
