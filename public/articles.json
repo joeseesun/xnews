@@ -1,5 +1,20 @@
 [
   {
+    "id": "buckner-golden-bough-dataset",
+    "date": "2027-01-01",
+    "title": "《金枝》被整理成7316条习俗记录：弗雷泽写下的民族志事实，后来的图谱有95%对得上",
+    "dek": "威廉·巴克纳用 Claude Opus 5.5 和 GPT-6 Astra，把《金枝》第三版和《余波》编成179项习俗、1368个社会的数据集。人工编码员在能够判断的报告里确认了98%。莫利克引用这条帖子，说想理解世界的学者赶上了很难得的时候。",
+    "url": "/a/buckner-golden-bough-dataset",
+    "source_url": "https://x.com/Evolving_Moloch/status/2138968498269294848",
+    "tags": [
+      "William Buckner",
+      "Ethan Mollick",
+      "人类学",
+      "金枝",
+      "数据集"
+    ]
+  },
+  {
     "id": "emollick-deep-time-human-map",
     "date": "2026-12-31",
     "title": "大约1290亿人曾经出生，今天活着的约占十六分之一：莫利克半夜想到这张地图，Claude在他醒来前做完了",
